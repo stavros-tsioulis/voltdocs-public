@@ -1,13 +1,17 @@
 id: interface.connectors.jst-sh
 revision: "1.0.0"
-title: "JST SH (1.0mm 4-pin)"
+title: "JST SH (1.0 mm)"
 category: interface/connectors
-status: draft
-summary: "SMD micro connector standard on FPV/flight-controller boards and the basis of the Qwiic/STEMMA QT plug-and-play I2C ecosystem."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "1.0 mm pitch crimp wire-to-board family; four-contact variants are used for Qwiic and STEMMA QT I2C harnesses."
+updatedAt: "2026-11-09"
+fields:
+  pitch_mm: 1.0
+  connection: wire-to-board
+highlights: [pitch_mm, connection]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference-1
+    kind: reference
+    title: JST SH series datasheet
+    location: { type: external, url: "https://www.jst.com/wp-content/uploads/2025/06/eSH.pdf" }

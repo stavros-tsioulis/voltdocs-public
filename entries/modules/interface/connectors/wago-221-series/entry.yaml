@@ -1,13 +1,29 @@
 id: interface.connectors.wago-221-series
-revision: "1.0.0"
-title: "Wago 221 series (Lever-Nuts)"
+revision: 1.0.0
+title: WAGO 221 series lever splicing connectors
 category: interface/connectors
-status: draft
-summary: "Extremely popular tool-free splicing connector for quick wire-to-wire joins in maker/DIY wiring; hobbyists report owning them 'in all shapes and sizes'; represents compact Wago 2273 series."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: Lever-actuated wire-to-wire splicing family for joining solid, stranded,
+  and fine-stranded conductors.
+updatedAt: '2026-11-09'
+fields:
+  connection: wire-to-wire splice
+  actuation: individual levers
+  example_conductors: 3
+highlights:
+- connection
+- actuation
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+- id: reference-1
+  kind: reference
+  title: WAGO 221 series overview
+  location:
+    type: external
+    url: https://www.wago.com/global/products/electrical-interconnections/discover-installation-terminal-blocks-and-connectors/221
+- id: reference-2
+  kind: reference
+  title: WAGO 221-413 product page
+  location:
+    type: external
+    url: https://www.wago.com/us/wire-splicing-connectors/compact-splicing-connector/p/221-413

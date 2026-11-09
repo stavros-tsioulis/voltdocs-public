@@ -4,44 +4,45 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "1 · AC LOAD",
+      "type": "other",
+      "direction": "passive",
+      "description": "First AC output terminal; connect in series with the AC source and load."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "name": "2 · AC LOAD",
+      "type": "other",
+      "direction": "passive",
+      "description": "Second AC output terminal; the semiconductor switches the path between terminals 1 and 2."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "name": "3 · DC +",
+      "type": "other",
+      "direction": "passive",
+      "description": "Positive DC control input, 4–32 V DC for the current Fotek product specification."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "name": "4 · DC −",
+      "type": "other",
+      "direction": "passive",
+      "description": "Negative return of the polarized DC control input."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1",
-        "2"
-      ],
-      "right": [
         "4",
         "3"
+      ],
+      "right": [
+        "1",
+        "2"
       ]
-    }
+    },
+    "label": "SSR-25DA numbered terminals; input left, AC load right"
   }
 }

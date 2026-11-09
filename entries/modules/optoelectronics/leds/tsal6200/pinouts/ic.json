@@ -3,29 +3,30 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "id": "anode",
+      "name": "A \u00b7 ANODE",
+      "type": "other",
+      "direction": "passive",
+      "description": "Positive-side terminal of the infrared diode; connect through a current-limiting circuit."
     },
     {
-      "id": "2",
-      "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "id": "cathode",
+      "name": "C \u00b7 CATHODE",
+      "type": "other",
+      "direction": "passive",
+      "description": "Negative-side terminal of the infrared diode; follow the Vishay package drawing for lead orientation."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "anode"
       ],
       "right": [
-        "2"
+        "cathode"
       ]
-    }
+    },
+    "label": "TSAL6200 electrical polarity; see package drawing for physical leads"
   }
 }

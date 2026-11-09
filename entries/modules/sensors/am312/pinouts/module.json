@@ -1,30 +1,37 @@
 {
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
-  "title": "AM312 PIR Motion Sensor Module Pinout",
+  "pins": [
+    {
+      "id": "1",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Supply Input (+2.7V to +12.0V DC)"
+    },
+    {
+      "id": "2",
+      "name": "OUT",
+      "type": "digital",
+      "direction": "output",
+      "description": "3.3V Active-High Digital Motion Signal Output"
+    },
+    {
+      "id": "3",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground Reference (0V)"
+    }
+  ],
   "layout": {
     "package": "module",
-    "bottom": [
-      {
-        "designator": "1",
-        "name": "VCC",
-        "type": "power",
-        "direction": "power-in",
-        "description": "Supply Input (+2.7V to +12.0V DC)"
-      },
-      {
-        "designator": "2",
-        "name": "OUT",
-        "type": "digital",
-        "direction": "output",
-        "description": "3.3V Active-High Digital Motion Signal Output"
-      },
-      {
-        "designator": "3",
-        "name": "GND",
-        "type": "ground",
-        "direction": "power-in",
-        "description": "Ground Reference (0V)"
-      }
-    ]
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
   }
 }

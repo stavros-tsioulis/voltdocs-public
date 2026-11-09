@@ -7,129 +7,126 @@
       "name": "LED1",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LED1"
+      "description": "Current-regulated, open-collector sink for display LED 1; connect the LED anode to its positive supply."
     },
     {
       "id": "2",
       "name": "V-",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Negative supply and signal reference; normally connect to circuit ground."
     },
     {
       "id": "3",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive supply for the display-driver IC."
     },
     {
       "id": "4",
       "name": "RLO",
       "type": "analog",
       "direction": "input",
-      "description": "Pin RLO"
+      "description": "Low end of the internal ten-step threshold divider; set the bottom of the displayed input range."
     },
     {
       "id": "5",
       "name": "SIG",
       "type": "analog",
       "direction": "input",
-      "description": "Pin SIG"
+      "description": "Analog signal input compared with the ten divider thresholds."
     },
     {
       "id": "6",
       "name": "RHI",
       "type": "analog",
       "direction": "input",
-      "description": "Pin RHI"
+      "description": "High end of the internal threshold divider; set the top of the displayed input range."
     },
     {
       "id": "7",
       "name": "REF_OUT",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin REF_OUT"
+      "type": "analog",
+      "direction": "output",
+      "description": "Internal reference output, used with external resistors to set reference voltage and LED current."
     },
     {
       "id": "8",
       "name": "REF_ADJ",
       "type": "analog",
       "direction": "input",
-      "description": "Pin REF_ADJ"
+      "description": "Reference adjustment terminal; connect the programming resistor network here."
     },
     {
       "id": "9",
       "name": "MODE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin MODE"
+      "description": "Display selection: connect to V+ for bar graph, or leave open for moving dot mode."
     },
     {
       "id": "10",
       "name": "LED10",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LED10"
+      "description": "Current-regulated, open-collector sink for display LED 10; connect the LED anode to its positive supply."
     },
     {
       "id": "11",
       "name": "LED9",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LED9"
+      "description": "Current-regulated, open-collector sink for display LED 9; connect the LED anode to its positive supply."
     },
     {
       "id": "12",
       "name": "LED8",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LED8"
+      "description": "Current-regulated, open-collector sink for display LED 8; connect the LED anode to its positive supply."
     },
     {
       "id": "13",
       "name": "LED7",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LED7"
+      "description": "Current-regulated, open-collector sink for display LED 7; connect the LED anode to its positive supply."
     },
     {
       "id": "14",
       "name": "LED6",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LED6"
+      "description": "Current-regulated, open-collector sink for display LED 6; connect the LED anode to its positive supply."
     },
     {
       "id": "15",
       "name": "LED5",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LED5"
+      "description": "Current-regulated, open-collector sink for display LED 5; connect the LED anode to its positive supply."
     },
     {
       "id": "16",
       "name": "LED4",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LED4"
+      "description": "Current-regulated, open-collector sink for display LED 4; connect the LED anode to its positive supply."
     },
     {
       "id": "17",
       "name": "LED3",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LED3"
+      "description": "Current-regulated, open-collector sink for display LED 3; connect the LED anode to its positive supply."
     },
     {
       "id": "18",
       "name": "LED2",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LED2"
+      "description": "Current-regulated, open-collector sink for display LED 2; connect the LED anode to its positive supply."
     }
   ],
   "layout": {

@@ -5,14 +5,14 @@
     {
       "id": "1",
       "name": "1",
-      "type": "passive",
+      "type": "other",
       "direction": "bidirectional",
       "description": "Terminal 1"
     },
     {
       "id": "2",
       "name": "2",
-      "type": "passive",
+      "type": "other",
       "direction": "bidirectional",
       "description": "Terminal 2"
     }

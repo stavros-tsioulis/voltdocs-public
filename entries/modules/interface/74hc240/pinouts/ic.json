@@ -7,140 +7,140 @@
       "name": "1OE'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1OE'"
+      "description": "Active-low output enable for group 1; high makes its four outputs high impedance."
     },
     {
       "id": "2",
       "name": "1A1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A1"
+      "description": "Group 1 channel 1 data input."
     },
     {
       "id": "3",
       "name": "2Y4",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y4"
+      "description": "Group 2 channel 4 inverted three-state output."
     },
     {
       "id": "4",
       "name": "1A2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A2"
+      "description": "Group 1 channel 2 data input."
     },
     {
       "id": "5",
       "name": "2Y3",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y3"
+      "description": "Group 2 channel 3 inverted three-state output."
     },
     {
       "id": "6",
       "name": "1A3",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A3"
+      "description": "Group 1 channel 3 data input."
     },
     {
       "id": "7",
       "name": "2Y2",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y2"
+      "description": "Group 2 channel 2 inverted three-state output."
     },
     {
       "id": "8",
       "name": "1A4",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A4"
+      "description": "Group 1 channel 4 data input."
     },
     {
       "id": "9",
       "name": "2Y1",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y1"
+      "description": "Group 2 channel 1 inverted three-state output."
     },
     {
       "id": "10",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "11",
       "name": "2A1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2A1"
+      "description": "Group 2 channel 1 data input."
     },
     {
       "id": "12",
       "name": "1Y4",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y4"
+      "description": "Group 1 channel 4 inverted three-state output."
     },
     {
       "id": "13",
       "name": "2A2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2A2"
+      "description": "Group 2 channel 2 data input."
     },
     {
       "id": "14",
       "name": "1Y3",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y3"
+      "description": "Group 1 channel 3 inverted three-state output."
     },
     {
       "id": "15",
       "name": "2A3",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2A3"
+      "description": "Group 2 channel 3 data input."
     },
     {
       "id": "16",
       "name": "1Y2",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y2"
+      "description": "Group 1 channel 2 inverted three-state output."
     },
     {
       "id": "17",
       "name": "2A4",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2A4"
+      "description": "Group 2 channel 4 data input."
     },
     {
       "id": "18",
       "name": "1Y1",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y1"
+      "description": "Group 1 channel 1 inverted three-state output."
     },
     {
       "id": "19",
       "name": "2OE'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2OE'"
+      "description": "Active-low output enable for group 2; high makes its four outputs high impedance."
     },
     {
       "id": "20",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

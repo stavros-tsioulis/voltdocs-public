@@ -4,44 +4,48 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
+      "name": "LOAD A",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 1"
+      "description": "One terminal of the AC-only, zero-cross solid-state load switch; pairs with pin 2."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
+      "name": "LOAD B",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 2"
+      "description": "Other terminal of the AC-only, zero-cross solid-state load switch; pairs with pin 1."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "name": "INPUT+",
+      "type": "power",
+      "direction": "power-in",
+      "voltage": {
+        "min": 4,
+        "nominal": 5,
+        "max": 6
+      },
+      "description": "Positive terminal of the polarized 4–6 V DC control input; input resistor is built in."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "name": "INPUT−",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Negative return of the polarized DC control input."
     }
   ],
   "layout": {
-    "package": "ic",
+    "package": "module",
     "sides": {
-      "left": [
-        "1",
-        "2"
-      ],
-      "right": [
+      "bottom": [
         "4",
-        "3"
+        "3",
+        "2",
+        "1"
       ]
-    }
+    },
+    "label": "G3MB-202P (bottom view)"
   }
 }

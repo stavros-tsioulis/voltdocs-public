@@ -1,13 +1,30 @@
 id: optoelectronics.leds.l-53yd
 revision: "1.0.0"
-title: "L-53YD"
+title: "Kingbright L-53YD — 5 mm Yellow Diffused LED"
 category: optoelectronics/leds
-status: draft
-summary: "Common 3mm yellow diffused LED from the same ubiquitous Kingbright L-53 line."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Kingbright 5 mm through-hole yellow indicator LED with a yellow diffused lens. Typical dominant wavelength is 588 nm; use a current-limiting resistor and observe anode/cathode polarity."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Kingbright
+  part_number: L-53YD
+  led_color: yellow
+  lens: yellow diffused
+  package: T-1 3/4 (5 mm) through-hole
+  typical_dominant_wavelength_nm: 588
+  maximum_dc_forward_current_ma: 30
+  typical_viewing_angle_deg: 60
+highlights:
+  - led_color
+  - package
+  - typical_dominant_wavelength_nm
+  - maximum_dc_forward_current_ma
 body: index.md
 pinouts:
   - id: ic
+    title: Anode and cathode
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://asset.conrad.com/media10/add/160267/c1/-/en/000184900DS01/tehnicni-podatki-184900-kingbright-ld-20-gb-5mm-difuzna-led-rumena-okrogel-5-mm-20-mcd-60-20-ma-21-v.pdf" }

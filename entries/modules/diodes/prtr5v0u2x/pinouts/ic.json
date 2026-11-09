@@ -4,31 +4,31 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 1"
+      "name": "GND",
+      "type": "power",
+      "direction": "passive",
+      "description": "Ground and ESD-current return."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "I/O 1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin 2"
+      "description": "First protected bidirectional data line."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "I/O 2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin 3"
+      "description": "Second protected bidirectional data line."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 4"
+      "name": "VCC",
+      "type": "power",
+      "direction": "passive",
+      "description": "Positive supply rail for the upper steering diodes; internal rail protection connects it to ground."
     }
   ],
   "layout": {

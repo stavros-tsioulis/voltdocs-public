@@ -1,13 +1,36 @@
 id: actuators.motors.fs90r
 revision: "1.0.0"
-title: "FS90R"
+title: "FS90R — Continuous-Rotation Micro Servo"
 category: actuators/motors
-status: draft
-summary: "Popular continuous-rotation micro servo used as small robot wheel drivers; represents FS5106R, FS5109M."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "FEETECH 4.8–6 V analog micro servo whose pulse width controls wheel speed and direction rather than shaft position."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: FEETECH
+  ic_part_numbers: [FS90R]
+  operating_voltage_min_v: 4.8
+  operating_voltage_max_v: 6.0
+  no_load_speed_rpm_at_6v: 100
+  peak_stall_torque_kg_cm_at_6v: 1.5
+  stall_current_ma_at_6v: 800
+  stop_pulse_width_us: 1500
+  weight_g: 9
+  interfaces: [RC servo pulse]
+highlights:
+  - operating_voltage_min_v
+  - operating_voltage_max_v
+  - no_load_speed_rpm_at_6v
+  - peak_stall_torque_kg_cm_at_6v
+  - stop_pulse_width_us
 body: index.md
 pinouts:
   - id: ic
+    title: Servo cable connections
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.feetechrc.com/Data/feetechrc/upload/file/20200612/6372758615125319884103824.pdf" }
+  - id: catalog
+    kind: reference
+    location: { type: external, url: "https://www.feetechrc.com/Data/feetechrc/upload/file/20240706/2024%E9%A3%9E%E7%89%B9%E5%AE%A3%E4%BC%A0%E5%86%8C.pdf" }

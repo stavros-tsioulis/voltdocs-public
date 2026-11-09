@@ -20,6 +20,8 @@ Housed in a 3-pin **TO-92 plastic package**, the BC557 is rated for a collector-
 
 ## Pinout (TO-92 Package)
 
+For the cited TO-92 package, view the flat or marked face with leads pointing down; the lead order shown is left to right. Other packages can use a different order.
+
 ```pinout
 ic
 ```

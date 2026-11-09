@@ -17,26 +17,46 @@ Operating on a **$2.5\text{V}$ to $5.5\text{V}$ DC supply** (ideal for $5\text{V
 | **Shutdown Current** | $< 1.0\ \mu\text{A}$ (via `/SHDN` pin) |
 | **Architecture** | Filterless Bridge-Tied Load (BTL) output |
 
-## Pinout (SOP-16 Package & Module Terminals)
+## PAM8403 SOP-16 pinout
 
-```pinout module
+The interactive diagram follows the [Diodes PAM8403 datasheet](https://www.diodes.com/datasheet/download/PAM8403.pdf). Both speaker channels use bridge outputs; neither speaker negative terminal is ground.
+
+```pinout
+ic
 ```
 
-```
-        ┌──────────────────┐
-        │     PAM8403      │  (SOP-16 Package)
-        └─┬───┬───┬───┬────┘
-```
+| Pin | Signal | Function |
+|---|---|---|
+| 1 | `+OUT_L` | Left speaker positive bridge output. |
+| 2 | `PGND` | Power-stage ground. |
+| 3 | `-OUT_L` | Left speaker negative bridge output; do not connect to ground. |
+| 4 | `PVDD` | Power-stage supply. |
+| 5 | `MUTE` | Mute control, active low. |
+| 6 | `VDD` | Analog supply. |
+| 7 | `INL` | Left audio input. |
+| 8 | `VREF` | Internal reference; bypass to analog ground. |
+| 9 | `NC` | No internal connection. |
+| 10 | `INR` | Right audio input. |
+| 11 | `GND` | Analog ground. |
+| 12 | `SHDN` | Shutdown control, active low. |
+| 13 | `PVDD` | Power-stage supply. |
+| 14 | `-OUT_R` | Right speaker negative bridge output; do not connect to ground. |
+| 15 | `PGND` | Power-stage ground. |
+| 16 | `+OUT_R` | Right speaker positive bridge output. |
 
-| Module Pin Label | Name | Type | Description |
-|---|---|---|---|
-| `5V` / `VCC` | `VDD` | Power | Positive supply power input (+2.5 V to +5.5 V DC) |
-| `GND` | `PGND` | Power | Ground reference (0 V) |
-| `L` | `LIN` | Analog Input | Left Channel audio input |
-| `G` | `AGND` | Analog Input | Audio input signal ground |
-| `R` | `RIN` | Analog Input | Right Channel audio input |
-| `L+` / `L-` | `OUTL+` / `OUTL-` | Speaker Output | Left Channel Bridge-Tied Load (BTL) speaker outputs |
-| `R+` / `R-` | `OUTR+` / `OUTR-` | Speaker Output | Right Channel Bridge-Tied Load (BTL) speaker outputs |
+### Module terminals
+
+Common breakout boards expose power, audio input, and speaker terminals with the labels below. Check the silkscreen because module connector placement varies.
+
+| Module pin label | IC signal | Function |
+|---|---|---|
+| `5V` / `VCC` | `VDD`, `PVDD` | Positive supply input, 2.5 V to 5.5 V |
+| `GND` | `PGND` | Power ground |
+| `L` | `INL` | Left audio input |
+| `G` | `GND` | Audio input ground |
+| `R` | `INR` | Right audio input |
+| `L+`, `L-` | `+OUT_L`, `-OUT_L` | Left speaker pair |
+| `R+`, `R-` | `+OUT_R`, `-OUT_R` | Right speaker pair |
 
 ## Specifications
 

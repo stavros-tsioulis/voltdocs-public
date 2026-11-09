@@ -1,0 +1,54 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Unregulated DC power input pin (+4.5 V to +40 V DC)"
+    },
+    {
+      "id": "2",
+      "name": "SW",
+      "type": "power",
+      "direction": "output",
+      "description": "Internal NPN switch output (Connects to Schottky diode & 33\u00b5H inductor)"
+    },
+    {
+      "id": "3",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference (0 V)"
+    },
+    {
+      "id": "4",
+      "name": "FB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Voltage feedback sensing pin (1.23V reference)"
+    },
+    {
+      "id": "5",
+      "name": "ON/OFF",
+      "type": "digital",
+      "direction": "input",
+      "description": "Logic control input (Connect to GND for ON, High for OFF)"
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "label": "LM2596S"
+  }
+}

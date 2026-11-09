@@ -26,12 +26,12 @@ Each 4-bit section features independent **`CLOCK`**, serial **`DATA`**, and asyn
 ```
              ┌───┴───┐
        CLKB 1│ 1   16│ VDD (+3V to +18V)
-        QB3 2│       │15 DB (Data Input B)
+        QA3 2│       │15 DB (Data Input B)
         QA2 3│       │14 RSTB (Reset B)
-        QA1 4│ CD4015│13 QB2
+        QA1 4│ CD4015│13 QB0
         QA0 5│       │12 QB1
-       RSTA 6│       │11 QB0
-         DA 7│       │10 QA3
+       RSTA 6│       │11 QB2
+         DA 7│       │10 QB3
   (GND) VSS 8│       │ 9 CLKA
              └───────┘
 ```
@@ -39,7 +39,7 @@ Each 4-bit section features independent **`CLOCK`**, serial **`DATA`**, and asyn
 | Pin | Name | Type | Description |
 |---|---|---|---|
 | 1 | `CLKB` | Digital Input | Clock input for Register B (shifts on rising edge $\uparrow$) |
-| 2 | `QB3` | Digital Output | Parallel output stage 3 (last stage) of Register B |
+| 2 | `QA3` | Digital Output | Parallel output stage 3 (last stage) of Register A |
 | 3 | `QA2` | Digital Output | Parallel output stage 2 of Register A |
 | 4 | `QA1` | Digital Output | Parallel output stage 1 of Register A |
 | 5 | `QA0` | Digital Output | Parallel output stage 0 (first stage) of Register A |
@@ -47,10 +47,10 @@ Each 4-bit section features independent **`CLOCK`**, serial **`DATA`**, and asyn
 | 7 | `DA` | Digital Input | Serial data input for Register A |
 | 8 | `VSS` | Power / Ground | Ground reference terminal ($0\text{ V}$) |
 | 9 | `CLKA` | Digital Input | Clock input for Register A (shifts on rising edge $\uparrow$) |
-| 10 | `QA3` | Digital Output | Parallel output stage 3 (last stage) of Register A |
-| 11 | `QB0` | Digital Output | Parallel output stage 0 (first stage) of Register B |
+| 10 | `QB3` | Digital Output | Parallel output stage 3 (last stage) of Register B |
+| 11 | `QB2` | Digital Output | Parallel output stage 2 of Register B |
 | 12 | `QB1` | Digital Output | Parallel output stage 1 of Register B |
-| 13 | `QB2` | Digital Output | Parallel output stage 2 of Register B |
+| 13 | `QB0` | Digital Output | Parallel output stage 0 (first stage) of Register B |
 | 14 | `RSTB` | Digital Input | Asynchronous Master Reset for Register B (Active-HIGH; `HIGH` = clear $Q_{B0} \dots Q_{B3}$ to `LOW`) |
 | 15 | `DB` | Digital Input | Serial data input for Register B |
 | 16 | `VDD` | Power Supply | Positive supply voltage ($+3.0\text{ V}$ to $+18.0\text{ V}$) |
@@ -67,7 +67,7 @@ Each 4-bit section features independent **`CLOCK`**, serial **`DATA`**, and asyn
 | **Hold** | $\downarrow$ or Level | X | `LOW` | $Q_0$ | $Q_1$ | $Q_2$ | $Q_3$ | No state change during steady clock or falling edge |
 
 - **Active-HIGH Reset:** Notice that unlike 74HC series devices (which almost universally use active-low clear `~CLR~`), the CD4015B reset pins (`RSTA`, `RSTB`) are **active-HIGH**. For normal operation, `RSTA` and `RSTB` must be tied directly to ground ($V_{SS}$).
-- **Cascading into an 8-Bit Register:** To form a single 8-bit shift register, connect the fourth stage output of Register A ($Q_{A3}$, pin 10) directly to the serial data input of Register B ($D_B$, pin 15), and tie `CLKA` to `CLKB` and `RSTA` to `RSTB`.
+- **Cascading into an 8-Bit Register:** To form a single 8-bit shift register, connect the fourth stage output of Register A ($Q_{A3}$, pin 2) directly to the serial data input of Register B ($D_B$, pin 15), and tie `CLKA` to `CLKB` and `RSTA` to `RSTB`.
 
 ## Absolute maximum ratings
 
@@ -143,7 +143,7 @@ Because the CD4015B tolerates up to $18\text{ V}$, it can operate directly on st
                                │                                     │         │
        DATA In ────────────────┼─────────────────────────────────────┤ 7 (DA)  │
                                │                                     │         │
-                               │                        ┌────────────┤ 10(QA3) │
+                               │                        ┌────────────┤ 2 (QA3) │
                                │                        │            │         │
                                │                        └────────────┤ 15(DB)  │ (Cascaded 8-bit)
                                │                                     │         │
@@ -152,8 +152,8 @@ Because the CD4015B tolerates up to $18\text{ V}$, it can operate directly on st
                                │                          └──────────┤ 14(RSTB)│
                                │                                     │         │
                                │                     (QA0-QA2) 5,4,3 ┼───[1k]──┼───> Outputs 0..2
-                               │                     (QB0-QB3) 11-13 ┼───[1k]──┼───> Outputs 4..6
-                               │                                2,10 ┼───[1k]──┼───> Outputs 3, 7
+                               │                     (QB0-QB2) 13-11 ┼───[1k]──┼───> Outputs 4..6
+                               │                      (QA3,QB3) 2,10 ┼───[1k]──┼───> Outputs 3, 7
                                │                                     │         │
                                │                                     │ 8 (VSS) │
        GND (0V) ───────────────┴─────────────────────────────────────┴───┬─────┴─────── 0V

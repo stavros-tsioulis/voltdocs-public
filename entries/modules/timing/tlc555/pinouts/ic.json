@@ -5,58 +5,58 @@
     {
       "id": "1",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
     },
     {
       "id": "2",
       "name": "TRIG",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin TRIG"
+      "description": "Trigger input; falling below about one-third of VDD starts the timing interval."
     },
     {
       "id": "3",
       "name": "OUT",
-      "type": "power",
-      "direction": "power-out",
-      "description": "Pin OUT"
+      "type": "digital",
+      "direction": "output",
+      "description": "Timer output; high during the active timing interval."
     },
     {
       "id": "4",
       "name": "RESET",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RESET"
+      "description": "Active-low reset; forces the output low and discharges the timing capacitor."
     },
     {
       "id": "5",
       "name": "CTRL",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin CTRL"
+      "description": "Control-voltage input for shifting internal trigger and threshold levels; normally bypass to ground."
     },
     {
       "id": "6",
       "name": "THR",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin THR"
+      "description": "Threshold input; rising above about two-thirds of VDD ends the timing interval."
     },
     {
       "id": "7",
       "name": "DIS",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin DIS"
+      "direction": "output",
+      "description": "Open-drain discharge output for the external timing capacitor."
     },
     {
       "id": "8",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive supply input (2–15 V)."
     }
   ],
   "layout": {

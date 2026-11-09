@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "name": "K",
+      "type": "other",
+      "direction": "passive",
+      "description": "Cathode: marked SOD-123 terminal; forward current exits here."
     },
     {
       "id": "2",
-      "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "name": "A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Anode: opposite SOD-123 terminal; forward current enters here."
     }
   ],
   "layout": {

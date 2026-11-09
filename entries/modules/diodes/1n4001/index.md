@@ -10,7 +10,7 @@ Housed in a black plastic **DO-41 axial package** with a silver cathode band mar
 |---|---|
 | **Diode Type** | Silicon Junction Power Rectifier Diode |
 | **Package** | DO-41 (DO-204AL) Axial Package |
-| **Polarity Marking** | Silver / White Band = Cathode (`K`), Opposite Lead = Anode (`A`) |
+| **Polarity Marking** | Polarity Band = Cathode (`K`), Opposite Lead = Anode (`A`) |
 | **Peak Repetitive Reverse Voltage ($V_{RRM}$)**| $50\text{ V}$ max |
 | **Average Forward Rectified Current ($I_{F(AV)}$)**| $1.0\text{ A}$ continuous at $T_A = 75^\circ\text{C}$ |
 | **Peak Forward Surge Current ($I_{FSM}$)** | $30\text{ A}$ (8.3ms half sine-wave surge) |
@@ -32,7 +32,7 @@ ic
 | Lead | Name | Description |
 |---|---|---|
 | Anode (`A`) | Plain Lead | Positive current entry lead |
-| Cathode (`K` / `C`)| **Silver Band Lead** | Negative current exit lead (marked by silver/white stripe) |
+| Cathode (`K` / `C`)| **Band-Marked Lead** | Negative current exit lead (marked by silver/white stripe) |
 
 ## 1N400x Diode Series Comparison Table
 
@@ -70,7 +70,7 @@ Place a 1N4001 in series with the $+V_{CC}$ power input lead (Anode to Power Inp
 
 ## Common mistakes
 
-- **Installing diode in reverse polarity:** Connecting Cathode to Anode blocks forward current completely. Always identify the silver band marking the Cathode.
+- **Installing diode in reverse polarity:** Connecting Cathode to Anode blocks forward current completely. Always identify the polarity band marking the Cathode.
 - **Using 1N4001 in high-frequency SMPS (>10kHz):** 1N4001 is a slow standard recovery rectifier ($t_{rr} > 30\ \mu\text{s}$). In high-frequency switching power supplies (like 150kHz buck converters), slow recovery diodes overheat. Use a fast Schottky diode (e.g. 1N5819, SS14, or SS34).
 
 ## Notes

@@ -7,38 +7,35 @@
       "name": "CE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CE"
+      "description": "Chip Enable (Active HIGH; tie to $V_{IN}$ to enable, pull LOW for $< 0.1\\ \\mu\\text{A}$ shutdown)"
     },
     {
       "id": "2",
       "name": "OUT",
       "type": "power",
       "direction": "power-out",
-      "description": "Pin OUT"
+      "description": "Output voltage sense and internal bias supply ($+3.3\\text{ V}$)"
     },
     {
       "id": "3",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "Leave unconnected or solder to ground plane"
     },
     {
       "id": "4",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Common system ground reference ($0\\text{ V}$)"
     },
     {
       "id": "5",
       "name": "LX",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
-      "description": "Pin LX"
+      "type": "power",
+      "direction": "power-out",
+      "description": "Drain of internal N-channel power MOSFET (Connect to inductor and Schottky diode anode)"
     }
   ],
   "layout": {

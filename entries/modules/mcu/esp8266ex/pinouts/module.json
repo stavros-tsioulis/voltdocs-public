@@ -1,103 +1,144 @@
 {
-  "version": "1",
-  "title": "ESP8266 (ESP-12F) Module Pinout",
-  "orientation": "vertical",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
-      "name": "REST",
-      "type": "input",
+      "id": "1",
+      "name": "RST",
+      "type": "digital",
+      "direction": "input",
       "description": "Reset pin (Active LOW, pull HIGH for normal operation)"
     },
     {
-      "number": 2,
+      "id": "2",
       "name": "ADC",
-      "type": "input",
+      "type": "analog",
+      "direction": "input",
       "description": "10-bit ADC channel A0 (0V to 1.0V max)"
     },
     {
-      "number": 3,
+      "id": "3",
       "name": "EN / CH_PD",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Chip Enable (Active HIGH, pull HIGH with 10k resistor to run)"
     },
     {
-      "number": 4,
+      "id": "4",
       "name": "GPIO16",
-      "type": "inout",
-      "description": "GPIO 16 / Deep Sleep wake-up pin (Connect to REST for auto-wake)"
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO 16 / Deep Sleep wake-up pin (Connect to RST for auto-wake)"
     },
     {
-      "number": 5,
+      "id": "5",
       "name": "GPIO14",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO 14 / HSPI_CLK"
     },
     {
-      "number": 6,
+      "id": "6",
       "name": "GPIO12",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO 12 / HSPI_MISO"
     },
     {
-      "number": 7,
+      "id": "7",
       "name": "GPIO13",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO 13 / HSPI_MOSI / UART0 CTS"
     },
     {
-      "number": 8,
+      "id": "8",
       "name": "VCC",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Main supply voltage (3.0V to 3.6V DC, 3.3V nominal)"
     },
     {
-      "number": 9,
+      "id": "9",
       "name": "GND",
-      "type": "power-in",
+      "type": "ground",
+      "direction": "passive",
       "description": "Ground reference (0 V)"
     },
     {
-      "number": 10,
+      "id": "10",
       "name": "GPIO15",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO 15 / HSPI_CS / Boot strapping pin (Must be pulled LOW to boot)"
     },
     {
-      "number": 11,
+      "id": "11",
       "name": "GPIO2",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO 2 / UART1 TX / Boot strapping pin (Must be pulled HIGH to boot)"
     },
     {
-      "number": 12,
+      "id": "12",
       "name": "GPIO0",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO 0 / Boot strapping pin (LOW = Flashing mode, HIGH = Normal boot)"
     },
     {
-      "number": 13,
+      "id": "13",
       "name": "GPIO4",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO 4 / I2C SDA"
     },
     {
-      "number": 14,
+      "id": "14",
       "name": "GPIO5",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO 5 / I2C SCL"
     },
     {
-      "number": 15,
+      "id": "15",
       "name": "RXD0",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO 3 / UART0 RXD"
     },
     {
-      "number": 16,
+      "id": "16",
       "name": "TXD0",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO 1 / UART0 TXD"
     }
-  ]
+  ],
+  "layout": {
+    "package": "module",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "right": [
+        "16",
+        "15",
+        "14",
+        "13",
+        "12",
+        "11",
+        "10",
+        "9"
+      ]
+    },
+    "label": "ESP-12F"
+  }
 }

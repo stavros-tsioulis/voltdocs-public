@@ -1,13 +1,34 @@
-id: diodes.1n746a
+id: diode.zener.1n746a
 revision: "1.0.0"
-title: "1N746A"
-category: diodes
-status: draft
-summary: "3.3V low-power zener from the classic 1N746-1N759 series, still popular in analog hobby circuits."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N746A — 3.3 V, 500 mW Zener diode"
+category: diodes/zener
+tags: [1n746a, diode, zener, axial, shunt-regulator, voltage-reference]
+status: published
+summary: >-
+  Good-Ark 3.3 V nominal DO-35 Zener with 3.14–3.47 V range at 20 mA
+  test current and 500 mW rating at 75 °C lead temperature.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Good-Ark Semiconductor (ratings shown)
+  package: DO-35 (DO-204AH)
+  diode_type: Zener diode
+  nominal_zener_voltage_v: 3.3
+  min_zener_voltage_at_20ma_v: 3.14
+  max_zener_voltage_at_20ma_v: 3.47
+  zener_test_current_ma: 20
+  max_zener_impedance_at_20ma_ohm: 28
+  max_power_dissipation_mw: 500
+  max_zener_current_ma: 110
+highlights:
+  - nominal_zener_voltage_v
+  - zener_test_current_ma
+  - max_zener_impedance_at_20ma_ohm
+  - max_power_dissipation_mw
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://goodarksemi.com/docs/datasheets/zener_diodes/1N7xxA.pdf" }

@@ -5,106 +5,100 @@
     {
       "id": "1",
       "name": "IN1-",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin IN1-"
+      "description": "Inverting input of amplifier A; connect its feedback network here."
     },
     {
       "id": "2",
       "name": "IN1+",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin IN1+"
+      "description": "Non-inverting input of amplifier A."
     },
     {
       "id": "3",
-      "name": "OFFSET1",
-      "type": "digital",
+      "name": "OFFSET1_B",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin OFFSET1"
+      "description": "Offset-null trim terminal B of amplifier A; pair with pin 14 when trimming."
     },
     {
       "id": "4",
       "name": "V-",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Common negative supply rail for both amplifiers."
     },
     {
       "id": "5",
-      "name": "OFFSET2",
-      "type": "digital",
+      "name": "OFFSET2_B",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin OFFSET2"
+      "description": "Offset-null trim terminal B of amplifier B; pair with pin 8 when trimming."
     },
     {
       "id": "6",
       "name": "IN2+",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin IN2+"
+      "description": "Non-inverting input of amplifier B."
     },
     {
       "id": "7",
       "name": "IN2-",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin IN2-"
+      "description": "Inverting input of amplifier B; connect its feedback network here."
     },
     {
       "id": "8",
-      "name": "V+",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin V+"
+      "name": "OFFSET2_A",
+      "type": "analog",
+      "direction": "input",
+      "description": "Offset-null trim terminal A of amplifier B; pair with pin 5 when trimming."
     },
     {
       "id": "9",
-      "name": "OUT2",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT2"
+      "name": "V+_B",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Positive supply connection for amplifier B; internally connected to the positive supply at pin 13."
     },
     {
       "id": "10",
-      "name": "OUT1",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT1"
+      "name": "OUT2",
+      "type": "analog",
+      "direction": "output",
+      "description": "Output of amplifier B."
     },
     {
       "id": "11",
-      "name": "V+",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin V+"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave unconnected."
     },
     {
       "id": "12",
-      "name": "NC",
-      "type": "nc",
-      "direction": "passive",
-      "description": "Pin NC"
+      "name": "OUT1",
+      "type": "analog",
+      "direction": "output",
+      "description": "Output of amplifier A."
     },
     {
       "id": "13",
-      "name": "V-",
+      "name": "V+_A",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Positive supply connection for amplifier A; internally connected to the positive supply at pin 9."
     },
     {
       "id": "14",
-      "name": "NC",
-      "type": "nc",
-      "direction": "passive",
-      "description": "Pin NC"
+      "name": "OFFSET1_A",
+      "type": "analog",
+      "direction": "input",
+      "description": "Offset-null trim terminal A of amplifier A; pair with pin 3 when trimming."
     }
   ],
   "layout": {

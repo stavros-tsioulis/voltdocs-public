@@ -4,7 +4,7 @@ The **100µF polarized aluminum electrolytic capacitor** is the indispensable bu
 
 Unlike ceramic capacitors which provide small capacitances ($< 1\ \mu\text{F}$) with near-zero ESR, aluminum electrolytics achieve massive capacitance in a compact volume by using a microscopic electrochemical dielectric layer. A coiled strip of etched high-purity aluminum foil is coated with an ultra-thin insulating film of aluminum oxide ($Al_2O_3$), soaked in a liquid or gel electrolyte, and sealed inside a cylindrical aluminum can with a safety pressure-relief vent.
 
-In power distribution networks, the 100µF electrolytic handles heavy low-frequency current surges from motors, relays, audio amplifiers, and step-down converters. Because its internal construction creates parasitic series inductance, it is virtually always paired in parallel with a [100nF ceramic capacitor](file:///home/kaguya/Code/github/stavros-tsioulis/voltdocs-public/entries/modules/passives/capacitors/100nf-ceramic/entry.yaml) to handle high-frequency switching noise.
+In power distribution networks, the 100µF electrolytic handles heavy low-frequency current surges from motors, relays, audio amplifiers, and step-down converters. Because its internal construction creates parasitic series inductance, it is virtually always paired in parallel with a 100nF ceramic capacitor to handle high-frequency switching noise.
 
 ## Quick reference
 
@@ -141,7 +141,7 @@ $$f_{-3dB} = \frac{1}{2\pi R_{load} C} = \frac{1}{2\pi \times 32\Omega \times 10
    - *Fix:* Derate working voltage by at least 25–50%.
 3. **Neglecting high-frequency ceramic bypass:**
    - *Problem:* Because radial electrolytics have wound foil construction with $10\text{ nH} - 30\text{ nH}$ of equivalent series inductance (ESL), their impedance rises rapidly above $500\text{ kHz}$. At digital clock frequencies ($10\text{ MHz} - 100\text{ MHz}$), a 100µF electrolytic behaves like an open inductor, failing to decouple digital chips.
-   - *Fix:* Always place a [100nF ceramic capacitor](file:///home/kaguya/Code/github/stavros-tsioulis/voltdocs-public/entries/modules/passives/capacitors/100nf-ceramic/entry.yaml) in parallel directly at the IC power pins.
+   - *Fix:* Always place a 100nF ceramic capacitor in parallel directly at the IC power pins.
 4. **Thermal cooking next to heatsinks:**
    - *Problem:* Locating electrolytic capacitors directly against hot power MOSFET heatsinks or high-wattage power resistors dries out the liquid electrolyte within months, causing ESR to skyrocket and circuits to malfunction ("bad caps").
    - *Fix:* Maintain at least $10\text{ mm} - 20\text{ mm}$ physical clearance from heat-generating components.

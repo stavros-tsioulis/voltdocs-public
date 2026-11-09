@@ -3,29 +3,30 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "id": "red",
+      "name": "RED LEAD",
+      "type": "other",
+      "direction": "passive",
+      "description": "One lead of the piezo element; connect to one side of the alternating driver output."
     },
     {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "id": "black",
+      "name": "BLACK LEAD",
+      "type": "other",
+      "direction": "passive",
+      "description": "Other lead of the piezo element; connect to the other side of the alternating driver output."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "red"
       ],
       "right": [
-        "2"
+        "black"
       ]
-    }
+    },
+    "label": "SPT08 lead-wire functions; external oscillator required"
   }
 }

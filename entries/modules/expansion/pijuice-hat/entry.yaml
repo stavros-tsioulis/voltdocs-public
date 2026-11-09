@@ -13,7 +13,7 @@ fields:
   package: Standard Raspberry Pi 40-Pin GPIO HAT with 1820mAh BP6X LiPo Battery
   input_voltage_v_min: 4.2
   input_voltage_v_max: 10.0
-  output_voltage_v: 5.2
+  output_voltage_v: 5.0
   output_current_a_max: 2.5
   battery_capacity_mah: 1820 (Included BP6X cell, expandable to 12000mAh+)
   battery_chemistry: Lithium Polymer (LiPo) / Lithium Ion (Li-Ion)
@@ -39,7 +39,10 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://github.com/PiSupply/PiJuice/raw/master/Hardware/PiJuice-HAT-V1.0-Schematic.pdf" }
+    location: { type: external, url: "https://raw.githubusercontent.com/PiSupply/PiJuice/master/Documentation/PiJuice_Schematic.PDF" }
+  - id: hardware-guide
+    kind: reference
+    location: { type: external, url: "https://github.com/PiSupply/PiJuice/blob/master/Hardware/README.md" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://uk.pi-supply.com/products/pijuice-hat" }

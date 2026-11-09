@@ -7,49 +7,49 @@
       "name": "OUT",
       "type": "power",
       "direction": "power-out",
-      "description": "Pin OUT"
+      "description": "Internal DMOS power switch output connecting to Schottky diode & inductor"
     },
     {
       "id": "2",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Unregulated DC power supply input (+8.0V to +40V DC)"
     },
     {
       "id": "3",
       "name": "CB",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CB"
+      "description": "Bootstrap capacitor connection to `SW` ($0.01\\ \\mu\\text{F}$ / 10nF ceramic cap)"
     },
     {
       "id": "4",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground reference (connected to tab/exposed pad)"
     },
     {
       "id": "5",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection"
     },
     {
       "id": "6",
       "name": "FB",
       "type": "digital",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Feedback sensing input ($1.21\\text{V}$ reference voltage for ADJ version)"
     },
     {
       "id": "7",
       "name": "ON/OFF",
       "type": "digital",
       "direction": "input",
-      "description": "Pin ON/OFF"
+      "description": "Shutdown control input pin (Low = ON, High = OFF)"
     }
   ],
   "layout": {

@@ -1,19 +1,31 @@
 {
-  "version": "1",
-  "title": "1N4148 DO-35 Switching Diode Pinout",
-  "orientation": "horizontal",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "A",
       "name": "Anode",
-      "type": "input",
-      "description": "Anode (+) terminal (Clear glass body end)"
+      "type": "other",
+      "direction": "passive",
+      "description": "Unbanded lead; conventional forward current enters here."
     },
     {
-      "number": 2,
+      "id": "K",
       "name": "Cathode",
-      "type": "output",
-      "description": "Cathode (-) terminal (Marked with black band on glass body)"
+      "type": "other",
+      "direction": "passive",
+      "description": "Lead at the polarity band; conventional forward current exits here."
     }
-  ]
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "A"
+      ],
+      "right": [
+        "K"
+      ]
+    }
+  }
 }

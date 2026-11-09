@@ -4,34 +4,34 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 1"
+      "name": "A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Anode of the single Schottky diode."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 2"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; do not use as an electrical path."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 3"
+      "name": "K",
+      "type": "other",
+      "direction": "passive",
+      "description": "Cathode of the single Schottky diode."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1",
-        "2"
+        "1"
       ],
       "right": [
+        "2",
         "3"
       ]
     }

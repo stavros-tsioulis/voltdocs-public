@@ -7,112 +7,112 @@
       "name": "S",
       "type": "digital",
       "direction": "input",
-      "description": "Pin S"
+      "description": "Common select input; low selects I0, high selects I1."
     },
     {
       "id": "2",
       "name": "1I0",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1I0"
+      "description": "Channel 1 data input from bank 0."
     },
     {
       "id": "3",
       "name": "1I1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1I1"
+      "description": "Channel 1 data input from bank 1."
     },
     {
       "id": "4",
       "name": "1Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y"
+      "description": "Channel 1 selected-data output; forced low when disabled."
     },
     {
       "id": "5",
       "name": "2I0",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2I0"
+      "description": "Channel 2 data input from bank 0."
     },
     {
       "id": "6",
       "name": "2I1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2I1"
+      "description": "Channel 2 data input from bank 1."
     },
     {
       "id": "7",
       "name": "2Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y"
+      "description": "Channel 2 selected-data output; forced low when disabled."
     },
     {
       "id": "8",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "9",
       "name": "3Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 3Y"
+      "description": "Channel 3 selected-data output; forced low when disabled."
     },
     {
       "id": "10",
       "name": "3I1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 3I1"
+      "description": "Channel 3 data input from bank 1."
     },
     {
       "id": "11",
       "name": "3I0",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 3I0"
+      "description": "Channel 3 data input from bank 0."
     },
     {
       "id": "12",
       "name": "4Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 4Y"
+      "description": "Channel 4 selected-data output; forced low when disabled."
     },
     {
       "id": "13",
       "name": "4I1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 4I1"
+      "description": "Channel 4 data input from bank 1."
     },
     {
       "id": "14",
       "name": "4I0",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 4I0"
+      "description": "Channel 4 data input from bank 0."
     },
     {
       "id": "15",
       "name": "E'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin E'"
+      "description": "Active-low enable; high forces all outputs low."
     },
     {
       "id": "16",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

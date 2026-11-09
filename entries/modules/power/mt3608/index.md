@@ -2,28 +2,28 @@
 
 The **MT3608** is a 6-pin SOT23-6 constant frequency, 6-terminal step-up (boost) DC-DC converter manufactured by Aerosemi. Operating at a high switching frequency of **1.2 MHz**, it allows the use of tiny external inductors and capacitors while achieving up to **97% power efficiency**.
 
-Most commonly sold as a tiny $36\text{ mm} \times 17\text{ mm}$ blue breakout module featuring a 25-turn precision trimmer potentiometer, it takes input voltages from **$2.0\text{V}$ to $24.0\text{V}$** (such as single LiPo cells, 5V USB power, or AA batteries) and steps them up to an adjustable output voltage of up to **$28.0\text{V}$**.
+Most commonly sold as a tiny $36\text{ mm} \times 17\text{ mm}$ blue breakout module featuring a 25-turn precision trimmer potentiometer, it takes input voltages from **$2.5\text{V}$ to $24.0\text{V}$** (such as single LiPo cells or 5V USB power) and steps them up to an adjustable output voltage of up to **$28.0\text{V}$**.
 
 ## Quick reference
 
 | | |
 |---|---|
-| **Input Voltage (`VIN`)** | 2.0 V to 24.0 V DC |
+| **Input Voltage (`VIN`)** | 2.5 V to 24.0 V DC |
 | **Output Voltage (`VOUT`)** | Adjustable from $VIN$ up to 28.0 V DC |
-| **Max Peak Switch Current** | 2.0 A |
+| **Peak Switch Current Limit** | 4.0 A typical; load current depends on input/output voltage and thermal design |
 | **Switching Frequency** | 1.2 MHz fixed |
 | **Max Efficiency** | Up to 97% |
 | **Feedback Reference Voltage** | 0.6 V ($\pm 2\%$) |
 | **Package** | SOT23-6 IC / Breakout Module |
 
-## Pinout & Module Terminals
+## Pinout and module terminals
+
+### MT3608 IC pinout
 
 ```pinout
-module
+ic
 ```
 
-
-### SOT23-6 Package IC
 
 ```
          ┌───┴───┐
@@ -39,7 +39,7 @@ module
 | 2 | `GND` | Power ground |
 | 3 | `FB` | Feedback pin. Connected to output resistor divider (Reference = 0.6V) |
 | 4 | `EN` | Enable pin. High = Active, Low = Shutdown (<1µA current draw) |
-| 5 | `IN` | Power supply input pin (2.0V to 24V) |
+| 5 | `VIN` | Power supply input pin (2.5 V to 24 V) |
 | 6 | `NC` | Not connected |
 
 ### Module Terminals
@@ -55,10 +55,10 @@ module
 
 | Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
 |---|---|---|---|---|---|---|
-| Input Voltage | $V_{IN}$ | 2.0 | — | 24.0 | V | DC input |
+| Input Voltage | $V_{IN}$ | 2.5 | — | 24.0 | V | Aerosemi Rev. 3.1 |
 | Output Voltage Range | $V_{OUT}$ | $V_{IN}$ | — | 28.0 | V | Adjustable via FB resistor network |
 | Feedback Voltage | $V_{FB}$ | 0.588 | 0.600 | 0.612 | V | $V_{IN} = 5\text{V}$ |
-| Switch Current Limit | $I_{SW\_LIM}$ | — | 2.0 | — | A | Peak inductor current limit |
+| Switch Current Limit | $I_{SW\_LIM}$ | — | 4.0 | — | A | Peak switch current limit |
 | Switching Frequency | $f_{SW}$ | 1.0 | 1.2 | 1.4 | MHz | Operating frequency |
 | Shutdown Current | $I_{SD}$ | — | 0.1 | 1.0 | µA | $V_{EN} = 0\text{V}$ |
 | Efficiency | $\eta$ | 90 | 93 | 97 | % | $V_{IN}=5\text{V}, V_{OUT}=12\text{V}, I_{OUT}=0.2\text{A}$ |

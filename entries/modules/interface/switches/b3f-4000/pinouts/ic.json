@@ -4,27 +4,43 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
+      "name": "A",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 1"
+      "description": "Contact side A; internally connected to terminal 2"
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
+      "name": "A",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 2"
+      "description": "Contact side A; internally connected to terminal 1"
+    },
+    {
+      "id": "3",
+      "name": "B",
+      "type": "other",
+      "direction": "bidirectional",
+      "description": "Contact side B; internally connected to terminal 4"
+    },
+    {
+      "id": "4",
+      "name": "B",
+      "type": "other",
+      "direction": "bidirectional",
+      "description": "Contact side B; internally connected to terminal 3"
     }
   ],
   "layout": {
-    "package": "ic",
+    "package": "12x12mm tactile switch",
     "sides": {
       "left": [
-        "1"
+        "4",
+        "2"
       ],
       "right": [
-        "2"
+        "3",
+        "1"
       ]
     }
   }

@@ -20,6 +20,8 @@ The RP2040 stands out for its large **$264\text{ KB}$ multi-bank SRAM**, native 
 
 ## Pinout (Raspberry Pi Pico Board Form Factor)
 
+The interactive diagram shows the **Raspberry Pi Pico board's 40 edge pins**, not the bare RP2040's 56-pin QFN package. Pico exposes 26 of the RP2040's 30 user GPIOs. See the [official Pico pinout](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008309-DS-1-Pico-R3-A4-Pinout.pdf?disposition=inline) for alternate functions and the three underside SWD pads.
+
 ```pinout
 module
 ```
@@ -34,7 +36,7 @@ module
                  (GP3) [ GP3    3V3_OUT] (3.3V Power Output)
         (GP4/I2C0 SDA) [ GP4    ADC_VREF]
         (GP5/I2C0 SCL) [ GP5    GP28 ] (ADC2)
-                       [ GND     GND ]
+                       [ GND    AGND ]
                  (GP6) [ GP6    GP27 ] (ADC1)
                  (GP7) [ GP7    GP26 ] (ADC0)
         (GP8/SPI0 RX)  [ GP8    RUN  ] (Reset Pin)
@@ -94,7 +96,7 @@ while True:
 
 ## Common mistakes
 
-- **Leaving `RUN` pin floating:** The `RUN` reset pin on the RP2040 has no internal pull-up. Leaving it floating causes random MCU resets. Connect a $10\ \text{k}\Omega$ pull-up resistor to 3.3V.
+- **Resetting through `RUN`:** Pull `RUN` low to reset the Pico. The Pico has an on-chip pull-up of about 50 kΩ, so an external pull-up is not required for normal board use.
 - **Forgetting 33 ohm series termination resistors on USB D+/D-:** The internal USB PHY requires $27\ \Omega \dots 33\ \Omega$ external series resistors on `USB_DP` and `USB_DM` lines for USB 1.1 signal integrity.
 
 ## Notes

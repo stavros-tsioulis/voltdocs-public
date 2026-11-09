@@ -7,59 +7,56 @@
       "name": "RG_1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RG_1"
+      "description": "Gain-resistor terminal at pin 1; connect an external resistor between the two RG pins to set instrumentation-amplifier gain."
     },
     {
       "id": "2",
       "name": "IN-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN-"
+      "description": "Inverting differential input; the instrumentation amplifier responds to IN+ minus IN-."
     },
     {
       "id": "3",
       "name": "IN+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN+"
+      "description": "Non-inverting differential input; the instrumentation amplifier responds to IN+ minus IN-."
     },
     {
       "id": "4",
       "name": "V-",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Negative supply rail, or ground when the device is operated from a single supply."
     },
     {
       "id": "5",
       "name": "REF",
       "type": "analog",
       "direction": "input",
-      "description": "Pin REF"
+      "description": "Output-reference input; drive from a low-impedance reference or ground to set the output baseline."
     },
     {
       "id": "6",
       "name": "OUT",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT"
+      "type": "analog",
+      "direction": "output",
+      "description": "Instrumentation-amplifier output, referenced to REF and set by the differential input and RG."
     },
     {
       "id": "7",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive supply rail; connect within this device’s specified operating voltage range."
     },
     {
       "id": "8",
       "name": "RG_2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RG_2"
+      "description": "Gain-resistor terminal at pin 8; connect an external resistor between the two RG pins to set instrumentation-amplifier gain."
     }
   ],
   "layout": {

@@ -7,56 +7,56 @@
       "name": "A0",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A0"
+      "description": "Hardware I2C Chip Address bit 0 input"
     },
     {
       "id": "2",
       "name": "A1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A1"
+      "description": "Hardware I2C Chip Address bit 1 input"
     },
     {
       "id": "3",
       "name": "A2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A2"
+      "description": "Hardware I2C Chip Address bit 2 input"
     },
     {
       "id": "4",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)"
     },
     {
       "id": "5",
       "name": "SDA",
       "type": "bus",
       "direction": "bidirectional",
-      "description": "Pin SDA"
+      "description": "I2C Serial Data bidirectional line"
     },
     {
       "id": "6",
       "name": "SCL",
       "type": "bus",
       "direction": "bidirectional",
-      "description": "Pin SCL"
+      "description": "I2C Serial Clock input line"
     },
     {
       "id": "7",
       "name": "WP",
       "type": "digital",
       "direction": "input",
-      "description": "Pin WP"
+      "description": "Hardware Write Protect pin (High = Write Protect ON, Low/GND = Write Enable)"
     },
     {
       "id": "8",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive power supply (+1.7V to +5.5V DC)"
     }
   ],
   "layout": {

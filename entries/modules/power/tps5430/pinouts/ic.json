@@ -7,56 +7,56 @@
       "name": "BOOT",
       "type": "digital",
       "direction": "input",
-      "description": "Pin BOOT"
+      "description": "Bootstrap cap connection to PH ($0.01\\ \\mu\\text{F}$ / 10nF cap) for high-side gate drive"
     },
     {
       "id": "2",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection"
     },
     {
       "id": "3",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection"
     },
     {
       "id": "4",
       "name": "VSENSE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin VSENSE"
+      "description": "Feedback voltage sense input pin ($1.221\\text{V}$ internal reference)"
     },
     {
       "id": "5",
       "name": "EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin EN"
+      "description": "Enable input (>1.3V enables converter, <0.5V disables, floating = enabled)"
     },
     {
       "id": "6",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground reference (internally connected to thermal PowerPAD)"
     },
     {
       "id": "7",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Unregulated DC power supply input (+5.5V to +36V DC)"
     },
     {
       "id": "8",
       "name": "PH",
       "type": "digital",
       "direction": "output",
-      "description": "Pin PH"
+      "description": "Phase / Switch node output connected to internal MOSFET drain"
     }
   ],
   "layout": {

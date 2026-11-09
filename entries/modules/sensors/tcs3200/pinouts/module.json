@@ -1,65 +1,77 @@
 {
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
-  "title": "TCS3200 Color Sensor Module Pinout",
+  "pins": [
+    {
+      "id": "1",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Supply Voltage Input (+2.7V to +5.5V DC)"
+    },
+    {
+      "id": "2",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground (0V)"
+    },
+    {
+      "id": "3",
+      "name": "S0",
+      "type": "digital",
+      "direction": "input",
+      "description": "Frequency Scaling Selector Bit 0"
+    },
+    {
+      "id": "4",
+      "name": "S1",
+      "type": "digital",
+      "direction": "input",
+      "description": "Frequency Scaling Selector Bit 1"
+    },
+    {
+      "id": "5",
+      "name": "S2",
+      "type": "digital",
+      "direction": "input",
+      "description": "Photodiode Color Filter Selector Bit 0"
+    },
+    {
+      "id": "6",
+      "name": "S3",
+      "type": "digital",
+      "direction": "input",
+      "description": "Photodiode Color Filter Selector Bit 1"
+    },
+    {
+      "id": "7",
+      "name": "OUT",
+      "type": "digital",
+      "direction": "output",
+      "description": "Square-Wave Output Frequency Signal"
+    },
+    {
+      "id": "8",
+      "name": "LED",
+      "type": "digital",
+      "direction": "input",
+      "description": "Illumination White LEDs Enable Control Pin"
+    }
+  ],
   "layout": {
     "package": "module",
-    "bottom": [
-      {
-        "designator": "1",
-        "name": "VCC",
-        "type": "power",
-        "direction": "power-in",
-        "description": "Supply Voltage Input (+2.7V to +5.5V DC)"
-      },
-      {
-        "designator": "2",
-        "name": "GND",
-        "type": "ground",
-        "direction": "power-in",
-        "description": "Ground (0V)"
-      },
-      {
-        "designator": "3",
-        "name": "S0",
-        "type": "digital",
-        "direction": "input",
-        "description": "Frequency Scaling Selector Bit 0"
-      },
-      {
-        "designator": "4",
-        "name": "S1",
-        "type": "digital",
-        "direction": "input",
-        "description": "Frequency Scaling Selector Bit 1"
-      },
-      {
-        "designator": "5",
-        "name": "S2",
-        "type": "digital",
-        "direction": "input",
-        "description": "Photodiode Color Filter Selector Bit 0"
-      },
-      {
-        "designator": "6",
-        "name": "S3",
-        "type": "digital",
-        "direction": "input",
-        "description": "Photodiode Color Filter Selector Bit 1"
-      },
-      {
-        "designator": "7",
-        "name": "OUT",
-        "type": "digital",
-        "direction": "output",
-        "description": "Square-Wave Output Frequency Signal"
-      },
-      {
-        "designator": "8",
-        "name": "LED",
-        "type": "digital",
-        "direction": "input",
-        "description": "Illumination White LEDs Enable Control Pin"
-      }
-    ]
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    }
   }
 }

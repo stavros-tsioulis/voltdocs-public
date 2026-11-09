@@ -7,98 +7,98 @@
       "name": "OUT1",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT1"
+      "description": "Output of amplifier 1; its voltage follows that channel’s input difference through the feedback network."
     },
     {
       "id": "2",
       "name": "IN1-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN1-"
+      "description": "Inverting input of amplifier 1; connect the channel feedback network here."
     },
     {
       "id": "3",
       "name": "IN1+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN1+"
+      "description": "Non-inverting input of amplifier 1; its voltage is compared with the inverting input."
     },
     {
       "id": "4",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive supply rail; connect within this device’s specified operating voltage range."
     },
     {
       "id": "5",
       "name": "IN2+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN2+"
+      "description": "Non-inverting input of amplifier 2; its voltage is compared with the inverting input."
     },
     {
       "id": "6",
       "name": "IN2-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN2-"
+      "description": "Inverting input of amplifier 2; connect the channel feedback network here."
     },
     {
       "id": "7",
       "name": "OUT2",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT2"
+      "description": "Output of amplifier 2; its voltage follows that channel’s input difference through the feedback network."
     },
     {
       "id": "8",
       "name": "OUT3",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT3"
+      "description": "Output of amplifier 3; its voltage follows that channel’s input difference through the feedback network."
     },
     {
       "id": "9",
       "name": "IN3-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN3-"
+      "description": "Inverting input of amplifier 3; connect the channel feedback network here."
     },
     {
       "id": "10",
       "name": "IN3+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN3+"
+      "description": "Non-inverting input of amplifier 3; its voltage is compared with the inverting input."
     },
     {
       "id": "11",
       "name": "V-",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Negative supply rail, or ground when the device is operated from a single supply."
     },
     {
       "id": "12",
       "name": "IN4+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN4+"
+      "description": "Non-inverting input of amplifier 4; its voltage is compared with the inverting input."
     },
     {
       "id": "13",
       "name": "IN4-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN4-"
+      "description": "Inverting input of amplifier 4; connect the channel feedback network here."
     },
     {
       "id": "14",
       "name": "OUT4",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT4"
+      "description": "Output of amplifier 4; its voltage follows that channel’s input difference through the feedback network."
     }
   ],
   "layout": {

@@ -1,13 +1,34 @@
 id: actuators.relays.tq2-5v
 revision: "1.0.0"
-title: "TQ2-5V"
+title: "TQ2-5V — Polarized DPDT Signal Relay"
 category: actuators/relays
-status: draft
-summary: "Compact logic-level signal relay; represents the small-signal-relay niche also cited as TX2-5V, NEC EB2-5NU, HFD27/005-S, HFD4/005-S."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Panasonic single-side-stable 5 V polarized DPDT signal relay with 28.1 mA coil current and two changeover contacts rated for 1 A at 30 VDC resistive load."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Panasonic
+  ic_part_numbers: [TQ2-5V]
+  contact_form: DPDT
+  coil_voltage_v: 5
+  coil_resistance_ohm: 178
+  coil_current_ma: 28.1
+  rated_resistive_current_a_at_30vdc: 1
+  rated_resistive_current_a_at_125vac: 0.5
+  package: 10-terminal through-hole signal relay
+highlights:
+  - contact_form
+  - coil_voltage_v
+  - coil_current_ma
+  - rated_resistive_current_a_at_30vdc
 body: index.md
 pinouts:
   - id: ic
+    title: Bottom-view terminal arrangement
     path: pinouts/ic.json
+assets:
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://na.industrial.panasonic.com/products/relays-contactors/mechanical-signal-relays/lineup/signal-relays/series/119572/model/119940" }
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://industry.panasonic.com/ac/cdn/e/control/relay/signal/catalog/mech_eng_tq.pdf" }

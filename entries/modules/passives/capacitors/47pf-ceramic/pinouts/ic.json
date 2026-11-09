@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "1",
-      "type": "passive",
+      "name": "Lead 1",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 1"
+      "description": "Interchangeable, nonpolarized capacitor terminal"
     },
     {
       "id": "2",
-      "name": "2",
-      "type": "passive",
+      "name": "Lead 2",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 2"
+      "description": "Interchangeable, nonpolarized capacitor terminal"
     }
   ],
   "layout": {

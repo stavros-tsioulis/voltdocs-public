@@ -3,29 +3,30 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "id": "a",
+      "name": "CAP A",
+      "type": "other",
+      "direction": "passive",
+      "description": "First metal end cap of the nonpolarized 3AG fuse; held in one fuse-clip contact."
     },
     {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "id": "b",
+      "name": "CAP B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Second metal end cap of the nonpolarized 3AG fuse; held in the other fuse-clip contact."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "a"
       ],
       "right": [
-        "2"
+        "b"
       ]
-    }
+    },
+    "label": "Nonpolarized two-terminal protection device"
   }
 }

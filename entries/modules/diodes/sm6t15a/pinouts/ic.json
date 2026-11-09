@@ -5,16 +5,16 @@
     {
       "id": "1",
       "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "type": "other",
+      "direction": "passive",
+      "description": "Anode; connect to ground or the lower-potential return when protecting a positive rail."
     },
     {
       "id": "2",
       "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "type": "other",
+      "direction": "passive",
+      "description": "Cathode; connect to the positive rail being protected for reverse-bias surge clamping."
     }
   ],
   "layout": {

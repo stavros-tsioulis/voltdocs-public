@@ -2,12 +2,22 @@ id: actuators.relays.moc3021
 revision: "1.0.0"
 title: "MOC3021"
 category: actuators/relays
-status: draft
-summary: "Ubiquitous opto-triac at the core of countless DIY SSR/dimmer circuits."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Optically isolated random-phase triac driver with 400 V peak output blocking and 15 mA maximum LED trigger current."
+updatedAt: "2026-11-09"
+fields:
+  output_type: "random-phase triac driver"
+  output_blocking_voltage_v_peak: 400
+  led_trigger_current_ma_max: 15
+  input_output_isolation_test_v_rms: 4170
+  package: "6-pin DIP"
+highlights: [output_type, output_blocking_voltage_v_peak, led_trigger_current_ma_max, package]
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: reference
+    title: onsemi MOC3021M family datasheet
+    location: { type: external, url: "https://www.onsemi.com/download/data-sheet/pdf/moc3023m-d.pdf" }

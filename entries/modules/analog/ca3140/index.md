@@ -40,7 +40,7 @@ Combining gate-protected **PMOS field-effect transistors in the input stage** wi
 | 5 | `OFFSET NULL` | Input | Input offset voltage nulling terminal |
 | 6 | `OUTPUT` | Analog Output | Bipolar Class AB Output |
 | 7 | `V+` | Power | Positive Supply Rail ($+4.0\text{ V}$ to $+36.0\text{ V}$) |
-| 8 | `STROBE` | Digital Input | Strobe terminal (pull LOW to disable output stage) |
+| 8 | `STROBE` | Analog control | Strobe terminal (pull LOW to disable output stage) |
 
 ## Specifications
 

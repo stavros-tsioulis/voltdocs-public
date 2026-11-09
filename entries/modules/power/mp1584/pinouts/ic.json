@@ -5,61 +5,58 @@
     {
       "id": "1",
       "name": "SW",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
-      "description": "Pin SW"
+      "type": "power",
+      "direction": "power-out",
+      "description": "Switch node output connecting internal MOSFET to catch diode and inductor"
     },
     {
       "id": "2",
       "name": "EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin EN"
+      "description": "Enable input (>1.35V enables, <1.15V disables; internal pull-up)"
     },
     {
       "id": "3",
       "name": "COMP",
       "type": "analog",
       "direction": "input",
-      "description": "Pin COMP"
+      "description": "Error amplifier output / loop compensation network"
     },
     {
       "id": "4",
       "name": "FB",
       "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Feedback sense pin ($0.8\\text{V}$ reference voltage)"
     },
     {
       "id": "5",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground reference (connected to exposed pad underneath)"
     },
     {
       "id": "6",
       "name": "FREQ",
       "type": "digital",
       "direction": "input",
-      "description": "Pin FREQ"
+      "description": "Switching frequency configuration pin (resistor connected to GND sets $f_{SW}$)"
     },
     {
       "id": "7",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Power supply input (+4.5V to +28V DC)"
     },
     {
       "id": "8",
       "name": "BST",
       "type": "analog",
       "direction": "input",
-      "description": "Pin BST"
+      "description": "Bootstrap pin for internal N-channel high-side gate drive (10nF cap to SW)"
     }
   ],
   "layout": {

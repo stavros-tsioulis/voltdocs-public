@@ -5,16 +5,23 @@
     {
       "id": "1",
       "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "type": "other",
+      "direction": "passive",
+      "description": "Anode: connect toward ground in a positive shunt regulator."
     },
     {
       "id": "2",
+      "name": "NC",
+      "type": "other",
+      "direction": "passive",
+      "description": "No internal connection: do not use as a circuit connection."
+    },
+    {
+      "id": "3",
       "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "type": "other",
+      "direction": "passive",
+      "description": "Cathode: connect toward the positive node for reverse-biased Zener operation."
     }
   ],
   "layout": {
@@ -24,7 +31,8 @@
         "1"
       ],
       "right": [
-        "2"
+        "2",
+        "3"
       ]
     }
   }

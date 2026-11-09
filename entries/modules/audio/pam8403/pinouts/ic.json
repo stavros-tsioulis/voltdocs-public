@@ -1,0 +1,144 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "+OUT_L",
+      "type": "analog",
+      "direction": "output",
+      "description": "Left speaker positive bridge output."
+    },
+    {
+      "id": "2",
+      "name": "PGND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power-stage ground."
+    },
+    {
+      "id": "3",
+      "name": "-OUT_L",
+      "type": "analog",
+      "direction": "output",
+      "description": "Left speaker negative bridge output; do not connect to ground."
+    },
+    {
+      "id": "4",
+      "name": "PVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Power-stage supply."
+    },
+    {
+      "id": "5",
+      "name": "MUTE",
+      "type": "digital",
+      "direction": "input",
+      "description": "Mute control, active low."
+    },
+    {
+      "id": "6",
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Analog supply."
+    },
+    {
+      "id": "7",
+      "name": "INL",
+      "type": "analog",
+      "direction": "input",
+      "description": "Left audio input."
+    },
+    {
+      "id": "8",
+      "name": "VREF",
+      "type": "analog",
+      "direction": "output",
+      "description": "Internal reference; bypass to analog ground."
+    },
+    {
+      "id": "9",
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection."
+    },
+    {
+      "id": "10",
+      "name": "INR",
+      "type": "analog",
+      "direction": "input",
+      "description": "Right audio input."
+    },
+    {
+      "id": "11",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Analog ground."
+    },
+    {
+      "id": "12",
+      "name": "SHDN",
+      "type": "digital",
+      "direction": "input",
+      "description": "Shutdown control, active low."
+    },
+    {
+      "id": "13",
+      "name": "PVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Power-stage supply."
+    },
+    {
+      "id": "14",
+      "name": "-OUT_R",
+      "type": "analog",
+      "direction": "output",
+      "description": "Right speaker negative bridge output; do not connect to ground."
+    },
+    {
+      "id": "15",
+      "name": "PGND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power-stage ground."
+    },
+    {
+      "id": "16",
+      "name": "+OUT_R",
+      "type": "analog",
+      "direction": "output",
+      "description": "Right speaker positive bridge output."
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "right": [
+        "16",
+        "15",
+        "14",
+        "13",
+        "12",
+        "11",
+        "10",
+        "9"
+      ]
+    },
+    "label": "PAM8403"
+  }
+}

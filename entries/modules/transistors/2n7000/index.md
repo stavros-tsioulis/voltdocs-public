@@ -19,6 +19,8 @@ Designed for low-power signal switching, LED indicators, small relay coil driver
 
 ## Pinout (TO-92 Package)
 
+For the cited TO-92 package, view the flat or marked face with leads pointing down; the lead order shown is left to right. Other packages can use a different order.
+
 ```pinout
 ic
 ```

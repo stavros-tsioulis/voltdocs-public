@@ -1,13 +1,33 @@
-id: diodes.1n4750a
+id: diode.zener.1n4750a
 revision: "1.0.0"
-title: "1N4750A"
-category: diodes
-status: draft
-summary: "27V/1W zener used for higher-voltage OVP clamping."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N4750A — 27 V, 1000 mW Zener diode"
+category: diodes/zener
+tags: [1n4750a, diode, zener, axial, voltage-reference, shunt-regulator]
+status: published
+summary: >-
+  27 V nominal axial Zener diode with ±5% voltage tolerance at 9.5 mA
+  test current and 1000 mW power rating under the specified thermal conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown; verify other vendors separately)
+  package: Onsemi axial lead case 017AH
+  diode_type: Zener diode
+  nominal_zener_voltage_v: 27
+  min_zener_voltage_at_test_current_v: 25.65
+  max_zener_voltage_at_test_current_v: 28.35
+  zener_test_current_ma: 9.5
+  max_zener_impedance_at_test_current_ohm: 35
+  max_power_dissipation_mw: 1000
+highlights:
+  - nominal_zener_voltage_v
+  - zener_test_current_ma
+  - max_zener_impedance_at_test_current_ohm
+  - max_power_dissipation_mw
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/1n4736at-d.pdf" }

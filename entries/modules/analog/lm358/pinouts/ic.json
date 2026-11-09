@@ -1,55 +1,79 @@
 {
-  "version": "1",
-  "title": "LM358 DIP-8 IC Pinout",
-  "orientation": "vertical",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "1",
       "name": "OUTPUT A",
-      "type": "output",
+      "type": "analog",
+      "direction": "output",
       "description": "Op-Amp A Output"
     },
     {
-      "number": 2,
+      "id": "2",
       "name": "-INPUT A",
-      "type": "input",
+      "type": "analog",
+      "direction": "input",
       "description": "Op-Amp A Inverting Input"
     },
     {
-      "number": 3,
+      "id": "3",
       "name": "+INPUT A",
-      "type": "input",
+      "type": "analog",
+      "direction": "input",
       "description": "Op-Amp A Non-Inverting Input"
     },
     {
-      "number": 4,
+      "id": "4",
       "name": "GND",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Ground reference (0 V) or Negative Power Supply (-VCC)"
     },
     {
-      "number": 5,
+      "id": "5",
       "name": "+INPUT B",
-      "type": "input",
+      "type": "analog",
+      "direction": "input",
       "description": "Op-Amp B Non-Inverting Input"
     },
     {
-      "number": 6,
+      "id": "6",
       "name": "-INPUT B",
-      "type": "input",
+      "type": "analog",
+      "direction": "input",
       "description": "Op-Amp B Inverting Input"
     },
     {
-      "number": 7,
+      "id": "7",
       "name": "OUTPUT B",
-      "type": "output",
+      "type": "analog",
+      "direction": "output",
       "description": "Op-Amp B Output"
     },
     {
-      "number": 8,
+      "id": "8",
       "name": "VCC",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Positive Power Supply Input (+3.0V to +32V)"
     }
-  ]
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "right": [
+        "8",
+        "7",
+        "6",
+        "5"
+      ]
+    }
+  }
 }

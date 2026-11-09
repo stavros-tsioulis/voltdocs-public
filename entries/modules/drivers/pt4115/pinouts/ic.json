@@ -5,37 +5,37 @@
     {
       "id": "1",
       "name": "SW",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin SW"
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal N-channel switch drain; connect to the inductor and freewheel diode."
     },
     {
       "id": "2",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground return for the driver."
     },
     {
       "id": "3",
       "name": "DIM",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin DIM"
+      "description": "Enable and dimming input; low shuts down, PWM or analog voltage controls brightness."
     },
     {
       "id": "4",
       "name": "CSN",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin CSN"
+      "description": "High-side current sense input; connect the sense resistor between VIN and CSN."
     },
     {
       "id": "5",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "6–30 V supply input; bypass locally to GND."
     }
   ],
   "layout": {

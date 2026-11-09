@@ -1,13 +1,34 @@
-id: diodes.1n751a
+id: diode.zener.1n751a
 revision: "1.0.0"
-title: "1N751A"
-category: diodes
-status: draft
-summary: "5.1V zener, historic but still commonly referenced in tutorials."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N751A — 5.1 V, 500 mW Zener diode"
+category: diodes/zener
+tags: [1n751a, diode, zener, axial, shunt-regulator, voltage-reference]
+status: published
+summary: >-
+  Good-Ark 5.1 V nominal DO-35 Zener with 4.85–5.36 V range at 20 mA
+  test current and 500 mW rating at 75 °C lead temperature.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Good-Ark Semiconductor (ratings shown)
+  package: DO-35 (DO-204AH)
+  diode_type: Zener diode
+  nominal_zener_voltage_v: 5.1
+  min_zener_voltage_at_20ma_v: 4.85
+  max_zener_voltage_at_20ma_v: 5.36
+  zener_test_current_ma: 20
+  max_zener_impedance_at_20ma_ohm: 17
+  max_power_dissipation_mw: 500
+  max_zener_current_ma: 70
+highlights:
+  - nominal_zener_voltage_v
+  - zener_test_current_ma
+  - max_zener_impedance_at_20ma_ohm
+  - max_power_dissipation_mw
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://goodarksemi.com/docs/datasheets/zener_diodes/1N7xxA.pdf" }

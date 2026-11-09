@@ -4,115 +4,122 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "SYNC",
+      "type": "clock",
+      "direction": "input",
+      "description": "External clock or mode-select input; tie low for Burst Mode and do not float."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "TR/SS",
+      "type": "analog",
+      "direction": "input",
+      "description": "Output tracking and soft-start input; a capacitor sets the startup ramp."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "RT",
+      "type": "analog",
+      "direction": "input",
+      "description": "Switching-frequency programming resistor connection."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "EN/UV",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "direction": "input",
+      "description": "Enable and undervoltage-lockout input."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Input supply; tie to pin 6 and bypass locally to PGND."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Input supply; tie to pin 5 and bypass locally to PGND."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "PGND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power-switch ground; tie to pin 8 and the input capacitor return."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "PGND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power-switch ground; tie to pin 7 and the input capacitor return."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "SW",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Switch node; tie to pins 10 and 11 and connect to the inductor."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "SW",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Switch node; tie to pins 9 and 11 and connect to the inductor."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "SW",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Switch node; tie to pins 9 and 10 and connect to the inductor."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "name": "BST",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Bootstrap supply; connect a 0.1 µF capacitor between BST and SW."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "name": "INTVCC",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator bypass; place at least 1 µF to PGND and do not power external loads."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "BIAS",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Optional internal-regulator bias input; connect to VOUT when VOUT is at least 3.3 V."
     },
     {
       "id": "15",
-      "name": "Pin 15",
+      "name": "PG",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "direction": "output",
+      "description": "Open-drain power-good output; use a pull-up to a suitable rail."
     },
     {
       "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "name": "FB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Feedback input regulated to 0.970 V via the output divider."
+    },
+    {
+      "id": "17",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Exposed ground pad; solder to the PCB and input capacitor return."
     }
   ],
   "layout": {

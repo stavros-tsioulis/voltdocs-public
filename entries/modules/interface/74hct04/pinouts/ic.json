@@ -7,98 +7,98 @@
       "name": "1A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A"
+      "description": "Inverter 1 Input (TTL/3.3V compatible)"
     },
     {
       "id": "2",
       "name": "1Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y"
+      "description": "Inverter 1 Output ($1Y = \\overline{1A}$)"
     },
     {
       "id": "3",
       "name": "2A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2A"
+      "description": "Inverter 2 Input"
     },
     {
       "id": "4",
       "name": "2Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y"
+      "description": "Inverter 2 Output"
     },
     {
       "id": "5",
       "name": "3A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 3A"
+      "description": "Inverter 3 Input"
     },
     {
       "id": "6",
       "name": "3Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 3Y"
+      "description": "Inverter 3 Output"
     },
     {
       "id": "7",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)"
     },
     {
       "id": "8",
       "name": "4Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 4Y"
+      "description": "Inverter 4 Output"
     },
     {
       "id": "9",
       "name": "4A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 4A"
+      "description": "Inverter 4 Input"
     },
     {
       "id": "10",
       "name": "5Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 5Y"
+      "description": "Inverter 5 Output"
     },
     {
       "id": "11",
       "name": "5A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 5A"
+      "description": "Inverter 5 Input"
     },
     {
       "id": "12",
       "name": "6Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 6Y"
+      "description": "Inverter 6 Output"
     },
     {
       "id": "13",
       "name": "6A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 6A"
+      "description": "Inverter 6 Input"
     },
     {
       "id": "14",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Supply voltage (+4.5 V to +5.5 V DC)"
     }
   ],
   "layout": {

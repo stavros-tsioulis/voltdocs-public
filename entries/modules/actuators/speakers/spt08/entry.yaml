@@ -1,13 +1,32 @@
 id: actuators.speakers.spt08
 revision: "1.0.0"
-title: "SPT08"
+title: "SPT08 / PT08-Z185R — External-Drive Piezo Sounder"
 category: actuators/speakers
-status: draft
-summary: "Representative tiny surface-mount micro speaker used in wearable/badge projects; represents CMS-13030X07L390R, AS01508MR-R, CDS-25164-L100, WM-034, HXT-2001."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "SPL SPT08-series, 24 mm piezo sounder with two lead wires. The PT08-Z185R version is externally driven, has about 14 nF capacitance, and requires an alternating tone signal to produce sound."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: SPL (Hong Kong) Limited
+  product_model: PT08-Z185R
+  transducer_type: external-drive piezoelectric sounder
+  capacitance_nf: 14
+  maximum_input_voltage_vpp: 30
+  nominal_diameter_mm: 24
+  operating_temperature_c: -20 to 60
+highlights:
+  - transducer_type
+  - capacitance_nf
+  - maximum_input_voltage_vpp
+  - nominal_diameter_mm
 body: index.md
 pinouts:
   - id: ic
+    title: Piezo lead functions
     path: pinouts/ic.json
+assets:
+  - id: product
+    kind: reference
+    location: { type: external, url: "https://akizukidenshi.com/catalog/g/g101251" }
+  - id: drawing
+    kind: reference
+    location: { type: external, url: "https://akizukidenshi.com/goodsaffix/R8CSOUNDBOX.pdf" }

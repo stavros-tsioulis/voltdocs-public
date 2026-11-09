@@ -2,12 +2,17 @@ id: interface.connectors.automotive-relay-socket
 revision: "1.0.0"
 title: "Automotive mini relay socket/harness (5-pin)"
 category: interface/connectors
-status: draft
-summary: "Matching pigtail socket for the mini automotive relay, needed to wire it without soldering directly to the relay pins."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Five-cavity harness socket for a compatible mini changeover relay; conventional terminal functions are 85, 86, 30, 87 and 87a."
+updatedAt: "2026-11-09"
+fields:
+  cavities: 5
+  typical_contact_form: "changeover relay socket"
+  terminal_designations: "85, 86, 30, 87, 87a"
+highlights: [cavities, typical_contact_form, terminal_designations]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference-1
+    kind: reference
+    title: HELLA relays and flashers catalogue
+    location: { type: external, url: "https://www.hella.com/hella-us/assets/media/Relays_Catalogue_2024_EN_LRes.pdf" }

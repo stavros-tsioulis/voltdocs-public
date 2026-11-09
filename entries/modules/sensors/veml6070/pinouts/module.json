@@ -1,37 +1,53 @@
 {
-  "version": "1",
-  "title": "VEML6070 Breakout Module Pinout",
-  "orientation": "horizontal",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "1",
       "name": "VDD",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Supply power input (+2.7 V to +5.5 V DC)"
     },
     {
-      "number": 2,
+      "id": "2",
       "name": "GND",
-      "type": "power-in",
+      "type": "ground",
+      "direction": "passive",
       "description": "Ground reference (0 V)"
     },
     {
-      "number": 3,
+      "id": "3",
       "name": "SCL",
-      "type": "input",
+      "type": "clock",
+      "direction": "input",
       "description": "I2C Serial Clock"
     },
     {
-      "number": 4,
+      "id": "4",
       "name": "SDA",
-      "type": "inout",
+      "type": "bus",
+      "direction": "bidirectional",
       "description": "I2C Serial Data"
     },
     {
-      "number": 5,
+      "id": "5",
       "name": "ACK",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Active-Low threshold interrupt pin"
     }
-  ]
+  ],
+  "layout": {
+    "package": "module",
+    "sides": {
+      "top": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  }
 }

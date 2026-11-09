@@ -5,107 +5,107 @@
     {
       "id": "1",
       "name": "OUT1+",
-      "type": "digital",
+      "type": "analog",
       "direction": "output",
-      "description": "Pin OUT1+"
+      "description": "Channel 1 positive bridge output; connect to one lead of speaker 1."
     },
     {
       "id": "2",
       "name": "OUT1-",
-      "type": "digital",
+      "type": "analog",
       "direction": "output",
-      "description": "Pin OUT1-"
+      "description": "Channel 1 negative bridge output; connect to the other lead of speaker 1, not ground."
     },
     {
       "id": "3",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive amplifier supply; connect with pin 13 and decouple to power ground."
     },
     {
       "id": "4",
       "name": "IN1",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin IN1"
+      "description": "Channel 1 audio input; AC-couple as shown in the ST application circuit."
     },
     {
       "id": "5",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection; leave unconnected."
     },
     {
       "id": "6",
       "name": "MUTE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin MUTE"
+      "description": "Mute control; hold low while inputs settle, then raise to enable audio."
     },
     {
       "id": "7",
       "name": "STBY",
       "type": "digital",
       "direction": "input",
-      "description": "Pin STBY"
+      "description": "Standby control; raise before releasing MUTE to reduce turn-on pops."
     },
     {
       "id": "8",
       "name": "PGND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin PGND"
+      "description": "Power-stage ground return."
     },
     {
       "id": "9",
       "name": "SGND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin SGND"
+      "description": "Signal-ground reference for the audio inputs."
     },
     {
       "id": "10",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection; leave unconnected."
     },
     {
       "id": "11",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection; leave unconnected."
     },
     {
       "id": "12",
       "name": "IN2",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin IN2"
+      "description": "Channel 2 audio input; AC-couple as shown in the ST application circuit."
     },
     {
       "id": "13",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive amplifier supply; connect with pin 3."
     },
     {
       "id": "14",
       "name": "OUT2-",
-      "type": "digital",
+      "type": "analog",
       "direction": "output",
-      "description": "Pin OUT2-"
+      "description": "Channel 2 negative bridge output; connect to one lead of speaker 2, not ground."
     },
     {
       "id": "15",
       "name": "OUT2+",
-      "type": "digital",
+      "type": "analog",
       "direction": "output",
-      "description": "Pin OUT2+"
+      "description": "Channel 2 positive bridge output; connect to the other lead of speaker 2."
     }
   ],
   "layout": {

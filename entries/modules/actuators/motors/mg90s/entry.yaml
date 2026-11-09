@@ -1,13 +1,29 @@
 id: actuators.motors.mg90s
 revision: "1.0.0"
-title: "MG90S"
+title: "MG90S — TowerPro Digital Metal-Gear Servo"
 category: actuators/motors
-status: draft
-summary: "Metal-gear upgrade of the SG90 with the same footprint, widely used in RC and robotic arms; represents Smart Prototyping MG90S."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "TowerPro digital metal-gear mini position servo; 1.8 kg·cm stall torque and 0.10 s/60° speed at 4.8 V."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: TowerPro
+  ic_part_numbers: [MG90S]
+  specified_operating_voltage_v: 4.8
+  stall_torque_kg_cm_at_4_8v: 1.8
+  operating_speed_s_60deg_at_4_8v: 0.10
+  weight_g: 13.4
+  interfaces: [RC servo pulse]
+highlights:
+  - specified_operating_voltage_v
+  - stall_torque_kg_cm_at_4_8v
+  - operating_speed_s_60deg_at_4_8v
+  - weight_g
 body: index.md
 pinouts:
   - id: ic
+    title: Servo cable connections
     path: pinouts/ic.json
+assets:
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://towerpro.com.tw/product/mg90s-3/" }

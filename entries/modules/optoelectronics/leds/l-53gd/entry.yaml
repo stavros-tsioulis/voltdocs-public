@@ -1,13 +1,30 @@
 id: optoelectronics.leds.l-53gd
 revision: "1.0.0"
-title: "L-53GD"
+title: "Kingbright L-53GD — 5 mm Green Diffused LED"
 category: optoelectronics/leds
-status: draft
-summary: "Common 3mm green diffused LED from Kingbright's widely used L-53 series, favored for breadboard prototyping."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Kingbright 5 mm through-hole green indicator LED with a green diffused lens. Typical dominant wavelength is 568 nm; use a current-limiting resistor and observe anode/cathode polarity."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Kingbright
+  part_number: L-53GD
+  led_color: green
+  lens: green diffused
+  package: T-1 3/4 (5 mm) through-hole
+  typical_dominant_wavelength_nm: 568
+  maximum_dc_forward_current_ma: 25
+  typical_viewing_angle_deg: 30
+highlights:
+  - led_color
+  - package
+  - typical_dominant_wavelength_nm
+  - maximum_dc_forward_current_ma
 body: index.md
 pinouts:
   - id: ic
+    title: Anode and cathode
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.farnell.com/datasheets/4534664.pdf" }

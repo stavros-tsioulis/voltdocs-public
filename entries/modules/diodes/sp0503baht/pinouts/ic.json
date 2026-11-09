@@ -4,45 +4,31 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 1"
+      "name": "GND",
+      "type": "power",
+      "direction": "passive",
+      "description": "Common anode and transient-current return; connect directly to ground plane."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "CH1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin 2"
+      "description": "First protected signal line; shunt diode to common ground."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "CH2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin 3"
+      "description": "Second protected signal line; shunt diode to common ground."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "CH3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin 4"
-    },
-    {
-      "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 5"
-    },
-    {
-      "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 6"
+      "description": "Third protected signal line; shunt diode to common ground."
     }
   ],
   "layout": {
@@ -50,13 +36,11 @@
     "sides": {
       "left": [
         "1",
-        "2",
-        "3"
+        "2"
       ],
       "right": [
-        "6",
-        "5",
-        "4"
+        "4",
+        "3"
       ]
     }
   }

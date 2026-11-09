@@ -39,6 +39,9 @@ assets:
   - id: datasheet
     kind: datasheet
     location: { type: external, url: "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf" }
+  - id: pico-pinout
+    kind: reference
+    location: { type: external, url: "https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008309-DS-1-Pico-R3-A4-Pinout.pdf?disposition=inline" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.raspberrypi.com/products/rp2040/" }

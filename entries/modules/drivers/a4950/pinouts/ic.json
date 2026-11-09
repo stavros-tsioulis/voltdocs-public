@@ -40,11 +40,8 @@
     {
       "id": "6",
       "name": "OUT1",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
+      "type": "analog",
+      "direction": "output",
       "description": "Pin OUT1"
     },
     {
@@ -57,11 +54,8 @@
     {
       "id": "8",
       "name": "OUT2",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
+      "type": "analog",
+      "direction": "output",
       "description": "Pin OUT2"
     }
   ],

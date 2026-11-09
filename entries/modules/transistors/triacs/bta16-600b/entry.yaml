@@ -2,12 +2,21 @@ id: transistors.triacs.bta16-600b
 revision: "1.0.0"
 title: "BTA16-600B"
 category: transistors/triacs
-status: draft
-summary: "Extremely popular triac paired with MOC3021/3041 to build DIY solid-state relays for AC loads; represents smaller BT136-600."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "STMicroelectronics 16 A, 600 V standard triac in an insulated TO-220AB package for controlled AC loads."
+updatedAt: "2026-11-09"
+fields:
+  repetitive_off_state_voltage_v: 600
+  rms_on_state_current_a: 16
+  gate_trigger_current_ma: 50
+  package: "TO-220AB insulated"
+highlights: [repetitive_off_state_voltage_v, rms_on_state_current_a, gate_trigger_current_ma, package]
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: reference
+    title: STMicroelectronics BTA16 datasheet
+    location: { type: external, url: "https://www.st.com/resource/en/datasheet/bta16.pdf" }

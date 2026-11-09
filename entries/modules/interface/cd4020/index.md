@@ -22,10 +22,10 @@ Operating over **3.0V to 18.0V DC** (CD4000B series), the CD4020 divides the inp
 ```
              ┌───┴───┐
          Q12 1│ 1   16│ VDD (+3V to +18V)
-         Q13 2│       │15 Q9
-         Q14 3│ CD4020│14 Q8
-          Q6 4│       │13 NC (Q3 internal)
-          Q5 5│       │12 NC (Q2 internal)
+         Q13 2│       │15 Q11
+         Q14 3│ CD4020│14 Q10
+          Q6 4│       │13 Q8
+          Q5 5│       │12 Q9
           Q7 6│       │11 RESET (Master Reset)
           Q4 7│       │10 /CLK (Clock In)
    VSS(GND) 8│       │9  Q1
@@ -45,9 +45,10 @@ Operating over **3.0V to 18.0V DC** (CD4000B series), the CD4020 divides the inp
 | 9 | `Q1` | Output | Stage 1 Output ($\div 2$) |
 | 10 | `\CLK` | Input | Master Clock Input (Negative-edge triggered $\downarrow$) |
 | 11 | `RESET` | Input | Master Reset (Active HIGH: High = Reset all stages to LOW) |
-| 12, 13 | `NC` | Unused | Internal $Q_2$ and $Q_3$ stages (Not brought out to pins) |
-| 14 | `Q8` | Output | Stage 8 Output ($\div 256$) |
-| 15 | `Q9` | Output | Stage 9 Output ($\div 512$) |
+| 12 | `Q9` | Output | Stage 9 Output ($\div 512$) |
+| 13 | `Q8` | Output | Stage 8 Output ($\div 256$) |
+| 14 | `Q10` | Output | Stage 10 Output ($\div 1,024$) |
+| 15 | `Q11` | Output | Stage 11 Output ($\div 2,048$) |
 | 16 | `VDD` | Power | Positive Power Supply (+3.0V to +18.0V DC) |
 
 ## Frequency Division Table
@@ -56,12 +57,12 @@ Operating over **3.0V to 18.0V DC** (CD4000B series), the CD4020 divides the inp
 |---|---|---|
 | $Q_1$ (Pin 9) | $\div 2$ | $16.384\text{ kHz}$ |
 | $Q_4$ (Pin 7) | $\div 16$ | $2.048\text{ kHz}$ |
-| $Q_8$ (Pin 14) | $\div 256$ | $128\text{ Hz}$ |
+| $Q_8$ (Pin 13) | $\div 256$ | $128\text{ Hz}$ |
 | $Q_{14}$ (Pin 3) | $\div 16,384$ | $2.0\text{ Hz}$ |
 
 ## Common mistakes
 
-- **Expecting $Q_2$ or $Q_3$ outputs:** Pins 12 and 13 on the CD4020 are No Connection (NC). If your design requires division by 4 ($Q_2$) or division by 8 ($Q_3$), use the **CD4040** instead.
+- **Expecting $Q_2$ or $Q_3$ outputs:** These stages are internal; pins 12 and 13 are $Q_9$ and $Q_8$, respectively. If your design requires division by 4 ($Q_2$) or division by 8 ($Q_3$), use the **CD4040** instead.
 - **Leaving `RESET` (Pin 11) floating:** `RESET` is active-HIGH. Tie `RESET` to **GND** for normal counting.
 
 ## Notes

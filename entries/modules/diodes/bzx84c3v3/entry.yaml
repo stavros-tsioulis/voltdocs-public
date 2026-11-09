@@ -1,13 +1,32 @@
-id: diodes.bzx84c3v3
+id: diode.zener.bzx84c3v3
 revision: "1.0.0"
-title: "BZX84C3V3"
-category: diodes
-status: draft
-summary: "3.3V SMD zener, SOT-23 surface-mount equivalent to BZX55, very common on modern ESP32/Arduino SMD shield PCBs."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "BZX84C3V3 — 3.3 V Zener diode"
+category: diodes/zener
+tags: [bzx84c3v3, diode, zener, sot23, shunt-regulator, voltage-reference]
+status: published
+summary: >-
+  3.3 V nominal SOT-23 Zener diode; Vishay specifies 3.14–3.47 V at 5 mA test current.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Vishay Semiconductors (ratings shown)
+  package: SOT-23
+  diode_type: Zener diode
+  nominal_zener_voltage_v: 3.3
+  min_zener_voltage_at_test_current_v: 3.14
+  max_zener_voltage_at_test_current_v: 3.47
+  zener_test_current_ma: 5
+  max_dynamic_resistance_at_test_current_ohm: 95
+  max_power_dissipation_mw: 300
+highlights:
+  - nominal_zener_voltage_v
+  - zener_test_current_ma
+  - max_dynamic_resistance_at_test_current_ohm
+  - max_power_dissipation_mw
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.vishay.com/docs/86338/bzx84_series.pdf" }

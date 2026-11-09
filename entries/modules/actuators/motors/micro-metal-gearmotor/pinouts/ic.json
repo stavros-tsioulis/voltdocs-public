@@ -4,21 +4,21 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
+      "name": "M1",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Terminal 1"
+      "description": "First brushed DC motor terminal; connect to one output of a motor driver. Polarity relative to M2 sets rotation direction."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
+      "name": "M2",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Terminal 2"
+      "description": "Second brushed DC motor terminal; connect to the other output of a motor driver. Polarity relative to M1 sets rotation direction."
     }
   ],
   "layout": {
-    "package": "ic",
+    "package": "module",
     "sides": {
       "left": [
         "1"
@@ -26,6 +26,7 @@
       "right": [
         "2"
       ]
-    }
+    },
+    "label": "HP 6V motor"
   }
 }

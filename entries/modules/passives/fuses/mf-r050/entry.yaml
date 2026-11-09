@@ -1,13 +1,30 @@
 id: passives.fuses.mf-r050
 revision: "1.0.0"
-title: "MF-R050"
+title: "Bourns MF-R050 — 0.5 A Radial PPTC"
 category: passives/fuses
-status: draft
-summary: "Popular radial-leaded Multifuse used in hobbyist through-hole protection circuits; represents MF-R010, MF-R090."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Bourns radial-leaded resettable polymer PTC with 0.50 A hold current, 1.00 A trip current, and 60 V DC maximum operating voltage at 23 °C."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Bourns
+  part_number: MF-R050
+  device_type: polymer PTC resettable protector
+  hold_current_a_at_23c: 0.5
+  trip_current_a_at_23c: 1.0
+  maximum_voltage_vdc: 60
+  maximum_fault_current_a: 40
+  package: radial through-hole
+highlights:
+  - hold_current_a_at_23c
+  - trip_current_a_at_23c
+  - maximum_voltage_vdc
+  - package
 body: index.md
 pinouts:
   - id: ic
+    title: Two nonpolarized radial leads
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.bourns.com/docs/product-datasheets/mf-r.pdf" }

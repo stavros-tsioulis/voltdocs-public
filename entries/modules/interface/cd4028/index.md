@@ -23,9 +23,9 @@ Operating over a wide CMOS supply range of **3.0V to 18.0V DC**, the CD4028 is w
          Q4 1│ 1   16│ VDD (+3V to +18V)
          Q2 2│       │15 Q3
          Q0 3│ CD4028│14 Q1
-         Q7 4│       │13 D (BCD Bit 3 / MSB)
+         Q7 4│       │13 B (BCD Bit 1)
          Q9 5│       │12 C (BCD Bit 2)
-         Q5 6│       │11 B (BCD Bit 1)
+         Q5 6│       │11 D (BCD Bit 3 / MSB)
          Q6 7│       │10 A (BCD Bit 0 / LSB)
    VSS(GND) 8│       │9  Q8
              └───────┘
@@ -45,9 +45,9 @@ Operating over a wide CMOS supply range of **3.0V to 18.0V DC**, the CD4028 is w
 | 5 | `Q9` | Output | Decimal 9 Output (Active HIGH) |
 | 8 | `VSS` | Power | Digital Ground (0 V) |
 | 10 | `A` | Input | BCD Bit 0 Input ($2^0 = 1$, LSB) |
-| 11 | `B` | Input | BCD Bit 1 Input ($2^1 = 2$) |
+| 11 | `D` | Input | BCD Bit 3 Input ($2^3 = 8$, MSB) |
 | 12 | `C` | Input | BCD Bit 2 Input ($2^2 = 4$) |
-| 13 | `D` | Input | BCD Bit 3 Input ($2^3 = 8$, MSB) |
+| 13 | `B` | Input | BCD Bit 1 Input ($2^1 = 2$) |
 | 16 | `VDD` | Power | Positive Power Supply (+3.0V to +18.0V DC) |
 
 ## Decoded Truth Table

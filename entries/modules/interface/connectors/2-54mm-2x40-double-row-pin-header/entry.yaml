@@ -1,13 +1,24 @@
 id: interface.connectors.2-54mm-2x40-double-row-pin-header
 revision: "1.0.0"
-title: "2.54mm 2x40 double-row pin header (GPIO)"
+title: "2.54 mm 2×40 double-row pin header"
 category: interface/connectors
-status: draft
-summary: "Standard 40-pin GPIO header used on all modern Raspberry Pi boards and compatible HAT accessories."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Unshrouded 80-contact, 2.54 mm pitch double-row header; a 2×20 section matches the physical contact count of a Raspberry Pi 40-pin GPIO header."
+updatedAt: "2026-11-09"
+fields:
+  pitch_mm: 2.54
+  rows: 2
+  positions_per_row: 40
+  total_contacts: 80
+  gender: "male"
+highlights: [pitch_mm, rows, total_contacts, gender]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference-1
+    kind: reference
+    title: Samtec TSW header family
+    location: { type: external, url: "https://www.samtec.com/products/tsw" }
+  - id: reference-2
+    kind: reference
+    title: Raspberry Pi 40-pin header documentation
+    location: { type: external, url: "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html" }

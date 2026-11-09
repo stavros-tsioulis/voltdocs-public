@@ -89,11 +89,8 @@
     {
       "id": "13",
       "name": "A_B_OUT",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
+      "type": "power",
+      "direction": "power-out",
       "description": "Pin A_B_OUT"
     },
     {

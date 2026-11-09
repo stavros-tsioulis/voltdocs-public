@@ -7,21 +7,21 @@
       "name": "ADJ",
       "type": "analog",
       "direction": "input",
-      "description": "Pin ADJ"
+      "description": "Voltage adjustment pin (Connects to feedback resistor divider)"
     },
     {
       "id": "2",
       "name": "OUT",
       "type": "power",
       "direction": "power-out",
-      "description": "Pin OUT"
+      "description": "Regulated DC voltage output (connected to heatsink tab)"
     },
     {
       "id": "3",
       "name": "IN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin IN"
+      "description": "Unregulated DC input voltage"
     }
   ],
   "layout": {

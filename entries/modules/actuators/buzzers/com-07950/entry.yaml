@@ -1,13 +1,35 @@
 id: actuators.buzzers.com-07950
 revision: "1.0.0"
-title: "COM-07950"
+title: "COM-07950 — SparkFun 12 mm magnetic mini speaker"
 category: actuators/buzzers
-status: draft
-summary: "SparkFun's own PC-mount magnetic buzzer, used directly in the SparkFun Inventor's Kit buzzer experiment."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+tags: [com-07950, sparkfun, cem-1203-42, magnetic-buzzer, mini-speaker, through-hole]
+status: published
+summary: "SparkFun's COM-07950 is a 12 mm externally driven magnetic sounder; its linked supplier datasheet identifies CEM-1203(42), rated 3.5 V0-p at 2,048 Hz."
+updatedAt: "2026-11-09"
+fields:
+  seller: SparkFun Electronics
+  sku: COM-07950
+  referenced_manufacturer_part: "CEM-1203(42)"
+  drive_type: externally driven magnetic transducer
+  rated_voltage_v_0_p: 3.5
+  operating_voltage_min_v_0_p: 3.0
+  operating_voltage_max_v_0_p: 5.0
+  rated_frequency_hz: 2048
+  current_consumption_ma_max: 35
+  sound_pressure_min_dba_10cm: 85
+  diameter_mm: 12
+  height_mm: 8.5
+  package: two-pin through-hole cylindrical body
+highlights: [drive_type, rated_voltage_v_0_p, rated_frequency_hz, current_consumption_ma_max, diameter_mm]
 body: index.md
 pinouts:
   - id: ic
+    title: Polarity-marked sounder terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://cdn.sparkfun.com/datasheets/Components/General/cem-1203-42-.pdf" }
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://www.sparkfun.com/mini-speaker-pc-mount-12mm-2-048khz.html" }

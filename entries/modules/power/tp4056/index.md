@@ -17,19 +17,23 @@ Operating on a standard $5.0\text{V}$ USB power supply, the TP4056 implements a 
 | **Charge Status Indicators** | Red LED (`/CHRG` pin 7) = Charging / Blue or Green LED (`/STDBY` pin 6) = Fully Charged |
 | **Battery Protection Pair** | DW01A protection IC + FS8205A dual N-MOSFET (on protected modules) |
 
-## Pinout (SOP-8 Package & Module Terminals)
+## TP4056 SOP-8 pinout
 
-```pinout module
+```pinout ic
 ```
 
 ```
              ┌───┴───┐
-        TEMP ─┤ 1   8 ├─ VCC
+        TEMP ─┤ 1   8 ├─ CE
         PROG ─┤ 2   7 ├─ /CHRG
          GND ─┤ 3   6 ├─ /STDBY
-         BAT ─┤ 4   5 ├─ CE
+         VCC ─┤ 4   5 ├─ BAT
              └───────┘
 ```
+
+The numbering follows the [Top Power TP4056 datasheet](https://dlnmh9ip6v2uc.cloudfront.net/datasheets/Prototyping/TP4056.pdf). The exposed thermal pad is connected to GND.
+
+### Charger module terminals
 
 | Module Pin Label | Name | Type | Description |
 |---|---|---|---|
@@ -37,8 +41,10 @@ Operating on a standard $5.0\text{V}$ USB power supply, the TP4056 implements a 
 | `IN-` | `GND` | Power | Ground reference (0 V) |
 | `BAT+` / `B+` | `BAT` | Battery Connection| Connects to positive lead of 3.7V Li-Ion / LiPo battery |
 | `BAT-` / `B-` | `GND` / `Protection`| Battery Connection| Connects to negative lead of battery (via DW01A MOSFET on protected boards) |
-| `OUT+` | `OUT+` | Load Power Output | Regulated load output (+) on protected module boards |
-| `OUT-` | `OUT-` | Load Power Output | Load output ground (-) (cuts off at 2.4V battery protection threshold) |
+| `OUT+` | `OUT+` | Load Power Output | Battery-side load positive on protected module boards; this is not a regulated output voltage |
+| `OUT-` | `OUT-` | Load Power Output | Protected load return on boards with a protection circuit |
+
+Module terminal positions vary among USB connector and protection variants; follow the labels printed on the specific board.
 
 ## Specifications
 
@@ -55,7 +61,7 @@ Operating on a standard $5.0\text{V}$ USB power supply, the TP4056 implements a 
 
 The continuous charge current ($I_{BAT}$) is programmed by resistor $R_{PROG}$ connected between Pin 2 (`PROG`) and GND:
 
-$$ I_{BAT}\text{ (mA)} = \frac{1200\text{V}}{R_{PROG}\text{ (k}\Omega\text{)}} \times 1000 $$
+$$ I_{BAT}\text{ (mA)} \approx \frac{1200}{R_{PROG}\text{ (k}\Omega\text{)}} $$
 
 | $R_{PROG}$ Resistor Value | Programmed Charge Current ($I_{BAT}$) | Recommended Battery Capacity |
 |---|---|---|

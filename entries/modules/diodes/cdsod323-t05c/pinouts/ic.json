@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "name": "T1",
+      "type": "other",
+      "direction": "passive",
+      "description": "First terminal of bidirectional TVS; connect to the protected line or reference."
     },
     {
       "id": "2",
-      "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "name": "T2",
+      "type": "other",
+      "direction": "passive",
+      "description": "Second terminal of bidirectional TVS; connect to the other side of the shunt path."
     }
   ],
   "layout": {

@@ -1,175 +1,239 @@
 {
-  "version": "1",
-  "title": "TLC5940 DIP-28 16-Channel PWM LED Driver Pinout",
-  "orientation": "vertical",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "1",
       "name": "OUT0",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 0"
     },
     {
-      "number": 2,
+      "id": "2",
       "name": "OUT1",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 1"
     },
     {
-      "number": 3,
+      "id": "3",
       "name": "OUT2",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 2"
     },
     {
-      "number": 4,
+      "id": "4",
       "name": "OUT3",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 3"
     },
     {
-      "number": 5,
+      "id": "5",
       "name": "OUT4",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 4"
     },
     {
-      "number": 6,
+      "id": "6",
       "name": "VPRG",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Voltage Program Mode (LOW = Grayscale PWM, HIGH = Dot Correction)"
     },
     {
-      "number": 7,
+      "id": "7",
       "name": "SIN",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Serial Data Input"
     },
     {
-      "number": 8,
+      "id": "8",
       "name": "SCLK",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Serial Data Shift Clock"
     },
     {
-      "number": 9,
+      "id": "9",
       "name": "XLAT",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Data Latch Signal (Rising edge latches shift register data)"
     },
     {
-      "number": 10,
+      "id": "10",
       "name": "BLANK",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Blanking Signal (HIGH turns off outputs and resets GS counter)"
     },
     {
-      "number": 11,
+      "id": "11",
       "name": "GSRP",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Grayscale Register Select Power"
     },
     {
-      "number": 12,
+      "id": "12",
       "name": "GSCLK",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Grayscale Clock (Drives 12-bit internal PWM counter)"
     },
     {
-      "number": 13,
+      "id": "13",
       "name": "SOUT",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Serial Data Output (For daisy-chaining to next TLC5940 SIN)"
     },
     {
-      "number": 14,
+      "id": "14",
       "name": "XERR",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Thermal Error & LED Open Fault Output (Open-drain, Active LOW)"
     },
     {
-      "number": 15,
+      "id": "15",
       "name": "IEF",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Reference Current Output (Connect RIREF resistor to GND)"
     },
     {
-      "number": 16,
+      "id": "16",
       "name": "OUT5",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 5"
     },
     {
-      "number": 17,
+      "id": "17",
       "name": "OUT6",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 6"
     },
     {
-      "number": 18,
+      "id": "18",
       "name": "OUT7",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 7"
     },
     {
-      "number": 19,
+      "id": "19",
       "name": "OUT8",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 8"
     },
     {
-      "number": 20,
+      "id": "20",
       "name": "OUT9",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 9"
     },
     {
-      "number": 21,
+      "id": "21",
       "name": "OUT10",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 10"
     },
     {
-      "number": 22,
+      "id": "22",
       "name": "OUT11",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 11"
     },
     {
-      "number": 23,
+      "id": "23",
       "name": "OUT12",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 12"
     },
     {
-      "number": 24,
+      "id": "24",
       "name": "OUT13",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 13"
     },
     {
-      "number": 25,
+      "id": "25",
       "name": "OUT14",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 14"
     },
     {
-      "number": 26,
+      "id": "26",
       "name": "OUT15",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Constant-current LED sink output 15"
     },
     {
-      "number": 27,
+      "id": "27",
       "name": "GND",
-      "type": "power-in",
+      "type": "ground",
+      "direction": "passive",
       "description": "Ground connection (0 V)"
     },
     {
-      "number": 28,
+      "id": "28",
       "name": "VCC",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Logic power supply (+3.0V to +5.5V DC)"
     }
-  ]
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "right": [
+        "28",
+        "27",
+        "26",
+        "25",
+        "24",
+        "23",
+        "22",
+        "21",
+        "20",
+        "19",
+        "18",
+        "17",
+        "16",
+        "15"
+      ]
+    }
+  }
 }

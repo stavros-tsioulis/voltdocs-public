@@ -1,13 +1,31 @@
 id: actuators.motors.mg92b
 revision: "1.0.0"
-title: "MG92B"
+title: "MG92B — Digital Metal-Gear Mini Servo"
 category: actuators/motors
-status: draft
-summary: "Compact digital metal-gear servo used in small RC helicopters/drones needing fast response."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "TowerPro 5.0–6.6 V digital metal-gear mini position servo, rated 3.5 kg·cm stall torque and 0.08 s/60° speed at 6 V."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: TowerPro
+  ic_part_numbers: [MG92B]
+  operating_voltage_min_v: 5.0
+  operating_voltage_max_v: 6.6
+  stall_torque_kg_cm_at_6v: 3.5
+  operating_speed_s_60deg_at_6v: 0.08
+  weight_g: 13.8
+  interfaces: [RC servo pulse]
+highlights:
+  - operating_voltage_min_v
+  - operating_voltage_max_v
+  - stall_torque_kg_cm_at_6v
+  - operating_speed_s_60deg_at_6v
+  - weight_g
 body: index.md
 pinouts:
   - id: ic
+    title: Servo cable connections
     path: pinouts/ic.json
+assets:
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://towerpro.com.tw/product/mg92b/" }

@@ -1,13 +1,34 @@
 id: actuators.motors.ds3218
 revision: "1.0.0"
-title: "DS3218"
+title: "DS3218 — Digital High-Torque Servo"
 category: actuators/motors
-status: draft
-summary: "High-torque (20kg-cm+) digital metal-gear servo used in robot arms/RC crawlers; represents DS929MG."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "DSServo 4.8–6.8 V digital position servo with 21.5 kg·cm stall torque at 6.8 V; supplied in 180° and 270° travel variants."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: DSServo
+  ic_part_numbers: [DS3218]
+  operating_voltage_min_v: 4.8
+  operating_voltage_max_v: 6.8
+  stall_torque_kg_cm_at_6_8v: 21.5
+  stall_current_a_at_6_8v: 2.2
+  operating_speed_s_60deg_at_6_8v: 0.14
+  pulse_width_min_us: 500
+  pulse_width_max_us: 2500
+  weight_g: 60
+  interfaces: [RC servo pulse]
+highlights:
+  - operating_voltage_min_v
+  - operating_voltage_max_v
+  - stall_torque_kg_cm_at_6_8v
+  - stall_current_a_at_6_8v
+  - weight_g
 body: index.md
 pinouts:
   - id: ic
+    title: Servo cable connections
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.dsservo.com/d_file/DS3218%20datasheet.pdf" }

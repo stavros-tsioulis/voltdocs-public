@@ -24,11 +24,11 @@ The device includes integrated **Frequency Spread Spectrum (FSS)** ($\pm 6\%$ ji
 
 ## Terminals
 
-The AP63203 shares the 6-lead TSOT26 footprint, with Pin 1 acting as the direct output sense line:
+The AP63203 shares the 6-lead TSOT26 footprint, with pin 1 (FB) sensing the output directly:
 
 ```
           +---+--+---+
-   VOUT --| 1    6 |-- BST
+      FB --| 1    6 |-- BST
      EN --| 2    5 |-- SW
     VIN --| 3    4 |-- GND
           +----------+
@@ -36,7 +36,7 @@ The AP63203 shares the 6-lead TSOT26 footprint, with Pin 1 acting as the direct 
 
 | Pin | Name | Type | Description |
 |---|---|---|---|
-| 1 | `VOUT` (`FB`) | Power / Sense | Output voltage feedback sensing. Connect directly to regulated $+3.3\text{ V}$ rail. |
+| 1 | `FB` (`VOUT` sense) | Power / Sense | Output voltage feedback sensing. Connect directly to regulated $+3.3\text{ V}$ rail. |
 | 2 | `EN` | Digital Input | Enable control input. Pull High ($>1.2\text{ V}$) to enable, Low ($<0.4\text{ V}$) to shut down. |
 | 3 | `VIN` | Power Input | Main power input rail ($+3.8\text{ V}$ to $+32.0\text{ V}$ DC). Bypass with ceramic capacitor. |
 | 4 | `GND` | Ground | Circuit ground reference ($0\text{ V}$). |

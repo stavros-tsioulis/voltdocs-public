@@ -41,6 +41,9 @@ assets:
   - id: datasheet
     kind: datasheet
     location: { type: external, url: "https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf" }
+  - id: esp-12f-specification
+    kind: datasheet
+    location: { type: external, url: "https://docs.ai-thinker.com/_media/esp8266/docs/esp-12f_product_specification_en.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.espressif.com/en/products/socs/esp8266" }

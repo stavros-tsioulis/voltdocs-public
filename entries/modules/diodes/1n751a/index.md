@@ -1,39 +1,50 @@
 ## Overview
 
-5.1V zener, historic but still commonly referenced in tutorials.
+The **1N751A** is a **5.1 V nominal Zener diode** in a DO-35 glass axial package. Good-Ark specifies **4.85–5.36 V at 20 mA test current** and a **500 mW** power limit when the lead-temperature condition is met. Use it for a current-limited shunt reference or simple clamp where its voltage tolerance and thermal drift are acceptable.
 
 ## Quick reference
 
-| | |
-|---|---|
-| **Type** | |
-| **Forward voltage** `Vf` | |
-| **Max forward current** `If` | |
-| **Reverse voltage** `Vr` | |
+| Parameter | Rating | Conditions |
+|---|---:|---|
+| Nominal Zener voltage, $V_Z$ | 5.1 V | At $I_Z = 20$ mA |
+| Specified Zener voltage range | 4.85–5.36 V | At $I_Z = 20$ mA; 25 °C ambient |
+| Maximum Zener impedance, $Z_{ZT}$ | 17 Ω | At $I_Z = 20$ mA |
+| Maximum reverse leakage | 1 µA | At $V_R = 1$ V, 25 °C ambient |
+| Maximum Zener current, $I_{ZM}$ | 70 mA | Datasheet part table; apply thermal derating |
+| Power dissipation limit | 500 mW | Lead temperature 75 °C; leads 9.5 mm from case held at ambient temperature |
 
-## Polarity
+## Polarity and pinout
 
-> [!INFO] The band / flat / shorter leg marks the **cathode** (−).
-
-## Key parameters
-
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Forward voltage | Vf | | | | V | at If = … |
-| Forward current | If | | | | mA | |
-| Reverse voltage | Vr | | | | V | |
-
-## Forward & reverse characteristics
-
-## Typical circuits
-
+```pinout
+ic
 ```
+
+The **banded lead is the cathode**. In a positive-voltage shunt reference, the cathode faces the positive node and the anode faces ground. Forward bias gives an ordinary diode drop rather than the 5.1 V Zener voltage.
+
+## Basic shunt connection
+
+```text
+Supply ── current-limiting R ──┬── reference / load
+                              │
+                            K │ 1N751A
+                            A │
+Ground ────────────────────────┴── return
 ```
+
+The resistor current is approximately $(V_{IN}-V_Z)/R$; the Zener carries that current less the load current. Check minimum supply and maximum load for enough current, then maximum supply and minimum load for $P_Z ≈ V_Z I_Z$. Stay below the derated power and 70 mA Zener-current limits.
+
+## Design notes
+
+- The 4.85–5.36 V range and 17 Ω impedance are specified at **20 mA**. A lightly biased diode may sit at a different voltage.
+- The 500 mW rating depends on lead temperature and heat removal; a hot enclosure or short copper pads can reduce available dissipation.
+- For specified transient energy or ESD protection, use a part with a matching pulse rating rather than treating this steady-state Zener as a TVS diode.
 
 ## Common mistakes
 
-- 
+- **Leaving out the series resistor.** A low-impedance supply can exceed the diode’s current and power limits.
+- **Reversing the band.** Forward bias does not provide the stated Zener voltage.
+- **Treating 5.1 V as exact at every current.** The table range is measured at 20 mA and 25 °C ambient.
 
-## Notes
+## Source
 
-- 
+- [Good-Ark 1N746A–1N759A datasheet](https://goodarksemi.com/docs/datasheets/zener_diodes/1N7xxA.pdf); the values above apply to Good-Ark’s part and test setup. Verify other makers separately.

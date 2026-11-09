@@ -1,30 +1,37 @@
 {
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
-  "title": "GP2Y0A21YK IR Distance Sensor Pinout",
+  "pins": [
+    {
+      "id": "1",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Power Supply Input (+4.5V to +5.5V DC)"
+    },
+    {
+      "id": "2",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground (0V)"
+    },
+    {
+      "id": "3",
+      "name": "Vo / OUT",
+      "type": "analog",
+      "direction": "output",
+      "description": "Non-Linear Analog Distance Output Voltage"
+    }
+  ],
   "layout": {
     "package": "module",
-    "bottom": [
-      {
-        "designator": "1",
-        "name": "VCC",
-        "type": "power",
-        "direction": "power-in",
-        "description": "Power Supply Input (+4.5V to +5.5V DC)"
-      },
-      {
-        "designator": "2",
-        "name": "GND",
-        "type": "ground",
-        "direction": "power-in",
-        "description": "Ground (0V)"
-      },
-      {
-        "designator": "3",
-        "name": "Vo / OUT",
-        "type": "analog",
-        "direction": "output",
-        "description": "Non-Linear Analog Distance Output Voltage"
-      }
-    ]
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
   }
 }

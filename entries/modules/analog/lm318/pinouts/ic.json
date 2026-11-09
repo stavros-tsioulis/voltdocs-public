@@ -4,59 +4,59 @@
   "pins": [
     {
       "id": "1",
-      "name": "BAL1",
+      "name": "BAL_COMP1",
       "type": "analog",
       "direction": "input",
-      "description": "Pin BAL1"
+      "description": "Balance and compensation terminal 1; use only with a specified offset or frequency-compensation network."
     },
     {
       "id": "2",
       "name": "IN-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN-"
+      "description": "Inverting amplifier input; feedback normally returns here."
     },
     {
       "id": "3",
       "name": "IN+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN+"
+      "description": "Non-inverting amplifier input."
     },
     {
       "id": "4",
       "name": "V-",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Negative supply rail."
     },
     {
       "id": "5",
-      "name": "BAL2",
+      "name": "COMP2",
       "type": "analog",
       "direction": "input",
-      "description": "Pin BAL2"
+      "description": "External compensation terminal 2; connect only as shown in a TI application circuit."
     },
     {
       "id": "6",
       "name": "OUT",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT"
+      "description": "High-speed amplifier output."
     },
     {
       "id": "7",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive supply rail."
     },
     {
       "id": "8",
-      "name": "COMP",
+      "name": "BAL_COMP3",
       "type": "analog",
       "direction": "input",
-      "description": "Pin COMP"
+      "description": "Balance and compensation terminal 3; use only with a specified offset or frequency-compensation network."
     }
   ],
   "layout": {

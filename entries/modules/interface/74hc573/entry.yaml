@@ -38,7 +38,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.ti.com/lit/ds/symlink/sn74hc573.pdf" }
+    location: { type: external, url: "https://www.ti.com/lit/ds/symlink/cd74hc573.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.ti.com/product/SN74HC573" }

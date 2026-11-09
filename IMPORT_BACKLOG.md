@@ -911,7 +911,7 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `DC barrel jack 5.5x2.5mm` | DC power connector | generic | Tier 3 | Slightly larger barrel jack variant used on some higher-current hobby power adapters. | imported | complete |
 | `Alps SPUJ` | Detented rotary encoder | Alps Alpine | Tier 3 | Detented rotary encoder line referenced as a step up from basic EC11 in audio DIY projects. | imported | complete |
 | `DS3218` | Digital high-torque servo | generic/DSservo | Tier 3 | High-torque (20kg-cm+) digital metal-gear servo used in robot arms/RC crawlers; represents DS929MG. | imported | complete |
-| `FIT0126` | Electromagnetic buzzer module | DFRobot | Tier 3 | Standard buzzer module sold for Arduino Gravity-series kits. | imported | complete |
+| `DFR0032` | Gravity digital buzzer module | DFRobot | Tier 3 | Correct manufacturer SKU for the three-pin Gravity buzzer module; the earlier FIT0126 identifier was unsupported. | imported | complete |
 | `HF115F-005-1ZS3` | Electromechanical relay | Hongfa | Tier 3 | Widely-used 10A Hongfa PCB relay cited as a common Songle-equivalent substitute; represents Hongfa cross-equivalents (HFD23/005-1ZS3). | imported | complete |
 | `Fuse holder 5x20mm panel-mount` | Fuse holder accessory | Bulgin | Tier 3 | Extremely common panel-mount fuse holder pairing with 5x20mm glass fuses in hobbyist enclosures. | imported | complete |
 | `AGC-2` | Glass cartridge fuse (3AG) | Bussmann/Eaton | Tier 3 | Classic American 3AG glass cartridge fuse standard used in test equipment/small appliances; represents AGC-1, AGC-1/2, AGC-5, BP/GMA-1A, and older AGU/AGA style fuses. | imported | complete |

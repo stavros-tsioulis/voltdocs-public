@@ -7,38 +7,35 @@
       "name": "COMP",
       "type": "digital",
       "direction": "input",
-      "description": "Pin COMP"
+      "description": "Frequency Compensation Input (Connect $R_C + C_C$ network to GND)"
     },
     {
       "id": "2",
       "name": "FB",
       "type": "digital",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Feedback Voltage Sense Input ($1.23\\text{V}$ reference to GND)"
     },
     {
       "id": "3",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground Reference (0 V; Connected internally to Metal Tab!)"
     },
     {
       "id": "4",
       "name": "SW",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
-      "description": "Pin SW"
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal NPN Power Switch Collector Output (Connect to Inductor & Schottky Diode)"
     },
     {
       "id": "5",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Unregulated Supply Input (+3.5V to +40V DC)"
     }
   ],
   "layout": {

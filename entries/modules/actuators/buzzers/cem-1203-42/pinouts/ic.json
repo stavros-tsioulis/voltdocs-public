@@ -2,30 +2,11 @@
   "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
   "pins": [
-    {
-      "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
-    },
-    {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
-    }
+    {"id": "1", "name": "+", "type": "power", "direction": "power-in", "description": "Positive coil terminal identified by the + mark on the body; connect to the positive drive supply."},
+    {"id": "2", "name": "RETURN", "type": "other", "direction": "passive", "description": "Other coil terminal; connect to the switched driver return. The magnetic load needs a drive waveform."}
   ],
   "layout": {
     "package": "ic",
-    "sides": {
-      "left": [
-        "1"
-      ],
-      "right": [
-        "2"
-      ]
-    }
+    "sides": {"left": ["1"], "right": ["2"]}
   }
 }

@@ -2,84 +2,20 @@
   "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
   "pins": [
-    {
-      "id": "1",
-      "name": "VS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VS"
-    },
-    {
-      "id": "2",
-      "name": "IN+",
-      "type": "analog",
-      "direction": "input",
-      "description": "Pin IN+"
-    },
-    {
-      "id": "3",
-      "name": "IN-",
-      "type": "analog",
-      "direction": "input",
-      "description": "Pin IN-"
-    },
-    {
-      "id": "4",
-      "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
-    },
-    {
-      "id": "5",
-      "name": "OUT+",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT+"
-    },
-    {
-      "id": "6",
-      "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
-    },
-    {
-      "id": "7",
-      "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
-    },
-    {
-      "id": "8",
-      "name": "OUT-",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT-"
-    }
+    {"id": "1", "name": "VP", "type": "power", "direction": "power-in", "description": "Positive 3–18 V amplifier supply; decouple close to the IC."},
+    {"id": "2", "name": "IN", "type": "analog", "direction": "input", "description": "Mono audio signal input, referenced to GND1."},
+    {"id": "3", "name": "GND1", "type": "power", "direction": "power-in", "description": "Signal ground reference for the audio input."},
+    {"id": "4", "name": "NC", "type": "nc", "direction": "passive", "description": "No internal connection; leave unconnected."},
+    {"id": "5", "name": "OUT1", "type": "analog", "direction": "output", "description": "First bridge output; connect to one speaker terminal, never directly to ground."},
+    {"id": "6", "name": "GND2", "type": "power", "direction": "power-in", "description": "Substrate and power ground return."},
+    {"id": "7", "name": "NC", "type": "nc", "direction": "passive", "description": "No internal connection; leave unconnected."},
+    {"id": "8", "name": "OUT2", "type": "analog", "direction": "output", "description": "Second bridge output; connect to the other speaker terminal, never directly to ground."}
   ],
   "layout": {
     "package": "ic",
     "sides": {
-      "left": [
-        "1",
-        "2",
-        "3",
-        "4"
-      ],
-      "right": [
-        "8",
-        "7",
-        "6",
-        "5"
-      ]
+      "left": ["1", "2", "3", "4"],
+      "right": ["8", "7", "6", "5"]
     }
   }
 }

@@ -2,12 +2,21 @@ id: interface.connectors.butt-splice-connectors
 revision: "1.0.0"
 title: "Heat-shrink butt splice connectors"
 category: interface/connectors
-status: draft
-summary: "Solder-and-shrink butt connectors repeatedly recommended as an 'always have some' item for permanent, weatherproof wire repairs."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "In-line wire splices with heat-shrink insulation; crimp-and-seal and solder-sleeve designs use different installation processes."
+updatedAt: "2026-11-09"
+fields:
+  splice_style: "in-line butt"
+  insulation: "heat-shrink sleeve"
+  termination_variants: "crimp-and-seal or solder-sleeve"
+highlights: [splice_style, insulation, termination_variants]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference-1
+    kind: reference
+    title: TE DuraSeal crimp-and-seal splice
+    location: { type: external, url: "https://www.te.com/en/product-C05248-000.html" }
+  - id: reference-2
+    kind: reference
+    title: TE SolderSleeve wire terminators
+    location: { type: external, url: "https://www.te.com/en/products/wire-protection-and-management/interconnect-devices/discrete-wire-terminators.html" }

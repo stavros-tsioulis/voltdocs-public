@@ -1,13 +1,33 @@
-id: diodes.1n5225b
+id: diode.zener.1n5225b
 revision: "1.0.0"
-title: "1N5225B"
-category: diodes
-status: draft
-summary: "3.0V small zener from the widely available 1N5221-1N5267 series."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N5225B — 3 V, 500 mW Zener diode"
+category: diodes/zener
+tags: [1n5225b, diode, zener, axial, voltage-reference, shunt-regulator]
+status: published
+summary: >-
+  3 V nominal axial Zener diode with ±5% voltage tolerance at 20 mA
+  test current and 500 mW power rating under the specified thermal conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown; verify other vendors separately)
+  package: Onsemi axial lead case 017AG
+  diode_type: Zener diode
+  nominal_zener_voltage_v: 3
+  min_zener_voltage_at_test_current_v: 2.85
+  max_zener_voltage_at_test_current_v: 3.15
+  zener_test_current_ma: 20
+  max_zener_impedance_at_test_current_ohm: 29
+  max_power_dissipation_mw: 500
+highlights:
+  - nominal_zener_voltage_v
+  - zener_test_current_ma
+  - max_zener_impedance_at_test_current_ohm
+  - max_power_dissipation_mw
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/1n5221b-d.pdf" }

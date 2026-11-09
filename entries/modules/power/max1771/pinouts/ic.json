@@ -7,56 +7,56 @@
       "name": "EXT",
       "type": "digital",
       "direction": "input",
-      "description": "Pin EXT"
+      "description": "External N-Channel MOSFET Gate Drive Output"
     },
     {
       "id": "2",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive Supply Voltage Input (+2.0V to +16.5V DC)"
     },
     {
       "id": "3",
       "name": "FB",
       "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Feedback Voltage Sense Input ($1.5\\text{V}$ reference to AGND)"
     },
     {
       "id": "4",
       "name": "SHDN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SHDN"
+      "description": "Active-HIGH Shutdown Input (High = Shutdown; Low = Normal Operation)"
     },
     {
       "id": "5",
       "name": "REF",
       "type": "digital",
       "direction": "input",
-      "description": "Pin REF"
+      "description": "Internal 1.5V Reference Output (Decouple with 0.1\u00b5F capacitor to AGND)"
     },
     {
       "id": "6",
       "name": "AGND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin AGND"
+      "description": "Analog Signal Ground (Connect to GND near chip)"
     },
     {
       "id": "7",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Heavy Current Power Ground"
     },
     {
       "id": "8",
       "name": "CS",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CS"
+      "description": "Current Sense Input (Connect to sense resistor $R_{SENSE}$ in series with N-FET source)"
     }
   ],
   "layout": {

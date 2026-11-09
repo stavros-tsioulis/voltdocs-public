@@ -7,140 +7,140 @@
       "name": "OE'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin OE'"
+      "description": "Active-low output enable; high makes outputs high impedance."
     },
     {
       "id": "2",
       "name": "1Q",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Q"
+      "description": "Three-state output bit 0."
     },
     {
       "id": "3",
       "name": "1D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1D"
+      "description": "Data input bit 0."
     },
     {
       "id": "4",
       "name": "2D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2D"
+      "description": "Data input bit 1."
     },
     {
       "id": "5",
       "name": "2Q",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Q"
+      "description": "Three-state output bit 1."
     },
     {
       "id": "6",
       "name": "3Q",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 3Q"
+      "description": "Three-state output bit 2."
     },
     {
       "id": "7",
       "name": "3D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 3D"
+      "description": "Data input bit 2."
     },
     {
       "id": "8",
       "name": "4D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 4D"
+      "description": "Data input bit 3."
     },
     {
       "id": "9",
       "name": "4Q",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 4Q"
+      "description": "Three-state output bit 3."
     },
     {
       "id": "10",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "11",
       "name": "LE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin LE"
+      "description": "Latch enable; high passes D to Q, low holds the stored data."
     },
     {
       "id": "12",
       "name": "5Q",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 5Q"
+      "description": "Three-state output bit 4."
     },
     {
       "id": "13",
       "name": "5D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 5D"
+      "description": "Data input bit 4."
     },
     {
       "id": "14",
       "name": "6D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 6D"
+      "description": "Data input bit 5."
     },
     {
       "id": "15",
       "name": "6Q",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 6Q"
+      "description": "Three-state output bit 5."
     },
     {
       "id": "16",
       "name": "7Q",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 7Q"
+      "description": "Three-state output bit 6."
     },
     {
       "id": "17",
       "name": "7D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 7D"
+      "description": "Data input bit 6."
     },
     {
       "id": "18",
       "name": "8D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 8D"
+      "description": "Data input bit 7."
     },
     {
       "id": "19",
       "name": "8Q",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 8Q"
+      "description": "Three-state output bit 7."
     },
     {
       "id": "20",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

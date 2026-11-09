@@ -1,13 +1,28 @@
 id: interface.connectors.molex-kk-254
-revision: "1.0.0"
-title: "Molex KK 254 (2695 series)"
+revision: 1.0.0
+title: Molex KK 254 (2695 housing)
 category: interface/connectors
-status: draft
-summary: "Original 0.1in-pitch connector system the generic 'Dupont' connectors are modeled after; still used on many hobby boards and praised for easier hand-crimping."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: 2.54 mm single-row KK crimp system; the 2695 family is a wire housing, not
+  a complete mating pair.
+updatedAt: '2026-11-09'
+fields:
+  pitch_mm: 2.54
+  connection: wire-to-board
+highlights:
+- pitch_mm
+- connection
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+- id: reference-1
+  kind: reference
+  title: Molex 2695 series chart
+  location:
+    type: external
+    url: https://www.molex.com/en-us/products/series-chart/2695
+- id: reference-2
+  kind: reference
+  title: Molex KK connector overview
+  location:
+    type: external
+    url: https://www.molex.com/en-us/products/connectors/wire-to-board-connectors/kk-connectors

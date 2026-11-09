@@ -1,15 +1,79 @@
 {
-  "$schema": "../../../../schemas/pinout.ic.schema.json",
-  "title": "L9110S SOP-8 Pinout",
-  "package": "SOP-8",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
-    { "number": 1, "name": "OA", "type": "output", "description": "Output terminal A (motor lead 1)" },
-    { "number": 2, "name": "VCC", "type": "power", "description": "Power supply input (+2.5V to +12V)" },
-    { "number": 3, "name": "OB", "type": "output", "description": "Output terminal B (motor lead 2)" },
-    { "number": 4, "name": "GND", "type": "ground", "description": "Ground reference (0V)" },
-    { "number": 5, "name": "NC", "type": "n/c", "description": "Not connected" },
-    { "number": 6, "name": "IB", "type": "input", "description": "Control logic input B" },
-    { "number": 7, "name": "IA", "type": "input", "description": "Control logic input A" },
-    { "number": 8, "name": "NC", "type": "n/c", "description": "Not connected" }
-  ]
+    {
+      "id": "1",
+      "name": "OA",
+      "type": "digital",
+      "direction": "output",
+      "description": "Output terminal A (motor lead 1)"
+    },
+    {
+      "id": "2",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Power supply input (+2.5V to +12V)"
+    },
+    {
+      "id": "3",
+      "name": "OB",
+      "type": "digital",
+      "direction": "output",
+      "description": "Output terminal B (motor lead 2)"
+    },
+    {
+      "id": "4",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference (0V)"
+    },
+    {
+      "id": "5",
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Not connected"
+    },
+    {
+      "id": "6",
+      "name": "IB",
+      "type": "digital",
+      "direction": "input",
+      "description": "Control logic input B"
+    },
+    {
+      "id": "7",
+      "name": "IA",
+      "type": "digital",
+      "direction": "input",
+      "description": "Control logic input A"
+    },
+    {
+      "id": "8",
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Not connected"
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "right": [
+        "8",
+        "7",
+        "6",
+        "5"
+      ]
+    }
+  }
 }

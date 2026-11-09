@@ -1,0 +1,38 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "IN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Unregulated DC input voltage pin (+7.0V to +35V DC)"
+    },
+    {
+      "id": "2",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference (0 V, connected to heatsink tab)"
+    },
+    {
+      "id": "3",
+      "name": "OUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Fixed regulated +5.0V DC output pin"
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "label": "LM7805"
+  }
+}

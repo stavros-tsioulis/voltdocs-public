@@ -2,12 +2,17 @@ id: interface.connectors.ring-terminals
 revision: "1.0.0"
 title: "Insulated ring terminals"
 category: interface/connectors
-status: draft
-summary: "Needed for bolting wires to battery terminals, chassis grounds, and terminal strips in 12V/automotive/robotics power builds."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Crimp-on wire terminals with a closed ring tongue that fits under a specified stud or screw."
+updatedAt: "2026-11-09"
+fields:
+  termination: "crimped wire barrel"
+  tongue_shape: "closed ring"
+  required_match: "wire size and stud diameter"
+highlights: [termination, tongue_shape]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference
+    kind: reference
+    title: Manufacturer application reference
+    location: { type: external, url: "https://www.te.com/content/dam/te-com/documents/appliances/global/terminals-and-splices-solution-guide.pdf" }

@@ -1,13 +1,32 @@
 id: diodes.bzw04-5v8b
 revision: "1.0.0"
-title: "BZW04-5V8B"
-category: diodes
-status: draft
-summary: "5.8V bidirectional TVS used to protect symmetrical AC-coupled signal lines from transients."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "BZW04-5V8B — 5.8 V bidirectional TVS"
+category: diodes/tvs
+tags: [bzw04-5v8b, tvs, bidirectional, do-15, surge]
+status: published
+summary: >-
+  STMicroelectronics DO-15 bidirectional TVS with 5.8 V standoff,
+  6.45 V minimum breakdown, and 400 W peak power for a 10/1000 µs pulse.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: STMicroelectronics
+  package: DO-15 (DO-204AC) axial
+  polarity: Bidirectional
+  standoff_voltage_v: 5.8
+  min_breakdown_at_10ma_v: 6.45
+  max_clamping_at_38a_v: 10.5
+  peak_pulse_power_10_1000us_w: 400
+  typical_capacitance_pf: 3500
+highlights:
+  - standoff_voltage_v
+  - min_breakdown_at_10ma_v
+  - max_clamping_at_38a_v
+  - peak_pulse_power_10_1000us_w
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.st.com/resource/en/datasheet/bzw04.pdf" }

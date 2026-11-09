@@ -7,140 +7,140 @@
       "name": "BOOT0",
       "type": "digital",
       "direction": "input",
-      "description": "Pin BOOT0"
+      "description": "Boot configuration (Pull to GND via $10\\text{ k}\\Omega$ for Flash execution)"
     },
     {
       "id": "2",
       "name": "PF0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PF0"
+      "description": "High-speed external crystal input or GPIO"
     },
     {
       "id": "3",
       "name": "PF1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PF1"
+      "description": "High-speed external crystal output or GPIO"
     },
     {
       "id": "4",
       "name": "NRST",
       "type": "digital",
       "direction": "input",
-      "description": "Pin NRST"
+      "description": "Active-LOW microcontroller reset with internal weak pull-up"
     },
     {
       "id": "5",
       "name": "VDDA",
       "type": "digital",
       "direction": "input",
-      "description": "Pin VDDA"
+      "description": "Analog power supply rail (Connect to VDD with $100\\text{ nF} + 1\\ \\mu\\text{F}$ bypass)"
     },
     {
       "id": "6",
       "name": "PA0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA0"
+      "description": "`ADC_IN0` / `USART1_CTS` / `TIM2_CH1_ETR`"
     },
     {
       "id": "7",
       "name": "PA1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA1"
+      "description": "`ADC_IN1` / `USART1_RTS` / `TIM2_CH2`"
     },
     {
       "id": "8",
       "name": "PA2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA2"
+      "description": "`ADC_IN2` / `USART1_TX` / `TIM2_CH3`"
     },
     {
       "id": "9",
       "name": "PA3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA3"
+      "description": "`ADC_IN3` / `USART1_RX` / `TIM2_CH4`"
     },
     {
       "id": "10",
       "name": "PA4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA4"
+      "description": "`ADC_IN4` / `SPI1_NSS` / `TIM14_CH1`"
     },
     {
       "id": "11",
       "name": "PA5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA5"
+      "description": "`ADC_IN5` / `SPI1_SCK` / `TIM2_CH1`"
     },
     {
       "id": "12",
       "name": "PA6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA6"
+      "description": "`ADC_IN6` / `SPI1_MISO` / `TIM3_CH1` / `TIM1_BKIN`"
     },
     {
       "id": "13",
       "name": "PA7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA7"
+      "description": "`ADC_IN7` / `SPI1_MOSI` / `TIM3_CH2` / `TIM1_CH1N`"
     },
     {
       "id": "14",
       "name": "PB1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB1"
+      "description": "`TIM3_CH4` / `TIM1_CH3N` / `TIM14_CH1`"
     },
     {
       "id": "15",
       "name": "VSS",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VSS"
+      "description": "Common Ground reference ($0\\text{ V}$)"
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Digital Core and I/O Supply ($+2.4\\text{ V}$ to $+3.6\\text{ V}$)"
     },
     {
       "id": "17",
       "name": "PA9",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA9"
+      "description": "`USART1_TX` / `I2C1_SCL` / `TIM1_CH2` (5V-tolerant)"
     },
     {
       "id": "18",
       "name": "PA10",
       "type": "digital",
       "direction": "input",
-      "description": "Pin PA10"
+      "description": "`USART1_RX` / `I2C1_SDA` / `TIM1_CH3` (5V-tolerant)"
     },
     {
       "id": "19",
       "name": "PA13",
       "type": "digital",
       "direction": "input",
-      "description": "Pin PA13"
+      "description": "`SWDIO` (Serial Wire Data Input/Output)"
     },
     {
       "id": "20",
       "name": "PA14",
       "type": "digital",
       "direction": "input",
-      "description": "Pin PA14"
+      "description": "`SWCLK` (Serial Wire Clock)"
     }
   ],
   "layout": {

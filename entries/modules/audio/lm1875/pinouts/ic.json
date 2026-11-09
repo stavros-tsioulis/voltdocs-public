@@ -7,38 +7,35 @@
       "name": "IN+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN+"
+      "description": "Non-Inverting Audio Signal Input"
     },
     {
       "id": "2",
       "name": "IN-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN-"
+      "description": "Inverting Feedback Input"
     },
     {
       "id": "3",
       "name": "V-",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Negative Power Supply Rail (Connect to $-V_{CC}$ or GND; Connected to Metal Tab!)"
     },
     {
       "id": "4",
       "name": "OUT",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT"
+      "type": "analog",
+      "direction": "output",
+      "description": "Speaker Output Terminal"
     },
     {
       "id": "5",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive Power Supply Rail ($+V_{CC}$)"
     }
   ],
   "layout": {

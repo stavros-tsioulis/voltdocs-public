@@ -4,38 +4,38 @@
   "pins": [
     {
       "id": "1",
-      "name": "VIN",
+      "name": "IN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Supply input for the 3.3 V regulator."
     },
     {
       "id": "2",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference for the regulator and bypass capacitors."
     },
     {
       "id": "3",
       "name": "EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin EN"
+      "description": "CMOS-compatible enable input: high enables the regulator; low or open shuts it down. Tie to IN for always-on operation."
     },
     {
       "id": "4",
       "name": "BYP",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin BYP"
+      "description": "Internal reference bypass. A 470 pF capacitor to GND reduces output noise; leave open if unused."
     },
     {
       "id": "5",
-      "name": "VOUT",
+      "name": "OUT",
       "type": "power",
       "direction": "power-out",
-      "description": "Pin VOUT"
+      "description": "Regulated 3.3 V output; connect the required output capacitor to GND."
     }
   ],
   "layout": {

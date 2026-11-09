@@ -1,53 +1,31 @@
 ## Overview
 
-Compact 1.25mm connector often used as an alternative to JST GH on small drones/wearables.
+PicoBlade is a compact 1.25 mm wire-to-board system. Series 53047 identifies through-hole PCB headers; 53398 identifies surface-mount headers. The matching cable-side housing and terminals are separate parts, so “53398/53047” does not describe a complete connector.
 
 ## Quick reference
 
-| | |
+| Parameter | Value |
 |---|---|
-| **Type** | |
-| **Coil / drive voltage** | |
-| **Contact / load rating** | |
-| **Actuation** | |
+| Pitch | 1.25 mm |
+| Connection | wire-to-board |
+| Example mating parts | See selection guidance below |
 
-## Terminals & contacts
+## Selecting mating parts
 
-| Terminal | Function |
-|---|---|
-| | |
+Choose a PicoBlade cable housing and the designated crimp terminal for its wire size, then a same-count 53047 or 53398 header with the required mounting method. Molex application specification 510210000-AS documents the PicoBlade cable-side and board-side combinations. Check the full part numbers for the contact finish, friction-lock form, and orientation.
 
-## Electrical specifications
+## Wiring and assembly
 
-| Parameter | Value | Unit | Notes |
-|---|---|---|---|
-| Coil voltage | | V | |
-| Coil current / resistance | | | |
-| Contact rating | | A @ V | |
-
-## Mechanical specifications
-
-| Parameter | Value | Unit |
-|---|---|---|
-| Dimensions | | mm |
-| Mounting | | |
-| Actuation force / travel | | |
-
-## Drive requirements
-
-> [!WARNING]
-
-## Wiring
-
-```
-```
-
-## Lifetime & ratings
+Use the product drawings to locate pin 1 on both the cable and PCB views. Assemble with the proper crimp process and check contact retention. Another 1.25 mm product, including JST GH, cannot be assumed to mate merely because it has the same pitch.
 
 ## Common mistakes
 
-- 
+- Describing 53047 and 53398 as two cable housings; both are board-header series.
+- Using pitch as proof of compatibility with JST GH or another micro connector.
+- Applying a pinout from another product that uses a PicoBlade shell.
 
-## Notes
+## Sources
 
-- 
+- [Molex PicoBlade application specification](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/510/51021/510210000-AS-000.pdf)
+- [Molex 53047 series chart](https://www.molex.com/en-us/products/series-chart/53047)
+- [Molex 53398 series chart](https://www.molex.com/en-us/products/series-chart/53398)

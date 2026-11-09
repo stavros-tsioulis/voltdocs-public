@@ -7,38 +7,35 @@
       "name": "IN+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN+"
+      "description": "Non-Inverting Audio Signal Input"
     },
     {
       "id": "2",
       "name": "IN-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN-"
+      "description": "Inverting Feedback Input"
     },
     {
       "id": "3",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground Reference (0 V; Connected internally to Metal Tab!)"
     },
     {
       "id": "4",
       "name": "OUT",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT"
+      "type": "analog",
+      "direction": "output",
+      "description": "Speaker Output (Single DC-decoupled output)"
     },
     {
       "id": "5",
       "name": "VS",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VS"
+      "description": "Positive DC Power Supply (+8V to +18V DC)"
     }
   ],
   "layout": {

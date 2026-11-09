@@ -4,59 +4,59 @@
   "pins": [
     {
       "id": "1",
-      "name": "RS",
+      "name": "IOUT",
       "type": "analog",
-      "direction": "input",
-      "description": "Pin RS"
+      "direction": "output",
+      "description": "Switched precision current output used by the conversion timing or integrating circuit."
     },
     {
       "id": "2",
-      "name": "RS/C",
+      "name": "IREF",
       "type": "analog",
       "direction": "input",
-      "description": "Pin RS/C"
+      "description": "Reference-current setting input; external resistance establishes the converter scale factor."
     },
     {
       "id": "3",
       "name": "FOUT",
-      "type": "analog",
+      "type": "digital",
       "direction": "output",
-      "description": "Pin FOUT"
+      "description": "Open-collector frequency output; requires an external pull-up resistor."
     },
     {
       "id": "4",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference for the converter and its timing network."
     },
     {
       "id": "5",
       "name": "RC",
       "type": "analog",
       "direction": "input",
-      "description": "Pin RC"
+      "description": "RC timing input for the internal one-shot; connect the specified external timing network."
     },
     {
       "id": "6",
       "name": "THRESH",
       "type": "analog",
       "direction": "input",
-      "description": "Pin THRESH"
+      "description": "Threshold input of the timing comparator."
     },
     {
       "id": "7",
-      "name": "COMP_IN",
+      "name": "COMPIN",
       "type": "analog",
       "direction": "input",
-      "description": "Pin COMP_IN"
+      "description": "Comparator input that senses the applied analog signal or integrator voltage."
     },
     {
       "id": "8",
-      "name": "V+",
+      "name": "VS",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive supply voltage for the converter."
     }
   ],
   "layout": {

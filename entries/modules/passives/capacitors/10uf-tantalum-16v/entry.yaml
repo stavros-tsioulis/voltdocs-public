@@ -1,13 +1,32 @@
 id: passives.capacitors.10uf-tantalum-16v
-revision: "1.0.0"
-title: "10µF tantalum (16V)"
+revision: 1.0.0
+title: 10µF tantalum (16V)
 category: passives/capacitors
-status: draft
-summary: "Common tantalum assortment value used for stable, low-ESR bulk decoupling in space-constrained designs."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: Generic 10 µF tantalum capacitor for compact bulk decoupling where the selected part meets surge and voltage
+  requirements; its 16 V rating is stated here; tolerance, surge, and operating limits must be checked on the chosen part.
+updatedAt: '2026-11-09'
+fields:
+  capacitor_type: tantalum
+  capacitance_pf: 10000000
+  capacitance_nf: 10000.0
+  capacitance_uf: 10.0
+  polarized: true
+  rated_voltage_v: 16
+highlights:
+- capacitor_type
+- capacitance_uf
+- polarized
+- rated_voltage_v
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+tags:
+- capacitor
+- tantalum
+- generic
+assets:
+- id: application-guidance
+  kind: reference
+  title: KEMET tantalum and polymer capacitor FAQs
+  location:
+    type: external
+    url: https://www.kemet.com/en/us/capacitors/polymer/tantalum-polymer-faqs.html

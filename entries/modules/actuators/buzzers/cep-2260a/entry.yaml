@@ -1,13 +1,36 @@
 id: actuators.buzzers.cep-2260a
 revision: "1.0.0"
-title: "CEP-2260A"
+title: "CEP-2260A — 12 V panel-mount piezo indicator"
 category: actuators/buzzers
-status: draft
-summary: "Panel-mount piezo buzzer used where a chassis-mount alarm sound is needed."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+tags: [cep-2260a, same-sky, cui, piezo-buzzer, active-buzzer, panel-mount]
+status: published
+summary: "Same Sky self-oscillating piezo alarm indicator with red/black wire leads, 12 V DC rating, and 93 dB minimum sound pressure at 30 cm."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Same Sky (formerly CUI Devices)
+  part_number: CEP-2260A
+  drive_type: built-in oscillator, DC input
+  rated_voltage_v_dc: 12
+  operating_voltage_min_v_dc: 3
+  operating_voltage_max_v_dc: 20
+  current_consumption_ma_max_at_rated_voltage: 10
+  rated_frequency_hz_typ: 3500
+  sound_pressure_min_db_30cm: 93
+  diameter_mm: 32
+  body_depth_mm: 13.5
+  operating_temp_min_c: -30
+  operating_temp_max_c: 85
+  package: panel mount with two wire leads
+highlights: [drive_type, rated_voltage_v_dc, rated_frequency_hz_typ, sound_pressure_min_db_30cm, current_consumption_ma_max_at_rated_voltage]
 body: index.md
 pinouts:
   - id: ic
+    title: Red and black wire leads
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.sameskydevices.com/product/resource/cep-2260a.pdf" }
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://www.sameskydevices.com/product/audio/buzzers/audio-indicators/cep-2260a" }

@@ -9,7 +9,7 @@ Equipped with an onboard **STM32 microcontroller**, a **1820 mAh Motorola BP6X L
 | | |
 |---|---|
 | **Input Power** | 4.2V to 10V DC via Micro-USB / USB-C / Solar Header |
-| **Output Power** | 5.2V DC up to 2.5A continuous to Raspberry Pi GPIO 5V rail |
+| **Output Power** | 5 V nominal, up to 2.5 A continuous to Raspberry Pi GPIO 5 V rail |
 | **Default Battery** | 1820 mAh Motorola BP6X LiPo cell (included) |
 | **Interface** | $I^2C$ (`0x14` default, software configurable) |
 | **Power Management MCU**| Onboard STM32F030C8T6 32-bit ARM Cortex-M0 |
@@ -18,28 +18,30 @@ Equipped with an onboard **STM32 microcontroller**, a **1820 mAh Motorola BP6X L
 | **Hardware RTC** | Integrated Real-Time Clock with alarm wake-up |
 | **Solar Input** | Dedicated onboard solar panel charging pads (4.2V–10V) |
 
-## Pinout (Raspberry Pi 40-Pin GPIO Header Connections)
+## Raspberry Pi 40-pin header
 
-```pinout module
+The diagram shows the complete P1 stacking connector using Raspberry Pi physical pin numbers. PiJuice uses the 5 V and ground rails and I²C pins 3 and 5. Pins 27 and 28 connect to the HAT identification EEPROM. The remaining GPIO lines pass through for other hardware. See the [Pi Supply hardware pinout](https://github.com/PiSupply/PiJuice/blob/master/Hardware/README.md) and the [Raspberry Pi GPIO reference](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio).
+
+```pinout
+module
 ```
 
-The PiJuice HAT plugs directly onto the Raspberry Pi 40-pin GPIO header:
-
-| Pin | Name | Description |
+| Physical pin | Signal | PiJuice function |
 |---|---|---|
-| 2, 4 | `5V Power` | Supplies regulated 5.2V DC power from battery boost converter to Pi |
-| 6, 9, 14, 20, 25 | `GND` | Common ground reference |
-| 3 | `SDA (GPIO 2)` | $I^2C$ Data line (`0x14` address) |
-| 5 | `SCL (GPIO 3)` | $I^2C$ Clock line |
-| — | `Micro-USB / USB-C`| Power charge input on PiJuice PCB |
-| — | `Solar Terminal` | 2-pin header for 4.2V–10V solar panel input |
+| 2, 4 | `5V` | Shared 5 V rail; PiJuice supplies it from the battery or accepts input from the Pi |
+| 3 | `GPIO2 / SDA1` | I²C data to the controller (`0x14` default) |
+| 5 | `GPIO3 / SCL1` | I²C clock to the controller |
+| 6, 9, 14, 20, 25, 30, 34, 39 | `GND` | Shared ground |
+| 27, 28 | `ID_SD`, `ID_SC` | HAT identification EEPROM; see the hardware guide before reusing |
+
+The Micro-USB input and solar terminal are on the PiJuice PCB, separate from the Raspberry Pi 40-pin connector.
 
 ## Specifications
 
 | Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
 |---|---|---|---|---|---|---|
 | Charge Input Voltage | $V_{in}$ | 4.2 | 5.0 | 10.0 | V | Micro-USB / Solar input |
-| Regulated Output Voltage| $V_{out}$ | 5.1 | 5.2 | 5.3 | V | Boost converter to Pi 5V rail |
+| Regulated Output Voltage | $V_{out}$ | — | 5.0 | — | V | Nominal 5 V rail; Pi Supply reports about 5.07 V at mid-load in switching mode |
 | Continuous Output Current| $I_{out}$ | — | 2.5 | 3.0 | A | Peak burst output |
 | Included Battery Capacity| $Cap$ | — | 1820 | — | mAh | Standard BP6X LiPo cell |
 | Standby Sleep Draw | $I_{sleep}$| — | 20 | — | µA | Low power deep sleep |

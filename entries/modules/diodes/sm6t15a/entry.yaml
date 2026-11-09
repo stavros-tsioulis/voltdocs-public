@@ -1,13 +1,32 @@
 id: diodes.sm6t15a
 revision: "1.0.0"
-title: "SM6T15A"
-category: diodes
-status: draft
-summary: "15V unidirectional SM6T TVS used in SMD power-supply surge protection designs."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "SM6T15A — 12.8 V standoff TVS"
+category: diodes/tvs
+tags: [sm6t15a, tvs, unidirectional, smb, surge]
+status: published
+summary: >-
+  STMicroelectronics unidirectional SMB TVS with 12.8 V maximum standoff,
+  14.3–15.8 V breakdown at 1 mA, and 600 W peak pulse power for 10/1000 µs.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: STMicroelectronics
+  package: SMB (DO-214AA)
+  polarity: Unidirectional
+  max_standoff_voltage_v: 12.8
+  breakdown_min_at_1ma_v: 14.3
+  breakdown_max_at_1ma_v: 15.8
+  max_clamping_voltage_at_28a_v: 21.2
+  peak_pulse_power_10_1000us_w: 600
+highlights:
+  - max_standoff_voltage_v
+  - breakdown_min_at_1ma_v
+  - max_clamping_voltage_at_28a_v
+  - peak_pulse_power_10_1000us_w
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.st.com/resource/en/datasheet/sm6t15a.pdf" }

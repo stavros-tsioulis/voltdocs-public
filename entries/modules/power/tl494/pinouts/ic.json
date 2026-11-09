@@ -5,117 +5,114 @@
     {
       "id": "1",
       "name": "1IN+",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin 1IN+"
+      "description": "Noninverting input of error amplifier 1."
     },
     {
       "id": "2",
       "name": "1IN-",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin 1IN-"
+      "description": "Inverting input of error amplifier 1."
     },
     {
       "id": "3",
       "name": "FB",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Feedback input to the PWM comparator; connect the error-amplifier compensation network here."
     },
     {
       "id": "4",
       "name": "DTC",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin DTC"
+      "description": "Dead-time control comparator input; raises the minimum off-time."
     },
     {
       "id": "5",
       "name": "CT",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin CT"
+      "type": "analog",
+      "direction": "passive",
+      "description": "Timing capacitor terminal for the oscillator."
     },
     {
       "id": "6",
       "name": "RT",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin RT"
+      "type": "analog",
+      "direction": "passive",
+      "description": "Timing resistor terminal for the oscillator."
     },
     {
       "id": "7",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
     },
     {
       "id": "8",
       "name": "C1",
       "type": "digital",
       "direction": "output",
-      "description": "Pin C1"
+      "description": "Drain/collector terminal of output transistor 1."
     },
     {
       "id": "9",
       "name": "E1",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin E1"
+      "type": "digital",
+      "direction": "output",
+      "description": "Source/emitter terminal of output transistor 1."
     },
     {
       "id": "10",
       "name": "E2",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin E2"
+      "type": "digital",
+      "direction": "output",
+      "description": "Source/emitter terminal of output transistor 2."
     },
     {
       "id": "11",
       "name": "C2",
       "type": "digital",
       "direction": "output",
-      "description": "Pin C2"
+      "description": "Drain/collector terminal of output transistor 2."
     },
     {
       "id": "12",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply input for the PWM controller."
     },
     {
       "id": "13",
       "name": "OUT_CTRL",
       "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
-      "description": "Pin OUT_CTRL"
+      "direction": "input",
+      "description": "Output mode select: low for parallel single-ended, high for push-pull operation."
     },
     {
       "id": "14",
       "name": "REF",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin REF"
+      "type": "power",
+      "direction": "power-out",
+      "description": "Regulated 5 V reference output."
     },
     {
       "id": "15",
       "name": "2IN-",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin 2IN-"
+      "description": "Inverting input of error amplifier 2."
     },
     {
       "id": "16",
       "name": "2IN+",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin 2IN+"
+      "description": "Noninverting input of error amplifier 2."
     }
   ],
   "layout": {

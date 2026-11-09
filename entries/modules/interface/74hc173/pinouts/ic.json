@@ -4,115 +4,115 @@
   "pins": [
     {
       "id": "1",
-      "name": "M",
+      "name": "1OE'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin M"
+      "description": "First active-low output enable; both output enables must be low to drive Q outputs."
     },
     {
       "id": "2",
-      "name": "N",
+      "name": "2OE'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin N"
+      "description": "Second active-low output enable; both output enables must be low to drive Q outputs."
     },
     {
       "id": "3",
-      "name": "1D",
+      "name": "1Q",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin 1D"
+      "direction": "output",
+      "description": "Three-state register output bit 1; high impedance unless both output enables are low."
     },
     {
       "id": "4",
-      "name": "2D",
+      "name": "2Q",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin 2D"
+      "direction": "output",
+      "description": "Three-state register output bit 2; high impedance unless both output enables are low."
     },
     {
       "id": "5",
-      "name": "3D",
+      "name": "3Q",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin 3D"
+      "direction": "output",
+      "description": "Three-state register output bit 3; high impedance unless both output enables are low."
     },
     {
       "id": "6",
-      "name": "4D",
+      "name": "4Q",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin 4D"
+      "direction": "output",
+      "description": "Three-state register output bit 4; high impedance unless both output enables are low."
     },
     {
       "id": "7",
       "name": "CLK",
       "type": "clock",
       "direction": "input",
-      "description": "Pin CLK"
+      "description": "Rising-edge register clock."
     },
     {
       "id": "8",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "9",
-      "name": "CLR",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin CLR"
-    },
-    {
-      "id": "10",
       "name": "1E'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1E'"
+      "description": "First active-low data enable; both data enables must be low to load on a clock edge."
     },
     {
-      "id": "11",
+      "id": "10",
       "name": "2E'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2E'"
+      "description": "Second active-low data enable; both data enables must be low to load on a clock edge."
+    },
+    {
+      "id": "11",
+      "name": "4D",
+      "type": "digital",
+      "direction": "input",
+      "description": "Register data input bit 4."
     },
     {
       "id": "12",
-      "name": "1Q",
+      "name": "3D",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin 1Q"
+      "direction": "input",
+      "description": "Register data input bit 3."
     },
     {
       "id": "13",
-      "name": "2Q",
+      "name": "2D",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin 2Q"
+      "direction": "input",
+      "description": "Register data input bit 2."
     },
     {
       "id": "14",
-      "name": "3Q",
+      "name": "1D",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin 3Q"
+      "direction": "input",
+      "description": "Register data input bit 1."
     },
     {
       "id": "15",
-      "name": "4Q",
+      "name": "MR",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin 4Q"
+      "direction": "input",
+      "description": "Active-high asynchronous master reset; clears stored bits to zero."
     },
     {
       "id": "16",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

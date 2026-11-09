@@ -7,98 +7,98 @@
       "name": "1A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A"
+      "description": "Gate 1 input A."
     },
     {
       "id": "2",
       "name": "1B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1B"
+      "description": "Gate 1 input B."
     },
     {
       "id": "3",
       "name": "1Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y"
+      "description": "Gate 1 NAND output."
     },
     {
       "id": "4",
       "name": "2A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2A"
+      "description": "Gate 2 input A."
     },
     {
       "id": "5",
       "name": "2B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2B"
+      "description": "Gate 2 input B."
     },
     {
       "id": "6",
       "name": "2Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y"
+      "description": "Gate 2 NAND output."
     },
     {
       "id": "7",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "8",
       "name": "3Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 3Y"
+      "description": "Gate 3 NAND output."
     },
     {
       "id": "9",
       "name": "3A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 3A"
+      "description": "Gate 3 input A."
     },
     {
       "id": "10",
       "name": "3B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 3B"
+      "description": "Gate 3 input B."
     },
     {
       "id": "11",
       "name": "4Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 4Y"
+      "description": "Gate 4 NAND output."
     },
     {
       "id": "12",
       "name": "4A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 4A"
+      "description": "Gate 4 input A."
     },
     {
       "id": "13",
       "name": "4B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 4B"
+      "description": "Gate 4 input B."
     },
     {
       "id": "14",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

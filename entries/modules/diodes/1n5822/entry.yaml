@@ -1,13 +1,33 @@
-id: diodes.1n5822
+id: diode.schottky.1n5822
 revision: "1.0.0"
-title: "1N5822"
-category: diodes
-status: draft
-summary: "40V/3A Schottky, popular for solar charge-controller blocking diodes and buck-converter freewheeling; cited multiple times."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N5822 — 40 V, 3 A Schottky rectifier diode"
+category: diodes/schottky
+tags: [1n5822, diode, schottky, rectifier, axial, low-forward-voltage, polarity-protection]
+status: published
+summary: >-
+  Axial Schottky rectifier rated for 40 V peak repetitive reverse voltage
+  and 3 A average rectified forward current under the datasheet conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown; 1N58xx parts have other vendors)
+  package: Axial lead, onsemi case 267-05 (DO-201AD)
+  diode_type: Schottky barrier rectifier
+  peak_repetitive_reverse_voltage_vrrm_v: 40
+  rms_reverse_voltage_vrms_v: 28
+  average_rectified_forward_current_a: 3
+  one_cycle_forward_surge_current_a: 80
+  max_forward_voltage_at_1a_v: 0.39
+  max_reverse_current_at_25c_ma: 2
+highlights:
+  - peak_repetitive_reverse_voltage_vrrm_v
+  - average_rectified_forward_current_a
+  - one_cycle_forward_surge_current_a
+  - max_forward_voltage_at_1a_v
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/1n5820-d.pdf" }

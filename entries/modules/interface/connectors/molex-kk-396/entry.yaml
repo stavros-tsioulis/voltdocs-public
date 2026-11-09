@@ -1,13 +1,34 @@
 id: interface.connectors.molex-kk-396
-revision: "1.0.0"
-title: "Molex KK 396 (5566 series)"
+revision: 1.0.0
+title: Molex KK 396 (3.96 mm)
 category: interface/connectors
-status: draft
-summary: "Higher-current wire-to-board connector used on 3D printers and power distribution boards."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: 3.96 mm KK wire-to-board connector system using matched KK 396 housings,
+  crimp terminals, and headers.
+updatedAt: '2026-11-09'
+fields:
+  pitch_mm: 3.96
+  connection: wire-to-board
+highlights:
+- pitch_mm
+- connection
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+- id: reference-1
+  kind: reference
+  title: Molex KK connector overview
+  location:
+    type: external
+    url: https://www.molex.com/en-us/products/connectors/wire-to-board-connectors/kk-connectors
+- id: reference-2
+  kind: reference
+  title: Molex 2139 housing example
+  location:
+    type: external
+    url: https://www.molex.com/en-us/products/part-detail/09507061
+- id: reference-3
+  kind: reference
+  title: Molex 5566 Mini-Fit Jr. identification
+  location:
+    type: external
+    url: https://www.molex.com/en-us/products/part-detail/39281043

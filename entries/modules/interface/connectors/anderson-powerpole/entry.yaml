@@ -1,13 +1,19 @@
 id: interface.connectors.anderson-powerpole
 revision: "1.0.0"
-title: "Anderson Powerpole (PP15/30/45)"
+title: "Anderson Powerpole PP15/30/45"
 category: interface/connectors
-status: draft
-summary: "Genderless, hot-pluggable power connector standard in amateur radio and robotics battery wiring — any two mate regardless of orientation."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Modular single-pole power connector family using common PP15/45 housings with contact and wire choices that determine the assembled rating."
+updatedAt: "2026-11-09"
+fields:
+  housing_family: "PP15/45"
+  wire_range_awg: "20–10, by contact"
+  poles_per_housing: 1
+  mating_style: "genderless within compatible housing style"
+highlights: [housing_family, poles_per_housing, mating_style]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference-1
+    kind: reference
+    title: Anderson Power PP15/45 datasheet
+    location: { type: external, url: "https://www.andersonpower.com/content/dam/app/ecommerce/product-pdfs/Blindmate/ds-pp1545.pdf" }

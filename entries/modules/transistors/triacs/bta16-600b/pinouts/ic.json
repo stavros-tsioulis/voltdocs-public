@@ -4,28 +4,28 @@
   "pins": [
     {
       "id": "1",
-      "name": "1",
-      "type": "passive",
+      "name": "A1",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 1"
+      "description": "Main terminal 1 (MT1); gate reference"
     },
     {
       "id": "2",
-      "name": "2",
-      "type": "passive",
+      "name": "A2",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 2"
+      "description": "Main terminal 2 (MT2)"
     },
     {
       "id": "3",
-      "name": "3",
-      "type": "passive",
+      "name": "G",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 3"
+      "description": "Gate input referenced to A1"
     }
   ],
   "layout": {
-    "package": "ic",
+    "package": "TO-220AB insulated",
     "sides": {
       "left": [
         "1",

@@ -1,13 +1,33 @@
-id: diodes.uf4001
+id: diode.rectifier.uf4001
 revision: "1.0.0"
-title: "UF4001"
-category: diodes
-status: draft
-summary: "1A/50V ultrafast diode, mechanical drop-in for 1N4001 with faster switching."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "UF4001 — 50 V, 1 A ultrafast recovery rectifier"
+category: diodes/rectifier
+tags: [uf4001, diode, rectifier, axial, ultrafast-recovery, polarity-protection]
+status: published
+summary: >-
+  Onsemi axial DO-41, case 017AH rectifier rated for 50 V repetitive reverse voltage and
+  1 A average forward current under the onsemi datasheet conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown; check other manufacturers separately)
+  package: Onsemi axial DO-41, case 017AH
+  diode_type: Ultrafast recovery silicon rectifier
+  peak_repetitive_reverse_voltage_vrrm_v: 50
+  average_rectified_forward_current_a: 1
+  one_cycle_forward_surge_current_a: 30
+  max_forward_voltage_v: 1.0
+  forward_voltage_test_current_a: 1
+  max_reverse_recovery_time_ns: 50
+highlights:
+  - peak_repetitive_reverse_voltage_vrrm_v
+  - average_rectified_forward_current_a
+  - max_forward_voltage_v
+  - max_reverse_recovery_time_ns
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/uf4007-d.pdf" }

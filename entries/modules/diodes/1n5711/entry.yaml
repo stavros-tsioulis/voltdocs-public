@@ -1,13 +1,32 @@
-id: diodes.1n5711
+id: diode.schottky.1n5711
 revision: "1.0.0"
-title: "1N5711"
-category: diodes
-status: draft
-summary: "Classic RF/microwave detector Schottky diode, popular in ham-radio hobby projects."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N5711 — 70 V small-signal Schottky diode"
+category: diodes/schottky
+tags: [1n5711, diode, schottky, detector, axial, rf]
+status: published
+summary: >-
+  ST DO-35 Schottky diode for VHF/UHF detection and pulses; 70 V repetitive
+  reverse rating, 15 mA continuous current, and 0.41 V maximum drop at 1 mA.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: STMicroelectronics (ratings shown)
+  package: DO-35 axial
+  diode_type: Small-signal Schottky diode
+  repetitive_peak_reverse_voltage_v: 70
+  max_continuous_forward_current_ma: 15
+  max_forward_voltage_at_1ma_v: 0.41
+  max_reverse_leakage_at_50v_ua: 0.2
+  max_zero_bias_capacitance_pf: 2
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - max_continuous_forward_current_ma
+  - max_forward_voltage_at_1ma_v
+  - max_zero_bias_capacitance_pf
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.st.com/resource/en/datasheet/1n5711.pdf" }

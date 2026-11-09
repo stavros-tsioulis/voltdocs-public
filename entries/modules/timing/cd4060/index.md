@@ -26,9 +26,9 @@ Operating from **3.0V to 18.0V DC**, the CD4060 divides the oscillator frequency
          Q14 3│ CD4060│14 Q8
           Q6 4│       │13 Q9
           Q5 5│       │12 RESET (Master Reset)
-          Q7 6│       │11 RS (Oscillator In / Clock In)
-          Q4 7│       │10 RTC (R_EXT)
-   VSS(GND) 8│       │9  CTC (C_EXT)
+          Q7 6│       │11 PHI_I (Oscillator / Clock In)
+          Q4 7│       │10 PHI_O' (RTC)
+   VSS(GND) 8│       │9  PHI_O (CTC)
              └───────┘
 ```
 
@@ -42,9 +42,9 @@ Operating from **3.0V to 18.0V DC**, the CD4060 divides the oscillator frequency
 | 6 | `Q7` | Output | Stage 7 Output ($\div 128$) |
 | 7 | `Q4` | Output | Stage 4 Output ($\div 16$) |
 | 8 | `VSS` | Power | Digital Ground (0 V) |
-| 9 | `CTC` | Oscillator | Capacitor Connection Pin for RC Oscillator ($C_X$) |
-| 10 | `RTC` | Oscillator | Resistor Connection Pin for RC Oscillator ($R_X$) |
-| 11 | `RS` | Oscillator | Oscillator Input Pin / External Clock Input |
+| 9 | `PHI_O` (`CTC`) | Oscillator Output | Oscillator output; timing-capacitor connection in an RC oscillator. |
+| 10 | `PHI_O'` (`RTC`) | Oscillator Output | Inverted oscillator output; timing-resistor connection in an RC oscillator. |
+| 11 | `PHI_I` (`RS`) | Oscillator Input | Oscillator input or external clock input; falling edges advance the counter. |
 | 12 | `RESET` | Input | Master Reset (Active HIGH: High = Reset all outputs to LOW & stop counter) |
 | 13 | `Q9` | Output | Stage 9 Output ($\div 512$) |
 | 14 | `Q8` | Output | Stage 8 Output ($\div 256$) |
@@ -58,7 +58,7 @@ $$ f_{OSC} = \frac{1}{2.3 \times R_X \times C_X} $$
 Where $R_{S2} \approx 2 \dots 10 \times R_X$ isolates the timing network:
 
 ```
-  Pin 9 (CTC) ───[ C_X ]───┬───[ R_X ]─── Pin 10 (RTC) ───[ R_S2 (2*R_X) ]─── Pin 11 (RS)
+  Pin 9 (PHI_O / CTC) ───[ C_X ]───┬───[ R_X ]─── Pin 10 (PHI_O' / RTC) ───[ R_S2 (2*R_X) ]─── Pin 11 (PHI_I / RS)
                            │
                            └─── Timing Node
 ```

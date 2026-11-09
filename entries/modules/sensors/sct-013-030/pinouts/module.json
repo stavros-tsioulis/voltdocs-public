@@ -1,30 +1,37 @@
 {
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
-  "title": "SCT-013-030 Current Clamp Pinout",
+  "pins": [
+    {
+      "id": "1",
+      "name": "Tip",
+      "type": "analog",
+      "direction": "output",
+      "description": "Secondary Coil AC Voltage Signal Output (+) (0V to 1V RMS)"
+    },
+    {
+      "id": "2",
+      "name": "Sleeve",
+      "type": "analog",
+      "direction": "output",
+      "description": "Secondary Coil AC Voltage Reference Output (-)"
+    },
+    {
+      "id": "3",
+      "name": "Ring",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Unconnected / No Internal Connection"
+    }
+  ],
   "layout": {
     "package": "module",
-    "bottom": [
-      {
-        "designator": "1",
-        "name": "Tip",
-        "type": "analog",
-        "direction": "output",
-        "description": "Secondary Coil AC Voltage Signal Output (+) (0V to 1V RMS)"
-      },
-      {
-        "designator": "2",
-        "name": "Sleeve",
-        "type": "analog",
-        "direction": "output",
-        "description": "Secondary Coil AC Voltage Reference Output (-)"
-      },
-      {
-        "designator": "3",
-        "name": "Ring",
-        "type": "nc",
-        "direction": "passive",
-        "description": "Unconnected / No Internal Connection"
-      }
-    ]
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
   }
 }

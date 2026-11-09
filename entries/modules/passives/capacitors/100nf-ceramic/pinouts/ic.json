@@ -7,14 +7,14 @@
       "name": "1",
       "type": "other",
       "direction": "passive",
-      "description": "Pin 1"
+      "description": "One of two interchangeable terminals of the non-polarized 100 nF ceramic capacitor."
     },
     {
       "id": "2",
       "name": "2",
       "type": "other",
       "direction": "passive",
-      "description": "Pin 2"
+      "description": "One of two interchangeable terminals of the non-polarized 100 nF ceramic capacitor."
     }
   ],
   "layout": {

@@ -1,0 +1,40 @@
+id: transistor.bjt.p2n2222a
+revision: "1.0"
+title: P2N2222A — TO-92 NPN Switching Transistor (onsemi)
+category: transistors/bjt
+tags: [p2n2222a, npn, bjt, transistor, to-92, onsemi, switching]
+status: published
+summary: >-
+  onsemi plastic TO-92 P2N2222A NPN transistor with C-B-E lead order,
+  40 V collector-emitter rating, and 600 mA continuous collector-current limit.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi
+  part_number: P2N2222A
+  package: TO-92 plastic (Case 29, Style 17)
+  transistor_type: NPN BJT
+  collector_emitter_voltage_vceo_v: 40
+  collector_base_voltage_vcbo_v: 75
+  emitter_base_voltage_vebo_v: 6
+  continuous_collector_current_ic_ma: 600
+  power_dissipation_ta25_mw: 625
+  junction_temp_min_c: -55
+  junction_temp_max_c: 150
+highlights:
+  - transistor_type
+  - collector_emitter_voltage_vceo_v
+  - continuous_collector_current_ic_ma
+  - power_dissipation_ta25_mw
+body: index.md
+pinouts:
+  - id: ic
+    path: pinouts/ic.json
+references:
+  - targetId: transistor.bjt.2n2222
+    relation: variant-of
+  - targetId: transistor.bjt.pn2222
+    relation: variant-of
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf" }

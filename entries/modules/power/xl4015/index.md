@@ -19,21 +19,27 @@ Operating at a **$180\text{ kHz}$ switching frequency**, the XL4015 achieves pow
 
 ## Pinout (TO-263-5L Package)
 
+```pinout
+ic
+```
+
 ```
         ┌──────────────────┐
         │     XL4015E1     │  (Front Package Face)
         └─┬───┬───┬───┬────┘
           1   2   3   4   5
-         GND FB  ON  VIN SW
+         GND FB  SW  VC  VIN
 ```
 
 | Pin | Name | Description |
 |---|---|---|
 | 1 | `GND` | Ground reference (0 V) |
 | 2 | `FB` | Voltage feedback sense pin ($1.25\text{V}$ internal reference) |
-| 3 | `ON`/`OFF` | Logic shutdown pin (Connect to GND for normal operation, High to shut down) |
-| 4 | `VIN` | Unregulated DC power supply input (+8.0V to +36V DC) |
-| 5 | `OUTPUT` / `SW` | Switch node output connecting internal MOSFET switch to catch diode & inductor |
+| 3 | `SW` | Power switch output to the catch diode and inductor; the metal tab is also connected to SW |
+| 4 | `VC` | Internal regulator bypass; connect a 1 µF capacitor to VIN |
+| 5 | `VIN` | Unregulated DC power input (8 V to 36 V) |
+
+Pin assignments follow the [XLSEMI XL4015 datasheet](https://www.xlsemi.com/datasheet/XL4015-EN.pdf). The metal tab is on the switching node, so it is not a ground pad.
 
 ## Specifications
 
@@ -51,8 +57,8 @@ Operating at a **$180\text{ kHz}$ switching frequency**, the XL4015 achieves pow
 ```
        +V_IN (8.0V - 36V DC Input)
           │
-       [Pin 4: VIN]
-        XL4015E1 ──── [Pin 5: SW] ──── [ 47µH Inductor ] ────┬─── +V_OUT Regulated DC Output
+       [Pin 5: VIN]
+        XL4015E1 ──── [Pin 3: SW] ──── [ 47µH Inductor ] ────┬─── +V_OUT Regulated DC Output
           │                                 │                 │
        [Pin 1: GND]               [B540 / SS54 Schottky]   [ R1 ]
           │                                 │                 │

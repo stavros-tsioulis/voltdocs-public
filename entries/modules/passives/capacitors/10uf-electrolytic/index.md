@@ -138,7 +138,7 @@ With $R = 100\text{ k}\Omega$ and $C = 10\mu\text{F}$, a delay of approximately 
    - *Fix:* Provide ventilation and maintain spacing from heat sinks.
 4. **Using for high-frequency bypass without ceramic companions:**
    - *Problem:* At frequencies above $1\text{ MHz}$, parasitic inductance dominates the impedance.
-   - *Fix:* Always place a [100nF ceramic capacitor](file:///home/kaguya/Code/github/stavros-tsioulis/voltdocs-public/entries/modules/passives/capacitors/100nf-ceramic/entry.yaml) in parallel for high-frequency noise suppression.
+   - *Fix:* Always place a 100nF ceramic capacitor in parallel for high-frequency noise suppression.
 
 ## Notes
 

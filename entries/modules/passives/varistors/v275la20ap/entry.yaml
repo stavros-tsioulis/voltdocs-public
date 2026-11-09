@@ -2,12 +2,22 @@ id: passives.varistors.v275la20ap
 revision: "1.0.0"
 title: "V275LA20AP"
 category: passives/varistors
-status: draft
-summary: "275V AC-rated MOV standard for mains surge suppression in power strips/PSUs; represents V140LA20AP, V330LA20AP, S14K275, 14D471K, 07D471K, UltraMOV 20D391K."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Littelfuse 14 mm radial MOV rated for 275 V AC RMS continuous voltage and short overvoltage transients."
+updatedAt: "2026-11-09"
+fields:
+  maximum_continuous_ac_voltage_v_rms: 275
+  maximum_continuous_dc_voltage_v: 369
+  peak_pulse_current_a: 4500
+  single_pulse_energy_j: 75
+  disc_diameter_mm: 14
+highlights: [maximum_continuous_ac_voltage_v_rms, peak_pulse_current_a, single_pulse_energy_j, disc_diameter_mm]
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: reference
+    title: Littelfuse LA series datasheet
+    location: { type: external, url: "https://www.littelfuse.com/assetdocs/littelfuse_varistor_la_datasheet.pdf?assetguid=f7c547ce-c2fa-4789-86cc-ec39a5060afb" }

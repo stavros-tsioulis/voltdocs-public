@@ -4,28 +4,39 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Supply return and control-signal ground reference; logical connection, not a connector cavity number."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "name": "V+",
+      "type": "power",
+      "direction": "power-in",
+      "voltage": {
+        "min": 4.8,
+        "max": 6.0
+      },
+      "description": "Regulated 4.8–6 V supply input; logical connection, not a connector cavity number."
+    },
+    {
+      "id": "3",
+      "name": "SIGNAL",
+      "type": "digital",
+      "direction": "input",
+      "description": "Continuous-rotation speed and direction command via RC servo pulses; logical connection, not a connector cavity number."
     }
   ],
   "layout": {
-    "package": "ic",
+    "package": "module",
     "sides": {
-      "left": [
-        "1"
-      ],
-      "right": [
-        "2"
+      "bottom": [
+        "1",
+        "2",
+        "3"
       ]
-    }
+    },
+    "label": "FS90R"
   }
 }

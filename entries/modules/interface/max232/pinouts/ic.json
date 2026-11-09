@@ -6,113 +6,113 @@
       "id": "1",
       "name": "C1+",
       "type": "analog",
-      "direction": "bidirectional",
-      "description": "Pin C1+"
+      "direction": "passive",
+      "description": "Positive terminal of charge-pump flying capacitor C1."
     },
     {
       "id": "2",
       "name": "V+",
       "type": "power",
-      "direction": "power-in",
-      "description": "Pin V+"
+      "direction": "power-out",
+      "description": "Positive charge-pump rail; connect a storage capacitor to ground, not an external load."
     },
     {
       "id": "3",
       "name": "C1-",
       "type": "analog",
-      "direction": "bidirectional",
-      "description": "Pin C1-"
+      "direction": "passive",
+      "description": "Negative terminal of charge-pump flying capacitor C1."
     },
     {
       "id": "4",
       "name": "C2+",
       "type": "analog",
-      "direction": "bidirectional",
-      "description": "Pin C2+"
+      "direction": "passive",
+      "description": "Positive terminal of charge-pump flying capacitor C2."
     },
     {
       "id": "5",
       "name": "C2-",
       "type": "analog",
-      "direction": "bidirectional",
-      "description": "Pin C2-"
+      "direction": "passive",
+      "description": "Negative terminal of charge-pump flying capacitor C2."
     },
     {
       "id": "6",
       "name": "V-",
       "type": "power",
-      "direction": "power-in",
-      "description": "Pin V-"
+      "direction": "power-out",
+      "description": "Negative charge-pump rail; connect a storage capacitor to ground, not an external load."
     },
     {
       "id": "7",
       "name": "T2OUT",
       "type": "digital",
       "direction": "output",
-      "description": "Pin T2OUT"
+      "description": "RS-232-level transmitter 2 output to remote receiver 2."
     },
     {
       "id": "8",
       "name": "R2IN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin R2IN"
+      "description": "RS-232-level receiver 2 input from remote transmitter 2."
     },
     {
       "id": "9",
       "name": "R2OUT",
       "type": "digital",
       "direction": "output",
-      "description": "Pin R2OUT"
+      "description": "Logic-level receiver 2 output to UART RX."
     },
     {
       "id": "10",
       "name": "T2IN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin T2IN"
+      "description": "Logic-level transmitter 2 input from UART TX."
     },
     {
       "id": "11",
       "name": "T1IN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin T1IN"
+      "description": "Logic-level transmitter 1 input from UART TX."
     },
     {
       "id": "12",
       "name": "R1OUT",
       "type": "digital",
       "direction": "output",
-      "description": "Pin R1OUT"
+      "description": "Logic-level receiver 1 output to UART RX."
     },
     {
       "id": "13",
       "name": "R1IN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin R1IN"
+      "description": "RS-232-level receiver 1 input from remote transmitter 1."
     },
     {
       "id": "14",
       "name": "T1OUT",
       "type": "digital",
       "direction": "output",
-      "description": "Pin T1OUT"
+      "description": "RS-232-level transmitter 1 output to remote receiver 1."
     },
     {
       "id": "15",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "16",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "5 V supply input; bypass locally to ground."
     }
   ],
   "layout": {

@@ -7,112 +7,112 @@
       "name": "SH/LD'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SH/LD'"
+      "description": "Low loads parallel inputs A–H; high selects serial shifting."
     },
     {
       "id": "2",
       "name": "CLK",
       "type": "clock",
       "direction": "input",
-      "description": "Pin CLK"
+      "description": "Shift clock; rising edge shifts when parallel load is inactive and clock inhibit is low."
     },
     {
       "id": "3",
       "name": "E",
       "type": "digital",
       "direction": "input",
-      "description": "Pin E"
+      "description": "Parallel-load data input E."
     },
     {
       "id": "4",
       "name": "F",
       "type": "digital",
       "direction": "input",
-      "description": "Pin F"
+      "description": "Parallel-load data input F."
     },
     {
       "id": "5",
       "name": "G",
       "type": "digital",
       "direction": "input",
-      "description": "Pin G"
+      "description": "Parallel-load data input G."
     },
     {
       "id": "6",
       "name": "H",
       "type": "digital",
       "direction": "input",
-      "description": "Pin H"
+      "description": "Parallel-load data input H."
     },
     {
       "id": "7",
       "name": "QH'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QH'"
+      "description": "Inverted serial output from the last register stage."
     },
     {
       "id": "8",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "9",
       "name": "QH",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QH"
+      "description": "Serial output from the last register stage."
     },
     {
       "id": "10",
       "name": "SER",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SER"
+      "description": "Serial input for cascading shift registers."
     },
     {
       "id": "11",
       "name": "A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A"
+      "description": "Parallel-load data input A."
     },
     {
       "id": "12",
       "name": "B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin B"
+      "description": "Parallel-load data input B."
     },
     {
       "id": "13",
       "name": "C",
       "type": "digital",
       "direction": "input",
-      "description": "Pin C"
+      "description": "Parallel-load data input C."
     },
     {
       "id": "14",
       "name": "D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D"
+      "description": "Parallel-load data input D."
     },
     {
       "id": "15",
       "name": "CLK INH",
       "type": "clock",
       "direction": "input",
-      "description": "Pin CLK INH"
+      "description": "High inhibits the shift clock."
     },
     {
       "id": "16",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

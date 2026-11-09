@@ -7,140 +7,140 @@
       "name": "OE1'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin OE1'"
+      "description": "Active-low output enable 1; both enables must be low to drive outputs."
     },
     {
       "id": "2",
       "name": "A1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A1"
+      "description": "Channel 1 data input."
     },
     {
       "id": "3",
       "name": "A2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A2"
+      "description": "Channel 2 data input."
     },
     {
       "id": "4",
       "name": "A3",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A3"
+      "description": "Channel 3 data input."
     },
     {
       "id": "5",
       "name": "A4",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A4"
+      "description": "Channel 4 data input."
     },
     {
       "id": "6",
       "name": "A5",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A5"
+      "description": "Channel 5 data input."
     },
     {
       "id": "7",
       "name": "A6",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A6"
+      "description": "Channel 6 data input."
     },
     {
       "id": "8",
       "name": "A7",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A7"
+      "description": "Channel 7 data input."
     },
     {
       "id": "9",
       "name": "A8",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A8"
+      "description": "Channel 8 data input."
     },
     {
       "id": "10",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "11",
       "name": "Y8",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Y8"
+      "description": "Channel 8 noninverting three-state output."
     },
     {
       "id": "12",
       "name": "Y7",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Y7"
+      "description": "Channel 7 noninverting three-state output."
     },
     {
       "id": "13",
       "name": "Y6",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Y6"
+      "description": "Channel 6 noninverting three-state output."
     },
     {
       "id": "14",
       "name": "Y5",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Y5"
+      "description": "Channel 5 noninverting three-state output."
     },
     {
       "id": "15",
       "name": "Y4",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Y4"
+      "description": "Channel 4 noninverting three-state output."
     },
     {
       "id": "16",
       "name": "Y3",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Y3"
+      "description": "Channel 3 noninverting three-state output."
     },
     {
       "id": "17",
       "name": "Y2",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Y2"
+      "description": "Channel 2 noninverting three-state output."
     },
     {
       "id": "18",
       "name": "Y1",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Y1"
+      "description": "Channel 1 noninverting three-state output."
     },
     {
       "id": "19",
       "name": "OE2'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin OE2'"
+      "description": "Active-low output enable 2; both enables must be low to drive outputs."
     },
     {
       "id": "20",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

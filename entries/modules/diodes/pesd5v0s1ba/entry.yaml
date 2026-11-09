@@ -1,13 +1,32 @@
 id: diodes.pesd5v0s1ba
 revision: "1.0.0"
-title: "PESD5V0S1BA"
-category: diodes
-status: draft
-summary: "Common single-channel ESD protection diode used on GPIO/signal lines."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "PESD5V0S1BA — 5 V bidirectional ESD diode"
+category: diodes/esd
+tags: [pesd5v0s1ba, esd, tvs, bidirectional, sod323]
+status: published
+summary: >-
+  Nexperia SOD323 protection diode for one signal line, with 5 V maximum
+  reverse standoff and 12 A peak current for an 8/20 µs surge.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Nexperia
+  package: SOD323 (SC-76)
+  polarity: Bidirectional
+  protected_lines: 1
+  max_reverse_standoff_voltage_v: 5
+  max_peak_pulse_current_8_20us_a: 12
+  max_clamping_voltage_at_peak_current_v: 14
+  typical_zero_bias_capacitance_pf: 35
+highlights:
+  - max_reverse_standoff_voltage_v
+  - max_peak_pulse_current_8_20us_a
+  - max_clamping_voltage_at_peak_current_v
+  - typical_zero_bias_capacitance_pf
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://assets.nexperia.com/documents/data-sheet/PESD5V0S1BA.pdf" }

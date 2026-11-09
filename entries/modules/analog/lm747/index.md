@@ -65,4 +65,4 @@ Each amplifier stage in the LM747 features short-circuit protection, internal fr
 
 ## Notes
 
-- **Dual 741 Legacy:** The LM747 is effectively two 741 op-amps in one 14-pin IC, sharing only the common negative supply pin (Pin 4: `V-`).
+- **Dual 741 Legacy:** The LM747 is effectively two 741 op-amps in one 14-pin IC, sharing a common negative supply pin (pin 4); its two positive supply pins (9 and 13) are also connected internally.

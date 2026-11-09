@@ -1,13 +1,28 @@
 id: actuators.ky-006
 revision: "1.0.0"
-title: "KY-006"
+title: "KY-006 — passive piezo buzzer module"
 category: actuators
-status: draft
-summary: "Ubiquitous 3-pin passive buzzer breakout in nearly every Arduino/Raspberry Pi sensor kit; represents HW-508 and MLT-8530 rebrands."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+tags: [ky-006, joy-it, passive-buzzer, piezo, pwm, sound-module]
+status: published
+summary: "Joy-IT SensorKit KY-006 passive piezo module: generate tones with a square-wave signal, typically within its 1.5–2.5 kHz sound range."
+updatedAt: "2026-11-09"
+fields:
+  documented_variant: Joy-IT SensorKit KY-006
+  drive_type: externally driven passive piezo
+  operating_voltage_min_v: 3.3
+  operating_voltage_max_v: 5
+  tone_range_min_hz: 1500
+  tone_range_max_hz: 2500
+  board_length_mm: 18.5
+  board_width_mm: 15
+  connector: 3-pin header marked S, +V, GND
+highlights: [drive_type, operating_voltage_min_v, operating_voltage_max_v, tone_range_min_hz, tone_range_max_hz]
 body: index.md
 pinouts:
   - id: ic
+    title: Joy-IT KY-006 three-pin header
     path: pinouts/ic.json
+assets:
+  - id: vendor-guide
+    kind: reference
+    location: { type: external, url: "https://sensorkit.joy-it.net/en/sensors/ky-006" }

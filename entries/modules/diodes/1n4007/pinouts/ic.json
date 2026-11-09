@@ -1,23 +1,29 @@
 {
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
-  "title": "1N4007 Rectifier Diode Pinout",
+  "pins": [
+    {
+      "id": "1",
+      "name": "Cathode (-)",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Cathode Terminal (Marked with silver/white band on body)"
+    },
+    {
+      "id": "2",
+      "name": "Anode (+)",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Anode Terminal (Plain black body end)"
+    }
+  ],
   "layout": {
     "package": "ic",
-    "bottom": [
-      {
-        "designator": "1",
-        "name": "Cathode (-)",
-        "type": "power",
-        "direction": "power-out",
-        "description": "Cathode Terminal (Marked with silver/white band on body)"
-      },
-      {
-        "designator": "2",
-        "name": "Anode (+)",
-        "type": "power",
-        "direction": "power-in",
-        "description": "Anode Terminal (Plain black body end)"
-      }
-    ]
+    "sides": {
+      "bottom": [
+        "1",
+        "2"
+      ]
+    }
   }
 }

@@ -1,0 +1,87 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "TEMP",
+      "type": "analog",
+      "direction": "input",
+      "description": "Battery temperature-sense input; ground it to disable temperature sensing."
+    },
+    {
+      "id": "2",
+      "name": "PROG",
+      "type": "analog",
+      "direction": "input",
+      "description": "Charge-current programming and monitor pin; resistor to GND sets current."
+    },
+    {
+      "id": "3",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
+    },
+    {
+      "id": "4",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Positive charger supply input."
+    },
+    {
+      "id": "5",
+      "name": "BAT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Single-cell battery connection and charging output."
+    },
+    {
+      "id": "6",
+      "name": "STDBY",
+      "type": "digital",
+      "direction": "output",
+      "description": "Open-drain charge-complete status output, active low."
+    },
+    {
+      "id": "7",
+      "name": "CHRG",
+      "type": "digital",
+      "direction": "output",
+      "description": "Open-drain charging status output, active low."
+    },
+    {
+      "id": "8",
+      "name": "CE",
+      "type": "digital",
+      "direction": "input",
+      "description": "Charger enable input, active high."
+    },
+    {
+      "id": "EP",
+      "name": "Exposed pad",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Thermal pad on the underside; solder to PCB ground for heat dissipation."
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "right": [
+        "8",
+        "7",
+        "6",
+        "5"
+      ]
+    },
+    "label": "TP4056"
+  }
+}

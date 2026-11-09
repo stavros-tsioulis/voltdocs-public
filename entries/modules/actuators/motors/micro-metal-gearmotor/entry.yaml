@@ -1,13 +1,32 @@
 id: actuators.motors.micro-metal-gearmotor
 revision: "1.0.0"
-title: "Micro Metal Gearmotor HP 6V"
+title: "Pololu Micro Metal Gearmotor HP 6V"
 category: actuators/motors
-status: draft
-summary: "Well-documented, widely used precision micro gearmotor line popular in small robot builds."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Pololu 6 V high-power brushed DC micro gearmotor family with multiple gear ratios and a two-terminal reversible motor; select ratio before using speed and torque figures."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Pololu
+  rated_voltage_v: 6
+  motor_type: brushed DC
+  brush_type: precious metal
+  stall_current_a_at_6v: 1.6
+  gearbox_cross_section_mm: 10 x 12
+  output_shaft_diameter_mm: 3
+  interfaces: [two-terminal DC motor]
+highlights:
+  - rated_voltage_v
+  - stall_current_a_at_6v
+  - output_shaft_diameter_mm
 body: index.md
 pinouts:
   - id: ic
+    title: Motor terminals
     path: pinouts/ic.json
+assets:
+  - id: family-datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.pololu.com/file/0J1487/pololu-micro-metal-gearmotors_rev-6-0.pdf" }
+  - id: example-product
+    kind: reference
+    location: { type: external, url: "https://www.pololu.com/product/2361" }

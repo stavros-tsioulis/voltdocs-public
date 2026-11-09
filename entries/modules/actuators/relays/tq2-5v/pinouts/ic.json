@@ -4,92 +4,93 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "COIL+",
+      "type": "other",
+      "direction": "passive",
+      "description": "Positive terminal of the polarized 5 V coil."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "name": "NC A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pole A normally closed; connected to COM A pin 3 when coil is off."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "name": "COM A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pole A common; switches between NC A pin 2 and NO A pin 4."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "name": "NO A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pole A normally open; connected to COM A pin 3 when coil is energized."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 5"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave unused."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 6"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave unused."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 7"
+      "name": "NO B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pole B normally open; connected to COM B pin 8 when coil is energized."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 8"
+      "name": "COM B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pole B common; switches between NC B pin 9 and NO B pin 7."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 9"
+      "name": "NC B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pole B normally closed; connected to COM B pin 8 when coil is off."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 10"
+      "name": "COIL−",
+      "type": "other",
+      "direction": "passive",
+      "description": "Negative terminal of the polarized 5 V coil."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
-      "left": [
+      "top": [
         "1",
         "2",
         "3",
         "4",
         "5"
       ],
-      "right": [
+      "bottom": [
         "10",
         "9",
         "8",
         "7",
         "6"
       ]
-    }
+    },
+    "label": "TQ2-5V (bottom view)"
   }
 }

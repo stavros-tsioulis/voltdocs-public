@@ -7,112 +7,112 @@
       "name": "D3",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D3"
+      "description": "Data input 3 selected by S2–S0."
     },
     {
       "id": "2",
       "name": "D2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D2"
+      "description": "Data input 2 selected by S2–S0."
     },
     {
       "id": "3",
       "name": "D1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D1"
+      "description": "Data input 1 selected by S2–S0."
     },
     {
       "id": "4",
       "name": "D0",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D0"
+      "description": "Data input 0 selected by S2–S0."
     },
     {
       "id": "5",
       "name": "Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Y"
+      "description": "Selected data output; low when strobe is high."
     },
     {
       "id": "6",
       "name": "W",
       "type": "digital",
       "direction": "output",
-      "description": "Pin W"
+      "description": "Complementary selected-data output; high when strobe is high."
     },
     {
       "id": "7",
       "name": "E'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin E'"
+      "description": "Active-low strobe; high disables the multiplexer."
     },
     {
       "id": "8",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "9",
       "name": "S2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin S2"
+      "description": "Selection address bit 2 (S0 is least significant)."
     },
     {
       "id": "10",
       "name": "S1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin S1"
+      "description": "Selection address bit 1 (S0 is least significant)."
     },
     {
       "id": "11",
       "name": "S0",
       "type": "digital",
       "direction": "input",
-      "description": "Pin S0"
+      "description": "Selection address bit 0 (S0 is least significant)."
     },
     {
       "id": "12",
       "name": "D7",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D7"
+      "description": "Data input 7 selected by S2–S0."
     },
     {
       "id": "13",
       "name": "D6",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D6"
+      "description": "Data input 6 selected by S2–S0."
     },
     {
       "id": "14",
       "name": "D5",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D5"
+      "description": "Data input 5 selected by S2–S0."
     },
     {
       "id": "15",
       "name": "D4",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D4"
+      "description": "Data input 4 selected by S2–S0."
     },
     {
       "id": "16",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

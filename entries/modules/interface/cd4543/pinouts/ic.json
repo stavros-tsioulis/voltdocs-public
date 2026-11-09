@@ -7,112 +7,112 @@
       "name": "LD",
       "type": "digital",
       "direction": "input",
-      "description": "Pin LD"
+      "description": "Latch disable; high passes BCD inputs through, low retains the stored code."
     },
     {
       "id": "2",
-      "name": "A",
-      "type": "other",
-      "direction": "passive",
-      "description": "Pin A"
+      "name": "C",
+      "type": "digital",
+      "direction": "input",
+      "description": "BCD input bit 2 (C); A is least significant."
     },
     {
       "id": "3",
       "name": "B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin B"
+      "description": "BCD input bit 1 (B); A is least significant."
     },
     {
       "id": "4",
-      "name": "C",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin C"
-    },
-    {
-      "id": "5",
       "name": "D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D"
+      "description": "BCD input bit 3 (D); A is least significant."
+    },
+    {
+      "id": "5",
+      "name": "A",
+      "type": "digital",
+      "direction": "input",
+      "description": "BCD input bit 0 (A); A is least significant."
     },
     {
       "id": "6",
       "name": "PH",
       "type": "digital",
       "direction": "input",
-      "description": "Pin PH"
+      "description": "Phase input; set display-output polarity or drive with the LCD backplane waveform."
     },
     {
       "id": "7",
       "name": "BI",
       "type": "digital",
       "direction": "input",
-      "description": "Pin BI"
+      "description": "Blanking input; high turns off all segment outputs."
     },
     {
       "id": "8",
       "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
     },
     {
       "id": "9",
       "name": "a",
       "type": "digital",
       "direction": "output",
-      "description": "Pin a"
+      "description": "Seven-segment display output a; drive polarity follows the phase input."
     },
     {
       "id": "10",
       "name": "b",
       "type": "digital",
       "direction": "output",
-      "description": "Pin b"
+      "description": "Seven-segment display output b; drive polarity follows the phase input."
     },
     {
       "id": "11",
       "name": "c",
       "type": "digital",
       "direction": "output",
-      "description": "Pin c"
+      "description": "Seven-segment display output c; drive polarity follows the phase input."
     },
     {
       "id": "12",
       "name": "d",
       "type": "digital",
       "direction": "output",
-      "description": "Pin d"
+      "description": "Seven-segment display output d; drive polarity follows the phase input."
     },
     {
       "id": "13",
       "name": "e",
       "type": "digital",
       "direction": "output",
-      "description": "Pin e"
+      "description": "Seven-segment display output e; drive polarity follows the phase input."
     },
     {
       "id": "14",
       "name": "g",
       "type": "digital",
       "direction": "output",
-      "description": "Pin g"
+      "description": "Seven-segment display output g; drive polarity follows the phase input."
     },
     {
       "id": "15",
       "name": "f",
       "type": "digital",
       "direction": "output",
-      "description": "Pin f"
+      "description": "Seven-segment display output f; drive polarity follows the phase input."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive CMOS supply input."
     }
   ],
   "layout": {

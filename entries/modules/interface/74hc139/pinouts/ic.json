@@ -7,112 +7,112 @@
       "name": "1E'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1E'"
+      "description": "Decoder 1 active-low enable; high disables all four outputs."
     },
     {
       "id": "2",
       "name": "1A0",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A0"
+      "description": "Decoder 1 binary address input bit 0."
     },
     {
       "id": "3",
       "name": "1A1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A1"
+      "description": "Decoder 1 binary address input bit 1."
     },
     {
       "id": "4",
       "name": "1Y0'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y0'"
+      "description": "Decoder 1 active-low output 0; low when selected and enabled."
     },
     {
       "id": "5",
       "name": "1Y1'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y1'"
+      "description": "Decoder 1 active-low output 1; low when selected and enabled."
     },
     {
       "id": "6",
       "name": "1Y2'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y2'"
+      "description": "Decoder 1 active-low output 2; low when selected and enabled."
     },
     {
       "id": "7",
       "name": "1Y3'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y3'"
+      "description": "Decoder 1 active-low output 3; low when selected and enabled."
     },
     {
       "id": "8",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "9",
       "name": "2Y3'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y3'"
+      "description": "Decoder 2 active-low output 3; low when selected and enabled."
     },
     {
       "id": "10",
       "name": "2Y2'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y2'"
+      "description": "Decoder 2 active-low output 2; low when selected and enabled."
     },
     {
       "id": "11",
       "name": "2Y1'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y1'"
+      "description": "Decoder 2 active-low output 1; low when selected and enabled."
     },
     {
       "id": "12",
       "name": "2Y0'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y0'"
+      "description": "Decoder 2 active-low output 0; low when selected and enabled."
     },
     {
       "id": "13",
       "name": "2A1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2A1"
+      "description": "Decoder 2 binary address input bit 1."
     },
     {
       "id": "14",
       "name": "2A0",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2A0"
+      "description": "Decoder 2 binary address input bit 0."
     },
     {
       "id": "15",
       "name": "2E'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2E'"
+      "description": "Decoder 2 active-low enable; high disables all four outputs."
     },
     {
       "id": "16",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

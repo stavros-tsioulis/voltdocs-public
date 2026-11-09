@@ -1,13 +1,33 @@
-id: diodes.1n5819
+id: diode.schottky.1n5819
 revision: "1.0.0"
-title: "1N5819"
-category: diodes
-status: draft
-summary: "40V/1A Schottky; described as extremely common for reverse-polarity protection and DC-DC flyback duty across many independent sources."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N5819 — 40 V, 1 A Schottky rectifier diode"
+category: diodes/schottky
+tags: [1n5819, diode, schottky, rectifier, axial, low-forward-voltage, polarity-protection]
+status: published
+summary: >-
+  Axial Schottky rectifier rated for 40 V peak repetitive reverse voltage
+  and 1 A average rectified forward current under the datasheet conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown; 1N58xx parts have other vendors)
+  package: Axial lead, onsemi case 59-10
+  diode_type: Schottky barrier rectifier
+  peak_repetitive_reverse_voltage_vrrm_v: 40
+  rms_reverse_voltage_vrms_v: 28
+  average_rectified_forward_current_a: 1
+  one_cycle_forward_surge_current_a: 25
+  max_forward_voltage_at_1a_v: 0.6
+  max_reverse_current_at_25c_ma: 1
+highlights:
+  - peak_repetitive_reverse_voltage_vrrm_v
+  - average_rectified_forward_current_a
+  - one_cycle_forward_surge_current_a
+  - max_forward_voltage_at_1a_v
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/1n5817-d.pdf" }

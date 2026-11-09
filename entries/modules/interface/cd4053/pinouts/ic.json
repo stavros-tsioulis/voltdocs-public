@@ -4,115 +4,115 @@
   "pins": [
     {
       "id": "1",
-      "name": "Y1",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin Y1"
+      "name": "b1",
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Switch B bidirectional Y terminal; selected when B is high."
     },
     {
       "id": "2",
-      "name": "Y0",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin Y0"
+      "name": "b0",
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Switch B bidirectional X terminal; selected when B is low."
     },
     {
       "id": "3",
-      "name": "Z1",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin Z1"
+      "name": "c1",
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Switch C bidirectional Y terminal; selected when C is high."
     },
     {
       "id": "4",
-      "name": "Z0",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin Z0"
+      "name": "c",
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Common bidirectional terminal of switch C."
     },
     {
       "id": "5",
-      "name": "Z",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin Z"
+      "name": "c0",
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Switch C bidirectional X terminal; selected when C is low."
     },
     {
       "id": "6",
       "name": "INH",
       "type": "digital",
       "direction": "input",
-      "description": "Pin INH"
+      "description": "Active-high inhibit; high opens all signal switches."
     },
     {
       "id": "7",
       "name": "VEE",
-      "type": "ground",
-      "direction": "passive",
-      "description": "Pin VEE"
+      "type": "power",
+      "direction": "power-in",
+      "description": "Negative analog supply; tie to VSS for single-supply operation."
     },
     {
       "id": "8",
       "name": "VSS",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin VSS"
+      "description": "Ground reference for logic and analog supply."
     },
     {
       "id": "9",
       "name": "C",
       "type": "digital",
       "direction": "input",
-      "description": "Pin C"
+      "description": "Select input for switch C; low connects the common to c0 (X), high to c1 (Y)."
     },
     {
       "id": "10",
       "name": "B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin B"
+      "description": "Select input for switch B; low connects the common to b0 (X), high to b1 (Y)."
     },
     {
       "id": "11",
       "name": "A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A"
+      "description": "Select input for switch A; low connects the common to a0 (X), high to a1 (Y)."
     },
     {
       "id": "12",
-      "name": "X0",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin X0"
+      "name": "a0",
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Switch A bidirectional X terminal; selected when A is low."
     },
     {
       "id": "13",
-      "name": "X1",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin X1"
+      "name": "a1",
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Switch A bidirectional Y terminal; selected when A is high."
     },
     {
       "id": "14",
-      "name": "X",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin X"
+      "name": "a",
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Common bidirectional terminal of switch A."
     },
     {
       "id": "15",
-      "name": "Y",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin Y"
+      "name": "b",
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Common bidirectional terminal of switch B."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive supply for the switch and control logic."
     }
   ],
   "layout": {

@@ -1,13 +1,34 @@
 id: actuators.relays.hf115f-005-1zs3
 revision: "1.0.0"
-title: "HF115F-005-1ZS3"
+title: "Hongfa HF115F/005-1ZS3 — 5 V 16 A SPDT Relay"
 category: actuators/relays
-status: draft
-summary: "Widely-used 10A Hongfa PCB relay cited as a common Songle-equivalent substitute; represents Hongfa cross-equivalents (HFD23/005-1ZS3)."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Hongfa 5 V DC PCB power relay with one changeover contact, a 62 Ω coil, and a 16 A at 250 VAC resistive-load rating. The 1ZS3 version uses an eight-terminal 5 mm pinning pattern."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Hongfa
+  ic_part_numbers: [HF115F/005-1ZS3]
+  contact_form: SPDT (1 Form C)
+  coil_voltage_v: 5
+  coil_resistance_ohm: 62
+  nominal_coil_current_ma: 80.6
+  nominal_coil_power_w: 0.4
+  resistive_contact_rating: 16 A at 250 VAC
+  package: 8-terminal through-hole PCB relay, 5 mm pinning
+highlights:
+  - contact_form
+  - coil_voltage_v
+  - resistive_contact_rating
+  - package
 body: index.md
 pinouts:
   - id: ic
+    title: Functional terminals (see datasheet for bottom-view footprint)
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www1.futureelectronics.com/doc/Hongfa/HF115F-012-1ZS3A.pdf" }
+  - id: exact-part
+    kind: reference
+    location: { type: external, url: "https://www.lcsc.com/product-detail/Power-Relays_HF-Xiamen-Hongfa-Electroacoustic-HF115F-005-1ZS3_C9225.html" }

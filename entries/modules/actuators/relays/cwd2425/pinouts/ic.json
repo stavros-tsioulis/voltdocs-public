@@ -4,44 +4,49 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
+      "name": "1/L1",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 1"
+      "description": "First AC load-output screw terminal; normally connected to the AC line side."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
+      "name": "2/T1",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 2"
+      "description": "Second AC load-output screw terminal; normally connected toward the AC load."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "name": "+3/A1",
+      "type": "power",
+      "direction": "power-in",
+      "voltage": {
+        "min": 3,
+        "max": 32
+      },
+      "description": "Positive 3–32 V DC control-input screw terminal."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "name": "4/A2",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Negative DC control-input screw terminal; isolated from the AC output."
     }
   ],
   "layout": {
-    "package": "ic",
+    "package": "module",
     "sides": {
-      "left": [
+      "top": [
         "1",
         "2"
       ],
-      "right": [
-        "4",
-        "3"
+      "bottom": [
+        "3",
+        "4"
       ]
-    }
+    },
+    "label": "CWD2425 screw terminals"
   }
 }

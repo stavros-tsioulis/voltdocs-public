@@ -1,13 +1,33 @@
-id: diodes.1n5231b
+id: diode.zener.1n5231b
 revision: "1.0.0"
-title: "1N5231B"
-category: diodes
-status: draft
-summary: "5.1V small zener, common through-hole alternative to BZX55C5V1 in the 1N52xx series, cited multiple times."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N5231B — 5.1 V, 500 mW Zener diode"
+category: diodes/zener
+tags: [1n5231b, diode, zener, axial, voltage-reference, shunt-regulator]
+status: published
+summary: >-
+  5.1 V nominal axial Zener diode with ±5% voltage tolerance at 20 mA
+  test current and 500 mW power rating under the specified thermal conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown; verify other vendors separately)
+  package: Onsemi axial lead case 017AG
+  diode_type: Zener diode
+  nominal_zener_voltage_v: 5.1
+  min_zener_voltage_at_test_current_v: 4.845
+  max_zener_voltage_at_test_current_v: 5.355
+  zener_test_current_ma: 20
+  max_zener_impedance_at_test_current_ohm: 17
+  max_power_dissipation_mw: 500
+highlights:
+  - nominal_zener_voltage_v
+  - zener_test_current_ma
+  - max_zener_impedance_at_test_current_ohm
+  - max_power_dissipation_mw
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/1n5221b-d.pdf" }

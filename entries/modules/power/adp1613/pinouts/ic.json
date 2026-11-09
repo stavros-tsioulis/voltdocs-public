@@ -7,59 +7,56 @@
       "name": "COMP",
       "type": "analog",
       "direction": "input",
-      "description": "Pin COMP"
+      "description": "Loop compensation input; connect a series resistor-capacitor network to ground."
     },
     {
       "id": "2",
       "name": "FB",
       "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Output feedback input; resistor divider sets the output voltage."
     },
     {
       "id": "3",
       "name": "EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin EN"
+      "description": "Enable input; low shuts down the converter."
     },
     {
       "id": "4",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
     },
     {
       "id": "5",
       "name": "SW",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
-      "description": "Pin SW"
+      "type": "power",
+      "direction": "output",
+      "description": "Internal switch output; connect the power inductor and output rectifier here."
     },
     {
       "id": "6",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Main input supply; bypass to ground near the IC."
     },
     {
       "id": "7",
       "name": "FREQ",
       "type": "digital",
       "direction": "input",
-      "description": "Pin FREQ"
+      "description": "Frequency select: ground for 650 kHz, VIN for 1.3 MHz; floating defaults to 650 kHz."
     },
     {
       "id": "8",
       "name": "SS",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin SS"
+      "description": "Soft-start timing capacitor input; capacitor to ground slows the output ramp."
     }
   ],
   "layout": {

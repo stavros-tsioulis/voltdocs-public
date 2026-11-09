@@ -1,13 +1,30 @@
-id: diodes.mbr2045
+id: diode.rectifier.mbr2045
 revision: "1.0.0"
-title: "MBR2045"
-category: diodes
-status: draft
-summary: "20A/45V Schottky used in higher-power hobby solar/battery projects."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "MBR2045 family — AiT MBR2045CT"
+category: diodes/rectifiers
+tags: [mbr2045, diode, rectifier, schottky, through-hole]
+status: published
+summary: >-
+  AiT MBR2045CT dual common-cathode Schottky rectifier: 45 V, 10 A per leg, 20 A total; the MBR2045 stem alone does not identify every vendor topology.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: AiT Semiconductor (ratings shown)
+  package: TO-220
+  diode_type: dual common-cathode Schottky rectifier
+  repetitive_peak_reverse_voltage_v: 45
+  max_average_forward_current_a: 20
+  max_forward_voltage_at_10a_v: 0.65
+  nonrepetitive_peak_surge_current_a: 250
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - max_average_forward_current_a
+  - max_forward_voltage_at_10a_v
+  - nonrepetitive_peak_surge_current_a
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://ait-ic.com/wp-content/uploads/2025/10/MBR2045MBR20200CT_CTF_CS_CD_V10.pdf" }

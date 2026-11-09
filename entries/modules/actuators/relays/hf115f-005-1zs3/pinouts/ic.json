@@ -2,54 +2,21 @@
   "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
   "pins": [
-    {
-      "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
-    },
-    {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
-    },
-    {
-      "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
-    },
-    {
-      "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
-    },
-    {
-      "id": "5",
-      "name": "Pin 5",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 5"
-    }
+    { "id": "coil-a", "name": "COIL A", "type": "other", "direction": "passive", "description": "One terminal of the nonpolarized 5 V, 62 Ω coil." },
+    { "id": "coil-b", "name": "COIL B", "type": "other", "direction": "passive", "description": "Other terminal of the nonpolarized coil." },
+    { "id": "com-a", "name": "COM A", "type": "other", "direction": "passive", "description": "First common contact terminal; electrically paired with COM B." },
+    { "id": "com-b", "name": "COM B", "type": "other", "direction": "passive", "description": "Second common contact terminal; electrically paired with COM A." },
+    { "id": "nc-a", "name": "NC A", "type": "other", "direction": "passive", "description": "First normally closed terminal; connects to COM when the coil is off." },
+    { "id": "nc-b", "name": "NC B", "type": "other", "direction": "passive", "description": "Second normally closed terminal; electrically paired with NC A." },
+    { "id": "no-a", "name": "NO A", "type": "other", "direction": "passive", "description": "First normally open terminal; connects to COM when the coil is energized." },
+    { "id": "no-b", "name": "NO B", "type": "other", "direction": "passive", "description": "Second normally open terminal; electrically paired with NO A." }
   ],
   "layout": {
     "package": "ic",
     "sides": {
-      "left": [
-        "1",
-        "2"
-      ],
-      "right": [
-        "5",
-        "4",
-        "3"
-      ]
-    }
+      "left": ["coil-a", "coil-b"],
+      "right": ["nc-a", "nc-b", "com-a", "com-b", "no-a", "no-b"]
+    },
+    "label": "Functional terminals only; use Hongfa bottom-view drawing for PCB pad positions"
   }
 }

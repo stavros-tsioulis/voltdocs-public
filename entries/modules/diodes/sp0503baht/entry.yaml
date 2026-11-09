@@ -1,13 +1,31 @@
 id: diodes.sp0503baht
 revision: "1.0.0"
-title: "SP0503BAHT"
-category: diodes
-status: draft
-summary: "Widely used 4-line ESD array for USB 2.0 data protection."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "SP0503BAHT — three-line ESD array"
+category: diodes/esd
+tags: [sp0503baht, sp0503bahtg, esd, tvs, sot143, usb]
+status: published
+summary: >-
+  Littelfuse SP05 family SOT-143 array with three protected signal lines
+  and one common ground pin; 5.5 V maximum standoff and 30 pF typical capacitance.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Littelfuse
+  package: SOT-143-4
+  protected_lines: 3
+  max_standoff_voltage_v: 5.5
+  typical_capacitance_at_2_5v_pf: 30
+  max_leakage_at_5v_na: 100
+  peak_pulse_current_8_20us_a: 3
+highlights:
+  - protected_lines
+  - max_standoff_voltage_v
+  - typical_capacitance_at_2_5v_pf
+  - peak_pulse_current_8_20us_a
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_array_sp05_datasheet?assetguid=15a03de1-f0c6-457a-95f1-55d449fdd756" }

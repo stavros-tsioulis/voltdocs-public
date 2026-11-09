@@ -1,13 +1,22 @@
 id: interface.connectors.xt60-connector
-revision: "1.0.0"
-title: "XT60 connector"
+revision: 1.0.0
+title: XT60 connector
 category: interface/connectors
-status: draft
-summary: "De facto standard high-current connector for RC LiPo battery packs and drones; soldered contact avoids the loose-contact failure mode reported with clone Andersons."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: Polarized two-conductor solder connector family for medium-current battery
+  and controller power links; ratings depend on the exact Amass variant.
+updatedAt: '2026-11-09'
+fields:
+  conductors: 2
+  connection: wire-to-wire or board variant
+highlights:
+- conductors
+- connection
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+- id: reference-1
+  kind: reference
+  title: Amass XT60 manufacturer specification
+  location:
+    type: external
+    url: https://www.china-amass.com/public/upload/20240608/d64f202d7bbc62ab5ced2c87cd917d2e.pdf

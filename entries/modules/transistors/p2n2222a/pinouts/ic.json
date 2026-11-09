@@ -1,0 +1,10 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {"id": "1", "name": "Collector", "type": "analog", "direction": "passive", "description": "Collector; load connection in a low-side switch."},
+    {"id": "2", "name": "Base", "type": "analog", "direction": "input", "description": "Base drive; connect through a current-limiting resistor."},
+    {"id": "3", "name": "Emitter", "type": "analog", "direction": "passive", "description": "Emitter; normally the return path in a low-side switch."}
+  ],
+  "layout": {"package": "ic", "sides": {"bottom": ["1", "2", "3"]}}
+}

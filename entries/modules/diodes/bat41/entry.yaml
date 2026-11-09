@@ -1,13 +1,30 @@
-id: diodes.bat41
+id: diode.schottky.bat41
 revision: "1.0.0"
-title: "BAT41"
-category: diodes
-status: draft
-summary: "General-purpose small axial/SMD Schottky for low-drop rectification."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "BAT41 — 100 V Schottky diode"
+category: diodes/schottky
+tags: [bat41, diode, schottky, axial, low-forward-voltage]
+status: published
+summary: >-
+  DO-35 (DO-204AH) small-signal Schottky diode rated for 100 V reverse voltage and 100 mA continuous forward current under the manufacturer’s conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Vishay Semiconductors (ratings shown)
+  package: DO-35 (DO-204AH)
+  diode_type: Schottky barrier diode
+  max_reverse_voltage_v: 100
+  max_continuous_forward_current_ma: 100
+  max_forward_voltage_at_1ma_v: 0.45
+  max_reverse_leakage_ua: 0.1
+  max_package_power_dissipation_mw: 200
+highlights:
+  - max_reverse_voltage_v
+  - max_forward_voltage_at_1ma_v
+  - max_reverse_leakage_ua
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.vishay.com/docs/85659/bat41.pdf" }

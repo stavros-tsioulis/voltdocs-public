@@ -1,44 +1,48 @@
 ## Overview
 
-Common regulator bulk-capacitance value, replacing small electrolytics in many modern designs.
+A **10 µF ceramic capacitor** stores charge and responds to changing voltage. This entry describes a generic value and technology, not one manufacturer’s part number. Its useful applications include local decoupling and filtering. The title specifies X5R/X7R as possible dielectrics.
 
 ## Quick reference
 
-| | |
-|---|---|
-| **Value / range** | |
-| **Tolerance** | |
-| **Rating** | |
-| **Type** | |
-| **Polarised?** | |
+| Parameter | Value | Notes |
+|---|---|---|
+| Nominal capacitance | 10 µF | 10000000 pF = 10000 nF = 10 µF |
+| Dielectric / technology | X5R or X7R ceramic | Check the selected part number |
+| Polarity | Nonpolarized | Either terminal can face either direction |
+| Rated voltage | Not specified by this generic value; choose an exact part with an adequate rated voltage. | Never infer a rating from capacitance alone |
+| Tolerance, ESR, leakage | Part-specific | Consult the exact series datasheet |
+
+## Terminals
+
+```pinout
+ic
+```
+
+Both terminals are electrically interchangeable.
 
 ## Value & markings
 
-| Marking | Meaning |
-|---|---|
-| | |
+A three-digit value code for this capacitance is `106` (first two significant digits and a power-of-ten multiplier in pF). Small chip capacitors may have no visible body marking; verify the reel label or part number. [TDK explains this code](https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/specification/mlccspec_serial_en.pdf).
 
 ## Key parameters
 
-| Parameter | Value | Unit | Notes |
-|---|---|---|---|
-| Tolerance | | % | |
-| Power / voltage / current rating | | | |
-| Temperature coefficient | | ppm/°C | |
+| Parameter | Value | Conditions |
+|---|---:|---|
+| Nominal capacitance | 10 µF | Before voltage, temperature, frequency, and aging effects |
+| Reactance at 1 kHz | 15.9 Ω | Ideal calculation: `Xc = 1 / (2πfC)` |
+| RC time constant with 10 kΩ | 100 ms | Ideal calculation: `τ = RC` |
+| RC corner frequency with 10 kΩ | 1.59 Hz | Ideal calculation: `fc = 1 / (2πRC)` |
 
-## Types
+## Usage
 
-## Combinations
-
-- **Series:**
-- **Parallel:**
-
-## Typical uses
+X5R and X7R ceramic capacitance can decrease under DC bias. Use the manufacturer’s bias curve to check the effective capacitance at the working voltage. A 10 kΩ resistor with this nominal capacitor gives an ideal time constant of **100 ms** and a corner frequency of **1.59 Hz**. Real behavior depends on the chosen part and circuit impedance. In parallel, capacitances add; two nominal 10 µF parts give 20 µF before tolerance and other effects.
 
 ## Common mistakes
 
-- 
+- **Assuming every 10 µF capacitor is interchangeable.** Do not size a regulator output or timing network from nominal capacitance alone when using X5R/X7R; DC bias and temperature can change the effective value.
+- **Guessing the voltage rating from size or value.** The voltage rating, temperature range, tolerance, and package depend on the selected orderable part.
+- **Treating the ideal RC calculation as a guaranteed circuit result.** Source/load resistance, effective capacitance, ESR, leakage, and frequency can shift the result.
 
-## Notes
+## Notes & further reading
 
-- 
+[Murata ceramic capacitor DC bias FAQ](https://www.murata.com/support/faqs/capacitor/ceramiccapacitor/char/0005). This source explains the technology; it is not a datasheet for every capacitor of this value. Select an orderable part and use its datasheet for electrical limits, footprint, marking, and life or reliability checks.

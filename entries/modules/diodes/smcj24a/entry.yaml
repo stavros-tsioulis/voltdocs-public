@@ -1,13 +1,36 @@
-id: diodes.smcj24a
+id: diode.tvs.smcj24a
 revision: "1.0.0"
-title: "SMCJ24A"
-category: diodes
-status: draft
-summary: "1500W SMD TVS used for robust line protection in commercial equipment; represents 1.5KE15CA."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "SMCJ24A — 24 V standoff, 1500 W TVS diode"
+category: diodes/tvs
+tags: [smcj24a, tvs, diode, surge-protection, unidirectional, smcj]
+status: published
+summary: >-
+  Unidirectional SMC (DO-214AB) surface mount TVS with 24 V maximum working standoff,
+  26.7–29.5 V breakdown at 1 mA, and 1500 W peak pulse rating
+  for the specified 10/1000 µs waveform.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Littelfuse (ratings shown)
+  package: SMC (DO-214AB) surface mount
+  tvs_type: Unidirectional transient voltage suppressor
+  maximum_reverse_standoff_voltage_v: 24
+  minimum_breakdown_voltage_v: 26.7
+  maximum_breakdown_voltage_v: 29.5
+  breakdown_test_current_ma: 1
+  maximum_clamping_voltage_v: 38.9
+  peak_pulse_current_at_clamping_a: 38.6
+  peak_pulse_power_w: 1500
+highlights:
+  - maximum_reverse_standoff_voltage_v
+  - minimum_breakdown_voltage_v
+  - maximum_clamping_voltage_v
+  - peak_pulse_current_at_clamping_a
+  - peak_pulse_power_w
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smcj_datasheet.pdf.pdf" }

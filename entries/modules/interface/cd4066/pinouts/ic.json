@@ -7,98 +7,98 @@
       "name": "SIG_A_IN/OUT",
       "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin SIG_A_IN/OUT"
+      "description": "One of two interchangeable analog or digital terminals of switch A."
     },
     {
       "id": "2",
       "name": "SIG_A_OUT/IN",
       "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin SIG_A_OUT/IN"
+      "description": "One of two interchangeable analog or digital terminals of switch A."
     },
     {
       "id": "3",
       "name": "SIG_B_OUT/IN",
       "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin SIG_B_OUT/IN"
+      "description": "One of two interchangeable analog or digital terminals of switch B."
     },
     {
       "id": "4",
       "name": "SIG_B_IN/OUT",
       "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin SIG_B_IN/OUT"
+      "description": "One of two interchangeable analog or digital terminals of switch B."
     },
     {
       "id": "5",
       "name": "CTRL_B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CTRL_B"
+      "description": "Active-high control for switch B; high closes the bidirectional path."
     },
     {
       "id": "6",
       "name": "CTRL_C",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CTRL_C"
+      "description": "Active-high control for switch C; high closes the bidirectional path."
     },
     {
       "id": "7",
       "name": "VSS",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin VSS"
+      "description": "Ground reference for logic and analog supply."
     },
     {
       "id": "8",
       "name": "SIG_C_IN/OUT",
       "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin SIG_C_IN/OUT"
+      "description": "One of two interchangeable analog or digital terminals of switch C."
     },
     {
       "id": "9",
       "name": "SIG_C_OUT/IN",
       "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin SIG_C_OUT/IN"
+      "description": "One of two interchangeable analog or digital terminals of switch C."
     },
     {
       "id": "10",
       "name": "SIG_D_OUT/IN",
       "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin SIG_D_OUT/IN"
+      "description": "One of two interchangeable analog or digital terminals of switch D."
     },
     {
       "id": "11",
       "name": "SIG_D_IN/OUT",
       "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin SIG_D_IN/OUT"
+      "description": "One of two interchangeable analog or digital terminals of switch D."
     },
     {
       "id": "12",
       "name": "CTRL_D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CTRL_D"
+      "description": "Active-high control for switch D; high closes the bidirectional path."
     },
     {
       "id": "13",
       "name": "CTRL_A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CTRL_A"
+      "description": "Active-high control for switch A; high closes the bidirectional path."
     },
     {
       "id": "14",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive supply for the switch and control logic."
     }
   ],
   "layout": {

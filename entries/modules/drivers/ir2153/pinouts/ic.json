@@ -7,56 +7,56 @@
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Logic and low-side gate drive supply voltage (internally clamped at $15.6\\text{ V}$)"
     },
     {
       "id": "2",
       "name": "RT",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RT"
+      "description": "Oscillator timing resistor connection; output drives charging/discharging of `CT`"
     },
     {
       "id": "3",
       "name": "CT",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CT"
+      "description": "Oscillator timing capacitor connection to ground (`COM`)"
     },
     {
       "id": "4",
       "name": "COM",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin COM"
+      "description": "IC ground and low-side driver return"
     },
     {
       "id": "5",
       "name": "LO",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LO"
+      "description": "Low-side power MOSFET / IGBT gate drive output"
     },
     {
       "id": "6",
       "name": "VS",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VS"
+      "description": "High-side floating supply return / half-bridge switching node"
     },
     {
       "id": "7",
       "name": "HO",
       "type": "digital",
       "direction": "output",
-      "description": "Pin HO"
+      "description": "High-side power MOSFET / IGBT gate drive output"
     },
     {
       "id": "8",
       "name": "VB",
       "type": "digital",
       "direction": "input",
-      "description": "Pin VB"
+      "description": "High-side floating bootstrap supply voltage"
     }
   ],
   "layout": {

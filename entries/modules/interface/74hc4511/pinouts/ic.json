@@ -7,112 +7,112 @@
       "name": "B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin B"
+      "description": "BCD input bit 1 (B)."
     },
     {
       "id": "2",
       "name": "C",
       "type": "digital",
       "direction": "input",
-      "description": "Pin C"
+      "description": "BCD input bit 2 (C)."
     },
     {
       "id": "3",
       "name": "LT'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin LT'"
+      "description": "Active-low lamp test; lights all segments when asserted."
     },
     {
       "id": "4",
       "name": "BI'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin BI'"
+      "description": "Active-low blanking input; extinguishes all segments when asserted."
     },
     {
       "id": "5",
       "name": "LE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin LE"
+      "description": "Latch enable; high stores the current BCD input, low passes input changes through."
     },
     {
       "id": "6",
       "name": "D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D"
+      "description": "BCD input bit 3 (D)."
     },
     {
       "id": "7",
       "name": "A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A"
+      "description": "BCD input bit 0 (A)."
     },
     {
       "id": "8",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "9",
       "name": "e",
       "type": "digital",
       "direction": "output",
-      "description": "Pin e"
+      "description": "Active-high output for seven-segment display segment e."
     },
     {
       "id": "10",
       "name": "d",
       "type": "digital",
       "direction": "output",
-      "description": "Pin d"
+      "description": "Active-high output for seven-segment display segment d."
     },
     {
       "id": "11",
       "name": "c",
       "type": "digital",
       "direction": "output",
-      "description": "Pin c"
+      "description": "Active-high output for seven-segment display segment c."
     },
     {
       "id": "12",
       "name": "b",
       "type": "digital",
       "direction": "output",
-      "description": "Pin b"
+      "description": "Active-high output for seven-segment display segment b."
     },
     {
       "id": "13",
       "name": "a",
       "type": "digital",
       "direction": "output",
-      "description": "Pin a"
+      "description": "Active-high output for seven-segment display segment a."
     },
     {
       "id": "14",
       "name": "g",
       "type": "digital",
       "direction": "output",
-      "description": "Pin g"
+      "description": "Active-high output for seven-segment display segment g."
     },
     {
       "id": "15",
       "name": "f",
       "type": "digital",
       "direction": "output",
-      "description": "Pin f"
+      "description": "Active-high output for seven-segment display segment f."
     },
     {
       "id": "16",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

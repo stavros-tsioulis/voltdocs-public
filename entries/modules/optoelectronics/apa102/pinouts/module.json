@@ -1,51 +1,61 @@
 {
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
-  "title": "APA102 Module / Strip Pinout",
+  "pins": [
+    {
+      "id": "1",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Supply Power (+5V DC)"
+    },
+    {
+      "id": "2",
+      "name": "CKI / CI",
+      "type": "clock",
+      "direction": "input",
+      "description": "Serial Clock Input"
+    },
+    {
+      "id": "3",
+      "name": "SDI / DI",
+      "type": "bus",
+      "direction": "input",
+      "description": "Serial Data Input"
+    },
+    {
+      "id": "4",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground (0V)"
+    },
+    {
+      "id": "5",
+      "name": "CKO / CO",
+      "type": "clock",
+      "direction": "output",
+      "description": "Serial Clock Output (to next LED)"
+    },
+    {
+      "id": "6",
+      "name": "SDO / DO",
+      "type": "bus",
+      "direction": "output",
+      "description": "Serial Data Output (to next LED)"
+    }
+  ],
   "layout": {
     "package": "module",
-    "bottom": [
-      {
-        "designator": "1",
-        "name": "VCC",
-        "type": "power",
-        "direction": "power-in",
-        "description": "Supply Power (+5V DC)"
-      },
-      {
-        "designator": "2",
-        "name": "CKI / CI",
-        "type": "clock",
-        "direction": "input",
-        "description": "Serial Clock Input"
-      },
-      {
-        "designator": "3",
-        "name": "SDI / DI",
-        "type": "bus",
-        "direction": "input",
-        "description": "Serial Data Input"
-      },
-      {
-        "designator": "4",
-        "name": "GND",
-        "type": "ground",
-        "direction": "power-in",
-        "description": "Ground (0V)"
-      },
-      {
-        "designator": "5",
-        "name": "CKO / CO",
-        "type": "clock",
-        "direction": "output",
-        "description": "Serial Clock Output (to next LED)"
-      },
-      {
-        "designator": "6",
-        "name": "SDO / DO",
-        "type": "bus",
-        "direction": "output",
-        "description": "Serial Data Output (to next LED)"
-      }
-    ]
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    }
   }
 }

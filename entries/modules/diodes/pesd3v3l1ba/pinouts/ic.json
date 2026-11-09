@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "name": "K1",
+      "type": "other",
+      "direction": "passive",
+      "description": "Cathode of internal diode 1; either external terminal may connect to the protected line or ground."
     },
     {
       "id": "2",
-      "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "name": "K2",
+      "type": "other",
+      "direction": "passive",
+      "description": "Cathode of internal diode 2; opposing pair provides bidirectional protection."
     }
   ],
   "layout": {

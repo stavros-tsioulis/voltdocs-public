@@ -1,13 +1,29 @@
 id: passives.fuses.agc-2
 revision: "1.0.0"
-title: "AGC-2"
+title: "Eaton AGC-2 — 2 A Fast-Acting Glass Fuse"
 category: passives/fuses
-status: draft
-summary: "Classic American 3AG glass cartridge fuse standard used in test equipment/small appliances; represents AGC-1, AGC-1/2, AGC-5, BP/GMA-1A, and older AGU/AGA style fuses."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Eaton Bussmann AGC-2-R 3AG glass cartridge fuse rated 2 A and 250 V AC, with fast-acting time-current behavior and a 6.3 × 32 mm body."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Eaton Bussmann
+  part_number: AGC-2-R
+  device_type: fast-acting glass cartridge fuse
+  rated_current_a: 2
+  rated_voltage_vac: 250
+  interrupt_rating_a_at_250vac: 100
+  package: 3AG 6.3 x 32 mm cartridge
+highlights:
+  - rated_current_a
+  - rated_voltage_vac
+  - interrupt_rating_a_at_250vac
+  - package
 body: index.md
 pinouts:
   - id: ic
+    title: Nonpolarized cartridge end caps
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-agc-fast-acting-glass-tube-fuses-data-sheet.pdf" }

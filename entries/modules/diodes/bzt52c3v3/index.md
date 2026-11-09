@@ -1,39 +1,52 @@
 ## Overview
 
-3.3V SOD-123 zener popular in compact SMD hobby designs.
+The **BZT52C3V3** is a **3.3 V nominal Zener diode** in a SOD-123 package. Vishay specifies **3.14–3.47 V at 5 mA** test current and 25 °C ambient temperature. It can serve as a simple shunt reference or current-limited voltage clamp. Zener voltage changes with current and temperature, so the nominal number is not a regulated output across every load.
 
 ## Quick reference
 
-| | |
-|---|---|
-| **Type** | |
-| **Forward voltage** `Vf` | |
-| **Max forward current** `If` | |
-| **Reverse voltage** `Vr` | |
+| Parameter | Value | Conditions |
+|---|---:|---|
+| Nominal Zener voltage, $V_Z$ | 3.3 V | At $I_Z = 5$ mA |
+| Specified Zener voltage range | 3.14–3.47 V | At $I_Z = 5$ mA; 25 °C ambient |
+| Maximum dynamic resistance, $Z_Z$ | ≤ 95 Ω | At $I_Z = 5$ mA; 1 kHz |
+| Power dissipation rating | 300 mW | On FR-4 with the recommended footprint |
 
-## Polarity
+The datasheet specifies reverse voltage at a leakage-current threshold rather than a maximum leakage at a fixed reverse voltage: **$V_R > 1$ V at $I_R = 5$ µA**.
 
-> [!INFO] The band / flat / shorter leg marks the **cathode** (−).
+## Polarity and pinout
 
-## Key parameters
-
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Forward voltage | Vf | | | | V | at If = … |
-| Forward current | If | | | | mA | |
-| Reverse voltage | Vr | | | | V | |
-
-## Forward & reverse characteristics
-
-## Typical circuits
-
+```pinout
+ic
 ```
+
+The **cathode is the marked end** of the SOD-123 package; the opposite end is the anode. Pinout IDs here identify functional terminals rather than PCB pad numbering.
+
+For positive-voltage shunt operation, the cathode faces the positive node and the anode faces the return path. Forward bias produces an ordinary diode drop, not the stated Zener voltage.
+
+## Basic shunt connection
+
+```text
+Supply ── current-limiting R ──┬── clamped node / load
+                              │
+                            K │ BZT52C3V3
+                            A │
+Ground ────────────────────────┴── return
 ```
+
+The resistor carries both load and Zener current. Estimate its current as $(V_{IN}-V_Z)/R$ and the diode current as that value minus load current. Check the lowest supply and highest load for enough Zener current; check the highest supply and lightest load for diode power $P_Z ≈ V_Z I_Z$. Apply the package's thermal derating and board or lead conditions, not just its room-temperature headline power.
+
+## Selection notes
+
+- The voltage range and dynamic resistance are specified at **5 mA**. A clamp running near leakage or knee current can have a substantially different voltage.
+- The SOD-123 power rating depends on the thermal setup stated above. Keep margin for ambient temperature and actual copper or lead heat sinking.
+- A steady-state Zener is not automatically suitable for a surge or ESD pulse; select a TVS part when a specified transient rating is required.
 
 ## Common mistakes
 
-- 
+- **Omitting the series resistor.** Direct connection across a low-impedance source can exceed the diode's current or power rating.
+- **Reversing the diode.** A forward-biased diode clamps near its forward drop instead of 3.3 V.
+- **Assuming 3.3 V at any current.** The specified voltage range is tied to 5 mA and the stated temperature.
 
-## Notes
+## Source
 
-- 
+- [Vishay BZT52 family datasheet](https://www.vishay.com/docs/86342/bzt52.pdf); values above apply to Vishay parts and its stated test conditions. Check another vendor's datasheet before substituting.

@@ -2,12 +2,20 @@ id: interface.connectors.alligator-clips
 revision: "1.0.0"
 title: "Alligator clip test leads"
 category: interface/connectors
-status: draft
-summary: "Quick temporary connections for prototyping and bench testing without soldering."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Temporary test leads with spring-jaw clips for connecting to exposed conductors during bench work."
+updatedAt: "2026-11-09"
+fields:
+  connection_type: "spring-jaw test clip"
+  connection_duration: "temporary"
+  electrical_polarity: "none intrinsic"
+highlights: [connection_type, connection_duration]
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: reference
+    kind: reference
+    title: Manufacturer connector reference
+    location: { type: external, url: "https://www.pomonaelectronics.com/sites/default/files/2074413g-en-2019_Pomona_Catalog_w.pdf" }

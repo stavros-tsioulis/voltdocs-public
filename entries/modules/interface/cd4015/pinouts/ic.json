@@ -4,115 +4,115 @@
   "pins": [
     {
       "id": "1",
-      "name": "CLK2",
+      "name": "CLKB",
       "type": "clock",
       "direction": "input",
-      "description": "Pin CLK2"
+      "description": "Register B clock; rising edges shift serial data one stage."
     },
     {
       "id": "2",
-      "name": "Q2D",
+      "name": "QA3",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin Q2D"
+      "direction": "output",
+      "description": "Register A parallel output, stage 4 of four."
     },
     {
       "id": "3",
-      "name": "Q2C",
+      "name": "QA2",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin Q2C"
+      "direction": "output",
+      "description": "Register A parallel output, stage 3 of four."
     },
     {
       "id": "4",
-      "name": "Q2B",
+      "name": "QA1",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin Q2B"
+      "direction": "output",
+      "description": "Register A parallel output, stage 2 of four."
     },
     {
       "id": "5",
-      "name": "Q2A",
+      "name": "QA0",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin Q2A"
+      "direction": "output",
+      "description": "Register A parallel output, stage 1 of four."
     },
     {
       "id": "6",
-      "name": "RST2",
+      "name": "RSTA",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RST2"
+      "description": "Register A active-high asynchronous reset; clears all four stages."
     },
     {
       "id": "7",
-      "name": "D2",
+      "name": "DA",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D2"
+      "description": "Register A serial data input."
     },
     {
       "id": "8",
       "name": "VSS",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin VSS"
+      "description": "Ground reference."
     },
     {
       "id": "9",
-      "name": "D1",
-      "type": "digital",
+      "name": "CLKA",
+      "type": "clock",
       "direction": "input",
-      "description": "Pin D1"
+      "description": "Register A clock; rising edges shift serial data one stage."
     },
     {
       "id": "10",
-      "name": "RST1",
+      "name": "QB3",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RST1"
+      "direction": "output",
+      "description": "Register B parallel output, stage 4 of four."
     },
     {
       "id": "11",
-      "name": "Q1A",
+      "name": "QB2",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin Q1A"
+      "direction": "output",
+      "description": "Register B parallel output, stage 3 of four."
     },
     {
       "id": "12",
-      "name": "Q1B",
+      "name": "QB1",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin Q1B"
+      "direction": "output",
+      "description": "Register B parallel output, stage 2 of four."
     },
     {
       "id": "13",
-      "name": "Q1C",
+      "name": "QB0",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin Q1C"
+      "direction": "output",
+      "description": "Register B parallel output, stage 1 of four."
     },
     {
       "id": "14",
-      "name": "Q1D",
+      "name": "RSTB",
       "type": "digital",
       "direction": "input",
-      "description": "Pin Q1D"
+      "description": "Register B active-high asynchronous reset; clears all four stages."
     },
     {
       "id": "15",
-      "name": "CLK1",
-      "type": "clock",
+      "name": "DB",
+      "type": "digital",
       "direction": "input",
-      "description": "Pin CLK1"
+      "description": "Register B serial data input."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive CMOS supply input."
     }
   ],
   "layout": {

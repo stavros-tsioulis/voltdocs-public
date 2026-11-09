@@ -17,34 +17,32 @@ Found bare on QFN-32 packages and packaged inside **ESP-01**, **ESP-12F**, **Nod
 | **ADC Channel** | 10-bit ADC channel ($0\text{V} \dots 1.0\text{V}$ raw IC input) |
 | **Package** | 32-pin QFN ($5 \times 5\text{ mm}$) / ESP-12F Module |
 
-## Pinout (ESP-12F Module Form Factor)
+## Pinout (ESP-12F module)
+
+The diagram shows the 16 side pins of the Ai-Thinker ESP-12F, viewed from above. The module also has six pads connected to its onboard SPI flash; leave those flash signals to the module hardware. Pin numbers and functions follow the [Ai-Thinker ESP-12F specification](https://docs.ai-thinker.com/_media/esp8266/docs/esp-12f_product_specification_en.pdf).
 
 ```pinout
 module
 ```
 
-
-```
-                       ┌─────────────┐
-                [REST] │             │ [ADC  ] (A0 - 10-bit ADC)
-                 [CH_PD]│   ESP-12F   │ [EN   ] (Chip Enable)
-                 [GPIO16]│  ESP8266EX  │ [GPIO14] (HSPI_CLK)
-                 [GPIO14]│             │ [GPIO12] (HSPI_MISO)
-                 [GPIO12]│             │ [GPIO13] (HSPI_MOSI)
-                 [GPIO13]│             │ [VCC  ] (3.3V)
-                 [VCC   ]│             │ [CS0  ]
-                 [CS0   ]│             │ [MISO ]
-                 [MISO  ]│             │ [GPIO9 ]
-                 [GPIO9 ]│             │ [GPIO10]
-                 [GPIO10]│             │ [MOSI ]
-                 [MOSI  ]│             │ [SCLK ]
-                 [SCLK  ]│             │ [GND  ]
-                 [GND   ]│             │ [GPIO15] (Boot Pin - Pull LOW)
-                 [GPIO2 ]│             │ [GPIO0 ] (Boot Pin - Flashing)
-                 [GPIO4 ]│             │ [GPIO5 ]
-                 [RXD0  ]│             │ [TXD0  ]
-                       └─────────────┘
-```
+| Pin | Signal | Function |
+|---|---|---|
+| 1 | `RST` | Reset pin (Active LOW, pull HIGH for normal operation) |
+| 2 | `ADC` | 10-bit ADC channel A0 (0V to 1.0V max) |
+| 3 | `EN / CH_PD` | Chip Enable (Active HIGH, pull HIGH with 10k resistor to run) |
+| 4 | `GPIO16` | GPIO 16 / Deep Sleep wake-up pin (Connect to RST for auto-wake) |
+| 5 | `GPIO14` | GPIO 14 / HSPI_CLK |
+| 6 | `GPIO12` | GPIO 12 / HSPI_MISO |
+| 7 | `GPIO13` | GPIO 13 / HSPI_MOSI / UART0 CTS |
+| 8 | `VCC` | Main supply voltage (3.0V to 3.6V DC, 3.3V nominal) |
+| 9 | `GND` | Ground reference (0 V) |
+| 10 | `GPIO15` | GPIO 15 / HSPI_CS / Boot strapping pin (Must be pulled LOW to boot) |
+| 11 | `GPIO2` | GPIO 2 / UART1 TX / Boot strapping pin (Must be pulled HIGH to boot) |
+| 12 | `GPIO0` | GPIO 0 / Boot strapping pin (LOW = Flashing mode, HIGH = Normal boot) |
+| 13 | `GPIO4` | GPIO 4 / I2C SDA |
+| 14 | `GPIO5` | GPIO 5 / I2C SCL |
+| 15 | `RXD0` | GPIO 3 / UART0 RXD |
+| 16 | `TXD0` | GPIO 1 / UART0 TXD |
 
 ## Specifications
 

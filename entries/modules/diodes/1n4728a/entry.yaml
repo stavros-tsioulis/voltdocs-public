@@ -1,13 +1,33 @@
-id: diodes.1n4728a
+id: diode.zener.1n4728a
 revision: "1.0.0"
-title: "1N4728A"
-category: diodes
-status: draft
-summary: "3.3V/1W zener, first/lowest of the standard 1W zener ladder, repeatedly cited across sources."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N4728A — 3.3 V, 1000 mW Zener diode"
+category: diodes/zener
+tags: [1n4728a, diode, zener, axial, voltage-reference, shunt-regulator]
+status: published
+summary: >-
+  3.3 V nominal axial Zener diode with ±5% voltage tolerance at 76 mA
+  test current and 1000 mW power rating under the specified thermal conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown; verify other vendors separately)
+  package: Onsemi axial lead case 017AH
+  diode_type: Zener diode
+  nominal_zener_voltage_v: 3.3
+  min_zener_voltage_at_test_current_v: 3.135
+  max_zener_voltage_at_test_current_v: 3.465
+  zener_test_current_ma: 76
+  max_zener_impedance_at_test_current_ohm: 10
+  max_power_dissipation_mw: 1000
+highlights:
+  - nominal_zener_voltage_v
+  - zener_test_current_ma
+  - max_zener_impedance_at_test_current_ohm
+  - max_power_dissipation_mw
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/1n4736at-d.pdf" }

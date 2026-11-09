@@ -7,59 +7,56 @@
       "name": "BS",
       "type": "analog",
       "direction": "input",
-      "description": "Pin BS"
+      "description": "High-side gate drive bootstrap pin (10nF cap between BS and SW)"
     },
     {
       "id": "2",
       "name": "IN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin IN"
+      "description": "Power supply input (+4.75V to +23V DC)"
     },
     {
       "id": "3",
       "name": "SW",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
-      "description": "Pin SW"
+      "type": "power",
+      "direction": "power-out",
+      "description": "Switch node output connecting internal high-side and low-side MOSFETs to inductor"
     },
     {
       "id": "4",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground reference (connected to exposed pad underneath)"
     },
     {
       "id": "5",
       "name": "FB",
       "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Feedback input pin ($0.925\\text{V}$ reference voltage)"
     },
     {
       "id": "6",
       "name": "COMP",
       "type": "analog",
       "direction": "input",
-      "description": "Pin COMP"
+      "description": "Error amplifier compensation node for loop stability"
     },
     {
       "id": "7",
       "name": "EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin EN"
+      "description": "Enable input pin (High = ON, Low = OFF)"
     },
     {
       "id": "8",
       "name": "SS",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SS"
+      "description": "Soft-start pin (capacitor to GND sets soft-start timing)"
     }
   ],
   "layout": {

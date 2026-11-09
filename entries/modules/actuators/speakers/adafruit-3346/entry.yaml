@@ -1,13 +1,33 @@
 id: actuators.speakers.adafruit-3346
 revision: "1.0.0"
-title: "Adafruit 3346"
+title: "Adafruit 3346 — Raspberry Pi I²S Stereo Speaker Bonnet"
 category: actuators/speakers
-status: draft
-summary: "Popular Raspberry Pi audio add-on kit central to many Pi audio hobby builds."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Raspberry Pi 40-pin audio bonnet with two I²S class-D amplifier channels, each supporting a 4–8 Ω speaker up to 3 W. Uses GPIO18, GPIO19, and GPIO21 for digital audio."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Adafruit
+  product_id: 3346
+  board_type: Raspberry Pi stereo I²S speaker amplifier bonnet
+  output_channels: 2
+  maximum_output_power_w_per_channel: 3
+  supported_speaker_impedance_ohm: 4-8
+  interface: I²S on GPIO18, GPIO19, GPIO21
+  connector: Raspberry Pi 2x20 header
+highlights:
+  - output_channels
+  - maximum_output_power_w_per_channel
+  - supported_speaker_impedance_ohm
+  - interface
 body: index.md
 pinouts:
   - id: ic
+    title: Used Pi header signals and speaker outputs
     path: pinouts/ic.json
+assets:
+  - id: product
+    kind: reference
+    location: { type: external, url: "https://www.adafruit.com/product/3346" }
+  - id: guide
+    kind: reference
+    location: { type: external, url: "https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi/pinouts" }

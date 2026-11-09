@@ -7,62 +7,56 @@
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Logic reference ground ($0\\text{ V}$)"
     },
     {
       "id": "2",
       "name": "IN2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin IN2"
+      "description": "Control logic / PWM input 2"
     },
     {
       "id": "3",
       "name": "IN1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin IN1"
+      "description": "Control logic / PWM input 1"
     },
     {
       "id": "4",
       "name": "ILIM",
       "type": "digital",
       "direction": "input",
-      "description": "Pin ILIM"
+      "description": "Current limit setting terminal; connect resistor $R_{ILIM}$ to `GND`"
     },
     {
       "id": "5",
       "name": "VM",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VM"
+      "description": "Motor power supply input ($+6.5\\text{ V}$ to $+45.0\\text{ V}$)"
     },
     {
       "id": "6",
       "name": "OUT1",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT1"
+      "type": "analog",
+      "direction": "output",
+      "description": "Full-bridge output 1"
     },
     {
       "id": "7",
       "name": "PGND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin PGND"
+      "description": "High-current power ground return"
     },
     {
       "id": "8",
       "name": "OUT2",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT2"
+      "type": "analog",
+      "direction": "output",
+      "description": "Full-bridge output 2"
     }
   ],
   "layout": {

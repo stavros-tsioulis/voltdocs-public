@@ -4,28 +4,39 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "GND (black)",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Black wire: supply return and controller signal ground reference."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "name": "V+ (red)",
+      "type": "power",
+      "direction": "power-in",
+      "voltage": {
+        "min": 4.0,
+        "max": 6.0
+      },
+      "description": "Red wire: regulated 4–6 V servo supply."
+    },
+    {
+      "id": "3",
+      "name": "SIGNAL (white)",
+      "type": "digital",
+      "direction": "input",
+      "description": "White wire: 50 Hz position-control servo pulse input."
     }
   ],
   "layout": {
-    "package": "ic",
+    "package": "module",
     "sides": {
-      "left": [
-        "1"
-      ],
-      "right": [
-        "2"
+      "bottom": [
+        "1",
+        "2",
+        "3"
       ]
-    }
+    },
+    "label": "900-00005"
   }
 }

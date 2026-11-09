@@ -20,9 +20,9 @@ Operating over an input voltage range of **6.0V to 30.0V DC**, the PT4115 incorp
 
 ```
              ┌───┴───┐
-        SW  1│ 1   5 │ CSN (Sense Input)
+        SW  1│ 1   5 │ VIN (+6V to +30V)
        GND  2│       │
-       DIM  3│ PT4115│ 4 VIN (+6V to +30V)
+       DIM  3│ PT4115│ 4 CSN (Sense Input)
              └───────┘
 ```
 
@@ -31,17 +31,17 @@ Operating over an input voltage range of **6.0V to 30.0V DC**, the PT4115 incorp
 | 1 | `SW` | Output | Internal MOSFET Switch Drain (Connect to Freewheeling Schottky Diode & Inductor) |
 | 2 | `GND` | Power | Ground Reference (0 V) |
 | 3 | `DIM` | Input | Multi-function Control Pin (Open = 100% LED Current; Low = Shutdown; PWM or DC Analog Input) |
-| 4 | `VIN` | Power | Power Supply Input (+6.0V to +30.0V DC) |
-| 5 | `CSN` | Input | High-Side Current Sense Input (Connect sense resistor $R_S$ between `VIN` and `CSN`) |
+| 4 | `CSN` | Input | High-Side Current Sense Input (Connect sense resistor $R_S$ between `VIN` and `CSN`) |
+| 5 | `VIN` | Power | Power Supply Input (+6.0V to +30.0V DC) |
 
 ## High-Side Buck LED Application Circuit
 
 ```
-  +6V to +30V DC Supply ───┬─── [Pin 4: VIN]
+  +6V to +30V DC Supply ───┬─── [Pin 5: VIN]
                            │
                    [Sense Resistor R_S]
                            │
-                           ├─── [Pin 5: CSN] ───► ( + ) High-Power LED String
+                           ├─── [Pin 4: CSN] ───► ( + ) High-Power LED String
                            │                             │
                       [PT4115]                           └─── [Inductor L1 (68µH)] ───┬─── [Pin 1: SW]
                            │                                                           │

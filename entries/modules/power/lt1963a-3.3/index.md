@@ -19,9 +19,13 @@ With a low dropout voltage of **$340\text{ mV}$ at full $1.5\text{ A}$ load** an
 
 ## Pinout (TO-263-5 / DDPAK-5 Package)
 
+```pinout
+ic
+```
+
 ```
         ┌──────────────────┐
-        │   LT1963A-3.3    │  (Top View)
+        │   LT1963A-3.3    │  (Front View)
         └─┬──┬──┬──┬──┬────┘
           1  2  3  4  5
 ```
@@ -33,6 +37,8 @@ With a low dropout voltage of **$340\text{ mV}$ at full $1.5\text{ A}$ load** an
 | 3 | `GND` | Ground reference connection (Solder large tab to ground plane) |
 | 4 | `OUT` | Regulated $+3.3\text{V}$ output pin (Bypass with $\ge 10\mu\text{F}$ capacitor) |
 | 5 | `SENSE` | Output voltage sense pin (Connect directly to Pin 4 / load rail) |
+
+This five-lead DD-Pak pin order follows the [Analog Devices LT1963A datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/lt1963a.pdf). The tab is connected to GND.
 
 ## Specifications
 

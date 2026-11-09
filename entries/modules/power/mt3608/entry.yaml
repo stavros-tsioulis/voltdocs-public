@@ -12,9 +12,9 @@ fields:
   ic_part_numbers: [MT3608, MT3608-SOT23-6]
   package: SOT23-6 / Adjustable Boost Breakout Module
   regulator_type: Step-Up (Boost) DC-DC Converter
-  input_voltage_v_min: 2.0
+  input_voltage_v_min: 2.5
   input_voltage_v_max: 24.0
-  output_voltage_v_min: 2.0
+  output_voltage_v_min: 2.5
   output_voltage_v_max: 28.0
   output_current_a_max: 2.0
   switching_frequency_mhz: 1.2
@@ -32,13 +32,13 @@ highlights:
   - switching_frequency_mhz
   - efficiency_pct
 pinouts:
-  - id: module
-    path: pinouts/module.json
+  - id: ic
+    path: pinouts/ic.json
 body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.components-store.com/datasheet/49-MT3608.pdf" }
+    location: { type: external, url: "https://cdn.ozdisan.com/public/product/assets/MT3608-Rev3.1.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.aerosemi.com" }

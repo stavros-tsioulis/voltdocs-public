@@ -1,13 +1,36 @@
 id: actuators.relays.g3mb-202p
 revision: "1.0.0"
-title: "G3MB-202P"
+title: "G3MB-202P — Zero-Cross AC Solid-State Relay"
 category: actuators/relays
-status: draft
-summary: "The SSR chip underlying most Chinese Arduino SSR modules; referenced directly and via numerous module products built around it (SainSmart, Keyestudio, Grove, Numato Lab, czh-labs, plus G3MC-202P sibling)."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Discontinued Omron four-terminal zero-cross SSR for 75–264 VAC loads, 0.1–2 A load current and a 4–6 VDC control input."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Omron
+  ic_part_numbers: [G3MB-202P]
+  control_voltage_min_vdc: 4
+  control_voltage_max_vdc: 6
+  load_voltage_min_vac: 75
+  load_voltage_max_vac: 264
+  load_current_min_a: 0.1
+  load_current_max_a_at_25c: 2
+  switching: zero-cross AC
+  package: 4-terminal through-hole SIP
+highlights:
+  - control_voltage_min_vdc
+  - control_voltage_max_vdc
+  - load_voltage_min_vac
+  - load_voltage_max_vac
+  - load_current_max_a_at_25c
 body: index.md
 pinouts:
   - id: ic
+    title: Bottom-view terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.electronicaembajadores.com/Datos/pdf1/rl/rl31/g3mb_0609-298620.pdf" }
+  - id: discontinuation
+    kind: reference
+    location: { type: external, url: "https://components.omron.com/us-en/technical-support/product-discontinuation" }

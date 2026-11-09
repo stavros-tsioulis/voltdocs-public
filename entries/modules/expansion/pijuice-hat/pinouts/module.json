@@ -1,31 +1,336 @@
 {
-  "version": "1",
-  "title": "PiJuice HAT Pinout",
-  "orientation": "horizontal",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "1",
+      "name": "3V3",
+      "type": "power",
+      "direction": "passive",
+      "description": "Raspberry Pi 3.3 V rail available through the stacking connector."
+    },
+    {
+      "id": "2",
       "name": "5V",
-      "type": "power-out",
-      "description": "Supplies regulated 5.2V DC power from battery boost converter to Pi"
+      "type": "power",
+      "direction": "passive",
+      "description": "Shared 5 V rail; PiJuice can supply the Raspberry Pi from its battery or accept power from this rail."
     },
     {
-      "number": 2,
+      "id": "3",
+      "name": "GPIO2 / SDA1",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "I2C SDA between the Raspberry Pi and the PiJuice controller (default address 0x14)."
+    },
+    {
+      "id": "4",
+      "name": "5V",
+      "type": "power",
+      "direction": "passive",
+      "description": "Shared 5 V rail; PiJuice can supply the Raspberry Pi from its battery or accept power from this rail."
+    },
+    {
+      "id": "5",
+      "name": "GPIO3 / SCL1",
+      "type": "clock",
+      "direction": "input",
+      "description": "I2C clock from the Raspberry Pi to the PiJuice controller."
+    },
+    {
+      "id": "6",
       "name": "GND",
-      "type": "power-in",
-      "description": "Common ground reference"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Shared ground reference through the HAT stacking connector."
     },
     {
-      "number": 3,
-      "name": "SDA",
-      "type": "inout",
-      "description": "I2C Data line (0x14 address)"
+      "id": "7",
+      "name": "GPIO4",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
     },
     {
-      "number": 4,
-      "name": "SCL",
-      "type": "input",
-      "description": "I2C Clock line"
+      "id": "8",
+      "name": "GPIO14 / TXD",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "9",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Shared ground reference through the HAT stacking connector."
+    },
+    {
+      "id": "10",
+      "name": "GPIO15 / RXD",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "11",
+      "name": "GPIO17",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "12",
+      "name": "GPIO18",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "13",
+      "name": "GPIO27",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "14",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Shared ground reference through the HAT stacking connector."
+    },
+    {
+      "id": "15",
+      "name": "GPIO22",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "16",
+      "name": "GPIO23",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "17",
+      "name": "3V3",
+      "type": "power",
+      "direction": "passive",
+      "description": "Raspberry Pi 3.3 V rail available through the stacking connector."
+    },
+    {
+      "id": "18",
+      "name": "GPIO24",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "19",
+      "name": "GPIO10 / MOSI",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "20",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Shared ground reference through the HAT stacking connector."
+    },
+    {
+      "id": "21",
+      "name": "GPIO9 / MISO",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "22",
+      "name": "GPIO25",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "23",
+      "name": "GPIO11 / SCLK",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "24",
+      "name": "GPIO8 / CE0",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "25",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Shared ground reference through the HAT stacking connector."
+    },
+    {
+      "id": "26",
+      "name": "GPIO7 / CE1",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "27",
+      "name": "GPIO0 / ID_SD",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "HAT identification EEPROM data; PiJuice documentation marks this line reusable after identification."
+    },
+    {
+      "id": "28",
+      "name": "GPIO1 / ID_SC",
+      "type": "clock",
+      "direction": "input",
+      "description": "HAT identification EEPROM clock; PiJuice documentation marks this line reusable after identification."
+    },
+    {
+      "id": "29",
+      "name": "GPIO5",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "30",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Shared ground reference through the HAT stacking connector."
+    },
+    {
+      "id": "31",
+      "name": "GPIO6",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "32",
+      "name": "GPIO12",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "33",
+      "name": "GPIO13",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "34",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Shared ground reference through the HAT stacking connector."
+    },
+    {
+      "id": "35",
+      "name": "GPIO19",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "36",
+      "name": "GPIO16",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "37",
+      "name": "GPIO26",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "38",
+      "name": "GPIO20",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
+    },
+    {
+      "id": "39",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Shared ground reference through the HAT stacking connector."
+    },
+    {
+      "id": "40",
+      "name": "GPIO21",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Raspberry Pi GPIO passed through by the PiJuice stacking header; PiJuice does not use it."
     }
-  ]
+  ],
+  "layout": {
+    "package": "module",
+    "sides": {
+      "left": [
+        "1",
+        "3",
+        "5",
+        "7",
+        "9",
+        "11",
+        "13",
+        "15",
+        "17",
+        "19",
+        "21",
+        "23",
+        "25",
+        "27",
+        "29",
+        "31",
+        "33",
+        "35",
+        "37",
+        "39"
+      ],
+      "right": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18",
+        "20",
+        "22",
+        "24",
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40"
+      ]
+    },
+    "label": "PiJuice HAT P1"
+  }
 }

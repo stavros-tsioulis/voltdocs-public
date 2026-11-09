@@ -1,65 +1,77 @@
 {
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
-  "title": "W5500 Ethernet Module Pinout",
+  "pins": [
+    {
+      "id": "1",
+      "name": "VCC / 3V3",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Module Power Input (+3.3V to +5V DC)"
+    },
+    {
+      "id": "2",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground Reference (0V)"
+    },
+    {
+      "id": "3",
+      "name": "MISO / SO",
+      "type": "bus",
+      "direction": "output",
+      "description": "SPI Serial Data Output (MISO)"
+    },
+    {
+      "id": "4",
+      "name": "MOSI / SI",
+      "type": "bus",
+      "direction": "input",
+      "description": "SPI Serial Data Input (MOSI)"
+    },
+    {
+      "id": "5",
+      "name": "SCLK / CLK",
+      "type": "clock",
+      "direction": "input",
+      "description": "SPI Serial Clock Input (up to 80 MHz)"
+    },
+    {
+      "id": "6",
+      "name": "SCS / CS",
+      "type": "digital",
+      "direction": "input",
+      "description": "Active-Low SPI Chip Select Input"
+    },
+    {
+      "id": "7",
+      "name": "RST / RSTn",
+      "type": "digital",
+      "direction": "input",
+      "description": "Active-Low Reset Input"
+    },
+    {
+      "id": "8",
+      "name": "INT / INTn",
+      "type": "digital",
+      "direction": "output",
+      "description": "Active-Low Interrupt Output"
+    }
+  ],
   "layout": {
     "package": "module",
-    "bottom": [
-      {
-        "designator": "1",
-        "name": "VCC / 3V3",
-        "type": "power",
-        "direction": "power-in",
-        "description": "Module Power Input (+3.3V to +5V DC)"
-      },
-      {
-        "designator": "2",
-        "name": "GND",
-        "type": "ground",
-        "direction": "power-in",
-        "description": "Ground Reference (0V)"
-      },
-      {
-        "designator": "3",
-        "name": "MISO / SO",
-        "type": "bus",
-        "direction": "output",
-        "description": "SPI Serial Data Output (MISO)"
-      },
-      {
-        "designator": "4",
-        "name": "MOSI / SI",
-        "type": "bus",
-        "direction": "input",
-        "description": "SPI Serial Data Input (MOSI)"
-      },
-      {
-        "designator": "5",
-        "name": "SCLK / CLK",
-        "type": "clock",
-        "direction": "input",
-        "description": "SPI Serial Clock Input (up to 80 MHz)"
-      },
-      {
-        "designator": "6",
-        "name": "SCS / CS",
-        "type": "digital",
-        "direction": "input",
-        "description": "Active-Low SPI Chip Select Input"
-      },
-      {
-        "designator": "7",
-        "name": "RST / RSTn",
-        "type": "digital",
-        "direction": "input",
-        "description": "Active-Low Reset Input"
-      },
-      {
-        "designator": "8",
-        "name": "INT / INTn",
-        "type": "digital",
-        "direction": "output",
-        "description": "Active-Low Interrupt Output"
-      }
-    ]
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    }
   }
 }

@@ -1,13 +1,18 @@
 id: interface.connectors.deans-connector
 revision: "1.0.0"
-title: "Deans connector (T-plug)"
+title: "Deans Ultra Plug / T-plug"
 category: interface/connectors
-status: draft
-summary: "Classic high-current T-connector widely used for RC car/plane LiPo battery packs; still common for legacy battery compatibility."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Compact two-contact RC power connector format; genuine Deans Ultra Plug and T-plug clones must be checked for fit and electrical performance."
+updatedAt: "2026-11-09"
+fields:
+  conductors: 2
+  connection_type: "mating RC power plug pair"
+  polarity: "set by wiring and housing marks"
+highlights: [conductors, connection_type, polarity]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference-1
+    kind: reference
+    title: W. S. Deans Ultra Plug product family
+    location: { type: external, url: "https://www.wsdeans.com/collections/ultra-plug" }

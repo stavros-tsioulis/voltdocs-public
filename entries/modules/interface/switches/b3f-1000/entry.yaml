@@ -2,12 +2,23 @@ id: interface.switches.b3f-1000
 revision: "1.0.0"
 title: "B3F-1000"
 category: interface/switches
-status: draft
-summary: "6x6mm through-hole tactile switch, the canonical reference design used across countless hobbyist PCBs; represents dozens of cross-brand equivalents (PTS645, KSC221GLFS, EVQ-P7A01P, TL1105, SKRPACE010, 1825910-6, Adafruit 367, SparkFun COM-97700, KY-004, etc.)."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Omron 6 × 6 mm through-hole, momentary SPST-NO tactile switch with a 0.98 N nominal operating force."
+updatedAt: "2026-11-09"
+fields:
+  contact_form: "SPST-NO, momentary"
+  body_size_mm: "6 × 6"
+  operating_force_n_nominal: 0.98
+  rated_voltage_v_dc_max: 24
+  rated_current_ma_max: 50
+  durability_operations_min: 1000000
+highlights: [contact_form, body_size_mm, operating_force_n_nominal, rated_current_ma_max, durability_operations_min]
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: reference
+    title: Omron B3F tactile switch datasheet
+    location: { type: external, url: "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf" }

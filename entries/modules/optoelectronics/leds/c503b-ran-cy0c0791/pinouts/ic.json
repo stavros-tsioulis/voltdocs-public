@@ -5,14 +5,14 @@
     {
       "id": "1",
       "name": "A",
-      "type": "passive",
+      "type": "other",
       "direction": "bidirectional",
       "description": "Anode"
     },
     {
       "id": "2",
       "name": "K",
-      "type": "passive",
+      "type": "other",
       "direction": "bidirectional",
       "description": "Cathode"
     }

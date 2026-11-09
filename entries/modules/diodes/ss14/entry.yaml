@@ -1,13 +1,32 @@
-id: diodes.ss14
+id: diode.rectifier.ss14
 revision: "1.0.0"
-title: "SS14"
-category: diodes
-status: draft
-summary: "1A/40V SMA Schottky, ubiquitous on SMD hobby PCBs for reverse-voltage protection and DC-DC circuits; cited repeatedly."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "SS14 — 1 A, 40 V Schottky barrier rectifier"
+category: diodes/rectifiers
+tags: [ss14, diode, rectifier, schottky, surface-mount]
+status: published
+summary: >-
+  SMA (DO-214AC) Schottky barrier rectifier rated for 40 V repetitive peak reverse voltage and
+  1 A average forward current under the datasheet's thermal conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Vishay General Semiconductor (ratings shown)
+  package: SMA (DO-214AC)
+  diode_type: Schottky barrier rectifier
+  repetitive_peak_reverse_voltage_v: 40
+  average_forward_current_a: 1
+  max_forward_voltage_v: 0.5
+  forward_voltage_test_current_a: 1
+  nonrepetitive_peak_surge_current_a: 40
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - average_forward_current_a
+  - max_forward_voltage_v
+  - nonrepetitive_peak_surge_current_a
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.vishay.com/docs/88746/ss12.pdf" }

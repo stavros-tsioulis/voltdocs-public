@@ -7,56 +7,56 @@
       "name": "PB5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB5"
+      "description": "Active-LOW Reset / `ADC0` / `PCINT5` / `dW` (debugWIRE)"
     },
     {
       "id": "2",
       "name": "PB3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB3"
+      "description": "`ADC3` / External Clock Input (`CLKI`) / `PCINT3`"
     },
     {
       "id": "3",
       "name": "PB4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB4"
+      "description": "`ADC2` / Clock Output (`CLKO`) / `PCINT4`"
     },
     {
       "id": "4",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Common Ground reference ($0\\text{ V}$)"
     },
     {
       "id": "5",
       "name": "PB0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB0"
+      "description": "`MOSI` (ISP) / `OC0A` (PWM Output 0) / `AIN0` / `PCINT0`"
     },
     {
       "id": "6",
       "name": "PB1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB1"
+      "description": "`MISO` (ISP) / `OC0B` (PWM Output 1) / `AIN1` / `PCINT1`"
     },
     {
       "id": "7",
       "name": "PB2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB2"
+      "description": "`SCK` (ISP) / `ADC1` / `T0` (Timer Clock) / `PCINT2`"
     },
     {
       "id": "8",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Supply Voltage ($+1.8\\text{ V}$ to $+5.5\\text{ V}$ DC)"
     }
   ],
   "layout": {

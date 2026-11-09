@@ -30,7 +30,7 @@ package
 | 3 | `VSS` | Power | Ground connection (0V) |
 | 4 | `DIN` | Data Input | Serial NRZ control data input from MCU or previous LED |
 
-> [!INFO] Package orientation: The notch or bevel on one corner of the 5050 package indicates Pin 1 (`VDD`). Ground is Pin 3 (`VSS`).
+This pinout follows the [Opsco SK6812 Rev. 02 5050 datasheet](https://www.pololu.com/file/0J1233/sk6812_datasheet.pdf), viewed from above: pins 1 and 2 are on the left, and pins 4 and 3 are on the right. Other SK6812 package variants can use different pin assignments; check the exact part's datasheet before making a footprint.
 
 ## Key parameters
 
@@ -51,8 +51,8 @@ Control data is transmitted as a stream of NRZ pulses. Each bit is represented b
 
 - **T0H (0-bit High time):** 0.3 µs ± 0.15 µs
 - **T0L (0-bit Low time):** 0.9 µs ± 0.15 µs
-- **T1H (1-bit High time):** 0.9 µs ± 0.15 µs
-- **T1L (1-bit Low time):** 0.3 µs ± 0.15 µs
+- **T1H (1-bit High time):** 0.6 µs ± 0.15 µs
+- **T1L (1-bit Low time):** 0.6 µs ± 0.15 µs
 - **TRESET (Reset Low time):** > 80 µs
 
 For RGBW models, each pixel consumes 32 bits of data in **G-R-B-W** order (8 bits Green, 8 bits Red, 8 bits Blue, 8 bits White). For standard RGB models, each pixel consumes 24 bits in **G-R-B** order.
@@ -60,25 +60,12 @@ For RGBW models, each pixel consumes 32 bits of data in **G-R-B-W** order (8 bit
 ## Typical circuits
 
 ```
-       +5V DC Power
-           |
-     +-----+------+---------------+---------+
-     |            |               |         |
-   100nF        100nF           100nF     1000uF
-     |            |               |         |
-    GND          GND             GND       GND
-     |            |               |         |
-     +-----+------+---------------+---------+
-           |                      |
-      +----+----+            +----+----+
-      | 1     3 |            | 1     3 |
-      | VDD VSS |            | VDD VSS |
-      | SK6812  |            | SK6812  |
-MCU ->| 4     2 |----------->| 4     2 |------> DOUT to next pixel
-GPIO  | DIN DOUT|            | DIN DOUT|
- (330R)|         |            |         |
-      +---------+            +---------+
+MCU GPIO -- 330 Ω -- DIN (4) [SK6812] DOUT (2) -- DIN (4) [SK6812] DOUT (2) --> next pixel
++5 V ---------------- VDD (1) [pixel 1] ------------ VDD (1) [pixel 2]
+GND ----------------- VSS (3) [pixel 1] ------------ VSS (3) [pixel 2]
 ```
+
+Place a 100 nF capacitor between VDD and VSS at each pixel and a bulk capacitor across the strip's supply input.
 
 > [!WARNING] Always place a 330 Ω to 470 Ω resistor in series on the `DIN` line near the first LED to prevent voltage spikes from damaging the input pin. Place a 100 nF ceramic decoupling capacitor across `VDD` and `VSS` near every LED, and a 1000 µF bulk electrolytic capacitor across the main +5V power rail.
 

@@ -1,0 +1,33 @@
+id: actuators.buzzers.dfr0032
+revision: "1.0.0"
+title: "DFR0032 — Gravity digital buzzer module"
+category: actuators/buzzers
+tags: [dfr0032, dfrobot, gravity, digital-buzzer, sound-module, ph2-0]
+status: published
+summary: "DFRobot Gravity buzzer module with a three-pin PH2.0 connector: signal, 5 V supply, and ground; a transistor switches the on-board sounder from logic pulses."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: DFRobot
+  sku: DFR0032
+  module_type: digitally controlled buzzer module
+  rated_supply_v_dc: 5
+  connector: 3-pin PH2.0 Gravity-style
+  signal_type: logic pulse input
+  onboard_driver: 8050 transistor
+  interfaces: [digital signal, power, ground]
+highlights: [module_type, rated_supply_v_dc, connector, signal_type, onboard_driver]
+body: index.md
+pinouts:
+  - id: ic
+    title: J1 PH2.0 connector, schematic numbering
+    path: pinouts/ic.json
+assets:
+  - id: wiki
+    kind: reference
+    location: { type: external, url: "https://wiki.dfrobot.com/dfr0032" }
+  - id: schematic
+    kind: reference
+    location: { type: external, url: "https://dfimg.dfrobot.com/wiki/17038/DFR0032_digital-buzzer-module_schematics_v1.0.pdf" }
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://www.dfrobot.com/product-84.html" }

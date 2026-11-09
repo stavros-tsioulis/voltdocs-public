@@ -44,9 +44,9 @@ Equipped with an internal **dual capacitive charge-pump voltage generator**, the
 | 9 | `R2OUT` | TTL Out | Receiver 2 Output (Connect to MCU RXD) |
 | 10 | `T2IN` | TTL In | Transmitter 2 Input (Connect to MCU TXD) |
 | 11 | `T1IN` | TTL In | Transmitter 1 Input (Connect to MCU TXD) |
-| 12 | `T1OUT` | RS-232 Out | Transmitter 1 Output (Connect to RS-232 DB9 Pin 2/3) |
+| 12 | `R1OUT` | TTL Out | Receiver 1 Output (Connect to MCU RXD) |
 | 13 | `R1IN` | RS-232 In | Receiver 1 Input (Connect to RS-232 DB9 Pin 3/2) |
-| 14 | `R1OUT` | TTL Out | Receiver 1 Output (Connect to MCU RXD) |
+| 14 | `T1OUT` | RS-232 Out | Transmitter 1 Output (Connect to RS-232 DB9 Pin 2/3) |
 | 15 | `GND` | Ground | Ground reference (0 V) |
 | 16 | `VCC` | Power | Positive supply input (+5.0 V DC) |
 

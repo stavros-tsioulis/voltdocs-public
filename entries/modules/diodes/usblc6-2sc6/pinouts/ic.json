@@ -4,45 +4,45 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "I/O 1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin 1"
+      "description": "First side of protected data line 1; paired internally with pin 6."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 2"
+      "name": "GND",
+      "type": "power",
+      "direction": "passive",
+      "description": "Ground return for the protection array."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "I/O 2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin 3"
+      "description": "First side of protected data line 2; paired internally with pin 4."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "I/O 2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin 4"
+      "description": "Second side of protected data line 2; paired internally with pin 3."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 5"
+      "name": "VBUS",
+      "type": "power",
+      "direction": "passive",
+      "description": "USB positive bus or positive protection rail."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "I/O 1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin 6"
+      "description": "Second side of protected data line 1; paired internally with pin 1."
     }
   ],
   "layout": {

@@ -1,13 +1,39 @@
 id: passives.capacitors.1uf-ceramic
-revision: "1.0.0"
-title: "1µF ceramic (X7R)"
+revision: 1.0.0
+title: 1µF ceramic (X7R)
 category: passives/capacitors
-status: draft
-summary: "Increasingly recommended over 100nF for modern IC decoupling due to lower impedance at typical logic frequencies."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: Generic 1 µF ceramic capacitor for local decoupling and filtering; package-specific voltage, tolerance,
+  and operating limits must be checked on the chosen part.
+updatedAt: '2026-11-09'
+fields:
+  capacitor_type: ceramic
+  capacitance_pf: 1000000
+  capacitance_nf: 1000.0
+  capacitance_uf: 1.0
+  polarized: false
+highlights:
+- capacitor_type
+- capacitance_uf
+- polarized
 body: index.md
 pinouts:
-  - id: ic
-    path: pinouts/ic.json
+- id: ic
+  path: pinouts/ic.json
+tags:
+- capacitor
+- ceramic
+- generic
+assets:
+- id: application-guidance
+  kind: reference
+  title: Murata ceramic capacitor DC bias FAQ
+  location:
+    type: external
+    url: https://www.murata.com/support/faqs/capacitor/ceramiccapacitor/char/0005
+- id: value-code
+  kind: reference
+  title: TDK three-digit capacitance code
+  location:
+    type: external
+    url: https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/specification/mlccspec_serial_en.pdf

@@ -7,112 +7,112 @@
       "name": "Q12",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q12"
+      "description": "Binary ripple-counter stage 12 output; clock frequency divided by 4096."
     },
     {
       "id": "2",
       "name": "Q6",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q6"
+      "description": "Binary ripple-counter stage 6 output; clock frequency divided by 64."
     },
     {
       "id": "3",
       "name": "Q5",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q5"
+      "description": "Binary ripple-counter stage 5 output; clock frequency divided by 32."
     },
     {
       "id": "4",
       "name": "Q7",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q7"
+      "description": "Binary ripple-counter stage 7 output; clock frequency divided by 128."
     },
     {
       "id": "5",
       "name": "Q4",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q4"
+      "description": "Binary ripple-counter stage 4 output; clock frequency divided by 16."
     },
     {
       "id": "6",
       "name": "Q3",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q3"
+      "description": "Binary ripple-counter stage 3 output; clock frequency divided by 8."
     },
     {
       "id": "7",
       "name": "Q2",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q2"
+      "description": "Binary ripple-counter stage 2 output; clock frequency divided by 4."
     },
     {
       "id": "8",
       "name": "VSS",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin VSS"
+      "description": "Ground reference."
     },
     {
       "id": "9",
       "name": "Q1",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q1"
+      "description": "Binary ripple-counter stage 1 output; clock frequency divided by 2."
     },
     {
       "id": "10",
       "name": "CLK'",
       "type": "clock",
       "direction": "input",
-      "description": "Pin CLK'"
+      "description": "Clock input; negative transitions advance the binary count."
     },
     {
       "id": "11",
       "name": "RST",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RST"
+      "description": "Active-high asynchronous reset; clears all counter outputs."
     },
     {
       "id": "12",
       "name": "Q9",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q9"
+      "description": "Binary ripple-counter stage 9 output; clock frequency divided by 512."
     },
     {
       "id": "13",
       "name": "Q8",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q8"
+      "description": "Binary ripple-counter stage 8 output; clock frequency divided by 256."
     },
     {
       "id": "14",
       "name": "Q10",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q10"
+      "description": "Binary ripple-counter stage 10 output; clock frequency divided by 1024."
     },
     {
       "id": "15",
       "name": "Q11",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q11"
+      "description": "Binary ripple-counter stage 11 output; clock frequency divided by 2048."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive CMOS supply input."
     }
   ],
   "layout": {

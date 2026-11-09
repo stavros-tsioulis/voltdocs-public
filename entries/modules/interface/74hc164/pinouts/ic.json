@@ -7,98 +7,98 @@
       "name": "A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A"
+      "description": "Serial data input A (internally AND-gated with B)"
     },
     {
       "id": "2",
       "name": "B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin B"
+      "description": "Serial data input B (internally AND-gated with A)"
     },
     {
       "id": "3",
       "name": "QA",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QA"
+      "description": "Parallel output stage 0 (first bit loaded)"
     },
     {
       "id": "4",
       "name": "QB",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QB"
+      "description": "Parallel output stage 1"
     },
     {
       "id": "5",
       "name": "QC",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QC"
+      "description": "Parallel output stage 2"
     },
     {
       "id": "6",
       "name": "QD",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QD"
+      "description": "Parallel output stage 3"
     },
     {
       "id": "7",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference ($0\\text{ V}$)"
     },
     {
       "id": "8",
       "name": "CLK",
       "type": "clock",
       "direction": "input",
-      "description": "Pin CLK"
+      "description": "Clock input (Data shifts on rising edge $\\uparrow$)"
     },
     {
       "id": "9",
       "name": "CLR'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CLR'"
+      "description": "Master clear (Active-LOW asynchronous reset; clears all outputs to `LOW`)"
     },
     {
       "id": "10",
       "name": "QE",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QE"
+      "description": "Parallel output stage 4"
     },
     {
       "id": "11",
       "name": "QF",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QF"
+      "description": "Parallel output stage 5"
     },
     {
       "id": "12",
       "name": "QG",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QG"
+      "description": "Parallel output stage 6"
     },
     {
       "id": "13",
       "name": "QH",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QH"
+      "description": "Parallel output stage 7 (last bit)"
     },
     {
       "id": "14",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply voltage ($+2.0\\text{ V}$ to $+6.0\\text{ V}$)"
     }
   ],
   "layout": {

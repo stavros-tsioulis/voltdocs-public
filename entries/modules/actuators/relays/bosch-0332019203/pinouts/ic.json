@@ -3,53 +3,54 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "id": "85",
+      "name": "85 · COIL",
+      "type": "other",
+      "direction": "passive",
+      "description": "One end of the 24 V DC coil; no internal suppression is listed."
     },
     {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "id": "86",
+      "name": "86 · COIL",
+      "type": "other",
+      "direction": "passive",
+      "description": "Other end of the 24 V DC coil."
     },
     {
-      "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "id": "30",
+      "name": "30 · COM",
+      "type": "other",
+      "direction": "passive",
+      "description": "Common feed of the normally open 20 A contact."
     },
     {
-      "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "id": "87-1",
+      "name": "87 · NO A",
+      "type": "other",
+      "direction": "passive",
+      "description": "First terminal marked 87; connects to 30 when the coil energizes. This is not 87a."
     },
     {
-      "id": "5",
-      "name": "Pin 5",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 5"
+      "id": "87-2",
+      "name": "87 · NO B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Second terminal marked 87; same switched output as the other 87 blade."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1",
-        "2"
+        "85",
+        "86"
       ],
       "right": [
-        "5",
-        "4",
-        "3"
+        "87-1",
+        "87-2",
+        "30"
       ]
-    }
+    },
+    "label": "Functional Bosch blade designations; see catalog photo reference G for physical layout"
   }
 }

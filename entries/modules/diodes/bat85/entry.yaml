@@ -1,13 +1,29 @@
-id: diodes.bat85
+id: diode.schottky.bat85
 revision: "1.0.0"
-title: "BAT85"
-category: diodes
-status: draft
-summary: "Popular low-Vf (<0.5V) small Schottky used in RF detectors and pedal reverse-polarity protection."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "BAT85 — 30 V Schottky diode"
+category: diodes/schottky
+tags: [bat85, diode, schottky, axial, low-forward-voltage]
+status: published
+summary: >-
+  DO-34 (SOD68) small-signal Schottky diode rated for 30 V reverse voltage and 200 mA average forward current under the manufacturer’s conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Nexperia (ratings shown)
+  package: DO-34 (SOD68)
+  diode_type: Schottky barrier diode
+  max_reverse_voltage_v: 30
+  max_average_forward_current_ma: 200
+  max_forward_voltage_at_10ma_v: 0.4
+  max_reverse_leakage_ua: 2
+highlights:
+  - max_reverse_voltage_v
+  - max_forward_voltage_at_10ma_v
+  - max_reverse_leakage_ua
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://assets.nexperia.com/documents/data-sheet/BAT85.pdf" }

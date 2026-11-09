@@ -1,13 +1,36 @@
 id: actuators.ky-012
 revision: "1.0.0"
-title: "KY-012"
+title: "KY-012 — active piezo buzzer module"
 category: actuators
-status: draft
-summary: "Ubiquitous 3-pin active buzzer breakout that sounds a fixed tone just by driving the signal pin HIGH; represents HW-512, HCM1201X."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+tags: [ky-012, joy-it, active-buzzer, piezo, sound-module]
+status: published
+summary: "Joy-IT SensorKit KY-012 active piezo module: applying 3.3–5 V between its S and ground pins produces a fixed tone near 2.5 kHz."
+updatedAt: "2026-11-09"
+fields:
+  documented_variant: Joy-IT SensorKit KY-012
+  drive_type: built-in oscillator, DC control
+  operating_voltage_min_v: 3.3
+  operating_voltage_max_v: 5
+  current_ma_max: 30
+  tone_frequency_hz_nominal: 2500
+  tone_frequency_tolerance_hz: 300
+  sound_output_db_min: 85
+  operating_temp_min_c: -20
+  operating_temp_max_c: 70
+  board_length_mm: 19
+  board_width_mm: 15.5
+  board_height_mm: 11
+  connector: 3-pin header marked S, +, −
+highlights: [drive_type, operating_voltage_min_v, operating_voltage_max_v, current_ma_max, tone_frequency_hz_nominal]
 body: index.md
 pinouts:
   - id: ic
+    title: Joy-IT KY-012 three-pin header
     path: pinouts/ic.json
+assets:
+  - id: vendor-guide
+    kind: reference
+    location: { type: external, url: "https://www.sensorkit.joy-it.net/en/sensors/ky-012" }
+  - id: vendor-manual
+    kind: reference
+    location: { type: external, url: "https://joy-it.net/files/files/Produkte/COM-KY012APB/COM-KY012APB_Manual_2024-05-06.pdf" }

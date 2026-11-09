@@ -1,13 +1,33 @@
-id: diodes.1n5817
+id: diode.schottky.1n5817
 revision: "1.0.0"
-title: "1N5817"
-category: diodes
-status: draft
-summary: "20V/1A Schottky with very low Vf, common in polarity-protection and pedal circuits, cited repeatedly."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N5817 — 20 V, 1 A Schottky rectifier diode"
+category: diodes/schottky
+tags: [1n5817, diode, schottky, rectifier, axial, low-forward-voltage, polarity-protection]
+status: published
+summary: >-
+  Axial Schottky rectifier rated for 20 V peak repetitive reverse voltage
+  and 1 A average rectified forward current under the datasheet conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown; 1N58xx parts have other vendors)
+  package: Axial lead, onsemi case 59-10
+  diode_type: Schottky barrier rectifier
+  peak_repetitive_reverse_voltage_vrrm_v: 20
+  rms_reverse_voltage_vrms_v: 14
+  average_rectified_forward_current_a: 1
+  one_cycle_forward_surge_current_a: 25
+  max_forward_voltage_at_1a_v: 0.45
+  max_reverse_current_at_25c_ma: 1
+highlights:
+  - peak_repetitive_reverse_voltage_vrrm_v
+  - average_rectified_forward_current_a
+  - one_cycle_forward_surge_current_a
+  - max_forward_voltage_at_1a_v
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/1n5817-d.pdf" }

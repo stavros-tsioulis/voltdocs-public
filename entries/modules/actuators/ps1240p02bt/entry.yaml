@@ -1,13 +1,35 @@
 id: actuators.ps1240p02bt
 revision: "1.0.0"
-title: "PS1240P02BT"
+title: "PS1240P02BT — 12.2 mm passive piezoelectric buzzer"
 category: actuators
-status: draft
-summary: "Classic through-hole 12mm piezo element sold as Adafruit #160 and used in countless Arduino tone() tutorials; represents PS1240P02CT3, PS1240P02, PS1240P02BT-R1."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+tags: [ps1240p02bt, tdk, buzzer, piezoelectric, passive, through-hole]
+status: published
+summary: "TDK two-terminal, externally driven piezoelectric buzzer with a 4 kHz rated test frequency and 70 dB(A) minimum sound pressure at 10 cm under specified drive conditions."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: TDK
+  part_number: PS1240P02BT
+  drive_type: externally driven piezoelectric
+  rated_input_v_0_p: 3
+  rated_frequency_hz: 4000
+  maximum_input_v_0_p: 30
+  sound_pressure_min_dba_10cm: 70
+  diameter_mm: 12.2
+  body_height_mm: 6.5
+  terminal_pitch_mm: 5
+  operating_temp_min_c: -10
+  operating_temp_max_c: 70
+  package: two-pin through-hole cylindrical body
+highlights: [drive_type, rated_input_v_0_p, rated_frequency_hz, sound_pressure_min_dba_10cm, diameter_mm]
 body: index.md
 pinouts:
   - id: ic
+    title: Two piezo terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://product.tdk.com/en/system/files/dam/doc/product/sw_piezo/sw_piezo/piezo-buzzer/catalog/piezoelectronic_buzzer_ps_en.pdf" }
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://product.tdk.com/en/search/sw_piezo/sw_piezo/piezo-buzzer/info?part_no=PS1240P02BT" }

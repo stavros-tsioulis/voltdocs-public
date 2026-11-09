@@ -1,25 +1,37 @@
 {
-  "version": "1",
-  "title": "2N3906 TO-92 PNP Transistor Pinout",
-  "orientation": "vertical",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "1",
       "name": "Emitter",
-      "type": "power-in",
-      "description": "Emitter terminal (Connect to +VCC positive power rail)"
+      "type": "analog",
+      "direction": "passive",
+      "description": "Current-carrying terminal."
     },
     {
-      "number": 2,
+      "id": "2",
       "name": "Base",
-      "type": "input",
-      "description": "Base control terminal (Pull LOW to turn ON, via series base resistor)"
+      "type": "analog",
+      "direction": "input",
+      "description": "Control terminal; use a base resistor to limit drive current."
     },
     {
-      "number": 3,
+      "id": "3",
       "name": "Collector",
-      "type": "output",
-      "description": "Collector terminal (High-side load output connection, max -200mA)"
+      "type": "analog",
+      "direction": "passive",
+      "description": "Current-carrying terminal."
     }
-  ]
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
+  }
 }

@@ -2,54 +2,15 @@
   "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
   "pins": [
-    {
-      "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
-    },
-    {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
-    },
-    {
-      "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
-    },
-    {
-      "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
-    },
-    {
-      "id": "5",
-      "name": "Pin 5",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 5"
-    }
+    { "id": "coil-a", "name": "COIL A", "type": "other", "direction": "passive", "description": "One terminal of the nonpolarized 5 V, 70 Ω coil." },
+    { "id": "com", "name": "COM", "type": "other", "direction": "passive", "description": "Moving contact; connects to NC with the coil off and NO with the coil energized." },
+    { "id": "coil-b", "name": "COIL B", "type": "other", "direction": "passive", "description": "Other terminal of the nonpolarized coil." },
+    { "id": "nc", "name": "NC", "type": "other", "direction": "passive", "description": "Normally closed contact; connected to COM with the coil off." },
+    { "id": "no", "name": "NO", "type": "other", "direction": "passive", "description": "Normally open contact; connected to COM when the coil is energized." }
   ],
   "layout": {
     "package": "ic",
-    "sides": {
-      "left": [
-        "1",
-        "2"
-      ],
-      "right": [
-        "5",
-        "4",
-        "3"
-      ]
-    }
+    "sides": { "left": ["coil-a", "com", "coil-b"], "right": ["nc", "no"] },
+    "label": "SRD-05VDC-SL-C functional terminals; verify orientation against bottom view"
   }
 }

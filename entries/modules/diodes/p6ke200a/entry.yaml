@@ -1,13 +1,36 @@
-id: diodes.p6ke200a
+id: diode.tvs.p6ke200a
 revision: "1.0.0"
-title: "P6KE200A"
-category: diodes
-status: draft
-summary: "200V through-hole P6KE TVS for high-voltage transient suppression."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "P6KE200A — 171 V standoff, 600 W TVS diode"
+category: diodes/tvs
+tags: [p6ke200a, tvs, diode, surge-protection, unidirectional, p6ke]
+status: published
+summary: >-
+  Unidirectional DO-15 axial TVS with 171 V maximum working standoff,
+  190–210 V breakdown at 1 mA, and 600 W peak pulse rating
+  for the specified 10/1000 µs waveform.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Littelfuse (ratings shown)
+  package: DO-15 axial
+  tvs_type: Unidirectional transient voltage suppressor
+  maximum_reverse_standoff_voltage_v: 171
+  minimum_breakdown_voltage_v: 190
+  maximum_breakdown_voltage_v: 210
+  breakdown_test_current_ma: 1
+  maximum_clamping_voltage_v: 274
+  peak_pulse_current_at_clamping_a: 2.2
+  peak_pulse_power_w: 600
+highlights:
+  - maximum_reverse_standoff_voltage_v
+  - minimum_breakdown_voltage_v
+  - maximum_clamping_voltage_v
+  - peak_pulse_current_at_clamping_a
+  - peak_pulse_power_w
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_p6ke_datasheet.pdf.pdf" }

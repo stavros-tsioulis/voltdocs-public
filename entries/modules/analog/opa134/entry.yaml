@@ -24,7 +24,7 @@ fields:
   interfaces: [Single Op-Amp Terminals (+IN, -IN, OUT, Offset Trim)]
 highlights:
   - supply_voltage_v_min
-  - supply_voltage_max_v
+  - supply_voltage_v_max
   - input_bias_current_pa
   - thd_plus_n_pct
   - input_noise_voltage_nv_hz

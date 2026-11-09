@@ -7,21 +7,21 @@
       "name": "OUT",
       "type": "power",
       "direction": "power-out",
-      "description": "Pin OUT"
+      "description": "Regulated $+3.3\\text{ V}$ DC output (Requires minimum $1.0\\ \\mu\\text{F}$ capacitor)"
     },
     {
       "id": "2",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Common system ground reference ($0\\text{ V}$)"
     },
     {
       "id": "3",
       "name": "IN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin IN"
+      "description": "Unregulated DC input ($+3.8\\text{ V}$ to $+30.0\\text{ V}$)"
     }
   ],
   "layout": {

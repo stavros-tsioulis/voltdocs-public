@@ -1,13 +1,33 @@
 id: actuators.relays.ssr-25da
 revision: "1.0.0"
-title: "SSR-25DA"
+title: "Fotek SSR-25DA — DC-Controlled AC Solid-State Relay"
 category: actuators/relays
-status: draft
-summary: "Extremely common panel-mount hobby SSR for AC load control (heaters, 3D-printer beds); represents the Fotek DA family (SSR-10DA/40DA/60DA/80DA/100DA, SSR-25DD)."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Panel-mount, zero-cross single-phase AC solid-state relay with a polarized DC input on terminals 3/4 and an AC load path on terminals 1/2. Fotek rates the SSR-25DA for 25 A with adequate heat sinking."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Fotek
+  part_number: SSR-25DA
+  relay_type: zero-cross DC-input AC-output solid-state relay
+  dc_control_voltage_v: 4-32
+  ac_load_voltage_v: 24-380
+  rated_load_current_a: 25
+  terminal_count: 4
+  mounting: panel mount with heat sink
+highlights:
+  - relay_type
+  - dc_control_voltage_v
+  - ac_load_voltage_v
+  - rated_load_current_a
 body: index.md
 pinouts:
   - id: ic
+    title: Numbered input and AC load terminals
     path: pinouts/ic.json
+assets:
+  - id: product
+    kind: reference
+    location: { type: external, url: "https://www.fotek.com.tw/en-gb/product/801" }
+  - id: catalog
+    kind: datasheet
+    location: { type: external, url: "https://photosensor.com.tw/Catalogue/SSR%20Series.pdf" }

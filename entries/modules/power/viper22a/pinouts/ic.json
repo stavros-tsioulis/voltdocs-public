@@ -33,41 +33,29 @@
     {
       "id": "5",
       "name": "DRAIN",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
+      "type": "power",
+      "direction": "power-out",
       "description": "Pin DRAIN"
     },
     {
       "id": "6",
       "name": "DRAIN",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
+      "type": "power",
+      "direction": "power-out",
       "description": "Pin DRAIN"
     },
     {
       "id": "7",
       "name": "DRAIN",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
+      "type": "power",
+      "direction": "power-out",
       "description": "Pin DRAIN"
     },
     {
       "id": "8",
       "name": "DRAIN",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
+      "type": "power",
+      "direction": "power-out",
       "description": "Pin DRAIN"
     }
   ],

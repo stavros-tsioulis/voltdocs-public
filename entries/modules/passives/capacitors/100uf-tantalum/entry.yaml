@@ -1,13 +1,30 @@
 id: passives.capacitors.100uf-tantalum
-revision: "1.0.0"
-title: "100µF tantalum"
+revision: 1.0.0
+title: 100µF tantalum
 category: passives/capacitors
-status: draft
-summary: "Top value in typical tantalum assortment kits, used where electrolytics are too bulky."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: Generic 100 µF tantalum capacitor for compact bulk decoupling where the selected part meets surge and voltage
+  requirements; package-specific voltage, tolerance, and operating limits must be checked on the chosen part.
+updatedAt: '2026-11-09'
+fields:
+  capacitor_type: tantalum
+  capacitance_pf: 100000000
+  capacitance_nf: 100000.0
+  capacitance_uf: 100.0
+  polarized: true
+highlights:
+- capacitor_type
+- capacitance_uf
+- polarized
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+tags:
+- capacitor
+- tantalum
+- generic
+assets:
+- id: application-guidance
+  kind: reference
+  title: KEMET tantalum and polymer capacitor FAQs
+  location:
+    type: external
+    url: https://www.kemet.com/en/us/capacitors/polymer/tantalum-polymer-faqs.html

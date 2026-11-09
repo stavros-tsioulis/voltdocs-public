@@ -1,13 +1,32 @@
-id: diodes.bav21
+id: diode.switching.bav21
 revision: "1.0.0"
-title: "BAV21"
-category: diodes
-status: draft
-summary: "250V/250mA switching diode, a higher-voltage 1N4148-class part used on hobby SMD boards."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "BAV21 — 250 V switching diode"
+category: diodes/switching
+tags: [bav21, diode, silicon, switching, axial, high-voltage]
+status: published
+summary: >-
+  Single high-voltage switching diode in DO-35 (DO-204AH); 250 V repetitive reverse rating,
+  250 mA continuous forward-current rating, and 50 ns reverse recovery under test conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Vishay Semiconductors (ratings shown)
+  package: DO-35 (DO-204AH)
+  diode_type: single high-voltage switching diode
+  repetitive_peak_reverse_voltage_v: 250
+  max_continuous_forward_current_ma: 250
+  max_forward_voltage_at_100ma_v: 1.0
+  max_reverse_recovery_time_ns: 50
+  max_package_power_dissipation_mw: 500
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - max_continuous_forward_current_ma
+  - max_forward_voltage_at_100ma_v
+  - max_reverse_recovery_time_ns
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.vishay.com/docs/85543/bav17.pdf" }

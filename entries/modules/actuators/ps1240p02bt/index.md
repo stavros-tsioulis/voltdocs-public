@@ -1,53 +1,40 @@
+# PS1240P02BT piezoelectric buzzer
+
 ## Overview
 
-Classic through-hole 12mm piezo element sold as Adafruit #160 and used in countless Arduino tone() tutorials; represents PS1240P02CT3, PS1240P02, PS1240P02BT-R1.
+The TDK PS1240P02BT is a two-terminal, through-hole piezoelectric sounder. It has **no internal oscillator**: an external circuit must apply an alternating waveform to make a tone. TDK specifies its sound output with a 4 kHz rectangular waveform. Use the exact part number when checking dimensions and acoustic ratings; the thinner PS1240P02CT3 is a separate part with different specifications.
 
 ## Quick reference
 
-| | |
+| Parameter | PS1240P02BT |
 |---|---|
-| **Type** | |
-| **Coil / drive voltage** | |
-| **Contact / load rating** | |
-| **Actuation** | |
+| Technology | Externally driven piezoelectric buzzer, TDK PS series |
+| Rated test drive | 3 V<sub>0–p</sub> rectangular wave at 4 kHz |
+| Sound pressure | At least 70 dB(A) at 10 cm under the rated test conditions |
+| Maximum input | 30 V<sub>0–p</sub>, **without DC bias** |
+| Operating temperature | −10 to +70 °C |
+| Body size | Ø12.2 ± 0.5 mm × 6.5 ± 0.5 mm |
+| Terminal pitch | 5 mm |
 
-## Terminals & contacts
+The 70 dB(A) figure is a minimum measured at 4 kHz and 3 V<sub>0–p</sub> rectangular drive, at 25 ± 5 °C and 60 ± 10% relative humidity. It is not a guaranteed output at every frequency or voltage.
 
-| Terminal | Function |
-|---|---|
-| | |
+## Terminals and drive
 
-## Electrical specifications
+The two leads connect across the piezo element. TDK's catalog drawing does not assign a plus or minus function to either lead; the terminal labels in this entry identify the two connections, not electrical polarity. Apply the drive waveform **between** them. A steady DC supply will not generate a continuous tone.
 
-| Parameter | Value | Unit | Notes |
-|---|---|---|---|
-| Coil voltage | | V | |
-| Coil current / resistance | | | |
-| Contact rating | | A @ V | |
-
-## Mechanical specifications
-
-| Parameter | Value | Unit |
-|---|---|---|
-| Dimensions | | mm |
-| Mounting | | |
-| Actuation force / travel | | |
-
-## Drive requirements
-
-> [!WARNING]
-
-## Wiring
-
-```
+```text
+oscillator / driver output ── PIEZO_A  [ PS1240P02BT ]  PIEZO_B ── driver return
 ```
 
-## Lifetime & ratings
+For a simple low-voltage demonstration, a timer or microcontroller output can generate an approximately 4 kHz square wave with the other lead at circuit ground, provided the output's voltage and current limits are respected. A dedicated driver or push-pull circuit may be needed for a louder tone. Keep the voltage across the buzzer within TDK's 30 V<sub>0–p</sub> maximum, with no DC bias; check the driver's own limits separately.
 
-## Common mistakes
+## Mechanical and application notes
 
-- 
+The cylindrical body is intended for through-hole mounting with two pins on 5 mm pitch. TDK lists wave soldering for this part. Sound level depends on the drive frequency, waveform, voltage, and mounting, so tune the circuit acoustically if a particular alert sound is needed. The catalog provides frequency-versus-sound-pressure curves for sine and rectangular drive.
 
-## Notes
+Do not substitute the PS1240P02CT3 specifications: that variant has a 3.5 mm body height and a different specified minimum sound pressure. Do not assume a generic “PS1240” listing identifies this exact BT version.
 
-- 
+## Sources
+
+- [TDK PS1240P02BT product page](https://product.tdk.com/en/search/sw_piezo/sw_piezo/piezo-buzzer/info?part_no=PS1240P02BT)
+- [TDK PS series piezoelectric buzzer catalog, PS1240P02BT page](https://product.tdk.com/en/system/files/dam/doc/product/sw_piezo/sw_piezo/piezo-buzzer/catalog/piezoelectronic_buzzer_ps_en.pdf)

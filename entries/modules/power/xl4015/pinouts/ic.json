@@ -5,40 +5,37 @@
     {
       "id": "1",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference; keep this connection clear of high-current switch return paths."
     },
     {
       "id": "2",
       "name": "FB",
       "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Output feedback input, 1.25 V nominal threshold."
     },
     {
       "id": "3",
       "name": "SW",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
-      "description": "Pin SW"
+      "type": "power",
+      "direction": "output",
+      "description": "Power switch output to the inductor and catch diode; metal tab is connected here."
     },
     {
       "id": "4",
       "name": "VC",
-      "type": "digital",
+      "type": "power",
       "direction": "input",
-      "description": "Pin VC"
+      "description": "Internal regulator bypass pin; connect a 1 \u00b5F capacitor to VIN."
     },
     {
       "id": "5",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Input supply, 8 V to 36 V."
     }
   ],
   "layout": {

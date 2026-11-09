@@ -1,13 +1,34 @@
-id: diodes.1n4004
+id: diode.rectifier.1n4004
 revision: "1.0.0"
-title: "1N4004"
-category: diodes
-status: draft
-summary: "400V/1A member, repeatedly cited specifically for reverse-current/polarity protection in Arduino/DIY projects."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N4004 — 400 V, 1 A standard rectifier diode"
+category: diodes/rectifier
+tags: [1n4004, diode, rectifier, silicon, do-41, flyback, reverse-polarity]
+status: published
+summary: >-
+  Axial silicon rectifier rated for 400 V repetitive peak reverse voltage and
+  1 A average rectified current. The polarity band marks the cathode.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown; 1N400x is a multi-vendor family)
+  package: Axial lead, onsemi case 59-10 (DO-41 outline)
+  diode_type: Standard recovery silicon rectifier
+  peak_repetitive_reverse_voltage_vrrm_v: 400
+  rms_reverse_voltage_vrms_v: 280
+  average_rectified_forward_current_a: 1.0
+  non_repetitive_peak_surge_current_a: 30
+  max_instantaneous_forward_voltage_v: 1.1
+  max_reverse_current_at_25c_ua: 10
+  junction_temperature_range_c: -65 to 150
+highlights:
+  - peak_repetitive_reverse_voltage_vrrm_v
+  - average_rectified_forward_current_a
+  - non_repetitive_peak_surge_current_a
+  - max_instantaneous_forward_voltage_v
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/1n4001-d.pdf" }

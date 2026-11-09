@@ -1,13 +1,17 @@
 id: interface.connectors.jst-gh
 revision: "1.0.0"
-title: "JST GH (1.25mm)"
+title: "JST GH (1.25 mm)"
 category: interface/connectors
-status: draft
-summary: "Compact locking connector for battery/board-to-board links in small consumer devices and FPV gear, and Pixhawk telemetry/GPS leads."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "1.25 mm pitch locking crimp wire-to-board connector family for compact signal and low-current power harnesses."
+updatedAt: "2026-11-09"
+fields:
+  pitch_mm: 1.25
+  connection: wire-to-board
+highlights: [pitch_mm, connection]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference-1
+    kind: reference
+    title: JST GH series datasheet
+    location: { type: external, url: "https://www.jst.com/wp-content/uploads/2025/06/eGH.pdf" }

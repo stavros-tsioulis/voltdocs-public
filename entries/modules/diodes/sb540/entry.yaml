@@ -1,13 +1,32 @@
-id: diodes.sb540
+id: diode.rectifier.sb540
 revision: "1.0.0"
-title: "SB540"
-category: diodes
-status: draft
-summary: "5A/40V Schottky in DO-201, used for higher-current DIY power supplies."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "SB540 — 5 A, 40 V Schottky barrier rectifier"
+category: diodes/rectifiers
+tags: [sb540, diode, rectifier, schottky, axial]
+status: published
+summary: >-
+  DO-201AD axial Schottky barrier rectifier rated for 40 V repetitive peak reverse voltage and
+  5 A average forward current under the datasheet's thermal conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Diodes Incorporated (ratings shown)
+  package: DO-201AD axial
+  diode_type: Schottky barrier rectifier
+  repetitive_peak_reverse_voltage_v: 40
+  average_forward_current_a: 5
+  max_forward_voltage_v: 0.55
+  forward_voltage_test_current_a: 5
+  nonrepetitive_peak_surge_current_a: 150
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - average_forward_current_a
+  - max_forward_voltage_v
+  - nonrepetitive_peak_surge_current_a
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.diodes.com/datasheet/download/SB540.pdf" }

@@ -4,52 +4,53 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "COIL A",
+      "type": "other",
+      "direction": "passive",
+      "description": "One end of the non-polarized 5 V, 47 Ω relay coil."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "name": "NC",
+      "type": "other",
+      "direction": "passive",
+      "description": "Normally closed contact; connected to COM pin 4 while the coil is de-energized."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "name": "NO",
+      "type": "other",
+      "direction": "passive",
+      "description": "Normally open contact; connected to COM pin 4 when the coil is energized."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "name": "COM",
+      "type": "other",
+      "direction": "passive",
+      "description": "Common contact; switches between NC pin 2 and NO pin 3."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 5"
+      "name": "COIL B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Other end of the non-polarized 5 V, 47 Ω relay coil."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
-      "left": [
+      "top": [
         "1",
-        "2"
-      ],
-      "right": [
-        "5",
-        "4",
+        "2",
         "3"
+      ],
+      "bottom": [
+        "5",
+        "4"
       ]
-    }
+    },
+    "label": "G2R-1 (bottom view)"
   }
 }

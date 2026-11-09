@@ -33,7 +33,7 @@ By adjusting a single external resistor connected to the `VCO` frequency pin (Pi
 
 | Pin | Name | Description |
 |---|---|---|
-| 1 | `VCC` | Digital $+5.0\text{V}$ power supply input |
+| 1 | `VCC` | Analog $+5.0\text{V}$ power supply input |
 | 2 | `REF` | Analog reference voltage output ($\frac{1}{2} V_{CC}$) |
 | 3 | `AGND` | Analog ground reference |
 | 4 | `DGND` | Digital ground reference |

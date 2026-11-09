@@ -1,25 +1,37 @@
 {
-  "version": "1",
-  "title": "SW-420 Breakout Module Pinout",
-  "orientation": "horizontal",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "1",
       "name": "VCC",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Supply power input (+3.3 V to +5.0 V DC)"
     },
     {
-      "number": 2,
+      "id": "2",
       "name": "GND",
-      "type": "power-in",
+      "type": "ground",
+      "direction": "passive",
       "description": "Ground reference (0 V)"
     },
     {
-      "number": 3,
+      "id": "3",
       "name": "DO",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "LM393 digital output (Low = Stationary, High = Vibrating)"
     }
-  ]
+  ],
+  "layout": {
+    "package": "module",
+    "sides": {
+      "top": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
+  }
 }

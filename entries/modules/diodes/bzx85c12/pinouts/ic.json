@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "name": "K",
+      "type": "other",
+      "direction": "passive",
+      "description": "Cathode: banded axial lead; connect toward the positive node for reverse-biased Zener operation."
     },
     {
       "id": "2",
-      "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "name": "A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Anode: unbanded axial lead; connect toward ground in a positive shunt regulator."
     }
   ],
   "layout": {

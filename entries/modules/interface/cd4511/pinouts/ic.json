@@ -5,126 +5,114 @@
     {
       "id": "1",
       "name": "B",
-      "type": "analog",
-      "direction": [
-        "digital",
-        "input"
-      ],
-      "description": "Pin B"
+      "type": "digital",
+      "direction": "input",
+      "description": "BCD input bit 1 (B); A is least significant."
     },
     {
       "id": "2",
       "name": "C",
-      "type": "analog",
-      "direction": [
-        "digital",
-        "input"
-      ],
-      "description": "Pin C"
+      "type": "digital",
+      "direction": "input",
+      "description": "BCD input bit 2 (C); A is least significant."
     },
     {
       "id": "3",
       "name": "LT'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin LT'"
+      "description": "Active-low lamp test; low turns on all seven outputs."
     },
     {
       "id": "4",
       "name": "BI'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin BI'"
+      "description": "Active-low blanking input; low turns off all seven outputs."
     },
     {
       "id": "5",
       "name": "LE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin LE"
+      "description": "Latch enable; high stores the BCD code, low passes input changes through."
     },
     {
       "id": "6",
       "name": "D",
-      "type": "analog",
-      "direction": [
-        "digital",
-        "input"
-      ],
-      "description": "Pin D"
+      "type": "digital",
+      "direction": "input",
+      "description": "BCD input bit 3 (D); A is least significant."
     },
     {
       "id": "7",
       "name": "A",
-      "type": "analog",
-      "direction": [
-        "digital",
-        "input"
-      ],
-      "description": "Pin A"
+      "type": "digital",
+      "direction": "input",
+      "description": "BCD input bit 0 (A); A is least significant."
     },
     {
       "id": "8",
       "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
     },
     {
       "id": "9",
       "name": "e",
       "type": "digital",
       "direction": "output",
-      "description": "Pin e"
+      "description": "Active-high output for display segment e."
     },
     {
       "id": "10",
       "name": "d",
       "type": "digital",
       "direction": "output",
-      "description": "Pin d"
+      "description": "Active-high output for display segment d."
     },
     {
       "id": "11",
       "name": "c",
       "type": "digital",
       "direction": "output",
-      "description": "Pin c"
+      "description": "Active-high output for display segment c."
     },
     {
       "id": "12",
       "name": "b",
       "type": "digital",
       "direction": "output",
-      "description": "Pin b"
+      "description": "Active-high output for display segment b."
     },
     {
       "id": "13",
       "name": "a",
       "type": "digital",
       "direction": "output",
-      "description": "Pin a"
+      "description": "Active-high output for display segment a."
     },
     {
       "id": "14",
       "name": "g",
       "type": "digital",
       "direction": "output",
-      "description": "Pin g"
+      "description": "Active-high output for display segment g."
     },
     {
       "id": "15",
       "name": "f",
       "type": "digital",
       "direction": "output",
-      "description": "Pin f"
+      "description": "Active-high output for display segment f."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive CMOS supply input."
     }
   ],
   "layout": {

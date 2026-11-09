@@ -4,17 +4,24 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "name": "A1",
+      "type": "other",
+      "direction": "passive",
+      "description": "Anode of first Schottky leg; current flows toward common cathode pin 2."
     },
     {
       "id": "2",
       "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "type": "other",
+      "direction": "passive",
+      "description": "Common cathode shared by both legs; tied to the center lead in AiT TO-220 drawing."
+    },
+    {
+      "id": "3",
+      "name": "A2",
+      "type": "other",
+      "direction": "passive",
+      "description": "Anode of second Schottky leg; current flows toward common cathode pin 2."
     }
   ],
   "layout": {
@@ -24,7 +31,8 @@
         "1"
       ],
       "right": [
-        "2"
+        "2",
+        "3"
       ]
     }
   }

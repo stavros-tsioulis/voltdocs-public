@@ -1,0 +1,174 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "VBAT",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Backup-domain supply input."
+    },
+    {
+      "id": "2",
+      "name": "PC13",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PC13 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "3",
+      "name": "PC14",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PC14 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "4",
+      "name": "PC15",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PC15 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "5",
+      "name": "PA0",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA0 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "6",
+      "name": "PA1",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA1 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "7",
+      "name": "PA2",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA2 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "8",
+      "name": "PA3",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA3 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "9",
+      "name": "PA4",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA4 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "10",
+      "name": "PA5",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA5 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "11",
+      "name": "PA6",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA6 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "12",
+      "name": "PA7",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA7 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "13",
+      "name": "PB0",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB0 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "14",
+      "name": "PB1",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB1 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "15",
+      "name": "PB10",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB10 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "16",
+      "name": "PB11",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB11 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "17",
+      "name": "NRST",
+      "type": "digital",
+      "direction": "input",
+      "description": "Active-low MCU reset input."
+    },
+    {
+      "id": "18",
+      "name": "3.3V",
+      "type": "power",
+      "direction": "passive",
+      "description": "Regulated 3.3 V board rail."
+    },
+    {
+      "id": "19",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
+    },
+    {
+      "id": "20",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
+    }
+  ],
+  "layout": {
+    "package": "module",
+    "sides": {
+      "top": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    "label": "Edge header 1"
+  }
+}

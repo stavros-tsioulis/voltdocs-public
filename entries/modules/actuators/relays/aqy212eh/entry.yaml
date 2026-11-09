@@ -1,13 +1,33 @@
 id: actuators.relays.aqy212eh
 revision: "1.0.0"
-title: "AQY212EH"
+title: "AQY212EH — PhotoMOS 1 Form A Relay"
 category: actuators/relays
-status: draft
-summary: "Popular PhotoMOS SSR IC for bounce-free low-power signal switching; represents AQY210EH, AQY221N2S."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Panasonic DIP4 PhotoMOS normally-open relay with LED input, 48 V recommended load voltage and 0.55 A continuous load-current rating."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Panasonic
+  ic_part_numbers: [AQY212EH]
+  contact_form: 1 Form A
+  recommended_load_voltage_max_v: 48
+  absolute_max_load_voltage_v: 60
+  continuous_load_current_a: 0.55
+  input_led_operate_current_max_ma: 3
+  on_resistance_max_ohm: 2.5
+  io_isolation_voltage_vrms: 5000
+  package: DIP-4 through-hole
+highlights:
+  - contact_form
+  - recommended_load_voltage_max_v
+  - continuous_load_current_a
+  - input_led_operate_current_max_ma
+  - on_resistance_max_ohm
 body: index.md
 pinouts:
   - id: ic
+    title: DIP-4 connections
     path: pinouts/ic.json
+assets:
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy212eh" }

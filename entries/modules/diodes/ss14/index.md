@@ -1,39 +1,48 @@
 ## Overview
 
-1A/40V SMA Schottky, ubiquitous on SMD hobby PCBs for reverse-voltage protection and DC-DC circuits; cited repeatedly.
+The **SS14** is a Schottky barrier rectifier in a **SMA (DO-214AC)** package. The Vishay General Semiconductor datasheet rates it for **40 V repetitive peak reverse voltage** and **1 A average forward current** under its stated temperature and mounting conditions. It can be used for freewheel path, low-voltage rectifier, or polarity protection when its current, heat, and reverse-voltage margins fit the circuit.
 
 ## Quick reference
 
-| | |
-|---|---|
-| **Type** | |
-| **Forward voltage** `Vf` | |
-| **Max forward current** `If` | |
-| **Reverse voltage** `Vr` | |
+| Parameter | Rating | Conditions |
+|---|---:|---|
+| Repetitive peak reverse voltage, $V_{RRM}$ | 40 V | Maximum repetitive reverse peak |
+| Average forward current, $I_{F(AV)}$ | 1 A | At specified lead temperature; see derating curve |
+| Maximum forward voltage, $V_F$ | 0.5 V | At $I_F = 1$ A; pulsed test |
+| Non-repetitive peak forward surge current, $I_{FSM}$ | 40 A | 8.3 ms single half-sine wave superimposed on rated load |
+| Reverse current at rated blocking voltage, $I_R$ | 0.2 mA | At $V_R = 40$ V and 25 °C |
 
-## Polarity
+Do not use the single-cycle surge current as a continuous rating. The average-current limit requires the temperature or derating conditions in the source datasheet.
 
-> [!INFO] The band / flat / shorter leg marks the **cathode** (−).
+## Polarity and pinout
 
-## Key parameters
-
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Forward voltage | Vf | | | | V | at If = … |
-| Forward current | If | | | | mA | |
-| Reverse voltage | Vr | | | | V | |
-
-## Forward & reverse characteristics
-
-## Typical circuits
-
+```pinout
+ic
 ```
+
+The **color band marks the cathode**; the opposite end is the anode. Current flows from anode to cathode in forward bias. The pinout IDs are functional terminal identifiers rather than a PCB pad-numbering rule.
+
+## Typical connection
+
+```text
+Positive source ─── A |>| K ─── load
+                         SS14
 ```
+
+For a freewheel diode across an inductive load, place the **cathode toward the positive supply** and the anode toward the switched low side. It remains reverse-biased while the switch is on and carries decay current when the switch opens. Ensure the reverse voltage and surge current stay within the device limits.
+
+## Design notes
+
+- Estimate conduction loss using $P ≈ I_F V_F$ at the operating current. The table's forward voltage is measured at 1 A; consult the curve for other currents and temperatures.
+- Reverse leakage rises with temperature, especially for Schottky parts. The 25 °C value is not a hot-junction limit.
+- This Schottky diode avoids conventional silicon-diode reverse-recovery charge, but leakage current and junction capacitance still matter in switching circuits. Check the hot leakage and waveform against the datasheet.
 
 ## Common mistakes
 
-- 
+- **Reversing the banded end.** A reversed rectifier blocks the desired current path.
+- **Choosing by current rating alone.** Apply the datasheet derating curve to the actual lead or PCB temperature.
+- **Treating the surge rating as repetitive.** The 40 A figure is for a single 8.3 ms half-cycle test.
 
-## Notes
+## Source
 
-- 
+- [Vishay General Semiconductor SS12–SS16 datasheet](https://www.vishay.com/docs/88746/ss12.pdf); figures above are for that manufacturer's part and test conditions. Check another vendor's datasheet before substituting.

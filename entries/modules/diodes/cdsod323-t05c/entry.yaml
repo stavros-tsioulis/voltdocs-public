@@ -1,13 +1,33 @@
 id: diodes.cdsod323-t05c
 revision: "1.0.0"
-title: "CDSOD323-T05C"
-category: diodes
-status: draft
-summary: "5V low-capacitance TVS used for signal-line ESD protection in compact SMD hobby designs."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "CDSOD323-T05C — 5 V bidirectional TVS"
+category: diodes/tvs
+tags: [cdsod323-t05c, tvs, esd, bidirectional, sod323]
+status: published
+summary: >-
+  Bourns single-line SOD-323 bidirectional TVS with 5 V working peak voltage,
+  6 V minimum breakdown, and 350 W peak rating for an 8/20 µs pulse.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Bourns
+  package: SOD-323
+  polarity: Bidirectional
+  protected_lines: 1
+  working_peak_voltage_v: 5
+  min_breakdown_at_1ma_v: 6
+  max_clamping_at_1a_v: 9.8
+  peak_pulse_power_8_20us_w: 350
+  typical_zero_bias_capacitance_pf: 3
+highlights:
+  - working_peak_voltage_v
+  - min_breakdown_at_1ma_v
+  - max_clamping_at_1a_v
+  - typical_zero_bias_capacitance_pf
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.bourns.com/docs/Product-Datasheets/CDSOD323-TxxC.pdf" }

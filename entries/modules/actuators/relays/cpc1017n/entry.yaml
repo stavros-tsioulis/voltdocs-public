@@ -1,13 +1,32 @@
 id: actuators.relays.cpc1017n
 revision: "1.0.0"
-title: "CPC1017N"
+title: "CPC1017N — 60 V OptoMOS Relay"
 category: actuators/relays
-status: draft
-summary: "OptoMOS SSR IC popular for silent DC switching; represents CPC1590."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Littelfuse four-pin SOP normally-open OptoMOS relay for up to 60 V peak and 100 mA continuous AC/DC load current."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Littelfuse
+  ic_part_numbers: [CPC1017N]
+  contact_form: 1 Form A
+  blocking_voltage_min_v: 60
+  continuous_load_current_max_ma_at_25c: 100
+  on_resistance_max_ohm: 16
+  input_operate_current_max_ma: 1
+  isolation_voltage_vrms: 1500
+  package: 4-pin SOP
+highlights:
+  - contact_form
+  - blocking_voltage_min_v
+  - continuous_load_current_max_ma_at_25c
+  - on_resistance_max_ohm
+  - input_operate_current_max_ma
 body: index.md
 pinouts:
   - id: ic
+    title: SOP-4 pin configuration
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.littelfuse.com/assetdocs/littelfuse-integrated-circuits-cpc1017n-datasheet?assetguid=b4f177f1-629f-4104-97a5-8b8d709e83de" }

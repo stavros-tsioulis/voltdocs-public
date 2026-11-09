@@ -20,6 +20,8 @@ Unlike standard power MOSFETs (such as the IRF540N or IRF520) that require $10\t
 
 ## Pinout (TO-220AB Package)
 
+For the TO-220AB package, the diagram shows the front (marked) face with leads pointing down, left to right. The metal tab is also the drain. Verify the exact orderable part before mounting a heatsink.
+
 ```pinout
 ic
 ```

@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "name": "T1",
+      "type": "other",
+      "direction": "passive",
+      "description": "First terminal of the bidirectional protection diode; connect to line or reference."
     },
     {
       "id": "2",
-      "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "name": "T2",
+      "type": "other",
+      "direction": "passive",
+      "description": "Second terminal of the bidirectional protection diode; connect to the other side of the shunt path."
     }
   ],
   "layout": {

@@ -4,52 +4,77 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
-    },
-    {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
-    },
-    {
-      "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "name": "COIL A",
+      "type": "other",
+      "direction": "passive",
+      "description": "One end of the 5 V, 50 Ω coil; standard model has no marked polarity."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "name": "COM A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Common terminal of pole A; connects to NC A while coil is de-energized."
     },
     {
-      "id": "5",
-      "name": "Pin 5",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 5"
+      "id": "6",
+      "name": "NC A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Normally closed contact of pole A; connects to COM A while coil is de-energized."
+    },
+    {
+      "id": "8",
+      "name": "NO A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Normally open contact of pole A; connects to COM A when coil is energized."
+    },
+    {
+      "id": "9",
+      "name": "NO B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Normally open contact of pole B; connects to COM B when coil is energized."
+    },
+    {
+      "id": "11",
+      "name": "NC B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Normally closed contact of pole B; connects to COM B while coil is de-energized."
+    },
+    {
+      "id": "13",
+      "name": "COM B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Common terminal of pole B; connects to NC B while coil is de-energized."
+    },
+    {
+      "id": "16",
+      "name": "COIL B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Other end of the 5 V, 50 Ω coil; standard model has no marked polarity."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
-      "left": [
+      "top": [
         "1",
-        "2"
-      ],
-      "right": [
-        "5",
         "4",
-        "3"
+        "6",
+        "8"
+      ],
+      "bottom": [
+        "16",
+        "13",
+        "11",
+        "9"
       ]
-    }
+    },
+    "label": "G5V-2 (bottom view)"
   }
 }

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
+    },
+    {
+      "id": "2",
+      "name": "EN",
+      "type": "digital",
+      "direction": "input",
+      "description": "Enable input; high or floating enables the converter."
+    },
+    {
+      "id": "3",
+      "name": "SW",
+      "type": "power",
+      "direction": "output",
+      "description": "Internal power switch output; metal tab is connected to this node."
+    },
+    {
+      "id": "4",
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Input supply, 5 V to 32 V."
+    },
+    {
+      "id": "5",
+      "name": "FB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Output feedback input, 1.25 V nominal."
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "label": "XL6009"
+  }
+}

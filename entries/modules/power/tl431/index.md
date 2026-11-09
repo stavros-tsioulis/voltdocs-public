@@ -25,11 +25,11 @@ ic
 
 | Pin (TO-92) | Name | Type | Description |
 |---|---|---|---|
-| 1 | `REF` | Input | Voltage Reference Input pin (2.495V feedback threshold) |
+| 1 | `CATHODE` | Power | Cathode terminal (positive shunt regulator output) |
 | 2 | `ANODE` | Power | Anode terminal (ground reference / negative terminal) |
-| 3 | `CATHODE` | Power | Cathode terminal (positive shunt regulator output) |
+| 3 | `REF` | Input | Voltage reference input (2.495 V feedback threshold) |
 
-> [!INFO] Pinout Warning: SOT-23 packages have different pin orderings depending on vendor (e.g., TL431 vs TL431A vs TL431B or DBZ suffix). Always check the specific datasheet diagram before laying out PCBs.
+The pin numbers above are for the Texas Instruments TL431 LP (TO-92) package, viewed from the top. Other packages have different pin assignments; check the [TI pin configuration table](https://www.ti.com/lit/ds/symlink/tl431.pdf) for the exact orderable part.
 
 ## Functional description
 
@@ -81,8 +81,8 @@ $$V_{KA} \approx 2.495\,\text{V} \times \left(1 + \frac{R1}{R2}\right)$$
                  |    |
                [R1] (10k)
                  |    |
-  Ref Pin (1) <--+    |
-                 |    | (Cathode, Pin 3)
+  Ref Pin (3) <--+    |
+                 |    | (Cathode, Pin 1)
                [R2]  [ TL431 ]
               (10k)   | (Anode, Pin 2)
                  |    |

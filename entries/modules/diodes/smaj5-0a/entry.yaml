@@ -1,13 +1,36 @@
-id: diodes.smaj5-0a
+id: diode.tvs.smaj5_0a
 revision: "1.0.0"
-title: "SMAJ5.0A"
-category: diodes
-status: draft
-summary: "Common 5V, 400W SMD TVS for 5V rail/USB protection; represents SMAJ5.0CA, SMAJ12A."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "SMAJ5.0A — 5 V standoff, 400 W TVS diode"
+category: diodes/tvs
+tags: [smaj5-0a, tvs, diode, surge-protection, unidirectional, smaj]
+status: published
+summary: >-
+  Unidirectional SMA (DO-214AC) surface mount TVS with 5 V maximum working standoff,
+  6.4–7 V breakdown at 10 mA, and 400 W peak pulse rating
+  for the specified 10/1000 µs waveform.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Littelfuse (ratings shown)
+  package: SMA (DO-214AC) surface mount
+  tvs_type: Unidirectional transient voltage suppressor
+  maximum_reverse_standoff_voltage_v: 5
+  minimum_breakdown_voltage_v: 6.4
+  maximum_breakdown_voltage_v: 7
+  breakdown_test_current_ma: 10
+  maximum_clamping_voltage_v: 9.2
+  peak_pulse_current_at_clamping_a: 43.5
+  peak_pulse_power_w: 400
+highlights:
+  - maximum_reverse_standoff_voltage_v
+  - minimum_breakdown_voltage_v
+  - maximum_clamping_voltage_v
+  - peak_pulse_current_at_clamping_a
+  - peak_pulse_power_w
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smaj_datasheet.pdf.pdf" }

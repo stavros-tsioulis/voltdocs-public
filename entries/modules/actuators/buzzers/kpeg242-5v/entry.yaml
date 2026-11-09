@@ -1,13 +1,35 @@
 id: actuators.buzzers.kpeg242-5v
 revision: "1.0.0"
-title: "KPEG242-5V"
+title: "KPEG242-5V — 5 V active piezo buzzer"
 category: actuators/buzzers
-status: draft
-summary: "Active piezo indicator from a major OEM buzzer supplier used in countless consumer/hobby designs; represents KPEG-272, KPEG-500, KPEG-353, KPEG-350."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+tags: [kpeg242-5v, kingstate, active-buzzer, piezo-indicator, through-hole]
+status: published
+summary: "Kingstate through-hole piezo indicator with a built-in oscillator; current product listing specifies 5 V DC, a 3.8–4.8 kHz tone, and at least 83 dB at 10 cm."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Kingstate Electronics
+  part_number: KPEG242-5V
+  drive_type: built-in oscillator, DC input
+  rated_voltage_v_dc: 5
+  current_consumption_ma_max_at_5v: 10
+  tone_frequency_min_hz: 3800
+  tone_frequency_max_hz: 4800
+  sound_pressure_min_db_10cm_at_5v: 83
+  diameter_mm: 13.9
+  height_mm: 7.5
+  operating_temp_min_c: -40
+  operating_temp_max_c: 85
+  package: two-pin through-hole cylindrical indicator
+highlights: [drive_type, rated_voltage_v_dc, current_consumption_ma_max_at_5v, tone_frequency_min_hz, sound_pressure_min_db_10cm_at_5v]
 body: index.md
 pinouts:
   - id: ic
+    title: Polarity-marked DC terminals
     path: pinouts/ic.json
+assets:
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://www.kingstate.com.tw/product/60" }
+  - id: archived-datasheet
+    kind: datasheet
+    location: { type: external, url: "https://ultran.ru/upload/iblock/d1d/KPEG242_5V.pdf" }

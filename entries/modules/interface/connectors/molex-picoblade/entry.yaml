@@ -1,13 +1,34 @@
 id: interface.connectors.molex-picoblade
-revision: "1.0.0"
-title: "Molex PicoBlade (53398/53047 series)"
+revision: 1.0.0
+title: Molex PicoBlade (1.25 mm)
 category: interface/connectors
-status: draft
-summary: "Compact 1.25mm connector often used as an alternative to JST GH on small drones/wearables."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: 1.25 mm single-row wire-to-board system with 53047 through-hole and 53398
+  SMT header options.
+updatedAt: '2026-11-09'
+fields:
+  pitch_mm: 1.25
+  connection: wire-to-board
+highlights:
+- pitch_mm
+- connection
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+- id: reference-1
+  kind: reference
+  title: Molex PicoBlade application specification
+  location:
+    type: external
+    url: https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/510/51021/510210000-AS-000.pdf
+- id: reference-2
+  kind: reference
+  title: Molex 53047 series chart
+  location:
+    type: external
+    url: https://www.molex.com/en-us/products/series-chart/53047
+- id: reference-3
+  kind: reference
+  title: Molex 53398 series chart
+  location:
+    type: external
+    url: https://www.molex.com/en-us/products/series-chart/53398

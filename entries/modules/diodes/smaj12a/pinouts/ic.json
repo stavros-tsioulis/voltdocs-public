@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "name": "K",
+      "type": "other",
+      "direction": "passive",
+      "description": "Banded cathode. Connect to the positive protected line in a positive shunt circuit."
     },
     {
       "id": "2",
-      "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "name": "A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Unbanded anode. Connect to ground or return in a positive shunt circuit."
     }
   ],
   "layout": {

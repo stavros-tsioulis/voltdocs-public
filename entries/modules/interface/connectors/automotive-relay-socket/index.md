@@ -1,53 +1,29 @@
 ## Overview
 
-Matching pigtail socket for the mini automotive relay, needed to wire it without soldering directly to the relay pins.
+A five-cavity automotive mini-relay socket lets a compatible relay plug into a wire harness without soldering to its blades. For a conventional **changeover** relay, the cavity designations correspond to two coil terminals and three switched-contact terminals. Verify the actual relay and socket drawings: five-terminal relays with different contact arrangements also exist.
 
-## Quick reference
-
-| | |
-|---|---|
-| **Type** | |
-| **Coil / drive voltage** | |
-| **Contact / load rating** | |
-| **Actuation** | |
-
-## Terminals & contacts
+## Conventional changeover functions
 
 | Terminal | Function |
 |---|---|
-| | |
+| 85, 86 | Relay coil pair |
+| 30 | Moving common contact |
+| 87 | Normally open contact; joins 30 when energized |
+| 87a | Normally closed contact; joins 30 when de-energized |
 
-## Electrical specifications
+HELLA's mini-relay diagrams show this conventional changeover assignment. A socket is only the interface; it has no coil voltage or switching rating by itself. The harness contacts, wire gauge and relay must all suit the circuit. Follow the relay's coil polarity if it includes a suppression diode.
 
-| Parameter | Value | Unit | Notes |
-|---|---|---|---|
-| Coil voltage | | V | |
-| Coil current / resistance | | | |
-| Contact rating | | A @ V | |
+## Selection and wiring
 
-## Mechanical specifications
-
-| Parameter | Value | Unit |
-|---|---|---|
-| Dimensions | | mm |
-| Mounting | | |
-| Actuation force / travel | | |
-
-## Drive requirements
-
-> [!WARNING]
-
-## Wiring
-
-```
-```
-
-## Lifetime & ratings
+Check blade geometry, cavity positions, terminal retention, wire seals and relay keying against the exact model. Identify cavities from molded numbers or the manufacturer's rear-view drawing, not from wire colors. Put the load path through the correct 30/87 or 30/87a pair and size the circuit protection for the wiring and relay.
 
 ## Common mistakes
 
-- 
+- Assuming every five-pin relay uses 87a; some use two normally open 87 terminals.
+- Reversing 85 and 86 on a diode-suppressed relay.
+- Treating harness-wire color as a reliable terminal number.
+- Using the relay's contact rating as the socket or wire rating.
 
-## Notes
+## Source
 
-- 
+- [HELLA relays and flashers catalogue](https://www.hella.com/hella-us/assets/media/Relays_Catalogue_2024_EN_LRes.pdf)

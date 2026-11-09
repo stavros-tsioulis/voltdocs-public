@@ -1,31 +1,45 @@
 {
-  "version": "1",
-  "title": "SHT21 Breakout Module Pinout",
-  "orientation": "horizontal",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "1",
       "name": "VCC",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Supply power input (+3.3 V to +5.0 V DC)"
     },
     {
-      "number": 2,
+      "id": "2",
       "name": "GND",
-      "type": "power-in",
+      "type": "ground",
+      "direction": "passive",
       "description": "Ground reference (0 V)"
     },
     {
-      "number": 3,
+      "id": "3",
       "name": "SDA",
-      "type": "inout",
+      "type": "bus",
+      "direction": "bidirectional",
       "description": "I2C Serial Data"
     },
     {
-      "number": 4,
+      "id": "4",
       "name": "SCL",
-      "type": "input",
+      "type": "clock",
+      "direction": "input",
       "description": "I2C Serial Clock"
     }
-  ]
+  ],
+  "layout": {
+    "package": "module",
+    "sides": {
+      "top": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  }
 }

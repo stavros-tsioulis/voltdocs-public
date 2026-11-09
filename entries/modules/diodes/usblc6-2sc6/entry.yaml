@@ -1,13 +1,30 @@
 id: diodes.usblc6-2sc6
 revision: "1.0.0"
-title: "USBLC6-2SC6"
-category: diodes
-status: draft
-summary: "Extremely popular low-capacitance ESD array specifically for USB D+/D- lines, ubiquitous in hobbyist boards."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "USBLC6-2SC6 — two-line USB ESD protector"
+category: diodes/esd
+tags: [usblc6-2sc6, esd, usb, sot23-6, rail-to-rail]
+status: published
+summary: >-
+  STMicroelectronics SOT23-6L ESD array protecting two USB 2.0 data lines
+  and VBUS, with 3.5 pF maximum I/O-to-ground capacitance.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: STMicroelectronics
+  package: SOT23-6L
+  protected_data_lines: 2
+  max_io_to_ground_capacitance_pf: 3.5
+  max_leakage_at_5_25v_na: 150
+  iec_61000_4_2_contact_level_kv: 8
+highlights:
+  - protected_data_lines
+  - max_io_to_ground_capacitance_pf
+  - max_leakage_at_5_25v_na
+  - iec_61000_4_2_contact_level_kv
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.st.com/resource/en/datasheet/usblc6-2.pdf" }

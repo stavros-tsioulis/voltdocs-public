@@ -7,112 +7,112 @@
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive Supply Voltage (+3.0 V to +18.0 V DC; set to 3.3V for 5V-to-3.3V translation)"
     },
     {
       "id": "2",
       "name": "1Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y"
+      "description": "Buffer 1 Output"
     },
     {
       "id": "3",
       "name": "1A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A"
+      "description": "Buffer 1 Input (Accepts up to 18V regardless of $V_{DD}$)"
     },
     {
       "id": "4",
       "name": "2Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y"
+      "description": "Buffer 2 Output"
     },
     {
       "id": "5",
       "name": "2A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2A"
+      "description": "Buffer 2 Input"
     },
     {
       "id": "6",
       "name": "3Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 3Y"
+      "description": "Buffer 3 Output"
     },
     {
       "id": "7",
       "name": "3A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 3A"
+      "description": "Buffer 3 Input"
     },
     {
       "id": "8",
       "name": "VSS",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin VSS"
+      "description": "Ground reference (0 V)"
     },
     {
       "id": "9",
       "name": "4A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 4A"
+      "description": "Buffer 4 Input"
     },
     {
       "id": "10",
       "name": "4Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 4Y"
+      "description": "Buffer 4 Output"
     },
     {
       "id": "11",
       "name": "5A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 5A"
+      "description": "Buffer 5 Input"
     },
     {
       "id": "12",
       "name": "5Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 5Y"
+      "description": "Buffer 5 Output"
     },
     {
       "id": "13",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection"
     },
     {
       "id": "14",
       "name": "6A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 6A"
+      "description": "Buffer 6 Input"
     },
     {
       "id": "15",
       "name": "6Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 6Y"
+      "description": "Buffer 6 Output"
     },
     {
       "id": "16",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection"
     }
   ],
   "layout": {

@@ -1,13 +1,28 @@
 id: diodes.1n270
 revision: "1.0.0"
-title: "1N270"
-category: diodes
-status: draft
-summary: "Common germanium point-contact diode used in signal-detector/RF hobby circuits."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N270 — gold-bonded germanium diode"
+category: diodes/germanium
+tags: [1n270, germanium, detector, axial, do-7]
+status: published
+summary: >-
+  Central Semiconductor gold-bonded DO-7 germanium diode with 80 V
+  peak repetitive reverse rating and 100 mA average forward-current limit.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Central Semiconductor (ratings shown)
+  package: DO-7 glass axial
+  construction: Gold-bonded germanium
+  max_peak_repetitive_reverse_voltage_v: 80
+  max_average_forward_current_ma: 100
+  max_forward_voltage_at_200ma_v: 1.0
+highlights:
+  - max_peak_repetitive_reverse_voltage_v
+  - max_average_forward_current_ma
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://central.aeminc.com/datasheets/LSSGP106.PDF" }

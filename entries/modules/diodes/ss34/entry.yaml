@@ -1,13 +1,32 @@
-id: diodes.ss34
+id: diode.rectifier.ss34
 revision: "1.0.0"
-title: "SS34"
-category: diodes
-status: draft
-summary: "3A/40V SMA Schottky widely used on hobby buck/boost converter boards."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "SS34 — 3 A, 40 V Schottky barrier rectifier"
+category: diodes/rectifiers
+tags: [ss34, diode, rectifier, schottky, surface-mount]
+status: published
+summary: >-
+  SMC (DO-214AB) Schottky barrier rectifier rated for 40 V repetitive peak reverse voltage and
+  3 A average forward current under the datasheet's thermal conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Vishay General Semiconductor (ratings shown)
+  package: SMC (DO-214AB)
+  diode_type: Schottky barrier rectifier
+  repetitive_peak_reverse_voltage_v: 40
+  average_forward_current_a: 3
+  max_forward_voltage_v: 0.5
+  forward_voltage_test_current_a: 3
+  nonrepetitive_peak_surge_current_a: 100
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - average_forward_current_a
+  - max_forward_voltage_v
+  - nonrepetitive_peak_surge_current_a
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.vishay.com/docs/88751/ss32.pdf" }

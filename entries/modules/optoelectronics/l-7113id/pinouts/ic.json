@@ -7,14 +7,14 @@
       "name": "A",
       "type": "other",
       "direction": "passive",
-      "description": "Pin A"
+      "description": "Anode (+); connect toward the positive supply through a current-limiting resistor."
     },
     {
       "id": "2",
       "name": "K",
       "type": "other",
       "direction": "passive",
-      "description": "Pin K"
+      "description": "Cathode (−); connect toward the lower-potential return. The shorter lead and flat on the case identify this side."
     }
   ],
   "layout": {

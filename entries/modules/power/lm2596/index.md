@@ -17,9 +17,9 @@ Operating at a **$150\text{ kHz}$ switching frequency**, the LM2596 achieves pow
 | **Conversion Efficiency** | $80\% \dots 92\%$ |
 | **Control Features** | `ON`/`OFF` shutdown control pin (Low = ON, High = OFF) |
 
-## Pinout (TO-263 5-Lead Package & Module Terminals)
+## Pinout (TO-263 5-Lead Package)
 
-```pinout module
+```pinout ic
 ```
 
 ```

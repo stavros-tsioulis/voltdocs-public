@@ -5,36 +5,30 @@
     {
       "id": "1",
       "name": "A",
-      "type": "analog",
-      "direction": [
-        "digital",
-        "input"
-      ],
-      "description": "Pin A"
+      "type": "digital",
+      "direction": "input",
+      "description": "IR LED Anode (+)"
     },
     {
       "id": "2",
       "name": "K",
       "type": "other",
       "direction": "passive",
-      "description": "Pin K"
+      "description": "IR LED Cathode (-)"
     },
     {
       "id": "3",
       "name": "E",
       "type": "other",
       "direction": "passive",
-      "description": "Pin E"
+      "description": "Phototransistor Emitter (Output ground reference)"
     },
     {
       "id": "4",
       "name": "C",
-      "type": "analog",
-      "direction": [
-        "digital",
-        "input"
-      ],
-      "description": "Pin C"
+      "type": "digital",
+      "direction": "input",
+      "description": "Phototransistor Collector (Output signal line)"
     }
   ],
   "layout": {

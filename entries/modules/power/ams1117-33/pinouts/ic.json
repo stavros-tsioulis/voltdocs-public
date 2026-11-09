@@ -1,0 +1,38 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference (0 V) for fixed versions"
+    },
+    {
+      "id": "2",
+      "name": "VOUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Regulated +3.3V DC output pin (connected to large heatsink tab)"
+    },
+    {
+      "id": "3",
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Unregulated DC input voltage pin (+4.5V to +15V DC)"
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "label": "AMS1117-33"
+  }
+}

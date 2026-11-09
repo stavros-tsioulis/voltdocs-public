@@ -1,13 +1,28 @@
 id: diodes.1n34a
 revision: "1.0.0"
-title: "1N34A"
-category: diodes
-status: draft
-summary: "The archetypal germanium diode for crystal-radio/RF envelope-detector hobby builds."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N34A — point-contact germanium diode"
+category: diodes/germanium
+tags: [1n34a, germanium, detector, axial, do-7]
+status: published
+summary: >-
+  Central Semiconductor point-contact DO-7 germanium diode with 75 V
+  peak repetitive reverse rating and 50 mA average forward-current limit.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Central Semiconductor (ratings shown)
+  package: DO-7 glass axial
+  construction: Point-contact germanium
+  max_peak_repetitive_reverse_voltage_v: 75
+  max_average_forward_current_ma: 50
+  max_reverse_current_at_10v_ua: 30
+highlights:
+  - max_peak_repetitive_reverse_voltage_v
+  - max_average_forward_current_ma
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://my.centralsemi.com/datasheets/1N34A.PDF" }

@@ -1,13 +1,34 @@
 id: interface.connectors.molex-spox
-revision: "1.0.0"
-title: "Molex SPOX (5264 series)"
+revision: 1.0.0
+title: Molex Mini-SPOX (5264, 2.50 mm)
 category: interface/connectors
-status: draft
-summary: "2.5mm connector used on 3D printers/small appliances, functionally similar to JST XH."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: 2.50 mm Mini-SPOX system with 5264 crimp receptacle housings and matching
+  5267 or 5268 headers.
+updatedAt: '2026-11-09'
+fields:
+  pitch_mm: 2.5
+  connection: wire-to-board
+highlights:
+- pitch_mm
+- connection
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+- id: reference-1
+  kind: reference
+  title: Molex 5264 series chart
+  location:
+    type: external
+    url: https://www.molex.com/en-us/products/series-chart/5264
+- id: reference-2
+  kind: reference
+  title: Molex 5267 header chart
+  location:
+    type: external
+    url: https://www.molex.com/en-us/products/series-chart/5267
+- id: reference-3
+  kind: reference
+  title: Molex Mini-SPOX datasheet
+  location:
+    type: external
+    url: https://www.molex.com/content/dam/molex/molex-dot-com/en_us/pdf/datasheets/987651-8703.pdf

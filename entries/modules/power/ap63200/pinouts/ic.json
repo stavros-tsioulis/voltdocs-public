@@ -4,48 +4,45 @@
   "pins": [
     {
       "id": "1",
-      "name": "CB",
-      "type": "analog",
-      "direction": "input",
-      "description": "Pin CB"
-    },
-    {
-      "id": "2",
-      "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
-    },
-    {
-      "id": "3",
       "name": "FB",
       "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Adjustable 0.8 V feedback input; connect to the output resistor divider."
     },
     {
-      "id": "4",
+      "id": "2",
       "name": "EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin EN"
+      "description": "Enable input; high turns the regulator on, low shuts it down."
     },
     {
-      "id": "5",
+      "id": "3",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "3.8–32 V input supply; bypass locally to ground."
+    },
+    {
+      "id": "4",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference for power and control circuits."
+    },
+    {
+      "id": "5",
+      "name": "SW",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Switching node; connect to the output inductor and bootstrap capacitor."
     },
     {
       "id": "6",
-      "name": "SW",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
-      "description": "Pin SW"
+      "name": "BST",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Bootstrap supply for the high-side gate driver; connect a 100 nF capacitor to SW."
     }
   ],
   "layout": {

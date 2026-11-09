@@ -7,112 +7,112 @@
       "name": "STR",
       "type": "digital",
       "direction": "input",
-      "description": "Pin STR"
+      "description": "Strobe; high transfers shift-register data into the output storage latches."
     },
     {
       "id": "2",
       "name": "D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D"
+      "description": "Serial data input to the eight-stage shift register."
     },
     {
       "id": "3",
       "name": "CLK",
       "type": "clock",
       "direction": "input",
-      "description": "Pin CLK"
+      "description": "Shift clock; rising edges advance serial data."
     },
     {
       "id": "4",
       "name": "Q1",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q1"
+      "description": "Three-state parallel output bit 0; driven when OE is high."
     },
     {
       "id": "5",
       "name": "Q2",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q2"
+      "description": "Three-state parallel output bit 1; driven when OE is high."
     },
     {
       "id": "6",
       "name": "Q3",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q3"
+      "description": "Three-state parallel output bit 2; driven when OE is high."
     },
     {
       "id": "7",
       "name": "Q4",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q4"
+      "description": "Three-state parallel output bit 3; driven when OE is high."
     },
     {
       "id": "8",
       "name": "VSS",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin VSS"
+      "description": "Ground reference."
     },
     {
       "id": "9",
       "name": "QS",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QS"
+      "description": "Serial output for cascading on the positive clock edge."
     },
     {
       "id": "10",
       "name": "QS'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin QS'"
+      "description": "Serial output for cascading on the negative clock edge."
     },
     {
       "id": "11",
       "name": "Q8",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q8"
+      "description": "Three-state parallel output bit 7; driven when OE is high."
     },
     {
       "id": "12",
       "name": "Q7",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q7"
+      "description": "Three-state parallel output bit 6; driven when OE is high."
     },
     {
       "id": "13",
       "name": "Q6",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q6"
+      "description": "Three-state parallel output bit 5; driven when OE is high."
     },
     {
       "id": "14",
       "name": "Q5",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q5"
+      "description": "Three-state parallel output bit 4; driven when OE is high."
     },
     {
       "id": "15",
       "name": "OE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin OE"
+      "description": "Active-high output enable; low puts parallel outputs in high impedance."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive CMOS supply input."
     }
   ],
   "layout": {

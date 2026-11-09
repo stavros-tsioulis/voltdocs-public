@@ -3,29 +3,30 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "id": "plus",
+      "name": "SPK+",
+      "type": "other",
+      "direction": "passive",
+      "description": "Positive-phase terminal of the speaker voice coil; connect to the amplifier speaker + output."
     },
     {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "id": "minus",
+      "name": "SPK−",
+      "type": "other",
+      "direction": "passive",
+      "description": "Other voice-coil terminal; connect to the amplifier speaker - output, not automatically to circuit ground."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "plus"
       ],
       "right": [
-        "2"
+        "minus"
       ]
-    }
+    },
+    "label": "Speaker voice-coil terminals"
   }
 }

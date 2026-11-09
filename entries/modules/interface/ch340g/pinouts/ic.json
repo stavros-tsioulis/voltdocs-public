@@ -1,103 +1,143 @@
 {
-  "version": "1",
-  "title": "CH340G SOP-16 USB-to-UART IC Pinout",
-  "orientation": "vertical",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "1",
       "name": "GND",
-      "type": "power-in",
+      "type": "ground",
+      "direction": "passive",
       "description": "Ground connection (0 V)"
     },
     {
-      "number": 2,
+      "id": "2",
       "name": "TXD",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Transmit Data output (UART serial output to MCU RXD)"
     },
     {
-      "number": 3,
+      "id": "3",
       "name": "RXD",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Receive Data input (UART serial input from MCU TXD, 5V tolerant)"
     },
     {
-      "number": 4,
+      "id": "4",
       "name": "V3",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "3.3V Regulator bypass (100nF cap to GND in 5V mode; tie to VCC in 3.3V mode)"
     },
     {
-      "number": 5,
+      "id": "5",
       "name": "UD+",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "USB D+ Differential Data line"
     },
     {
-      "number": 6,
+      "id": "6",
       "name": "UD-",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "USB D- Differential Data line"
     },
     {
-      "number": 7,
+      "id": "7",
       "name": "XI",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "12 MHz Crystal Oscillator Input"
     },
     {
-      "number": 8,
+      "id": "8",
       "name": "XO",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "12 MHz Crystal Oscillator Output"
     },
     {
-      "number": 9,
+      "id": "9",
       "name": "CTS#",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Clear To Send modem control input (Active LOW)"
     },
     {
-      "number": 10,
+      "id": "10",
       "name": "DSR#",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Data Set Ready modem control input (Active LOW)"
     },
     {
-      "number": 11,
+      "id": "11",
       "name": "RI#",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Ring Indicator modem control input (Active LOW)"
     },
     {
-      "number": 12,
+      "id": "12",
       "name": "DCD#",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Data Carrier Detect modem control input (Active LOW)"
     },
     {
-      "number": 13,
+      "id": "13",
       "name": "DTR#",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Data Terminal Ready modem control output (Active LOW, for MCU auto-reset)"
     },
     {
-      "number": 14,
+      "id": "14",
       "name": "RTS#",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Request To Send modem control output (Active LOW)"
     },
     {
-      "number": 15,
+      "id": "15",
       "name": "RS232",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Auxiliary control pin (Tie LOW for normal UART mode)"
     },
     {
-      "number": 16,
+      "id": "16",
       "name": "VCC",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Power supply input (3.3V or 5.0V DC)"
     }
-  ]
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "right": [
+        "16",
+        "15",
+        "14",
+        "13",
+        "12",
+        "11",
+        "10",
+        "9"
+      ]
+    }
+  }
 }

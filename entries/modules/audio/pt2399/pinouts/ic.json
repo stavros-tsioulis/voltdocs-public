@@ -7,124 +7,112 @@
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "5 V analog supply input; decouple to analog ground near the IC."
     },
     {
       "id": "2",
       "name": "REF",
       "type": "analog",
-      "direction": "input",
-      "description": "Pin REF"
+      "direction": "output",
+      "description": "Internal analog reference at about half VCC; bypass as shown in the application circuit."
     },
     {
       "id": "3",
       "name": "AGND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin AGND"
+      "description": "Analog ground reference for the audio path."
     },
     {
       "id": "4",
       "name": "DGND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin DGND"
+      "description": "Digital ground reference for the clock and memory circuitry."
     },
     {
       "id": "5",
       "name": "CLK_O",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin CLK_O"
+      "direction": "output",
+      "description": "System clock output; normally left unused in a simple echo circuit."
     },
     {
       "id": "6",
       "name": "VCO",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin VCO"
+      "description": "Oscillator frequency and delay-time adjustment input; external resistance to ground sets the clock."
     },
     {
       "id": "7",
       "name": "CC1",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin CC1"
+      "type": "analog",
+      "direction": "passive",
+      "description": "Current-control 1 terminal for the external integration/filter network."
     },
     {
       "id": "8",
       "name": "CC0",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin CC0"
+      "type": "analog",
+      "direction": "passive",
+      "description": "Current-control 0 terminal for the external integration/filter network."
     },
     {
       "id": "9",
       "name": "OP1_OUT",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OP1_OUT"
+      "type": "analog",
+      "direction": "output",
+      "description": "First internal op-amp output; use with an external capacitor in the modulator/demodulator integrator."
     },
     {
       "id": "10",
       "name": "OP1_IN",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin OP1_IN"
+      "description": "First internal op-amp input for the external integrator network."
     },
     {
       "id": "11",
       "name": "OP2_IN",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin OP2_IN"
+      "description": "Second internal op-amp input for the external integrator network."
     },
     {
       "id": "12",
       "name": "OP2_OUT",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OP2_OUT"
+      "type": "analog",
+      "direction": "output",
+      "description": "Second internal op-amp output; use with an external capacitor in the integrator network."
     },
     {
       "id": "13",
       "name": "LPF2_IN",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin LPF2_IN"
+      "description": "Second low-pass filter input in the audio processing path."
     },
     {
       "id": "14",
       "name": "LPF2_OUT",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin LPF2_OUT"
+      "type": "analog",
+      "direction": "output",
+      "description": "Second low-pass filter output in the audio processing path."
     },
     {
       "id": "15",
-      "name": "LPF1_IN",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin LPF1_IN"
+      "name": "LPF1_OUT",
+      "type": "analog",
+      "direction": "output",
+      "description": "First low-pass filter output in the audio processing path."
     },
     {
       "id": "16",
-      "name": "LPF1_OUT",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin LPF1_OUT"
+      "name": "LPF1_IN",
+      "type": "analog",
+      "direction": "input",
+      "description": "First low-pass filter input; the external audio input network feeds this node."
     }
   ],
   "layout": {

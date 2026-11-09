@@ -4,59 +4,59 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 1"
+      "name": "OUTR",
+      "type": "power",
+      "direction": "output",
+      "description": "Constant-current PWM sink for the red LED channel."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 2"
+      "name": "OUTG",
+      "type": "power",
+      "direction": "output",
+      "description": "Constant-current PWM sink for the green LED channel."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 3"
+      "name": "OUTB",
+      "type": "power",
+      "direction": "output",
+      "description": "Constant-current PWM sink for the blue LED channel."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 4"
+      "name": "GND",
+      "type": "power",
+      "direction": "passive",
+      "description": "Logic and output-current ground."
     },
     {
       "id": "5",
-      "name": "Pin 5",
+      "name": "DO",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 5"
+      "direction": "output",
+      "description": "Regenerated serial data output to the next WS2811 DIN."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "DIN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 6"
+      "direction": "input",
+      "description": "Single-wire serial data input from controller or previous pixel."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 7"
+      "name": "NC",
+      "type": "other",
+      "direction": "passive",
+      "description": "No connection in the Worldsemi V1.2 pinout; leave open."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 8"
+      "name": "VDD",
+      "type": "power",
+      "direction": "input",
+      "description": "Logic supply input; keep within the documented operating conditions."
     }
   ],
   "layout": {

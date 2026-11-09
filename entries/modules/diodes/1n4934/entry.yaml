@@ -1,13 +1,33 @@
-id: diodes.1n4934
+id: diode.rectifier.1n4934
 revision: "1.0.0"
-title: "1N4934"
-category: diodes
-status: draft
-summary: "1A/100V fast recovery diode used for switching-supply freewheeling."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N4934 — 100 V, 1 A fast recovery rectifier"
+category: diodes/rectifier
+tags: [1n4934, diode, rectifier, axial, fast-recovery, polarity-protection]
+status: published
+summary: >-
+  Onsemi axial case 59-10 (DO-41) rectifier rated for 100 V repetitive reverse voltage and
+  1 A average forward current under the onsemi datasheet conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown; check other manufacturers separately)
+  package: Onsemi axial case 59-10 (DO-41)
+  diode_type: Fast recovery silicon rectifier
+  peak_repetitive_reverse_voltage_vrrm_v: 100
+  average_rectified_forward_current_a: 1
+  one_cycle_forward_surge_current_a: 30
+  max_forward_voltage_v: 1.2
+  forward_voltage_test_current_a: 1
+  max_reverse_recovery_time_ns: 200
+highlights:
+  - peak_repetitive_reverse_voltage_vrrm_v
+  - average_rectified_forward_current_a
+  - max_forward_voltage_v
+  - max_reverse_recovery_time_ns
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/1n4933-d.pdf" }

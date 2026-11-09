@@ -1,13 +1,29 @@
 id: interface.connectors.hirose-df11-series
-revision: "1.0.0"
-title: "Hirose DF11 series"
+revision: 1.0.0
+title: Hirose DF11 (2.0 mm)
 category: interface/connectors
-status: draft
-summary: "Locking connector used on some ArduPilot/Pixhawk-family flight-controller wiring harnesses."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: 2.0 mm double-row crimp connector family with wire-to-board, wire-to-wire,
+  and board-to-board variants.
+updatedAt: '2026-11-09'
+fields:
+  pitch_mm: 2.0
+  rows: 2
+  connection: wire-to-board; variants for wire-to-wire and board-to-board
+highlights:
+- pitch_mm
+- rows
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+- id: reference-1
+  kind: reference
+  title: Hirose DF11 series catalog
+  location:
+    type: external
+    url: https://www.hirose.com/product/series/catalogdownload?category=DF11
+- id: reference-2
+  kind: reference
+  title: Hirose DF11 series overview
+  location:
+    type: external
+    url: https://www.hirose.com/product/series/DF11?lang=en

@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "name": "K",
+      "type": "other",
+      "direction": "passive",
+      "description": "Cathode: lead nearest the polarity band on the axial body."
     },
     {
       "id": "2",
-      "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "name": "A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Anode: lead at the unbanded end of the axial body."
     }
   ],
   "layout": {

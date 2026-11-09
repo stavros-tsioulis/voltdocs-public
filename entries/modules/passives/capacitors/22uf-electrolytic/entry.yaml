@@ -1,13 +1,30 @@
 id: passives.capacitors.22uf-electrolytic
-revision: "1.0.0"
-title: "22µF electrolytic"
+revision: 1.0.0
+title: 22µF electrolytic
 category: passives/capacitors
-status: draft
-summary: "Common E12 value in electrolytic assortment kits."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: Generic 22 µF aluminum electrolytic capacitor for bulk rail storage and low-frequency smoothing; package-specific
+  voltage, tolerance, and operating limits must be checked on the chosen part.
+updatedAt: '2026-11-09'
+fields:
+  capacitor_type: aluminum electrolytic
+  capacitance_pf: 22000000
+  capacitance_nf: 22000.0
+  capacitance_uf: 22.0
+  polarized: true
+highlights:
+- capacitor_type
+- capacitance_uf
+- polarized
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+tags:
+- capacitor
+- electrolytic
+- generic
+assets:
+- id: application-guidance
+  kind: reference
+  title: Nichicon aluminum electrolytic application guidelines
+  location:
+    type: external
+    url: https://www.nichicon.co.jp/english/products/pdf/aluminum-e.pdf

@@ -1,13 +1,32 @@
 id: actuators.speakers.adafruit-1314
 revision: "1.0.0"
-title: "Adafruit 1314"
+title: "Adafruit 1314 — 3-inch 4 Ω 3 W Speaker"
 category: actuators/speakers
-status: draft
-summary: '3" 4Ω 3W enclosure speaker widely used with the Speaker Bonnet/PAM8302 amps on Raspberry Pi projects; represents 3351, 4445, 1669.'
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Bare 3-inch dynamic speaker with 4 Ω nominal impedance, 3 W rated input, two solder terminals, and four mounting tabs. Use an audio amplifier specified for a 4 Ω load."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Adafruit
+  product_id: 1314
+  speaker_type: dynamic cone
+  nominal_impedance_ohm: 4
+  rated_input_power_w: 3
+  maximum_input_power_w: 5
+  resonance_frequency_hz: 260
+  package: 3-inch speaker with four mounting tabs
+highlights:
+  - nominal_impedance_ohm
+  - rated_input_power_w
+  - package
 body: index.md
 pinouts:
   - id: ic
+    title: Speaker terminals
     path: pinouts/ic.json
+assets:
+  - id: product
+    kind: reference
+    location: { type: external, url: "https://www.adafruit.com/product/1314" }
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://cdn-shop.adafruit.com/product-files/1314/C2463-001_datasheet.pdf" }

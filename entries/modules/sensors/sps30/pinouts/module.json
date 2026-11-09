@@ -1,44 +1,53 @@
 {
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
-  "title": "SPS30 Particulate Matter Sensor Pinout",
+  "pins": [
+    {
+      "id": "1",
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Supply Input (+4.5V to +5.5V DC)"
+    },
+    {
+      "id": "2",
+      "name": "SDA / RX",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "I2C Serial Data / UART Receive Input"
+    },
+    {
+      "id": "3",
+      "name": "SCL / TX",
+      "type": "clock",
+      "direction": "input",
+      "description": "I2C Serial Clock / UART Transmit Output"
+    },
+    {
+      "id": "4",
+      "name": "SEL",
+      "type": "digital",
+      "direction": "input",
+      "description": "Interface Select (GND = I2C mode, Floating/High = UART mode)"
+    },
+    {
+      "id": "5",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground Reference (0V)"
+    }
+  ],
   "layout": {
     "package": "module",
-    "bottom": [
-      {
-        "designator": "1",
-        "name": "VDD",
-        "type": "power",
-        "direction": "power-in",
-        "description": "Supply Input (+4.5V to +5.5V DC)"
-      },
-      {
-        "designator": "2",
-        "name": "SDA / RX",
-        "type": "i2c",
-        "direction": "inout",
-        "description": "I2C Serial Data / UART Receive Input"
-      },
-      {
-        "designator": "3",
-        "name": "SCL / TX",
-        "type": "clock",
-        "direction": "input",
-        "description": "I2C Serial Clock / UART Transmit Output"
-      },
-      {
-        "designator": "4",
-        "name": "SEL",
-        "type": "digital",
-        "direction": "input",
-        "description": "Interface Select (GND = I2C mode, Floating/High = UART mode)"
-      },
-      {
-        "designator": "5",
-        "name": "GND",
-        "type": "ground",
-        "direction": "power-in",
-        "description": "Ground Reference (0V)"
-      }
-    ]
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
   }
 }

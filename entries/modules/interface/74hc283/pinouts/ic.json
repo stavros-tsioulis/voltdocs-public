@@ -7,112 +7,112 @@
       "name": "S2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin S2"
+      "description": "Sum output bit 1."
     },
     {
       "id": "2",
       "name": "B2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin B2"
+      "description": "Operand B input bit 1."
     },
     {
       "id": "3",
       "name": "A2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A2"
+      "description": "Operand A input bit 1."
     },
     {
       "id": "4",
       "name": "S1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin S1"
+      "description": "Sum output bit 0."
     },
     {
       "id": "5",
       "name": "A1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A1"
+      "description": "Operand A input bit 0."
     },
     {
       "id": "6",
       "name": "B1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin B1"
+      "description": "Operand B input bit 0."
     },
     {
       "id": "7",
       "name": "CIN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CIN"
+      "description": "Carry input to the four-bit addition."
     },
     {
       "id": "8",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "9",
       "name": "COUT",
       "type": "digital",
       "direction": "input",
-      "description": "Pin COUT"
+      "description": "Carry output from the four-bit addition."
     },
     {
       "id": "10",
       "name": "S4",
       "type": "digital",
       "direction": "input",
-      "description": "Pin S4"
+      "description": "Sum output bit 3."
     },
     {
       "id": "11",
       "name": "B4",
       "type": "digital",
       "direction": "input",
-      "description": "Pin B4"
+      "description": "Operand B input bit 3."
     },
     {
       "id": "12",
       "name": "A4",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A4"
+      "description": "Operand A input bit 3."
     },
     {
       "id": "13",
       "name": "S3",
       "type": "digital",
       "direction": "input",
-      "description": "Pin S3"
+      "description": "Sum output bit 2."
     },
     {
       "id": "14",
       "name": "A3",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A3"
+      "description": "Operand A input bit 2."
     },
     {
       "id": "15",
       "name": "B3",
       "type": "digital",
       "direction": "input",
-      "description": "Pin B3"
+      "description": "Operand B input bit 2."
     },
     {
       "id": "16",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

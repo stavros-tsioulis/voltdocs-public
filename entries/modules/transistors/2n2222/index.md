@@ -1,87 +1,41 @@
 ## Overview
 
-The **2N2222** (and improved **2N2222A**) is arguably the most famous general-purpose NPN Bipolar Junction Transistor (BJT) in electronic engineering. Designed by Motorola in 1962, it is bundled in virtually every electronics component starter kit (Elegoo, SunFounder, SparkFun, Adafruit).
-
-Housed in either a metal **TO-18 can** or a plastic **TO-92 package** (often designated P2N2222A / PN2222A), the 2N2222 is rated for collector-emitter breakdown voltages up to **$40\text{ Volts}$** and high continuous collector currents up to **$800\text{ mA}$** with a fast $300\text{ MHz}$ transition frequency. It serves as a low-side switch for driving relays, small DC motors, buzzers, and LEDs from microcontroller GPIO pins.
+The **onsemi 2N2222A** is an NPN switching transistor in a **TO-18 metal can**. It can amplify a small base current or switch a load connected to its collector. This page uses the ratings and lead numbering from [onsemi's TO-18 2N2222A datasheet](https://www.onsemi.com/download/data-sheet/pdf/2n2222a-d.pdf). Plastic P2N2222A parts are documented separately because their pin order and limits differ.
 
 ## Quick reference
 
-| | |
-|---|---|
-| **Transistor Type** | General-Purpose NPN Bipolar Junction Transistor (BJT) |
-| **Package** | TO-18 Metal Can (2N2222A) / TO-92 Plastic (PN2222A / P2N2222A) |
-| **Collector-Emitter Voltage ($V_{CEO}$)**| $40\text{ V}$ max (2N2222A) / $30\text{ V}$ max (2N2222) |
-| **Collector-Base Voltage ($V_{CBO}$)**  | $75\text{ V}$ max (2N2222A) |
-| **Continuous Collector Current ($I_C$)**| $800\text{ mA}$ continuous ($1.0\text{ A}$ peak pulse) |
-| **DC Current Gain ($h_{FE}$)** | $100 \dots 300$ at $I_C = 150\text{mA}, V_{CE} = 10\text{V}$ |
-| **Transition Frequency ($f_T$)** | $300\text{ MHz}$ min (High speed switching/RF) |
-| **Collector Saturation Volts ($V_{CE(sat)}$)**| $0.3\text{ V}$ max at $I_C = 150\text{mA}, I_B = 15\text{mA}$ |
+| Parameter | Value | Conditions |
+|---|---:|---|
+| Collector-emitter voltage, `VCEO` | 50 V | Absolute maximum rating |
+| Continuous collector current, `IC` | 800 mA | Absolute maximum rating |
+| Ambient power dissipation | 500 mW | `TA = 25 °C`; derate at higher ambient temperature |
+| Collector-emitter saturation voltage | 0.3 V max | `IC = 150 mA`, `IB = 15 mA` |
+| Package | TO-18 | Metal can, Case 206AA, Style 1 |
 
-## Pinout (TO-92 vs TO-18 Package Comparison)
+## Terminals
 
-```pinout
-ic
-```
+| Datasheet lead number | Terminal | Function |
+|---:|---|---|
+| 1 | `E` — emitter | Return path for emitter current in the usual NPN low-side switch. |
+| 2 | `B` — base | Current-controlled input; drive through a resistor. |
+| 3 | `C` — collector | Connects to the load in the usual low-side switch. |
 
+**Use the TO-18 package drawing in the datasheet to orient the numbered leads.** The metal can is not interchangeable with a flat-faced TO-92 drawing. The onsemi **P2N2222A TO-92** part uses `C–B–E` for leads 1–3 and has different ratings.
 
-Looking at the **flat face** of the plastic TO-92 package with leads pointing down:
+## Electrical characteristics
 
-```
-        ┌─────────────┐
-        │   2N2222A   │  (Flat Package Face)
-        └─┬───┬───┬───┘
-          1   2   3
-          E   B   C
-```
+The 50 V and 800 mA figures are absolute limits, not simultaneous operating targets. At `IC = 150 mA` and `IB = 15 mA`, onsemi specifies up to 0.3 V collector-emitter saturation voltage. Estimate transistor heating as `P ≈ VCE × IC` and check the 500 mW ambient rating and its temperature derating. Current gain varies with current and temperature; do not rely on a single typical gain for a saturated switch.
 
-| Pin | Name | Description |
-|---|---|---|
-| 1 | `EMITTER` (`E`) | Emitter terminal (Ground reference 0 V) |
-| 2 | `BASE` (`B`) | Base control input terminal (Connect via current limiting resistor) |
-| 3 | `COLLECTOR` (`C`) | Collector terminal (Low-side load connection) |
+## Usage
 
-> [!WARNING]
-> TO-92 Variant Pinout Warning (2N2222 vs P2N2222A):
-> - **Standard 2N2222 / PN2222A (TO-92):** Emitter - Base - Collector (**E-B-C**).
-> - **ON Semi P2N2222A (TO-92):** Collector - Base - Emitter (**C-B-E**).
-> - Always check pin ordering with a multimeter component tester before soldering.
-
-## Specifications
-
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Collector Breakdown Voltage| $V_{(BR)CEO}$| 40 | — | — | V | $I_C = 10\text{mA}, I_B = 0$ |
-| Emitter Breakdown Voltage | $V_{(BR)EBO}$| 6.0 | — | — | V | $I_E = 10\ \mu\text{A}, I_C = 0$ |
-| Base-Emitter Saturation | $V_{BE(sat)}$| 0.6 | — | 1.2 | V | $I_C = 150\text{mA}, I_B = 15\text{mA}$ |
-| Collector Cutoff Current | $I_{CEX}$ | — | — | 10 | nA | $V_{CE} = 60\text{V}, V_{EB(off)} = 3.0\text{V}$ |
-| Power Dissipation | $P_D$ | — | — | 625 | mW | $T_A = 25^\circ\text{C}$ (TO-92) |
-
-## Standard Low-Side NPN Switching Circuit
-
-To use the 2N2222 as a saturated low-side switch driving a $100\text{ mA}$ relay from a $5\text{V}$ Arduino GPIO pin:
-
-1. **Calculate Base Current ($I_B$):** For saturation, set $I_B \approx \frac{I_C}{10} = \frac{100\text{mA}}{10} = 10\text{ mA}$.
-2. **Calculate Base Resistor ($R_B$):**
-
-$$ R_B = \frac{V_{GPIO} - V_{BE}}{I_B} = \frac{5.0\text{V} - 0.7\text{V}}{0.01\text{A}} = 430\ \Omega \quad (\text{Use standard } 470\ \Omega \text{ or } 1\text{ k}\Omega \text{ resistor}) $$
-
-```
-        +5V - 12V Load Supply Rail
-             │
-        [ 5V Relay / Motor Load ] ─── (Flyback Diode)
-             │
-        [Pin 3: COLLECTOR]
-         2N2222A
-        [Pin 1: EMITTER] ─── GND
-             │
-   MCU ── [ R_B = 1kΩ ] ─── [Pin 2: BASE]
-```
+For a 100 mA relay coil switched from a 5 V GPIO, a forced gain of 10 calls for roughly 10 mA of base current. With an assumed 0.8 V base-emitter drop, `RB ≈ (5 V − 0.8 V) / 10 mA = 420 Ω`; a nearby standard value is 430 Ω. Verify that the GPIO can safely source the required current. Put a flyback diode across an inductive coil with its cathode at the positive supply and its anode at the transistor collector.
 
 ## Common mistakes
 
-- **Connecting base pin directly to microcontroller GPIO without a resistor:** Connecting a GPIO output pin directly to the Base pin creates a short circuit through the internal $V_{BE}$ PN diode ($\sim 0.7\text{V}$), destroying the MCU pin. Always place a $220\ \Omega \dots 1\ \text{k}\Omega$ resistor in series with the Base.
-- **Using 2N2222 instead of a logic-level MOSFET for high currents (>500mA):** At high currents ($>500\text{mA}$), BJTs require significant base drive current ($50\text{mA}+$) and drop $0.3\text{V} \dots 1.0\text{V}$ $V_{CE(sat)}$, leading to excessive thermal heating. For loads $>500\text{mA}$, prefer an N-channel logic-level MOSFET.
+- **Using a TO-92 lead diagram for a TO-18 can.** Check the package and manufacturer part number before wiring; lead numbering differs among 2222-family parts.
+- **Omitting the base resistor.** A GPIO connected directly to the base can exceed its output-current limit.
+- **Treating 800 mA as a usable current at any temperature.** Check power dissipation and thermal derating at the actual collector current and voltage.
 
-## Notes
+## Notes & further reading
 
-- **2N2222 vs 2N3904 vs BC547:** 2N2222 handles up to $800\text{mA}$ continuous current; 2N3904 handles up to $200\text{mA}$; BC547 handles up to $100\text{mA}$ (European pinout C-B-E).
+The [onsemi 2N2222A datasheet](https://www.onsemi.com/download/data-sheet/pdf/2n2222a-d.pdf) is the source for this package and these limits. The [onsemi P2N2222A datasheet](https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf) describes the separate plastic version.

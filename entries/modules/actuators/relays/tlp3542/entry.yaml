@@ -1,13 +1,37 @@
 id: actuators.relays.tlp3542
 revision: "1.0.0"
-title: "TLP3542"
+title: "TLP3542 — 2.5 A Photo Relay"
 category: actuators/relays
-status: draft
-summary: "Photorelay IC used for MOSFET-based solid-state relay switching; represents TLP172A."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Toshiba normally-open Photo Relay in a five-lead DIP-6 outline, with 48 V recommended load supply and up to 2.5 A on-state current subject to thermal limits."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Toshiba
+  ic_part_numbers: [TLP3542]
+  contact_form: 1 Form A
+  recommended_load_supply_max_v: 48
+  off_state_voltage_absolute_max_v: 60
+  on_state_current_absolute_max_a: 2.5
+  on_resistance_max_ohm: 0.1
+  recommended_led_current_min_ma: 10
+  recommended_led_current_max_ma: 20
+  isolation_voltage_vrms: 2500
+  package: 5-lead DIP-6
+highlights:
+  - contact_form
+  - recommended_load_supply_max_v
+  - on_state_current_absolute_max_a
+  - on_resistance_max_ohm
+  - recommended_led_current_min_ma
 body: index.md
 pinouts:
   - id: ic
+    title: DIP-6 top-view connections
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://toshiba.semicon-storage.com/info/TLP3542_datasheet_en_20190624.pdf?did=1284&prodName=TLP3542" }
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://toshiba.semicon-storage.com/us/semiconductor/product/isolators-solid-state-relays/photorelay-mosfet-output/detail.TLP3542.html" }

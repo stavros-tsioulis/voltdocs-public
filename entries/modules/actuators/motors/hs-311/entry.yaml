@@ -1,13 +1,32 @@
 id: actuators.motors.hs-311
 revision: "1.0.0"
-title: "HS-311"
+title: "HS-311 — Standard Analog Position Servo"
 category: actuators/motors
-status: draft
-summary: "One of the most widely used entry-level standard servos in RC hobby for decades; represents HS-82MG."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Hitec standard-size 4.8–6 V analog position servo with resin gears and up to 3.7 kg·cm maximum torque at 6 V."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Hitec
+  ic_part_numbers: [HS-311]
+  operating_voltage_min_v: 4.8
+  operating_voltage_max_v: 6.0
+  maximum_torque_kg_cm_at_6v: 3.7
+  operating_speed_s_60deg_at_6v: 0.15
+  stall_current_ma: 800
+  weight_g: 43
+  interfaces: [RC servo pulse]
+highlights:
+  - operating_voltage_min_v
+  - operating_voltage_max_v
+  - maximum_torque_kg_cm_at_6v
+  - operating_speed_s_60deg_at_6v
+  - weight_g
 body: index.md
 pinouts:
   - id: ic
+    title: Servo cable connections
     path: pinouts/ic.json
+assets:
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://hitecrcd.com/hs-311-standard-economy-servo/" }

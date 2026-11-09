@@ -16,22 +16,22 @@ Widely sold as a medium-to-high power adjustable DC-DC step-up module, it accept
 | **Feedback Reference Voltage** | 1.25 V ($\pm 1.5\%$) |
 | **Package** | TO-263-5L (D2PAK) / Breakout Module |
 
-## Pinout & Module Terminals
+## Pinout and module terminals
+
+### XL6009 IC pinout
 
 ```pinout
-module
+ic
 ```
 
-
-### TO-263-5L Package IC
 
 ```
          ┌───┴───┐
      GND 1│       │
       EN 2│       │
       SW 3│XL6009 │ (Tab connected to SW)
-      FB 4│       │
-     VIN 5│       │
+     VIN 4│       │
+      FB 5│       │
          └───────┘
 ```
 
@@ -40,8 +40,8 @@ module
 | 1 | `GND` | Ground reference pin |
 | 2 | `EN` | Enable pin. High (or floating) = Active; Low = Shutdown |
 | 3 | `SW` | Power switch output pin (internal N-MOSFET drain) |
-| 4 | `FB` | Feedback pin (VFB = 1.25V) |
-| 5 | `VIN` | Supply power input pin (5V to 32V) |
+| 4 | `VIN` | Supply power input pin (5 V to 32 V) |
+| 5 | `FB` | Feedback pin (VFB = 1.25 V) |
 
 ### Module Terminals
 
@@ -74,7 +74,7 @@ module
           │                     │   (SS34/SS54)│
          GND                XL6009             R1
                                 │              │
-                           [Pin 4: FB] ────────┴────[R2]─── GND
+                           [Pin 5: FB] ────────┴────[R2]─── GND
 ```
 
 $$\text{Formula for Output Voltage:} \quad V_{OUT} = 1.25\text{V} \times \left(1 + \frac{R_1}{R_2}\right)$$

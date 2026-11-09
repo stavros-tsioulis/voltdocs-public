@@ -23,7 +23,7 @@ fields:
   interfaces: [Single Op-Amp Terminals (VIN+, VIN-, VOUT)]
 highlights:
   - supply_voltage_v_min
-  - supply_voltage_max_v
+  - supply_voltage_v_max
   - gain_bandwidth_mhz
   - slew_rate_v_us
   - input_bias_current_pa

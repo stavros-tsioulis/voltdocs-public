@@ -38,7 +38,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.analog.com/media/en/technical-documentation/data-sheets/1963fc.pdf" }
+    location: { type: external, url: "https://www.analog.com/media/en/technical-documentation/data-sheets/lt1963a.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.analog.com/en/products/lt1963a.html" }

@@ -7,56 +7,56 @@
       "name": "ADJ",
       "type": "analog",
       "direction": "input",
-      "description": "Pin ADJ"
+      "description": "Skip cycle peak current level adjust (Leave floating or tie to GND via resistor)"
     },
     {
       "id": "2",
       "name": "FB",
       "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Feedback signal input (Connected directly to optocoupler collector)"
     },
     {
       "id": "3",
       "name": "CS",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CS"
+      "description": "Primary current sense input (Connected to source shunt resistor via LEB filter)"
     },
     {
       "id": "4",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Primary circuit common ground ($0\\text{ V}$)"
     },
     {
       "id": "5",
       "name": "DRV",
       "type": "digital",
       "direction": "input",
-      "description": "Pin DRV"
+      "description": "Totem-pole gate driver output (Drives external high-voltage power MOSFET gate)"
     },
     {
       "id": "6",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Internal supply rail (Decouple with $10\\ \\mu\\text{F}$ electrolytic / $100\\text{nF}$ ceramic)"
     },
     {
       "id": "7",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "Omitted pin / No internal connection (Ensures creepage distance from HV pin)"
     },
     {
       "id": "8",
       "name": "HV",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin HV"
+      "description": "High-voltage startup pin (Connected directly to rectified $+400\\text{V}$ DC bus)"
     }
   ],
   "layout": {

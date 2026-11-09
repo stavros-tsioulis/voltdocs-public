@@ -4,27 +4,35 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
+      "name": "T1",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 1"
+      "description": "Main surge terminal"
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
+      "name": "T2",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 2"
+      "description": "Main surge terminal"
+    },
+    {
+      "id": "3",
+      "name": "MON",
+      "type": "other",
+      "direction": "bidirectional",
+      "description": "Disconnection monitor lead"
     }
   ],
   "layout": {
-    "package": "ic",
+    "package": "terminal varistor",
     "sides": {
       "left": [
         "1"
       ],
       "right": [
-        "2"
+        "2",
+        "3"
       ]
     }
   }

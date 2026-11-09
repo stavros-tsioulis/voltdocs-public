@@ -1,13 +1,32 @@
-id: diodes.mur410
+id: diode.rectifier.mur410
 revision: "1.0.0"
-title: "MUR410"
-category: diodes
-status: draft
-summary: "4A/100V ultrafast rectifier used in SMPS and motor-controller freewheeling duty."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "MUR410 — 4 A, 100 V ultrafast rectifier"
+category: diodes/rectifiers
+tags: [mur410, diode, rectifier, ultrafast, axial, freewheel]
+status: published
+summary: >-
+  onsemi 4 A axial ultrafast rectifier rated for 100 V repetitive peak reverse voltage,
+  with 25 ns maximum reverse recovery under the specified switching test.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown)
+  package: Axial lead, onsemi case 267 style 1
+  diode_type: Ultrafast silicon rectifier
+  repetitive_peak_reverse_voltage_v: 100
+  average_forward_current_a: 4
+  max_forward_voltage_at_3a_25c_v: 0.88
+  nonrepetitive_peak_surge_current_a: 125
+  max_reverse_recovery_time_ns: 25
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - average_forward_current_a
+  - max_forward_voltage_at_3a_25c_v
+  - max_reverse_recovery_time_ns
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/mur420-d.pdf" }

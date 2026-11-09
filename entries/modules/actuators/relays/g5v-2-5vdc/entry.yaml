@@ -1,13 +1,31 @@
 id: actuators.relays.g5v-2-5vdc
 revision: "1.0.0"
-title: "G5V-2-5VDC"
+title: "G5V-2 5 VDC — DPDT Signal Relay"
 category: actuators/relays
-status: draft
-summary: "Ultra-miniature signal relay family (G5V-1/G5V-2) standard for hobbyist low-current signal switching."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Omron standard G5V-2 5 VDC signal relay with two changeover contacts, 100 mA coil current, and resistive switching ratings of 2 A at 30 VDC or 0.5 A at 125 VAC."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Omron
+  ic_part_numbers: [G5V-2 5 VDC]
+  contact_form: DPDT
+  coil_voltage_v: 5
+  coil_resistance_ohm: 50
+  coil_current_ma: 100
+  rated_resistive_current_a_at_30vdc: 2
+  rated_resistive_current_a_at_125vac: 0.5
+  package: 8-terminal through-hole DIL relay
+highlights:
+  - contact_form
+  - coil_voltage_v
+  - coil_current_ma
+  - rated_resistive_current_a_at_30vdc
 body: index.md
 pinouts:
   - id: ic
+    title: Bottom-view terminal arrangement
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g5v2.pdf" }

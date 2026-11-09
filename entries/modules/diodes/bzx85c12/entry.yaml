@@ -1,13 +1,32 @@
-id: diodes.bzx85c12
+id: diode.zener.bzx85c12
 revision: "1.0.0"
-title: "BZX85C12"
-category: diodes
-status: draft
-summary: "12V 1W zener, common substitute for 1N4742A."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "BZX85C12 — 12 V Zener diode"
+category: diodes/zener
+tags: [bzx85c12, diode, zener, axial, shunt-regulator, voltage-reference]
+status: published
+summary: >-
+  12 V nominal DO-41 (DO-204AL) Zener diode; Vishay specifies 11.4–12.7 V at 20 mA test current.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Vishay Semiconductors (ratings shown)
+  package: DO-41 (DO-204AL)
+  diode_type: Zener diode
+  nominal_zener_voltage_v: 12
+  min_zener_voltage_at_test_current_v: 11.4
+  max_zener_voltage_at_test_current_v: 12.7
+  zener_test_current_ma: 20
+  max_dynamic_resistance_at_test_current_ohm: 9
+  max_power_dissipation_mw: 1300
+highlights:
+  - nominal_zener_voltage_v
+  - zener_test_current_ma
+  - max_dynamic_resistance_at_test_current_ohm
+  - max_power_dissipation_mw
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.vishay.com/docs/85607/bzx85.pdf" }

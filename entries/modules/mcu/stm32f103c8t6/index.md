@@ -18,36 +18,80 @@ Equipped with **$64\text{ KB}$ of Flash memory** (frequently $128\text{ KB}$ in 
 | **Communication Buses** | 1x USB 2.0 FS, 1x CAN 2.0B, 3x USART, 2x SPI, 2x $I^2C$ |
 | **Debug Interface** | SWD (Serial Wire Debug via ST-Link V2) & JTAG |
 
-## Pinout (Blue Pill Development Board Header)
+## Pinout (Blue Pill development board)
+
+These are the connector positions documented for the [STM32-base Blue Pill board](https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill). The two edge headers and SWD header are shown separately. Other Blue Pill variants may differ; check the labels on your board before wiring.
+
+### Edge header 1
 
 ```pinout
-module
+edge1
 ```
 
+| Position | Signal |
+|---|---|
+| 1 | `VBAT` |
+| 2 | `PC13` |
+| 3 | `PC14` |
+| 4 | `PC15` |
+| 5 | `PA0` |
+| 6 | `PA1` |
+| 7 | `PA2` |
+| 8 | `PA3` |
+| 9 | `PA4` |
+| 10 | `PA5` |
+| 11 | `PA6` |
+| 12 | `PA7` |
+| 13 | `PB0` |
+| 14 | `PB1` |
+| 15 | `PB10` |
+| 16 | `PB11` |
+| 17 | `NRST` |
+| 18 | `3.3V` |
+| 19 | `GND` |
+| 20 | `GND` |
 
+### Edge header 2
+
+```pinout
+edge2
 ```
-                       ┌─────────────┐
-                 [GND] │             │ [GND]
-                [3.3V] │   STM32F1   │ [3.3V]
-               [RESET] │ Blue Pill   │ [VBAT]
-       (PA0)   [ PA0 ] │             │ [ PC13 ] (Onboard LED)
-       (PA1)   [ PA1 ] │             │ [ PC14 ] (32.768kHz Crystal)
-       (PA2)   [ PA2 ] │             │ [ PC15 ] (32.768kHz Crystal)
-       (PA3)   [ PA3 ] │             │ [ PA8  ]
-       (PA4)   [ PA4 ] │             │ [ PA9  ] (USART1 TX)
-       (PA5)   [ PA5 ] │             │ [ PA10 ] (USART1 RX)
-       (PA6)   [ PA6 ] │             │ [ PA11 ] (USB D-)
-       (PA7)   [ PA7 ] │             │ [ PA12 ] (USB D+)
-       (PB0)   [ PB0 ] │             │ [ PA15 ]
-       (PB1)   [ PB1 ] │             │ [ PB3  ] (SWO)
-       (PB10)  [ PB10] │             │ [ PB4  ]
-       (PB11)  [ PB11] │             │ [ PB5  ]
-       (PB12)  [ PB12] │             │ [ PB6  ] (I2C1 SCL)
-       (PB13)  [ PB13] │             │ [ PB7  ] (I2C1 SDA)
-       (PB14)  [ PB14] │             │ [ PB8  ]
-       (PB15)  [ PB15] │             │ [ PB9  ]
-                       └─────────────┘
+
+| Position | Signal |
+|---|---|
+| 1 | `3.3V` |
+| 2 | `GND` |
+| 3 | `5V` |
+| 4 | `PB9` |
+| 5 | `PB8` |
+| 6 | `PB7` |
+| 7 | `PB6` |
+| 8 | `PB5` |
+| 9 | `PB4` |
+| 10 | `PB3` |
+| 11 | `PA15` |
+| 12 | `PA12` |
+| 13 | `PA11` |
+| 14 | `PA10` |
+| 15 | `PA9` |
+| 16 | `PA8` |
+| 17 | `PB15` |
+| 18 | `PB14` |
+| 19 | `PB13` |
+| 20 | `PB12` |
+
+### SWD header
+
+```pinout
+swd
 ```
+
+| Position | Signal |
+|---|---|
+| 1 | `3.3V` |
+| 2 | `PA13 / SWDIO` |
+| 3 | `PA14 / SWCLK` |
+| 4 | `GND` |
 
 ## Specifications
 
@@ -93,7 +137,7 @@ void loop() {
 
 ## Common mistakes
 
-- **Incorrect `BOOT0` jumper position when flashing via USB:** Flashing code via USB Bootloader requires `BOOT0` jumper set to `1` (High). Flashing via ST-Link V2 SWD requires `BOOT0` set to `0` (Low).
+- **Expecting the factory bootloader over USB:** The STM32F103C8 system-memory bootloader uses USART1 on PA9/PA10, not USB DFU. Set `BOOT0` high to use that ROM bootloader. An ST-Link can program through SWD without relying on the ROM bootloader; USB flashing requires firmware that implements it. See [ST AN2606](https://www.st.com/resource/en/application_note/an2606-stm32-microcontroller-system-memory-boot-mode-stmicroelectronics.pdf).
 - **Applying 5.0V power to 3.3V `VDD` pins:** While many GPIO pins on the STM32F103 are 5V tolerant, the main power supply pins (`VDD`) MUST be powered by **3.3V DC**. Supplying 5V directly to `VDD` destroys the MCU.
 
 ## Notes

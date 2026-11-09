@@ -1,0 +1,174 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "3.3V",
+      "type": "power",
+      "direction": "passive",
+      "description": "Regulated 3.3 V board rail."
+    },
+    {
+      "id": "2",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
+    },
+    {
+      "id": "3",
+      "name": "5V",
+      "type": "power",
+      "direction": "passive",
+      "description": "Board 5 V rail, shared with the USB supply."
+    },
+    {
+      "id": "4",
+      "name": "PB9",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB9 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "5",
+      "name": "PB8",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB8 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "6",
+      "name": "PB7",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB7 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "7",
+      "name": "PB6",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB6 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "8",
+      "name": "PB5",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB5 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "9",
+      "name": "PB4",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB4 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "10",
+      "name": "PB3",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB3 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "11",
+      "name": "PA15",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA15 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "12",
+      "name": "PA12",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA12 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "13",
+      "name": "PA11",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA11 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "14",
+      "name": "PA10",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA10 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "15",
+      "name": "PA9",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA9 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "16",
+      "name": "PA8",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PA8 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "17",
+      "name": "PB15",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB15 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "18",
+      "name": "PB14",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB14 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "19",
+      "name": "PB13",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB13 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    },
+    {
+      "id": "20",
+      "name": "PB12",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "PB12 general-purpose MCU I/O; check the STM32F103 datasheet for alternate functions."
+    }
+  ],
+  "layout": {
+    "package": "module",
+    "sides": {
+      "top": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    "label": "Edge header 2"
+  }
+}

@@ -7,112 +7,112 @@
       "name": "AMP_BIAS_IN_1",
       "type": "analog",
       "direction": "input",
-      "description": "Pin AMP_BIAS_IN_1"
+      "description": "Bias-current input IABC for OTA 1; this current controls transconductance."
     },
     {
       "id": "2",
       "name": "DIODE_BIAS_1",
       "type": "analog",
       "direction": "input",
-      "description": "Pin DIODE_BIAS_1"
+      "description": "Linearizing-diode bias input for OTA 1; use as specified to reduce input distortion."
     },
     {
       "id": "3",
       "name": "IN1+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN1+"
+      "description": "Non-inverting differential input of OTA 1."
     },
     {
       "id": "4",
       "name": "IN1-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN1-"
+      "description": "Inverting differential input of OTA 1."
     },
     {
       "id": "5",
       "name": "OUT1",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT1"
+      "description": "High-impedance, unbuffered current output of OTA 1; provide the appropriate load or buffer."
     },
     {
       "id": "6",
       "name": "V-",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Negative supply rail, or ground for a single-supply circuit."
     },
     {
       "id": "7",
       "name": "BUF_IN_1",
       "type": "analog",
       "direction": "input",
-      "description": "Pin BUF_IN_1"
+      "description": "Input of the on-chip buffer for OTA 1."
     },
     {
       "id": "8",
       "name": "BUF_OUT_1",
       "type": "analog",
       "direction": "output",
-      "description": "Pin BUF_OUT_1"
+      "description": "Output of the on-chip buffer for OTA 1."
     },
     {
       "id": "9",
       "name": "BUF_OUT_2",
       "type": "analog",
       "direction": "output",
-      "description": "Pin BUF_OUT_2"
+      "description": "Output of the on-chip buffer for OTA 2."
     },
     {
       "id": "10",
       "name": "BUF_IN_2",
       "type": "analog",
       "direction": "input",
-      "description": "Pin BUF_IN_2"
+      "description": "Input of the on-chip buffer for OTA 2."
     },
     {
       "id": "11",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive supply rail shared by both transconductance amplifiers."
     },
     {
       "id": "12",
       "name": "OUT2",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT2"
+      "description": "High-impedance, unbuffered current output of OTA 2; provide the appropriate load or buffer."
     },
     {
       "id": "13",
       "name": "IN2-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN2-"
+      "description": "Inverting differential input of OTA 2."
     },
     {
       "id": "14",
       "name": "IN2+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN2+"
+      "description": "Non-inverting differential input of OTA 2."
     },
     {
       "id": "15",
       "name": "DIODE_BIAS_2",
       "type": "analog",
       "direction": "input",
-      "description": "Pin DIODE_BIAS_2"
+      "description": "Linearizing-diode bias input for OTA 2; use as specified to reduce input distortion."
     },
     {
       "id": "16",
       "name": "AMP_BIAS_IN_2",
       "type": "analog",
       "direction": "input",
-      "description": "Pin AMP_BIAS_IN_2"
+      "description": "Bias-current input IABC for OTA 2; this current controls transconductance."
     }
   ],
   "layout": {

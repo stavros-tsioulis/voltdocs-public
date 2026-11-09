@@ -1,13 +1,29 @@
 id: interface.connectors.wago-236-series
-revision: "1.0.0"
-title: "Wago 236 series"
+revision: 1.0.0
+title: WAGO 236 series PCB terminal blocks
 category: interface/connectors
-status: draft
-summary: "Tool-free spring-clamp PCB terminal block used as an alternative to screw terminals in hobby power wiring."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: CAGE CLAMP PCB terminal-block family, including 5.0/5.08 mm multi-pole parts
+  such as 236-102.
+updatedAt: '2026-11-09'
+fields:
+  connection: wire-to-board PCB terminal
+  termination: CAGE CLAMP
+  example_pitch_mm: 5.0/5.08
+highlights:
+- connection
+- termination
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+- id: reference-1
+  kind: reference
+  title: WAGO 236-102 product page
+  location:
+    type: external
+    url: https://www.wago.com/us/pcb-interconnect/pcb-terminal-strip/p/236-102
+- id: reference-2
+  kind: reference
+  title: WAGO 236-110 product page
+  location:
+    type: external
+    url: https://www.wago.com/us/pcb-terminal-block/p/236-110

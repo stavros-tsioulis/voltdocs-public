@@ -1,51 +1,61 @@
 {
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
-  "title": "BME688 Environmental Sensor Module Pinout",
+  "pins": [
+    {
+      "id": "1",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Module Power Input (+3.3V to +5V DC)"
+    },
+    {
+      "id": "2",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground Reference (0V)"
+    },
+    {
+      "id": "3",
+      "name": "SCL / SCK",
+      "type": "clock",
+      "direction": "input",
+      "description": "I2C Serial Clock / SPI Clock Input"
+    },
+    {
+      "id": "4",
+      "name": "SDA / SDI",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "I2C Serial Data / SPI Serial Data Input"
+    },
+    {
+      "id": "5",
+      "name": "SDO / ADR",
+      "type": "digital",
+      "direction": "output",
+      "description": "SPI Serial Data Output / I2C Address Select (Low = 0x76, High = 0x77)"
+    },
+    {
+      "id": "6",
+      "name": "CS",
+      "type": "digital",
+      "direction": "input",
+      "description": "SPI Chip Select Input (High = I2C mode, Low = SPI mode)"
+    }
+  ],
   "layout": {
     "package": "module",
-    "bottom": [
-      {
-        "designator": "1",
-        "name": "VCC",
-        "type": "power",
-        "direction": "power-in",
-        "description": "Module Power Input (+3.3V to +5V DC)"
-      },
-      {
-        "designator": "2",
-        "name": "GND",
-        "type": "ground",
-        "direction": "power-in",
-        "description": "Ground Reference (0V)"
-      },
-      {
-        "designator": "3",
-        "name": "SCL / SCK",
-        "type": "clock",
-        "direction": "input",
-        "description": "I2C Serial Clock / SPI Clock Input"
-      },
-      {
-        "designator": "4",
-        "name": "SDA / SDI",
-        "type": "bus",
-        "direction": "bidirectional",
-        "description": "I2C Serial Data / SPI Serial Data Input"
-      },
-      {
-        "designator": "5",
-        "name": "SDO / ADR",
-        "type": "digital",
-        "direction": "output",
-        "description": "SPI Serial Data Output / I2C Address Select (Low = 0x76, High = 0x77)"
-      },
-      {
-        "designator": "6",
-        "name": "CS",
-        "type": "digital",
-        "direction": "input",
-        "description": "SPI Chip Select Input (High = I2C mode, Low = SPI mode)"
-      }
-    ]
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    }
   }
 }

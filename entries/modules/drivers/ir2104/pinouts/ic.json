@@ -7,56 +7,56 @@
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Low-side fixed supply voltage and logic supply input (+10V to +20V DC)"
     },
     {
       "id": "2",
       "name": "IN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin IN"
+      "description": "Single logic input for complementary gate drive (Controls HO and LO)"
     },
     {
       "id": "3",
       "name": "SD'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SD'"
+      "description": "Active-LOW shutdown control input (LOW = Shutdown/Both OFF, HIGH = Enabled)"
     },
     {
       "id": "4",
       "name": "COM",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin COM"
+      "description": "Logic and low-side power ground return"
     },
     {
       "id": "5",
       "name": "LO",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LO"
+      "description": "Low-side gate drive output"
     },
     {
       "id": "6",
       "name": "VS",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VS"
+      "description": "High-side floating supply return (Half-bridge switching node / MOSFET source)"
     },
     {
       "id": "7",
       "name": "HO",
       "type": "digital",
       "direction": "output",
-      "description": "Pin HO"
+      "description": "High-side gate drive output"
     },
     {
       "id": "8",
       "name": "VB",
       "type": "digital",
       "direction": "input",
-      "description": "Pin VB"
+      "description": "High-side floating bootstrap supply voltage pin"
     }
   ],
   "layout": {

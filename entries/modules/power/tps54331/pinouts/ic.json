@@ -7,56 +7,56 @@
       "name": "BOOT",
       "type": "digital",
       "direction": "input",
-      "description": "Pin BOOT"
+      "description": "Bootstrap capacitor connection to PH ($0.1\\ \\mu\\text{F}$ cap) for high-side gate drive"
     },
     {
       "id": "2",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Unregulated DC input voltage (+3.5V to +28V DC)"
     },
     {
       "id": "3",
       "name": "EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin EN"
+      "description": "Enable control input pin with internal precision threshold for UVLO tuning"
     },
     {
       "id": "4",
       "name": "SS",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SS"
+      "description": "Soft-start programming pin (capacitor to GND sets soft-start ramp time)"
     },
     {
       "id": "5",
       "name": "VSENSE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin VSENSE"
+      "description": "Voltage sense feedback input ($0.8\\text{V}$ internal reference)"
     },
     {
       "id": "6",
       "name": "COMP",
       "type": "analog",
       "direction": "input",
-      "description": "Pin COMP"
+      "description": "Error amplifier output pin for external loop frequency compensation"
     },
     {
       "id": "7",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground reference pin"
     },
     {
       "id": "8",
       "name": "PH",
       "type": "digital",
       "direction": "output",
-      "description": "Pin PH"
+      "description": "Phase / Switch node output connected to internal high-side MOSFET drain"
     }
   ],
   "layout": {

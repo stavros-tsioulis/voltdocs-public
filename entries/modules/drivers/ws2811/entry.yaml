@@ -1,13 +1,31 @@
 id: drivers.ws2811
 revision: "1.0.0"
-title: "WS2811"
-category: drivers
-status: draft
-summary: "Separate driver IC used to control standard RGB LEDs individually, common in DIY LED pixel strings."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "WS2811 — three-channel addressable LED driver"
+category: drivers/led
+status: published
+tags: [ws2811, led, rgb, constant-current, single-wire, sop8]
+summary: >-
+  Worldsemi eight-pin single-wire RGB LED driver with three approximately
+  16.5 mA constant-current sink outputs and a cascaded 24-bit data stream.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Worldsemi (V1.2 datasheet)
+  package: SOP-8 pinout shown
+  logic_supply_characterization_range_v: 4.5–5.5
+  output_channels: 3
+  typical_channel_sink_current_ma: 16.5
+  data_bits_per_pixel: 24
+  reset_low_time_min_us: 280
+highlights:
+  - output_channels
+  - typical_channel_sink_current_ma
+  - data_bits_per_pixel
+  - reset_low_time_min_us
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.tme.eu/Document/a187de0dffa8032c3974886956351151/WS2811.pdf" }

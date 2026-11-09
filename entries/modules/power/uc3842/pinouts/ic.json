@@ -7,56 +7,56 @@
       "name": "COMP",
       "type": "digital",
       "direction": "input",
-      "description": "Pin COMP"
+      "description": "Error amplifier output pin (connect loop compensation network to VFB)"
     },
     {
       "id": "2",
       "name": "VFB",
       "type": "digital",
       "direction": "input",
-      "description": "Pin VFB"
+      "description": "Voltage feedback sense input pin ($2.5\\text{V}$ internal reference)"
     },
     {
       "id": "3",
       "name": "ISENSE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin ISENSE"
+      "description": "Current sense input pin (monitors primary MOSFET source resistor voltage drop)"
     },
     {
       "id": "4",
       "name": "RT/CT",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RT/CT"
+      "description": "Oscillator timing pin (resistor $R_T$ to VREF, capacitor $C_T$ to GND)"
     },
     {
       "id": "5",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)"
     },
     {
       "id": "6",
       "name": "OUT",
       "type": "power",
       "direction": "power-out",
-      "description": "Pin OUT"
+      "description": "High-current totem-pole gate output (drives external N-channel MOSFET gate)"
     },
     {
       "id": "7",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Power supply voltage input (+12V to +30V DC)"
     },
     {
       "id": "8",
       "name": "VREF",
       "type": "digital",
       "direction": "input",
-      "description": "Pin VREF"
+      "description": "$+5.0\\text{V}$ precision reference voltage output"
     }
   ],
   "layout": {

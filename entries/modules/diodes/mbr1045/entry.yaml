@@ -1,13 +1,30 @@
-id: diodes.mbr1045
+id: diode.rectifier.mbr1045
 revision: "1.0.0"
-title: "MBR1045"
-category: diodes
-status: draft
-summary: "10A/45V Schottky common in DIY solar charge controllers and high-current DC-DC converters."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "MBR1045 — 45 V rectifier"
+category: diodes/rectifiers
+tags: [mbr1045, diode, rectifier, schottky, through-hole]
+status: published
+summary: >-
+  TO-220AC single Schottky power rectifier rated for 45 V repetitive reverse voltage and 10 A average forward current under source conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Vishay General Semiconductor (ratings shown)
+  package: TO-220AC
+  diode_type: single Schottky power rectifier
+  repetitive_peak_reverse_voltage_v: 45
+  max_average_forward_current_a: 10
+  max_forward_voltage_at_20a_v: 0.84
+  nonrepetitive_peak_surge_current_a: 150
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - max_average_forward_current_a
+  - max_forward_voltage_at_20a_v
+  - nonrepetitive_peak_surge_current_a
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.vishay.com/docs/88669/mbr10xx.pdf" }

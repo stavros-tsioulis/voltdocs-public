@@ -7,14 +7,14 @@
       "name": "POS",
       "type": "other",
       "direction": "passive",
-      "description": "Pin POS"
+      "description": "Positive lead of the polarized 100 µF capacitor; connect to the higher-potential node."
     },
     {
       "id": "2",
       "name": "NEG",
       "type": "other",
       "direction": "passive",
-      "description": "Pin NEG"
+      "description": "Negative lead, marked by a stripe on the can; connect to the lower-potential node."
     }
   ],
   "layout": {

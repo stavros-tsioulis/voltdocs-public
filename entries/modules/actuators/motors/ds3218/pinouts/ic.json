@@ -4,36 +4,40 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Servo supply return and signal reference; logical function, not connector cavity position."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "name": "V+",
+      "type": "power",
+      "direction": "power-in",
+      "voltage": {
+        "min": 4.8,
+        "max": 6.8
+      },
+      "description": "Regulated 4.8–6.8 V servo supply; logical function, not connector cavity position."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "name": "SIGNAL",
+      "type": "digital",
+      "direction": "input",
+      "level": "3.3–5 V high pulse",
+      "description": "Position-control RC servo pulse input; logical function, not connector cavity position."
     }
   ],
   "layout": {
-    "package": "ic",
+    "package": "module",
     "sides": {
-      "left": [
+      "bottom": [
         "1",
-        "2"
-      ],
-      "right": [
+        "2",
         "3"
       ]
-    }
+    },
+    "label": "DS3218"
   }
 }

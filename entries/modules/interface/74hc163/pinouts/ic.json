@@ -7,112 +7,112 @@
       "name": "CLR'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CLR'"
+      "description": "Active-low synchronous clear; resets on the next rising clock edge."
     },
     {
       "id": "2",
       "name": "CLK",
       "type": "clock",
       "direction": "input",
-      "description": "Pin CLK"
+      "description": "Rising-edge clock for count, load, and clear."
     },
     {
       "id": "3",
       "name": "A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A"
+      "description": "Parallel-load input bit 0 (A)."
     },
     {
       "id": "4",
       "name": "B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin B"
+      "description": "Parallel-load input bit 1 (B)."
     },
     {
       "id": "5",
       "name": "C",
       "type": "digital",
       "direction": "input",
-      "description": "Pin C"
+      "description": "Parallel-load input bit 2 (C)."
     },
     {
       "id": "6",
       "name": "D",
       "type": "digital",
       "direction": "input",
-      "description": "Pin D"
+      "description": "Parallel-load input bit 3 (D)."
     },
     {
       "id": "7",
       "name": "ENP",
       "type": "digital",
       "direction": "input",
-      "description": "Pin ENP"
+      "description": "Active-high count enable; both ENP and ENT must be high to count."
     },
     {
       "id": "8",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "9",
       "name": "LOAD'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin LOAD'"
+      "description": "Active-low synchronous parallel load of inputs A–D."
     },
     {
       "id": "10",
       "name": "ENT",
       "type": "digital",
       "direction": "input",
-      "description": "Pin ENT"
+      "description": "Active-high count enable; also gates ripple carry output."
     },
     {
       "id": "11",
       "name": "QD",
       "type": "digital",
       "direction": "input",
-      "description": "Pin QD"
+      "description": "Counter output bit 3 (QD)."
     },
     {
       "id": "12",
       "name": "QC",
       "type": "digital",
       "direction": "input",
-      "description": "Pin QC"
+      "description": "Counter output bit 2 (QC)."
     },
     {
       "id": "13",
       "name": "QB",
       "type": "digital",
       "direction": "input",
-      "description": "Pin QB"
+      "description": "Counter output bit 1 (QB)."
     },
     {
       "id": "14",
       "name": "QA",
       "type": "digital",
       "direction": "input",
-      "description": "Pin QA"
+      "description": "Counter output bit 0 (QA)."
     },
     {
       "id": "15",
       "name": "RCO",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RCO"
+      "description": "Ripple carry output; high at terminal count when ENT is high."
     },
     {
       "id": "16",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

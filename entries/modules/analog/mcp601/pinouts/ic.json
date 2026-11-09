@@ -7,56 +7,56 @@
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection in this package; leave unconnected unless the manufacturer specifies otherwise."
     },
     {
       "id": "2",
       "name": "IN-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN-"
+      "description": "Inverting amplifier input; feedback to this pin sets closed-loop gain and behavior."
     },
     {
       "id": "3",
       "name": "IN+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN+"
+      "description": "Non-inverting amplifier input; a rising voltage here tends to raise the output within its operating range."
     },
     {
       "id": "4",
       "name": "VSS",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VSS"
+      "description": "Negative supply rail, or ground when the device is operated from a single supply."
     },
     {
       "id": "5",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection in this package; leave unconnected unless the manufacturer specifies otherwise."
     },
     {
       "id": "6",
       "name": "OUT",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT"
+      "description": "Amplifier output; its voltage is determined by the input difference, feedback, supply, and output swing limits."
     },
     {
       "id": "7",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive supply rail; connect within this device’s specified operating voltage range."
     },
     {
       "id": "8",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection in this package; leave unconnected unless the manufacturer specifies otherwise."
     }
   ],
   "layout": {

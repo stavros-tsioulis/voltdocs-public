@@ -1,13 +1,29 @@
 id: interface.connectors.grove-connector
-revision: "1.0.0"
-title: "Grove connector (4-pin, JST-PH-like)"
+revision: 1.0.0
+title: Grove four-pin connector system
 category: interface/connectors
-status: draft
-summary: "Proprietary 4-pin connector standard based on JST PH pitch, used throughout Seeed's Grove sensor/module ecosystem."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: 'Seeed Grove four-wire module interface: two application-specific signals,
+  VCC, and ground.'
+updatedAt: '2026-11-09'
+fields:
+  contacts: 4
+  connection: module cable interface
+  signal_positions: pins 1 and 2 vary by module type
+highlights:
+- contacts
+- connection
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+- id: reference-1
+  kind: reference
+  title: Seeed Grove system guide
+  location:
+    type: external
+    url: https://wiki.seeedstudio.com/Grove_System/
+- id: reference-2
+  kind: reference
+  title: Seeed Grove cable guide
+  location:
+    type: external
+    url: https://wiki.seeedstudio.com/How_To_Choose_The_Right_Cable/

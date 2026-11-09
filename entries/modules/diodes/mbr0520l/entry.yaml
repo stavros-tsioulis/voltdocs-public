@@ -1,13 +1,30 @@
-id: diodes.mbr0520l
+id: diode.rectifier.mbr0520l
 revision: "1.0.0"
-title: "MBR0520L"
-category: diodes
-status: draft
-summary: "0.5A/20V SOD-123 Schottky, common on small SMD boards for reverse-polarity/output protection."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "MBR0520L — 20 V rectifier"
+category: diodes/rectifiers
+tags: [mbr0520l, diode, rectifier, schottky, surface-mount]
+status: published
+summary: >-
+  SOD-123 Schottky rectifier rated for 20 V repetitive reverse voltage and 0.5 A average forward current under source conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi / Fairchild (ratings shown)
+  package: SOD-123
+  diode_type: Schottky rectifier
+  repetitive_peak_reverse_voltage_v: 20
+  max_average_forward_current_a: 0.5
+  max_forward_voltage_at_0p5a_v: 0.385
+  nonrepetitive_peak_surge_current_a: 5.5
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - max_average_forward_current_a
+  - max_forward_voltage_at_0p5a_v
+  - nonrepetitive_peak_surge_current_a
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/mbr0520l-d.pdf" }

@@ -1,13 +1,30 @@
 id: passives.fuses.1206l050yr
 revision: "1.0.0"
-title: "1206L050YR"
+title: "Littelfuse 1206L050YR — 0.5 A Resettable PPTC"
 category: passives/fuses
-status: draft
-summary: "SMD PTC widely used for USB/board-level overcurrent protection; represents 2920L100PR, 1210L020WR, 1812L110/33MR, NANOSMDC series, PFRA6L050, MF-NSMF110/16, MF-SMHT075, Polyswitch RXE series."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Littelfuse 1206 surface-mount resettable PTC protector with 0.50 A hold current, 1.00 A trip current, and 6 V DC maximum operating voltage. YR specifies tape-and-reel packaging."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Littelfuse
+  part_number: 1206L050YR
+  device_type: polymer PTC resettable protector
+  hold_current_a_at_23c: 0.5
+  trip_current_a_at_23c: 1.0
+  maximum_voltage_vdc: 6
+  maximum_fault_current_a: 100
+  package: 1206 surface mount
+highlights:
+  - hold_current_a_at_23c
+  - trip_current_a_at_23c
+  - maximum_voltage_vdc
+  - package
 body: index.md
 pinouts:
   - id: ic
+    title: Two nonpolarized solder terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.littelfuse.com/assetdocs/littelfuse-ptc-1206l-datasheet?assetguid=2b6a1515-d4ee-4c83-8bd4-152b4901b8f5" }

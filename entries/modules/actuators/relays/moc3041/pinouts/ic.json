@@ -4,49 +4,49 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
+      "name": "ANODE",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 1"
+      "description": "Input LED anode"
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
+      "name": "CATHODE",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 2"
+      "description": "Input LED cathode"
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
+      "name": "NC",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 3"
+      "description": "No internal connection"
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
+      "name": "MT",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 4"
+      "description": "Triac-driver main terminal"
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "passive",
+      "name": "NC",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 5"
+      "description": "Do not connect; triac substrate"
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "passive",
+      "name": "MT",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 6"
+      "description": "Triac-driver main terminal"
     }
   ],
   "layout": {
-    "package": "ic",
+    "package": "DIP-6",
     "sides": {
       "left": [
         "1",

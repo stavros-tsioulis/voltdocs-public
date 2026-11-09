@@ -5,114 +5,114 @@
     {
       "id": "1",
       "name": "Y0",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin Y0"
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Bidirectional Y channel 0; connects to Y common when its address is selected."
     },
     {
       "id": "2",
       "name": "Y2",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin Y2"
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Bidirectional Y channel 2; connects to Y common when its address is selected."
     },
     {
       "id": "3",
       "name": "Y",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin Y"
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Common bidirectional terminal for the four Y channels."
     },
     {
       "id": "4",
       "name": "Y3",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin Y3"
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Bidirectional Y channel 3; connects to Y common when its address is selected."
     },
     {
       "id": "5",
       "name": "Y1",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin Y1"
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Bidirectional Y channel 1; connects to Y common when its address is selected."
     },
     {
       "id": "6",
       "name": "INH",
       "type": "digital",
       "direction": "input",
-      "description": "Pin INH"
+      "description": "Active-high inhibit; high opens all signal switches."
     },
     {
       "id": "7",
       "name": "VEE",
-      "type": "ground",
-      "direction": "passive",
-      "description": "Pin VEE"
+      "type": "power",
+      "direction": "power-in",
+      "description": "Negative analog supply; tie to VSS for single-supply operation."
     },
     {
       "id": "8",
       "name": "VSS",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin VSS"
+      "description": "Ground reference for logic and analog supply."
     },
     {
       "id": "9",
       "name": "B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin B"
+      "description": "Channel address bit 1; selects the same numbered X and Y paths."
     },
     {
       "id": "10",
       "name": "A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A"
+      "description": "Channel address bit 0; selects the same numbered X and Y paths."
     },
     {
       "id": "11",
       "name": "X3",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin X3"
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Bidirectional X channel 3; connects to X common when its address is selected."
     },
     {
       "id": "12",
       "name": "X0",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin X0"
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Bidirectional X channel 0; connects to X common when its address is selected."
     },
     {
       "id": "13",
       "name": "X",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin X"
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Common bidirectional terminal for the four X channels."
     },
     {
       "id": "14",
       "name": "X1",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin X1"
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Bidirectional X channel 1; connects to X common when its address is selected."
     },
     {
       "id": "15",
       "name": "X2",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin X2"
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Bidirectional X channel 2; connects to X common when its address is selected."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive supply for the switch and control logic."
     }
   ],
   "layout": {

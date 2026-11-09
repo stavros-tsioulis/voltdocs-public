@@ -1,13 +1,17 @@
 id: interface.connectors.jst-pa
 revision: "1.0.0"
-title: "JST PA (2/3-pin)"
+title: "JST PA (2.0 mm)"
 category: interface/connectors
-status: draft
-summary: "Used on some cooling fans and small appliance wiring encountered in maker teardown/reuse projects."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "2.0 mm pitch connector family including PA wire-to-board, retainer, IDC, and PAL wire-to-wire variants."
+updatedAt: "2026-11-09"
+fields:
+  pitch_mm: 2.0
+  connection: "wire-to-board and wire-to-wire variants"
+highlights: [pitch_mm, connection]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference-1
+    kind: reference
+    title: JST PA series datasheet
+    location: { type: external, url: "https://www.jst.com/wp-content/uploads/2021/03/ePA-F.pdf" }

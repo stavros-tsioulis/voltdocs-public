@@ -7,98 +7,98 @@
       "name": "1OE'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1OE'"
+      "description": "Active-low output enable for buffer 1; low passes A to Y, high leaves Y high impedance."
     },
     {
       "id": "2",
       "name": "1A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A"
+      "description": "Data input of non-inverting buffer 1; appears at Y while this channel is enabled."
     },
     {
       "id": "3",
       "name": "1Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y"
+      "description": "Three-state output of buffer 1; follows A when enabled and is high impedance otherwise."
     },
     {
       "id": "4",
       "name": "2OE'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2OE'"
+      "description": "Active-low output enable for buffer 2; low passes A to Y, high leaves Y high impedance."
     },
     {
       "id": "5",
       "name": "2A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2A"
+      "description": "Data input of non-inverting buffer 2; appears at Y while this channel is enabled."
     },
     {
       "id": "6",
       "name": "2Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y"
+      "description": "Three-state output of buffer 2; follows A when enabled and is high impedance otherwise."
     },
     {
       "id": "7",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference; connect to the circuit ground."
     },
     {
       "id": "8",
       "name": "3Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 3Y"
+      "description": "Three-state output of buffer 3; follows A when enabled and is high impedance otherwise."
     },
     {
       "id": "9",
       "name": "3A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 3A"
+      "description": "Data input of non-inverting buffer 3; appears at Y while this channel is enabled."
     },
     {
       "id": "10",
       "name": "3OE'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 3OE'"
+      "description": "Active-low output enable for buffer 3; low passes A to Y, high leaves Y high impedance."
     },
     {
       "id": "11",
       "name": "4Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 4Y"
+      "description": "Three-state output of buffer 4; follows A when enabled and is high impedance otherwise."
     },
     {
       "id": "12",
       "name": "4A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 4A"
+      "description": "Data input of non-inverting buffer 4; appears at Y while this channel is enabled."
     },
     {
       "id": "13",
       "name": "4OE'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 4OE'"
+      "description": "Active-low output enable for buffer 4; low passes A to Y, high leaves Y high impedance."
     },
     {
       "id": "14",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive logic supply; operate within the selected manufacturer part’s VCC range."
     }
   ],
   "layout": {

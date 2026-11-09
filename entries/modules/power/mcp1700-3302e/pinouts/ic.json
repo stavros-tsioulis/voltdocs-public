@@ -7,21 +7,21 @@
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Common system ground reference ($0\\text{ V}$)"
     },
     {
       "id": "2",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Battery / DC Input ($+3.5\\text{ V}$ to $+6.0\\text{ V}$)"
     },
     {
       "id": "3",
       "name": "VOUT",
       "type": "power",
       "direction": "power-out",
-      "description": "Pin VOUT"
+      "description": "Regulated $+3.3\\text{ V}$ DC output (Requires minimum $1.0\\ \\mu\\text{F}$ ceramic capacitor)"
     }
   ],
   "layout": {

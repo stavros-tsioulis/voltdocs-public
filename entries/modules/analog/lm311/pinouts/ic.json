@@ -4,59 +4,59 @@
   "pins": [
     {
       "id": "1",
-      "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "name": "EMIT_OUT",
+      "type": "other",
+      "direction": "passive",
+      "description": "Emitter of the output transistor; usually tied to circuit ground for open-collector operation."
     },
     {
       "id": "2",
       "name": "IN+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN+"
+      "description": "Non-inverting comparator input; higher than IN− turns the output transistor off."
     },
     {
       "id": "3",
       "name": "IN-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN-"
+      "description": "Inverting comparator input; higher than IN+ turns the output transistor on."
     },
     {
       "id": "4",
       "name": "V-",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Negative supply rail; it may be ground in a single-supply circuit."
     },
     {
       "id": "5",
       "name": "BAL",
       "type": "analog",
       "direction": "input",
-      "description": "Pin BAL"
+      "description": "Input-offset balance terminal; use only with the specified trim network."
     },
     {
       "id": "6",
       "name": "BAL/STRB",
       "type": "analog",
       "direction": "input",
-      "description": "Pin BAL/STRB"
+      "description": "Combined balance and strobe control; pulling strobe low turns the output transistor off regardless of input difference."
     },
     {
       "id": "7",
-      "name": "OUT",
-      "type": "analog",
+      "name": "COL_OUT",
+      "type": "other",
       "direction": "output",
-      "description": "Pin OUT"
+      "description": "Collector of the output transistor; connect a pull-up or load to obtain a voltage output."
     },
     {
       "id": "8",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive supply rail for the comparator."
     }
   ],
   "layout": {

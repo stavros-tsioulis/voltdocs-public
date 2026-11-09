@@ -51,7 +51,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.diodes.com/assets/Datasheets/AP63200_AP63201_AP63203_AP63205.pdf" }
+    location: { type: external, url: "https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.diodes.com/part/view/AP63200" }

@@ -3,29 +3,30 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "id": "anode",
+      "name": "A \u00b7 ANODE",
+      "type": "other",
+      "direction": "passive",
+      "description": "Positive-side LED lead; connect through a current-limiting resistor to the drive source."
     },
     {
-      "id": "2",
-      "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "id": "cathode",
+      "name": "K \u00b7 CATHODE",
+      "type": "other",
+      "direction": "passive",
+      "description": "Negative-side LED lead identified by the cathode mark in the package drawing."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "anode"
       ],
       "right": [
-        "2"
+        "cathode"
       ]
-    }
+    },
+    "label": "L-53YD electrical polarity; consult package drawing for physical orientation"
   }
 }

@@ -7,140 +7,140 @@
       "name": "DIR",
       "type": "digital",
       "direction": "input",
-      "description": "Pin DIR"
+      "description": "Direction control; high transfers A to B, low transfers B to A."
     },
     {
       "id": "2",
       "name": "A1",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin A1"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus A bit 1."
     },
     {
       "id": "3",
       "name": "A2",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin A2"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus A bit 2."
     },
     {
       "id": "4",
       "name": "A3",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin A3"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus A bit 3."
     },
     {
       "id": "5",
       "name": "A4",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin A4"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus A bit 4."
     },
     {
       "id": "6",
       "name": "A5",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin A5"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus A bit 5."
     },
     {
       "id": "7",
       "name": "A6",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin A6"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus A bit 6."
     },
     {
       "id": "8",
       "name": "A7",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin A7"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus A bit 7."
     },
     {
       "id": "9",
       "name": "A8",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin A8"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus A bit 8."
     },
     {
       "id": "10",
       "name": "GND",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin GND"
+      "description": "Ground reference (0 V)."
     },
     {
       "id": "11",
       "name": "B8",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin B8"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus B bit 8."
     },
     {
       "id": "12",
       "name": "B7",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin B7"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus B bit 7."
     },
     {
       "id": "13",
       "name": "B6",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin B6"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus B bit 6."
     },
     {
       "id": "14",
       "name": "B5",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin B5"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus B bit 5."
     },
     {
       "id": "15",
       "name": "B4",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin B4"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus B bit 4."
     },
     {
       "id": "16",
       "name": "B3",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin B3"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus B bit 3."
     },
     {
       "id": "17",
       "name": "B2",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin B2"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus B bit 2."
     },
     {
       "id": "18",
       "name": "B1",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin B1"
+      "direction": "bidirectional",
+      "description": "Bidirectional bus B bit 1."
     },
     {
       "id": "19",
       "name": "OE'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin OE'"
+      "description": "Active-low output enable; high puts both buses in high impedance."
     },
     {
       "id": "20",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive supply for the logic IC."
     }
   ],
   "layout": {

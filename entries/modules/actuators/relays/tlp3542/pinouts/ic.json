@@ -4,31 +4,38 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "ANODE",
+      "type": "digital",
+      "direction": "input",
+      "description": "Control infrared LED anode; use a current-limiting resistor for 10–20 mA recommended drive."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "name": "CATHODE",
+      "type": "digital",
+      "direction": "input",
+      "description": "Control infrared LED cathode and return."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave unused."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
+      "name": "D1",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 4"
+      "description": "One terminal of the isolated bidirectional normally-open MOSFET output."
+    },
+    {
+      "id": "6",
+      "name": "D2",
+      "type": "other",
+      "direction": "bidirectional",
+      "description": "Other terminal of the isolated bidirectional normally-open MOSFET output; package position 5 has no lead."
     }
   ],
   "layout": {
@@ -36,12 +43,14 @@
     "sides": {
       "left": [
         "1",
-        "2"
+        "2",
+        "3"
       ],
       "right": [
-        "4",
-        "3"
+        "6",
+        "4"
       ]
-    }
+    },
+    "label": "TLP3542 (top view)"
   }
 }

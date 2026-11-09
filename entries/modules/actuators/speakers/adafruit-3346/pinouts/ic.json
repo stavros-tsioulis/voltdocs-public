@@ -3,29 +3,94 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "id": "h1",
+      "name": "3V3",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pi physical header pin 1; 3.3 V logic supply connection."
     },
     {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "id": "h2",
+      "name": "5V",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pi physical header pin 2; 5 V amplifier supply connection."
+    },
+    {
+      "id": "h6",
+      "name": "GND",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pi physical header pin 6; ground reference. Other Pi header ground pins also exist."
+    },
+    {
+      "id": "h12",
+      "name": "GPIO18 / BCLK",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pi physical pin 12; I²S bit clock from Pi."
+    },
+    {
+      "id": "h35",
+      "name": "GPIO19 / LRCLK",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pi physical pin 35; I²S left/right word clock from Pi."
+    },
+    {
+      "id": "h40",
+      "name": "GPIO21 / DIN",
+      "type": "other",
+      "direction": "passive",
+      "description": "Pi physical pin 40; I²S audio data from Pi."
+    },
+    {
+      "id": "lp",
+      "name": "L+",
+      "type": "other",
+      "direction": "passive",
+      "description": "Driven positive output of the left speaker amplifier; connect only to left speaker."
+    },
+    {
+      "id": "lm",
+      "name": "L−",
+      "type": "other",
+      "direction": "passive",
+      "description": "Driven negative output of the left speaker amplifier; not ground."
+    },
+    {
+      "id": "rp",
+      "name": "R+",
+      "type": "other",
+      "direction": "passive",
+      "description": "Driven positive output of the right speaker amplifier; connect only to right speaker."
+    },
+    {
+      "id": "rm",
+      "name": "R−",
+      "type": "other",
+      "direction": "passive",
+      "description": "Driven negative output of the right speaker amplifier; not ground."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "h1",
+        "h2",
+        "h6",
+        "h12",
+        "h35",
+        "h40"
       ],
       "right": [
-        "2"
+        "lp",
+        "lm",
+        "rp",
+        "rm"
       ]
-    }
+    },
+    "label": "Functional connections; not full Pi header or JST physical pin order"
   }
 }

@@ -4,34 +4,34 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 1"
+      "name": "A1",
+      "type": "other",
+      "direction": "passive",
+      "description": "Anode of diode 1; its cathode is the series junction at pin 3."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 2"
+      "name": "K2",
+      "type": "other",
+      "direction": "passive",
+      "description": "Cathode of diode 2; its anode is the series junction at pin 3."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 3"
+      "name": "K1/A2",
+      "type": "other",
+      "direction": "passive",
+      "description": "Series junction: cathode of diode 1 and anode of diode 2."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1",
-        "2"
+        "1"
       ],
       "right": [
+        "2",
         "3"
       ]
     }

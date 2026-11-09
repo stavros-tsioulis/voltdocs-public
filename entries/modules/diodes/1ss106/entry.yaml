@@ -1,13 +1,31 @@
 id: diodes.1ss106
 revision: "1.0.0"
-title: "1SS106"
-category: diodes
-status: draft
-summary: "Small SOD-323 SMD switching diode used as a compact 1N4148 substitute."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1SS106 — axial Schottky detector diode"
+category: diodes/schottky
+tags: [1ss106, schottky, detector, do-35, axial]
+status: published
+summary: >-
+  Jinan Jingheng DO-35 glass Schottky diode for detection and small-signal
+  switching; 10 V reverse limit, 30 mA average rectified current, and 1.5 pF maximum capacitance.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Jinan Jingheng Electronics (ratings shown)
+  package: DO-35 glass axial
+  diode_type: Silicon Schottky barrier
+  max_reverse_voltage_v: 10
+  max_average_rectified_current_ma: 30
+  max_reverse_current_at_6v_ua: 70
+  max_capacitance_at_1v_pf: 1.5
+highlights:
+  - max_reverse_voltage_v
+  - max_average_rectified_current_ma
+  - max_reverse_current_at_6v_ua
+  - max_capacitance_at_1v_pf
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.jingheng.cn/uploadfiles/files/20200630112949_3457.pdf" }

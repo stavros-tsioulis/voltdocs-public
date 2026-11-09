@@ -7,62 +7,56 @@
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive 4.5\u201318 V driver supply. Connect both VDD pins and decouple close to the IC."
     },
     {
       "id": "2",
       "name": "IN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin IN"
+      "description": "Logic control input; a high level drives OUT low and a low level drives OUT high."
     },
     {
       "id": "3",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection; leave unconnected."
     },
     {
       "id": "4",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground and high-current return. Connect both GND pins to the driver return with a short, low-impedance path."
     },
     {
       "id": "5",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground and high-current return. Connect both GND pins to the driver return with a short, low-impedance path."
     },
     {
       "id": "6",
-      "name": "OUT'",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT'"
+      "name": "OUT",
+      "type": "analog",
+      "direction": "output",
+      "description": "Inverting, high-current gate-drive output. Connect both OUT pins to the same load/gate path."
     },
     {
       "id": "7",
-      "name": "OUT'",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT'"
+      "name": "OUT",
+      "type": "analog",
+      "direction": "output",
+      "description": "Inverting, high-current gate-drive output. Connect both OUT pins to the same load/gate path."
     },
     {
       "id": "8",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive 4.5\u201318 V driver supply. Connect both VDD pins and decouple close to the IC."
     }
   ],
   "layout": {

@@ -7,98 +7,98 @@
       "name": "OUT2",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT2"
+      "description": "Open-collector output of comparator 2; use a pull-up resistor or suitable load."
     },
     {
       "id": "2",
       "name": "OUT1",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT1"
+      "description": "Open-collector output of comparator 1; use a pull-up resistor or suitable load."
     },
     {
       "id": "3",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive supply rail shared by the four comparators."
     },
     {
       "id": "4",
       "name": "IN1-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN1-"
+      "description": "Inverting input of comparator 1; compare it with the other input of the same channel."
     },
     {
       "id": "5",
       "name": "IN1+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN1+"
+      "description": "Non-inverting input of comparator 1; compare it with the other input of the same channel."
     },
     {
       "id": "6",
       "name": "IN2-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN2-"
+      "description": "Inverting input of comparator 2; compare it with the other input of the same channel."
     },
     {
       "id": "7",
       "name": "IN2+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN2+"
+      "description": "Non-inverting input of comparator 2; compare it with the other input of the same channel."
     },
     {
       "id": "8",
       "name": "IN3-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN3-"
+      "description": "Inverting input of comparator 3; compare it with the other input of the same channel."
     },
     {
       "id": "9",
       "name": "IN3+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN3+"
+      "description": "Non-inverting input of comparator 3; compare it with the other input of the same channel."
     },
     {
       "id": "10",
       "name": "IN4-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN4-"
+      "description": "Inverting input of comparator 4; compare it with the other input of the same channel."
     },
     {
       "id": "11",
       "name": "IN4+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN4+"
+      "description": "Non-inverting input of comparator 4; compare it with the other input of the same channel."
     },
     {
       "id": "12",
       "name": "V-",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Negative supply rail, commonly circuit ground in single-supply operation."
     },
     {
       "id": "13",
       "name": "OUT4",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT4"
+      "description": "Open-collector output of comparator 4; use a pull-up resistor or suitable load."
     },
     {
       "id": "14",
       "name": "OUT3",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OUT3"
+      "description": "Open-collector output of comparator 3; use a pull-up resistor or suitable load."
     }
   ],
   "layout": {

@@ -4,21 +4,21 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "FRONT",
+      "type": "other",
+      "direction": "passive",
+      "description": "Accessible front contact or jack"
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "name": "REAR",
+      "type": "other",
+      "direction": "passive",
+      "description": "Rear termination, internally common with FRONT"
     }
   ],
   "layout": {
-    "package": "ic",
+    "package": "two connection points",
     "sides": {
       "left": [
         "1"

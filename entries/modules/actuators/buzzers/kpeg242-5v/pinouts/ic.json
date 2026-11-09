@@ -2,30 +2,8 @@
   "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
   "pins": [
-    {
-      "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
-    },
-    {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
-    }
+    {"id": "1", "name": "DC+", "type": "power", "direction": "power-in", "description": "Positive 5 V DC terminal; identify it by the + mark on the buzzer body shown in the Kingstate drawing."},
+    {"id": "2", "name": "DC−", "type": "power", "direction": "power-in", "description": "Negative DC return terminal; connect to supply return or a suitable low-side switch."}
   ],
-  "layout": {
-    "package": "ic",
-    "sides": {
-      "left": [
-        "1"
-      ],
-      "right": [
-        "2"
-      ]
-    }
-  }
+  "layout": {"package": "ic", "sides": {"left": ["1"], "right": ["2"]}}
 }

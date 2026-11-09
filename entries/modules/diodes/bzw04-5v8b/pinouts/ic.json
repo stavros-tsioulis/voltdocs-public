@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "name": "T1",
+      "type": "other",
+      "direction": "passive",
+      "description": "First lead of bidirectional TVS; connect to line or reference."
     },
     {
       "id": "2",
-      "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "name": "T2",
+      "type": "other",
+      "direction": "passive",
+      "description": "Second lead of bidirectional TVS; connect across the line and reference."
     }
   ],
   "layout": {

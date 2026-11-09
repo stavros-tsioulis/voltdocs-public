@@ -2,12 +2,23 @@ id: interface.switches.cherry-mx-blue
 revision: "1.0.0"
 title: "Cherry MX Blue"
 category: interface/switches
-status: draft
-summary: "The most iconic clicky mechanical keyswitch, foundational reference part for the DIY mechanical-keyboard hobby."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Mechanical keyboard switch with tactile with audible click action; the values in this entry refer to the current Cherry MX2A Blue variant."
+updatedAt: "2026-11-09"
+fields:
+  contact_form: "momentary normally open"
+  switch_feel: "tactile with audible click"
+  mx2a_actuation_force_cn: 50
+  mx2a_pretravel_mm: 2.2
+  mx2a_total_travel_mm: 4
+  mx2a_durability_operations_over: 50000000
+highlights: [contact_form, switch_feel, mx2a_actuation_force_cn, mx2a_pretravel_mm, mx2a_total_travel_mm]
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: manufacturer-data
+    kind: reference
+    title: Cherry MX2A Blue specifications
+    location: { type: external, url: "https://www.cherry.de/fileadmin/media/Industrial/Switch/MX_BLUE/Data_sheet_MX2A_Blue.pdf" }

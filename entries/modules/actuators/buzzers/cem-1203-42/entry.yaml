@@ -1,13 +1,37 @@
 id: actuators.buzzers.cem-1203-42
 revision: "1.0.0"
-title: "CEM-1203(42)"
+title: "CEM-1203(42) — 12 mm magnetic buzzer transducer"
 category: actuators/buzzers
-status: draft
-summary: "Widely referenced magnetic transducer buzzer in Arduino forum buzzer circuits; represents CDM-12A05H078, CMI-1295-IC, CEM-1205-IC, CEM-1205C."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+tags: [cem-1203-42, same-sky, cui, magnetic-buzzer, transducer, through-hole]
+status: published
+summary: "Same Sky externally driven magnetic buzzer transducer, rated 3.5 V0-p at 2,048 Hz; a switching waveform and driver are required."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Same Sky (formerly CUI Devices)
+  part_number: "CEM-1203(42)"
+  drive_type: externally driven magnetic transducer
+  rated_voltage_v_0_p: 3.5
+  operating_voltage_min_v_0_p: 3.0
+  operating_voltage_max_v_0_p: 5.0
+  rated_frequency_hz: 2048
+  current_consumption_ma_max: 35
+  sound_pressure_min_dba_10cm: 85
+  coil_resistance_ohm_typ: 42
+  diameter_mm: 12.0
+  height_mm: 8.5
+  operating_temp_min_c: -20
+  operating_temp_max_c: 60
+  package: two-pin through-hole cylindrical body
+highlights: [drive_type, rated_voltage_v_0_p, rated_frequency_hz, sound_pressure_min_dba_10cm, current_consumption_ma_max]
 body: index.md
 pinouts:
   - id: ic
+    title: Polarity-marked terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.sameskydevices.com/product/resource/cem-1203-42-.pdf" }
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://www.sameskydevices.com/product/audio/buzzers/audio-transducers/cem-1203%2842%29" }

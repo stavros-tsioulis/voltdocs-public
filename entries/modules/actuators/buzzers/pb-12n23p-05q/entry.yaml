@@ -1,13 +1,38 @@
 id: actuators.buzzers.pb-12n23p-05q
 revision: "1.0.0"
-title: "PB-12N23P-05Q"
+title: "PB-12N23P-05Q — 5 V self-oscillating buzzer"
 category: actuators/buzzers
-status: draft
-summary: "Archetype self-driven 'Sonalert' buzzer directly solderable to Arduino GPIO+power; represents PB-12N23P-03Q/12Q, AI-4228-TWT-R, AT-1224-TWT-5V-2-R."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+tags: [pb-12n23p-05q, mallory, sonalert, active-buzzer, dc-indicator, through-hole]
+status: published
+summary: "Mallory Sonalert through-hole DC buzzer with an internal oscillator, rated 5 V and producing a continuous 2.3 kHz tone."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Mallory Sonalert Products
+  part_number: PB-12N23P-05Q
+  drive_type: self-oscillating DC indicator
+  rated_voltage_v_dc: 5
+  operating_voltage_min_v_dc: 4
+  operating_voltage_max_v_dc: 7
+  current_consumption_ma_max_at_rated_voltage: 30
+  oscillation_frequency_hz_nominal: 2300
+  oscillation_frequency_tolerance_hz: 400
+  sound_pressure_min_db_10cm: 85
+  diameter_mm: 12
+  body_height_mm_nominal: 9
+  terminal_pitch_mm: 7.6
+  operating_temp_min_c: -20
+  operating_temp_max_c: 70
+  package: two-pin through-hole cylindrical indicator
+highlights: [drive_type, rated_voltage_v_dc, oscillation_frequency_hz_nominal, sound_pressure_min_db_10cm, current_consumption_ma_max_at_rated_voltage]
 body: index.md
 pinouts:
   - id: ic
+    title: DC supply terminals; confirm physical polarity on the part
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.mspindy.com/spec-sheets/PB-12N23P-05Q.pdf" }
+  - id: height-change-notice
+    kind: reference
+    location: { type: external, url: "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4846/PCN_458_PCN22004.pdf" }

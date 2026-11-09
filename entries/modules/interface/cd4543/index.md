@@ -20,8 +20,8 @@ Operating over **3.0V to 18.0V DC**, the CD4543 converts a 4-bit BCD input ($A, 
 ```
              ┌───┴───┐
          LD 1│ 1   16│ VDD (+3V to +18V)
-          B 2│       │15 g
-          C 3│ CD4543│14 f
+          C 2│       │15 f
+          B 3│ CD4543│14 g
           D 4│       │13 e
           A 5│       │12 d
          PH 6│       │11 c
@@ -33,14 +33,14 @@ Operating over **3.0V to 18.0V DC**, the CD4543 converts a 4-bit BCD input ($A, 
 | Pin | Name | Type | Description |
 |---|---|---|---|
 | 1 | `LD` | Input | Latch Disable Input (High = Pass-through BCD data; Low = Latch stored BCD value) |
-| 2 | `B` | Input | BCD Bit 1 Input ($2^1 = 2$) |
-| 3 | `C` | Input | BCD Bit 2 Input ($2^2 = 4$) |
+| 2 | `C` | Input | BCD Bit 2 Input ($2^2 = 4$) |
+| 3 | `B` | Input | BCD Bit 1 Input ($2^1 = 2$) |
 | 4 | `D` | Input | BCD Bit 3 Input ($2^3 = 8$, MSB) |
 | 5 | `A` | Input | BCD Bit 0 Input ($2^0 = 1$, LSB) |
 | 6 | `PH` | Input | Phase Control Input (Connect to AC square wave for LCD backplane, GND for CC LEDs, VDD for CA LEDs) |
 | 7 | `BL` | Input | Blanking Input (Active HIGH: High = Turn OFF all segments; Low = Enable display) |
 | 8 | `VSS` | Power | Digital Ground (0 V) |
-| 9–15 | `a, b, c, d, e, f, g` | Output | 7-Segment Driver Outputs |
+| 9–15 | `a, b, c, d, e, g, f` | Output | 7-Segment Driver Outputs |
 | 16 | `VDD` | Power | Positive Power Supply (+3.0V to +18.0V DC) |
 
 ## Phase Pin Configuration Matrix

@@ -1,55 +1,77 @@
 {
-  "version": "1",
-  "title": "INA3221 Breakout Module Pinout",
-  "orientation": "horizontal",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "1",
       "name": "VCC",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Supply power input (+2.7 V to +5.5 V DC)"
     },
     {
-      "number": 2,
+      "id": "2",
       "name": "GND",
-      "type": "power-in",
+      "type": "ground",
+      "direction": "passive",
       "description": "Ground reference (0 V)"
     },
     {
-      "number": 3,
+      "id": "3",
       "name": "SCL",
-      "type": "input",
+      "type": "clock",
+      "direction": "input",
       "description": "I2C Serial Clock"
     },
     {
-      "number": 4,
+      "id": "4",
       "name": "SDA",
-      "type": "inout",
+      "type": "bus",
+      "direction": "bidirectional",
       "description": "I2C Serial Data"
     },
     {
-      "number": 5,
+      "id": "5",
       "name": "A0",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "I2C Address Selection pin"
     },
     {
-      "number": 6,
+      "id": "6",
       "name": "CRI",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Active-Low Critical Over-Current Interrupt"
     },
     {
-      "number": 7,
+      "id": "7",
       "name": "WAR",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Active-Low Warning Over-Current Interrupt"
     },
     {
-      "number": 8,
+      "id": "8",
       "name": "PV",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Power Valid Status Output"
     }
-  ]
+  ],
+  "layout": {
+    "package": "module",
+    "sides": {
+      "top": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    }
+  }
 }

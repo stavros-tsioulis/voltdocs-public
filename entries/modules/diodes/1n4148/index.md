@@ -10,7 +10,7 @@ Rated for **100 V** peak reverse voltage and roughly **200 mA** continuous forwa
 |---|---|
 | **Type** | Silicon small-signal switching diode |
 | **Package** | DO-35 (DO-204AH) axial glass |
-| **Cathode marking** | Black / painted band = cathode (−) |
+| **Cathode marking** | Polarity band = cathode (−) |
 | **Peak reverse voltage** `VR` | 100 V |
 | **Average forward current** `IF` | 200 mA |
 | **Forward voltage** `Vf` | ≤ 1.0 V at 10 mA |

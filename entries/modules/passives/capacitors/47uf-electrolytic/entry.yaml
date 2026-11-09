@@ -1,13 +1,30 @@
 id: passives.capacitors.47uf-electrolytic
-revision: "1.0.0"
-title: "47µF electrolytic"
+revision: 1.0.0
+title: 47µF electrolytic
 category: passives/capacitors
-status: draft
-summary: "Common E12 electrolytic value frequently used for local power-rail filtering."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: Generic 47 µF aluminum electrolytic capacitor for bulk rail storage and low-frequency smoothing; package-specific
+  voltage, tolerance, and operating limits must be checked on the chosen part.
+updatedAt: '2026-11-09'
+fields:
+  capacitor_type: aluminum electrolytic
+  capacitance_pf: 47000000
+  capacitance_nf: 47000.0
+  capacitance_uf: 47.0
+  polarized: true
+highlights:
+- capacitor_type
+- capacitance_uf
+- polarized
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+tags:
+- capacitor
+- electrolytic
+- generic
+assets:
+- id: application-guidance
+  kind: reference
+  title: Nichicon aluminum electrolytic application guidelines
+  location:
+    type: external
+    url: https://www.nichicon.co.jp/english/products/pdf/aluminum-e.pdf

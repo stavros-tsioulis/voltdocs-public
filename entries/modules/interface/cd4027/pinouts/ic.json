@@ -4,115 +4,115 @@
   "pins": [
     {
       "id": "1",
-      "name": "Q1",
+      "name": "Q2",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q1"
+      "description": "Flip-flop 2 true output."
     },
     {
       "id": "2",
-      "name": "Q1'",
+      "name": "Q2'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q1'"
+      "description": "Flip-flop 2 complementary output."
     },
     {
       "id": "3",
-      "name": "CLK1",
+      "name": "CLK2",
       "type": "clock",
       "direction": "input",
-      "description": "Pin CLK1"
+      "description": "Flip-flop 2 rising-edge clock."
     },
     {
       "id": "4",
-      "name": "RST1",
+      "name": "RST2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RST1"
+      "description": "Flip-flop 2 active-high asynchronous reset; forces Q low."
     },
     {
       "id": "5",
-      "name": "K1",
+      "name": "K2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin K1"
+      "description": "Flip-flop 2 K input; high with J low clears Q on a clock edge."
     },
     {
       "id": "6",
-      "name": "J1",
+      "name": "J2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin J1"
+      "description": "Flip-flop 2 J input; high with K low sets Q on a clock edge."
     },
     {
       "id": "7",
-      "name": "SET1",
+      "name": "SET2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SET1"
+      "description": "Flip-flop 2 active-high asynchronous set; forces Q high."
     },
     {
       "id": "8",
       "name": "VSS",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin VSS"
+      "description": "Ground reference."
     },
     {
       "id": "9",
-      "name": "SET2",
+      "name": "SET1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SET2"
+      "description": "Flip-flop 1 active-high asynchronous set; forces Q high."
     },
     {
       "id": "10",
-      "name": "J2",
+      "name": "J1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin J2"
+      "description": "Flip-flop 1 J input; high with K low sets Q on a clock edge."
     },
     {
       "id": "11",
-      "name": "K2",
+      "name": "K1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin K2"
+      "description": "Flip-flop 1 K input; high with J low clears Q on a clock edge."
     },
     {
       "id": "12",
-      "name": "RST2",
+      "name": "RST1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RST2"
+      "description": "Flip-flop 1 active-high asynchronous reset; forces Q low."
     },
     {
       "id": "13",
-      "name": "CLK2",
+      "name": "CLK1",
       "type": "clock",
       "direction": "input",
-      "description": "Pin CLK2"
+      "description": "Flip-flop 1 rising-edge clock."
     },
     {
       "id": "14",
-      "name": "Q2'",
+      "name": "Q1'",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q2'"
+      "description": "Flip-flop 1 complementary output."
     },
     {
       "id": "15",
-      "name": "Q2",
+      "name": "Q1",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q2"
+      "description": "Flip-flop 1 true output."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive CMOS supply input."
     }
   ],
   "layout": {

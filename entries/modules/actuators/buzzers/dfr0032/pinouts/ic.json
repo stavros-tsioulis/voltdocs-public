@@ -1,0 +1,10 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {"id": "1", "name": "S", "type": "digital", "direction": "input", "description": "Digital control signal; J1-1 connects through a 4.7 kΩ resistor to the on-board 8050 transistor driver."},
+    {"id": "2", "name": "VCC", "type": "power", "direction": "power-in", "description": "Positive 5 V module supply; J1-2 powers the buzzer through the on-board switching circuit."},
+    {"id": "3", "name": "GND", "type": "power", "direction": "power-in", "description": "Module and logic ground return at J1-3; connect to controller ground."}
+  ],
+  "layout": {"package": "ic", "sides": {"left": ["1", "2"], "right": ["3"]}}
+}

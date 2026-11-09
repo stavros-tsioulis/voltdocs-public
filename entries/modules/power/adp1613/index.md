@@ -18,25 +18,31 @@ Operating at a selectable pin-programmable switching frequency of **650 kHz or 1
 
 ## Pinout (MSOP-8 Package)
 
+```pinout
+ic
+```
+
 ```
              ┌───┴───┐
-        COMP 1│ 1   8 │ VIN (+2.5V to +5.5V)
+        COMP 1│ 1   8 │ SS (Soft Start)
           FB 2│       │ 7 FREQ (Frequency Select)
-          EN 3│ADP1613│ 6 NC
+          EN 3│ADP1613│ 6 VIN (+2.5V to +5.5V)
          GND 4│       │ 5 SW (Switch Output 20V)
              └───────┘
 ```
 
 | Pin | Name | Type | Description |
 |---|---|---|---|
-| 1 | `COMP` | Output | Error Amplifier Output (Connect RC compensation network to GND) |
+| 1 | `COMP` | Input | Compensation network input (connect a series RC network to GND) |
 | 2 | `FB` | Input | Feedback Voltage Sense Input ($1.235\text{V}$ reference to GND) |
 | 3 | `EN` | Input | Active-HIGH Enable Input (High = Enable; Low = Shutdown $< 1\mu\text{A}$) |
 | 4 | `GND` | Power | Ground Reference (0 V) |
 | 5 | `SW` | Output | Internal 2.0A Power Switch Drain Output |
-| 6 | `NC` | Unused | No Internal Connection |
+| 6 | `VIN` | Power | Main supply input (+2.5 V to +5.5 V); bypass to GND near the IC |
 | 7 | `FREQ` | Input | Frequency Select (GND = 650 kHz; VIN = 1.3 MHz) |
-| 8 | `VIN` | Power | Power Supply Input (+2.5V to +5.5V DC) |
+| 8 | `SS` | Input | Soft-start timing capacitor input; capacitor to GND slows output rise |
+
+See the [Analog Devices ADP1613 pin function table](https://www.analog.com/media/en/technical-documentation/data-sheets/ADP1612_1613.pdf) for the MSOP-8 pin order.
 
 ## Output Voltage Formula
 
@@ -46,7 +52,7 @@ Where $R_1$ is connected between $V_{OUT}$ and `FB`, and $R_2$ is connected betw
 
 ## Common mistakes
 
-- **Leaving `FREQ` (Pin 7) floating:** Pin 7 selects the switching frequency. Leaving `FREQ` floating causes switching frequency instability. Tie to **GND** for 650 kHz or to **`VIN`** for 1.3 MHz.
+- **Frequency selection:** Pin 7 defaults to 650 kHz if left floating. Tie `FREQ` to GND for a defined 650 kHz setting or to `VIN` for 1.3 MHz.
 - **Operating without low-ESR ceramic input/output capacitors:** Use $10\ \mu\text{F} \dots 22\ \mu\text{F}$ X5R or X7R ceramic capacitors directly at the `VIN` and `VOUT` pins.
 
 ## Notes

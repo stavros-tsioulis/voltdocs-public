@@ -1,49 +1,69 @@
 {
-  "version": "1",
-  "title": "MAX31856 Breakout Module Pinout",
-  "orientation": "horizontal",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "1",
       "name": "VIN",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Supply power input (+3.3 V to +5.0 V DC)"
     },
     {
-      "number": 2,
+      "id": "2",
       "name": "GND",
-      "type": "power-in",
+      "type": "ground",
+      "direction": "passive",
       "description": "Ground reference (0 V)"
     },
     {
-      "number": 3,
+      "id": "3",
       "name": "SDO",
-      "type": "output",
+      "type": "bus",
+      "direction": "output",
       "description": "SPI Master Input Slave Output (MISO)"
     },
     {
-      "number": 4,
+      "id": "4",
       "name": "SDI",
-      "type": "input",
+      "type": "bus",
+      "direction": "input",
       "description": "SPI Master Output Slave Input (MOSI)"
     },
     {
-      "number": 5,
+      "id": "5",
       "name": "CS",
-      "type": "input",
+      "type": "bus",
+      "direction": "input",
       "description": "Active-Low SPI Chip Select"
     },
     {
-      "number": 6,
+      "id": "6",
       "name": "SCK",
-      "type": "input",
+      "type": "clock",
+      "direction": "input",
       "description": "SPI Serial Clock"
     },
     {
-      "number": 7,
+      "id": "7",
       "name": "FLT",
-      "type": "output",
+      "type": "digital",
+      "direction": "output",
       "description": "Active-Low Fault or Data Ready interrupt pin"
     }
-  ]
+  ],
+  "layout": {
+    "package": "module",
+    "sides": {
+      "top": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    }
+  }
 }

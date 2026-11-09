@@ -1,13 +1,22 @@
 id: interface.connectors.jst-rcy
 revision: "1.0.0"
-title: "JST RCY / EL connector"
+title: "JST RCY and EL connector families"
 category: interface/connectors
-status: draft
-summary: "Ubiquitous 2-pin polarized battery connector for small robotics/RC packs, widely cloned by generic manufacturers."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Comparison of two distinct JST wire-to-wire families: 2.5 mm two-circuit RCY and 4.5 mm EL. They do not mate."
+updatedAt: "2026-11-09"
+fields:
+  connection: wire-to-wire
+  rcy_pitch_mm: 2.5
+  el_pitch_mm: 4.5
+highlights: [connection, rcy_pitch_mm, el_pitch_mm]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference-1
+    kind: reference
+    title: JST RCY series datasheet
+    location: { type: external, url: "https://www.jst.com/wp-content/uploads/2025/06/eRCY.pdf" }
+  - id: reference-2
+    kind: reference
+    title: JST EL series datasheet
+    location: { type: external, url: "https://www.jst.com/wp-content/uploads/2021/03/eEL.pdf" }

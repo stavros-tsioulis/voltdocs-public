@@ -4,31 +4,31 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "A",
+      "type": "digital",
+      "direction": "input",
+      "description": "Control LED anode; drive through a current-limiting resistor."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "name": "K",
+      "type": "digital",
+      "direction": "input",
+      "description": "Control LED cathode and input-current return."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
+      "name": "OUTB",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 3"
+      "description": "One terminal of the isolated normally-open AC/DC MOSFET output."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
+      "name": "OUTA",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 4"
+      "description": "Other terminal of the isolated normally-open AC/DC MOSFET output."
     }
   ],
   "layout": {
@@ -42,6 +42,7 @@
         "4",
         "3"
       ]
-    }
+    },
+    "label": "CPC1017N"
   }
 }

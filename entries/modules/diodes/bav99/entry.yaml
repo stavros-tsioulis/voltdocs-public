@@ -1,13 +1,32 @@
-id: diodes.bav99
+id: diode.switching.bav99
 revision: "1.0.0"
-title: "BAV99"
-category: diodes
-status: draft
-summary: "Dual series-pair SOT-23 package of a 1N4148-equivalent diode, used to save board space on SMD designs."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "BAV99 — 75 V switching diode pair"
+category: diodes/switching
+tags: [bav99, diode, silicon, switching, series-pair, surface-mount]
+status: published
+summary: >-
+  Series pair of silicon switching diodes in SOT-23; 75 V repetitive reverse rating,
+  300 mA continuous forward-current rating, and 4 ns reverse recovery under test conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Diodes Incorporated (ratings shown)
+  package: SOT-23
+  diode_type: series pair of silicon switching diodes
+  repetitive_peak_reverse_voltage_v: 75
+  max_continuous_forward_current_ma: 300
+  max_forward_voltage_at_10ma_v: 0.855
+  max_reverse_recovery_time_ns: 4
+  max_package_power_dissipation_mw: 350
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - max_continuous_forward_current_ma
+  - max_forward_voltage_at_10ma_v
+  - max_reverse_recovery_time_ns
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.diodes.com/datasheet/download/BAV99.pdf" }

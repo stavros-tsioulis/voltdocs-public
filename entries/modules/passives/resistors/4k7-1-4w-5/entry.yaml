@@ -2,12 +2,23 @@ id: passives.resistors.4k7-1-4w-5
 revision: "1.0.0"
 title: "4.7kΩ 1/4W 5%"
 category: passives/resistors
-status: draft
-summary: "Classic I2C pull-up resistor value, very common bench-stock item."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+tags: [resistor, through-hole, 1-4-watt, 5-percent]
+status: published
+summary: "Generic 4.7 kΩ ±5% through-hole resistor with a 0.25 W nominal power rating; a nonpolarized part for pull-up or pull-down networks, transistor biasing, and voltage dividers."
+updatedAt: "2026-11-09"
+fields:
+  resistance_ohm: 4700
+  tolerance_pct: 5
+  power_w: 0.25
+  polarized: false
+  four_band_color_code: "Yellow – Violet – Red – Gold"
+highlights: [resistance_ohm, tolerance_pct, power_w, four_band_color_code]
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: resistor-color-code
+    kind: reference
+    title: Vishay four-band resistor color code chart
+    location: { type: external, url: "https://www.vishay.com/docs/49411/resistor_color_code_calculator.pdf" }

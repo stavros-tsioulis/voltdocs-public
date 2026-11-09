@@ -1,13 +1,33 @@
-id: diodes.bzx79c5v1
+id: diode.zener.bzx79c5v1
 revision: "1.0.0"
-title: "BZX79C5V1"
-category: diodes
-status: draft
-summary: "5.1V zener in the BZX79 glass-package series, common European alternative to 1N52xx."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "BZX79C5V1 — 5.1 V, 500 mW Zener diode"
+category: diodes/zener
+tags: [bzx79c5v1, diode, zener, axial, shunt-regulator, voltage-reference]
+status: published
+summary: >-
+  5.1 V nominal axial Zener diode; onsemi specifies 4.8–5.4 V at 5 mA test current
+  and a 500 mW power rating with the specified lead-temperature condition.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi (ratings shown)
+  package: Axial lead, onsemi case 017AG
+  diode_type: Zener diode
+  nominal_zener_voltage_v: 5.1
+  min_zener_voltage_at_test_current_v: 4.8
+  max_zener_voltage_at_test_current_v: 5.4
+  zener_test_current_ma: 5
+  max_zener_impedance_at_test_current_ohm: 60
+  max_power_dissipation_mw: 500
+highlights:
+  - nominal_zener_voltage_v
+  - zener_test_current_ma
+  - max_zener_impedance_at_test_current_ohm
+  - max_power_dissipation_mw
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/bzx79c2v4-d.pdf" }

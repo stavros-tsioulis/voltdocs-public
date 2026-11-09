@@ -1,13 +1,17 @@
 id: interface.connectors.jst-vh
 revision: "1.0.0"
-title: "JST VH (3.96mm)"
+title: "JST VH (3.96 mm)"
 category: interface/connectors
-status: draft
-summary: "Higher-current (10A) connector for battery packs/power distribution in RC and robotics builds."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "3.96 mm pitch crimp wire-to-board family for higher-current board power connections."
+updatedAt: "2026-11-09"
+fields:
+  pitch_mm: 3.96
+  connection: wire-to-board
+highlights: [pitch_mm, connection]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference-1
+    kind: reference
+    title: JST VH series datasheet
+    location: { type: external, url: "https://www.jst.com/wp-content/uploads/2021/08/eVH.pdf" }

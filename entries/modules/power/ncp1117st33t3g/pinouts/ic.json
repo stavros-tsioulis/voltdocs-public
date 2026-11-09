@@ -5,30 +5,30 @@
     {
       "id": "1",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference for the fixed 3.3 V version; pin 1 is ADJ on adjustable versions."
     },
     {
       "id": "2",
       "name": "VOUT",
       "type": "power",
       "direction": "power-out",
-      "description": "Pin VOUT"
+      "description": "Regulated 3.3 V output; electrically connected to the metal tab."
     },
     {
       "id": "3",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Unregulated positive supply input, up to the device input voltage limit."
     },
     {
       "id": "4",
       "name": "VOUT",
       "type": "power",
       "direction": "power-out",
-      "description": "Pin VOUT"
+      "description": "SOT-223 heatsink tab, electrically connected to pin 2 (VOUT)."
     }
   ],
   "layout": {

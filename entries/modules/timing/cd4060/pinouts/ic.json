@@ -7,112 +7,112 @@
       "name": "Q12",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q12"
+      "description": "Binary counter stage 12 output; oscillator frequency divided by 4096."
     },
     {
       "id": "2",
       "name": "Q13",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q13"
+      "description": "Binary counter stage 13 output; oscillator frequency divided by 8192."
     },
     {
       "id": "3",
       "name": "Q14",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q14"
+      "description": "Binary counter stage 14 output; oscillator frequency divided by 16384."
     },
     {
       "id": "4",
       "name": "Q6",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q6"
+      "description": "Binary counter stage 6 output; oscillator frequency divided by 64."
     },
     {
       "id": "5",
       "name": "Q5",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q5"
+      "description": "Binary counter stage 5 output; oscillator frequency divided by 32."
     },
     {
       "id": "6",
       "name": "Q7",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q7"
+      "description": "Binary counter stage 7 output; oscillator frequency divided by 128."
     },
     {
       "id": "7",
       "name": "Q4",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q4"
+      "description": "Binary counter stage 4 output; oscillator frequency divided by 16."
     },
     {
       "id": "8",
       "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
     },
     {
       "id": "9",
-      "name": "PHI_I",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin PHI_I"
+      "name": "PHI_O",
+      "type": "analog",
+      "direction": "output",
+      "description": "Oscillator output; also used as the timing-capacitor connection in an RC oscillator."
     },
     {
       "id": "10",
       "name": "PHI_O'",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin PHI_O'"
+      "type": "analog",
+      "direction": "output",
+      "description": "Inverted oscillator output; also used as the timing-resistor connection in an RC oscillator."
     },
     {
       "id": "11",
-      "name": "PHI_O",
-      "type": "digital",
+      "name": "PHI_I",
+      "type": "clock",
       "direction": "input",
-      "description": "Pin PHI_O"
+      "description": "Oscillator input or external clock input; negative transitions advance the counter."
     },
     {
       "id": "12",
       "name": "RST",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RST"
+      "description": "Active-high asynchronous reset; clears all stages and stops the oscillator."
     },
     {
       "id": "13",
       "name": "Q9",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q9"
+      "description": "Binary counter stage 9 output; oscillator frequency divided by 512."
     },
     {
       "id": "14",
       "name": "Q8",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q8"
+      "description": "Binary counter stage 8 output; oscillator frequency divided by 256."
     },
     {
       "id": "15",
       "name": "Q10",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q10"
+      "description": "Binary counter stage 10 output; oscillator frequency divided by 1024."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive CMOS supply input."
     }
   ],
   "layout": {

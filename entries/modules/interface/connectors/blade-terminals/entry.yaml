@@ -1,13 +1,18 @@
 id: interface.connectors.blade-terminals
 revision: "1.0.0"
-title: "Quick-disconnect blade terminals (2.8/4.8/6.3mm)"
+title: "Quick-disconnect blade terminals (2.8/4.8/6.3 mm)"
 category: interface/connectors
-status: draft
-summary: "Standard automotive-style disconnects used for relay and motor wiring where a full connector housing is overkill."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Push-on tab and receptacle terminal families identified by nominal mating-tab width; wire and tab thickness must also match."
+updatedAt: "2026-11-09"
+fields:
+  nominal_tab_widths_mm: "2.8, 4.8, 6.3"
+  termination: "crimped or equipment tab"
+  mating_style: "push-on tab and receptacle"
+highlights: [nominal_tab_widths_mm, mating_style]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference
+    kind: reference
+    title: Manufacturer application reference
+    location: { type: external, url: "https://www.te.com/content/dam/te-com/documents/appliances/global/fastin-faston-product-specification.pdf" }

@@ -5,53 +5,44 @@
     {
       "id": "1",
       "name": "A",
-      "type": "analog",
-      "direction": [
-        "digital",
-        "input"
-      ],
-      "description": "Pin A"
+      "type": "digital",
+      "direction": "input",
+      "description": "Infrared LED anode (Driven with current via series resistor)"
     },
     {
       "id": "2",
       "name": "K",
       "type": "other",
       "direction": "passive",
-      "description": "Pin K"
+      "description": "Infrared LED cathode (Connect to ground or open-collector driver)"
     },
     {
       "id": "3",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "Unconnected internal lead"
     },
     {
       "id": "4",
       "name": "E",
       "type": "other",
       "direction": "passive",
-      "description": "Pin E"
+      "description": "Phototransistor emitter (Connect to ground or pulldown resistor)"
     },
     {
       "id": "5",
       "name": "C",
-      "type": "analog",
-      "direction": [
-        "digital",
-        "input"
-      ],
-      "description": "Pin C"
+      "type": "digital",
+      "direction": "input",
+      "description": "Phototransistor collector (Connect to pull-up resistor or load)"
     },
     {
       "id": "6",
       "name": "B",
-      "type": "analog",
-      "direction": [
-        "digital",
-        "input"
-      ],
-      "description": "Pin B"
+      "type": "digital",
+      "direction": "input",
+      "description": "Phototransistor base (Leave floating, or tie resistor to Pin 4 to speed up switching)"
     }
   ],
   "layout": {

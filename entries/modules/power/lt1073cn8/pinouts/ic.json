@@ -7,56 +7,56 @@
       "name": "ILIM",
       "type": "digital",
       "direction": "input",
-      "description": "Pin ILIM"
+      "description": "Switch Current Limit (Tie to `VIN` for full 1A limit, or insert resistor to reduce limit)"
     },
     {
       "id": "2",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Input Power Supply ($+1.0\\text{ V}$ to $+30.0\\text{ V}$)"
     },
     {
       "id": "3",
       "name": "SW1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SW1"
+      "description": "Collector of internal NPN power switch transistor"
     },
     {
       "id": "4",
       "name": "SW2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SW2"
+      "description": "Emitter of internal NPN power switch transistor"
     },
     {
       "id": "5",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Common system ground reference ($0\\text{ V}$)"
     },
     {
       "id": "6",
       "name": "AO",
       "type": "digital",
       "direction": "input",
-      "description": "Pin AO"
+      "description": "Auxiliary comparator output (Open-collector, pulls LOW when `SET` < 200mV)"
     },
     {
       "id": "7",
       "name": "SET",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SET"
+      "description": "Auxiliary comparator input ($200\\text{ mV}$ threshold against GND)"
     },
     {
       "id": "8",
       "name": "FB",
       "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Voltage feedback input ($212\\text{ mV}$ threshold on adjustable version, or direct $V_{OUT}$ sense on -5/-12)"
     }
   ],
   "layout": {

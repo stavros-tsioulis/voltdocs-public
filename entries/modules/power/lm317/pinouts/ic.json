@@ -1,0 +1,38 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "ADJ",
+      "type": "analog",
+      "direction": "input",
+      "description": "Voltage adjustment feedback pin"
+    },
+    {
+      "id": "2",
+      "name": "OUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Regulated DC output voltage pin (connected to tab)"
+    },
+    {
+      "id": "3",
+      "name": "IN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Unregulated DC input voltage pin"
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "label": "LM317"
+  }
+}

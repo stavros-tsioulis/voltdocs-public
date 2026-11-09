@@ -4,10 +4,7 @@ The **74HC125** (such as the `SN74HC125N` or `74HC125D`) is a high-speed silicon
 
 When an enable pin is driven Low, the corresponding gate acts as a transparent non-inverting buffer ($Y = A$). When the enable pin is driven High, the output is forced into a high-impedance (Hi-Z) state, effectively disconnecting the gate from the output line. This capability makes the 74HC125 an essential component for driving shared bus architectures, multiplexing lines, and preventing bus contention.
 
-In maker electronics and embedded development, the 74HC125 is famous as the level-shifting and bus-isolation IC populated on Arduino SD card shields and modules:
-- SD cards operate strictly at $3.3\text{ V}$ logic levels and cannot tolerate $5\text{ V}$ signaling.
-- Furthermore, many micro-SD cards fail to properly release the shared SPI `MISO` line when deselected, causing bus contention with other SPI peripherals.
-- The 74HC125, powered from $+3.3\text{ V}$ with its active-LOW enable tied to the chip select line ($\overline{\text{CS}}$), provides clean $5\text{V} \to 3.3\text{V}$ level shifting while ensuring complete electrical disconnection of the shared `MISO` line whenever the card is idle.
+The independently controlled high-impedance outputs are useful for isolating shared signal lines, including an SPI MISO line when the selected peripheral must release the bus. A 74HC125 powered at 3.3 V is suitable only for inputs that stay within its specified input-voltage range; it is **not** a direct 5 V-to-3.3 V level shifter. TI specifies normal input voltage from 0 V to VCC for SN74HC125.
 
 ## Quick reference
 
@@ -81,36 +78,17 @@ In maker electronics and embedded development, the 74HC125 is famous as the leve
 
 ## Usage
 
-### SD card SPI bus level shifter and isolation circuit
+### Isolating a 3.3 V SPI MISO line
 
-When connecting a $3.3\text{ V}$ SD card socket to a $5\text{ V}$ Arduino Uno:
+For a 3.3 V host and a 3.3 V peripheral, power the 74HC125 at 3.3 V. Connect the peripheral MISO signal to one `A` input, its matching `Y` output to the shared host MISO line, and that channel’s active-low `OE` to a 3.3 V chip-select signal that is low only while the peripheral is selected. The output then follows the peripheral when selected and becomes high impedance when deselected. Verify the selected device’s MISO timing and chip-select behavior.
 
-```
-        Arduino (5V)                                      SD Card Socket (3.3V)
-  +----------------------+                           +-----------------------------+
-  |                      |     74HC125 (VCC = 3.3V)  |                             |
-  |  MOSI (Pin 11, 5V) --+-----[ 1A  ->  1Y ]--------+--> MOSI (3.3V)              |
-  |                      |      (1nOE = GND)         |                             |
-  |   SCK (Pin 13, 5V) --+-----[ 2A  ->  2Y ]--------+--> SCK (3.3V)               |
-  |                      |      (2nOE = GND)         |                             |
-  |    CS (Pin 10, 5V) --+--+--[ 3A  ->  3Y ]--------+--> CS (3.3V)                |
-  |                      |  |   (3nOE = GND)         |                             |
-  |                      |  |                        |                             |
-  |  MISO (Pin 12, 5V) <-+--|--[ 4Y  <-  4A ]<-------+--- MISO (3.3V)              |
-  |                      |  +--[ 4nOE       ]        |                             |
-  +----------------------+                           +-----------------------------+
-```
-
-#### How it works:
-1. Powered from $+3.3\text{ V}$, gates 1, 2, and 3 clamp the $5\text{ V}$ inputs safely down to clean $3.3\text{ V}$ signals for the SD card.
-2. Gate 4 buffers the SD card's $3.3\text{ V}$ `MISO` signal back to the Arduino. Its enable (`4nOE`) is driven by the card's Chip Select line (`CS`).
-3. When `CS` is High (card deselected), `4nOE` is High, putting gate 4 in Hi-Z state and freeing the `MISO` bus line completely for other sensors or SPI devices.
+For a 5 V host, use a level-translation design whose inputs and outputs are rated for the two voltage domains. Do not apply 5 V directly to a 74HC125 input while its VCC is 3.3 V.
 
 ## Common mistakes
 
 - **Leaving unused inputs floating:** CMOS inputs must never float. Leaving unused gate inputs (e.g. `4A`, `4nOE`) un-connected causes parasitic oscillation, elevating quiescent current by hundreds of microamps. Tie unused inputs to $V_{CC}$ or $GND$.
 - **Confusing 74HC125 with 74HC126:** The 74HC125 has **active-LOW** output enables ($\overline{\text{OE}}$: 0 = on, 1 = off). The 74HC126 has **active-HIGH** output enables (`OE`: 1 = on, 0 = off). Swapping them will completely invert bus enable logic.
-- **Overdriving inputs above $V_{CC}$ on standard 74HC:** The standard 74HC series contains internal ESD clamp diodes from input pins to $V_{CC}$. If powering the 74HC125 at $3.3\text{ V}$ and driving inputs with $5\text{ V}$, use current-limiting series resistors ($1\text{ k}\Omega$) or use the 74LVC125 / 74AHC125 which have $5\text{ V}$-tolerant inputs without upper clamp diodes.
+- **Overdriving inputs above $V_{CC}$ on standard 74HC:** The standard 74HC series contains internal ESD clamp diodes from input pins to $V_{CC}$. When VCC is 3.3 V, do not drive a standard SN74HC125 input directly from a 5 V logic output; select a translator with verified 5 V input tolerance instead.
 
 ## Notes
 

@@ -4,17 +4,24 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "name": "K",
+      "type": "other",
+      "direction": "passive",
+      "description": "Cathode lead; electrically tied to the case / mounting tab."
     },
     {
       "id": "2",
+      "name": "A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Anode lead; conventional forward current enters here."
+    },
+    {
+      "id": "TAB",
       "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "type": "other",
+      "direction": "passive",
+      "description": "Exposed case / mounting tab, electrically common with pin 1 cathode."
     }
   ],
   "layout": {
@@ -24,7 +31,8 @@
         "1"
       ],
       "right": [
-        "2"
+        "2",
+        "TAB"
       ]
     }
   }

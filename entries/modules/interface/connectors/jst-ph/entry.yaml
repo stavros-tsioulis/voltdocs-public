@@ -2,12 +2,16 @@ id: interface.connectors.jst-ph
 revision: "1.0.0"
 title: "JST PH (S2B-PH-K, PHR-2)"
 category: interface/connectors
-status: draft
-summary: "Standard connector for single-cell LiPo packs and small sensor wiring; explicitly cited as 'the most versatile single JST series to stock'; includes pre-crimped battery pigtails."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "2.0 mm pitch crimp wire-to-board family; PHR-2 housing mates with S2B-PH-K side-entry header."
+updatedAt: "2026-11-09"
+fields:
+  pitch_mm: 2.0
+  connection: wire-to-board
+highlights: [pitch_mm, connection]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference-1
+    kind: reference
+    title: JST PH series datasheet
+    location: { type: external, url: "https://www.jst.com/wp-content/uploads/2025/06/ePH.pdf" }

@@ -1,175 +1,239 @@
 {
-  "version": "1",
-  "title": "ATmega328P DIP-28 IC Pinout",
-  "orientation": "vertical",
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
   "pins": [
     {
-      "number": 1,
+      "id": "1",
       "name": "RESET",
-      "type": "input",
+      "type": "digital",
+      "direction": "input",
       "description": "Reset pin (Active LOW)"
     },
     {
-      "number": 2,
+      "id": "2",
       "name": "PD0 (RXD)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "USART Receive / GPIO PD0"
     },
     {
-      "number": 3,
+      "id": "3",
       "name": "PD1 (TXD)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "USART Transmit / GPIO PD1"
     },
     {
-      "number": 4,
+      "id": "4",
       "name": "PD2 (INT0)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "External Interrupt 0 / GPIO PD2"
     },
     {
-      "number": 5,
+      "id": "5",
       "name": "PD3 (INT1)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "External Interrupt 1 / PWM / GPIO PD3"
     },
     {
-      "number": 6,
+      "id": "6",
       "name": "PD4",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO PD4 / XCK / T0"
     },
     {
-      "number": 7,
+      "id": "7",
       "name": "VCC",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Digital supply voltage (1.8V to 5.5V)"
     },
     {
-      "number": 8,
+      "id": "8",
       "name": "GND",
-      "type": "power-in",
+      "type": "ground",
+      "direction": "passive",
       "description": "Ground reference (0 V)"
     },
     {
-      "number": 9,
+      "id": "9",
       "name": "PB6 (XTAL1)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "Crystal Oscillator Input / GPIO PB6"
     },
     {
-      "number": 10,
+      "id": "10",
       "name": "PB7 (XTAL2)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "Crystal Oscillator Output / GPIO PB7"
     },
     {
-      "number": 11,
+      "id": "11",
       "name": "PD5 (OC0B)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "Timer0 PWM / GPIO PD5"
     },
     {
-      "number": 12,
+      "id": "12",
       "name": "PD6 (OC0A)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "Timer0 PWM / GPIO PD6"
     },
     {
-      "number": 13,
+      "id": "13",
       "name": "PD7",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO PD7 / AIN1"
     },
     {
-      "number": 14,
+      "id": "14",
       "name": "PB0",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "GPIO PB0 / ICP1"
     },
     {
-      "number": 15,
+      "id": "15",
       "name": "PB1 (OC1A)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "Timer1 PWM / GPIO PB1"
     },
     {
-      "number": 16,
+      "id": "16",
       "name": "PB2 (SS)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "SPI Slave Select / Timer1 PWM / GPIO PB2"
     },
     {
-      "number": 17,
+      "id": "17",
       "name": "PB3 (MOSI)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "SPI Master Out Slave In / PWM / GPIO PB3"
     },
     {
-      "number": 18,
+      "id": "18",
       "name": "PB4 (MISO)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "SPI Master In Slave Out / GPIO PB4"
     },
     {
-      "number": 19,
+      "id": "19",
       "name": "PB5 (SCK)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "SPI Serial Clock / Onboard LED / GPIO PB5"
     },
     {
-      "number": 20,
+      "id": "20",
       "name": "AVCC",
-      "type": "power-in",
+      "type": "power",
+      "direction": "power-in",
       "description": "Supply voltage for ADC"
     },
     {
-      "number": 21,
+      "id": "21",
       "name": "AREF",
-      "type": "input",
+      "type": "analog",
+      "direction": "input",
       "description": "Analog reference voltage for ADC"
     },
     {
-      "number": 22,
+      "id": "22",
       "name": "GND",
-      "type": "power-in",
+      "type": "ground",
+      "direction": "passive",
       "description": "Ground reference (0 V)"
     },
     {
-      "number": 23,
+      "id": "23",
       "name": "PC0 (ADC0)",
-      "type": "inout",
+      "type": "analog",
+      "direction": "bidirectional",
       "description": "ADC Channel 0 / GPIO PC0"
     },
     {
-      "number": 24,
+      "id": "24",
       "name": "PC1 (ADC1)",
-      "type": "inout",
+      "type": "analog",
+      "direction": "bidirectional",
       "description": "ADC Channel 1 / GPIO PC1"
     },
     {
-      "number": 25,
+      "id": "25",
       "name": "PC2 (ADC2)",
-      "type": "inout",
+      "type": "analog",
+      "direction": "bidirectional",
       "description": "ADC Channel 2 / GPIO PC2"
     },
     {
-      "number": 26,
+      "id": "26",
       "name": "PC3 (ADC3)",
-      "type": "inout",
+      "type": "analog",
+      "direction": "bidirectional",
       "description": "ADC Channel 3 / GPIO PC3"
     },
     {
-      "number": 27,
+      "id": "27",
       "name": "PC4 (SDA)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "I2C Data / ADC Channel 4 / GPIO PC4"
     },
     {
-      "number": 28,
+      "id": "28",
       "name": "PC5 (SCL)",
-      "type": "inout",
+      "type": "digital",
+      "direction": "bidirectional",
       "description": "I2C Clock / ADC Channel 5 / GPIO PC5"
     }
-  ]
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "right": [
+        "28",
+        "27",
+        "26",
+        "25",
+        "24",
+        "23",
+        "22",
+        "21",
+        "20",
+        "19",
+        "18",
+        "17",
+        "16",
+        "15"
+      ]
+    }
+  }
 }

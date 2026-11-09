@@ -1,13 +1,30 @@
 id: diodes.esd9b3-3st5g
 revision: "1.0.0"
-title: "ESD9B3.3ST5G"
-category: diodes
-status: draft
-summary: "3.3V ultra-low-capacitance ESD diode popular for protecting high-speed USB/I2C data lines."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "ESD9B3.3ST5G — 3.3 V bidirectional ESD protector"
+category: diodes/esd
+tags: [esd9b3-3st5g, esd, tvs, bidirectional]
+status: published
+summary: >-
+  onsemi single-line bidirectional ESD diode in SOD-923,
+  with 3.3 V maximum standoff and 11.5 V maximum clamping at 2 A (8/20 µs).
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: onsemi
+  package: SOD-923
+  polarity: Bidirectional
+  protected_lines: 1
+  max_standoff_voltage_v: 3.3
+  max_clamping_voltage_at_2a_v: 11.5
+  typical_zero_bias_capacitance_pf: 15
+highlights:
+  - max_standoff_voltage_v
+  - max_clamping_voltage_at_2a_v
+  - typical_zero_bias_capacitance_pf
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/esd9b-d.pdf" }

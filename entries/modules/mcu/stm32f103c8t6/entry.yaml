@@ -33,13 +33,23 @@ highlights:
   - gpio_count
   - interfaces
 pinouts:
-  - id: module
-    path: pinouts/module.json
+  - id: edge1
+    title: Edge header 1
+    path: pinouts/edge1.json
+  - id: edge2
+    title: Edge header 2
+    path: pinouts/edge2.json
+  - id: swd
+    title: SWD header
+    path: pinouts/swd.json
 body: index.md
 assets:
   - id: datasheet
     kind: datasheet
     location: { type: external, url: "https://www.st.com/resource/en/datasheet/stm32f103c8.pdf" }
+  - id: blue-pill-board-reference
+    kind: reference
+    location: { type: external, url: "https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.st.com/en/microcontrollers-microprocessors/stm32f103c8.html" }

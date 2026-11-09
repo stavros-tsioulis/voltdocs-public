@@ -5,8 +5,8 @@ category: interface/buffer
 tags: [74hc125, 74hct125, sn74hc125, buffer, bus-buffer, "3-state", tri-state, line-driver, level-shifter, texas-instruments, nexperia, dip-14]
 status: published
 summary: >-
-  Texas Instruments / Nexperia 74HC125 quad non-inverting bus buffer gate with independent active-LOW output enables and 3-state outputs in a 14-pin DIP/SOIC package, widely used for SPI bus isolation and bidirectional line driving.
-updatedAt: "2026-09-04"
+  Texas Instruments / Nexperia 74HC125 quad non-inverting bus buffer gate with independent active-LOW output enables and 3-state outputs in a 14-pin DIP/SOIC package, used for controlled isolation of unidirectional signal lines.
+updatedAt: "2026-11-09"
 fields:
   manufacturer: Texas Instruments / Nexperia
   ic_part_numbers: [74HC125, SN74HC125N, 74HC125D, 74HCT125, CD74HC125E]

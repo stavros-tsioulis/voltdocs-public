@@ -2,30 +2,8 @@
   "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
   "pins": [
-    {
-      "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
-    },
-    {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
-    }
+    {"id": "1", "name": "+", "type": "power", "direction": "power-in", "description": "Polarity-marked positive terminal of the magnetic sounder; connect toward the positive drive supply."},
+    {"id": "2", "name": "RETURN", "type": "other", "direction": "passive", "description": "Other sounder terminal; switch this lead to the driver return to generate the tone."}
   ],
-  "layout": {
-    "package": "ic",
-    "sides": {
-      "left": [
-        "1"
-      ],
-      "right": [
-        "2"
-      ]
-    }
-  }
+  "layout": {"package": "ic", "sides": {"left": ["1"], "right": ["2"]}}
 }

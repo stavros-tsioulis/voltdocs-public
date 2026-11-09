@@ -5,16 +5,16 @@
     {
       "id": "1",
       "name": "A",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "type": "other",
+      "direction": "passive",
+      "description": "Anode: unbanded axial lead; forward current enters here."
     },
     {
       "id": "2",
       "name": "K",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "type": "other",
+      "direction": "passive",
+      "description": "Cathode: color-banded axial lead; forward current exits here."
     }
   ],
   "layout": {

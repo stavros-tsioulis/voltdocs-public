@@ -1,37 +1,45 @@
 {
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
   "version": 1,
-  "title": "HDC1080 Temperature & Humidity Sensor Module Pinout",
+  "pins": [
+    {
+      "id": "1",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Supply Power Input (+2.7V to +5.5V DC)"
+    },
+    {
+      "id": "2",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground Reference (0V)"
+    },
+    {
+      "id": "3",
+      "name": "SCL",
+      "type": "clock",
+      "direction": "input",
+      "description": "I2C Serial Clock Input"
+    },
+    {
+      "id": "4",
+      "name": "SDA",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "I2C Serial Data Line"
+    }
+  ],
   "layout": {
     "package": "module",
-    "bottom": [
-      {
-        "designator": "1",
-        "name": "VCC",
-        "type": "power",
-        "direction": "power-in",
-        "description": "Supply Power Input (+2.7V to +5.5V DC)"
-      },
-      {
-        "designator": "2",
-        "name": "GND",
-        "type": "ground",
-        "direction": "power-in",
-        "description": "Ground Reference (0V)"
-      },
-      {
-        "designator": "3",
-        "name": "SCL",
-        "type": "clock",
-        "direction": "input",
-        "description": "I2C Serial Clock Input"
-      },
-      {
-        "designator": "4",
-        "name": "SDA",
-        "type": "i2c",
-        "direction": "inout",
-        "description": "I2C Serial Data Line"
-      }
-    ]
+    "sides": {
+      "bottom": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
   }
 }

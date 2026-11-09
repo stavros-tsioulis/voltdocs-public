@@ -1,13 +1,33 @@
 id: actuators.relays.cwd2425
 revision: "1.0.0"
-title: "CWD2425"
+title: "CWD2425 — 25 A Panel-Mount AC SSR"
 category: actuators/relays
-status: draft
-summary: "Industrial-grade SSR frequently recommended as a reliable brand-name upgrade over Fotek clones; represents Crydom D-series (D2425)."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Sensata-Crydom zero-cross panel-mount SSR with a 3–32 VDC control input and a 24–280 VAC, 25 A maximum load output when appropriately heat-sunk."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Sensata-Crydom
+  ic_part_numbers: [CWD2425]
+  control_voltage_min_vdc: 3
+  control_voltage_max_vdc: 32
+  load_voltage_min_vac: 24
+  load_voltage_max_vac: 280
+  rated_load_current_a_with_heatsink: 25
+  minimum_load_current_a: 0.15
+  switching: zero-cross AC
+  package: panel-mount screw-terminal SSR
+highlights:
+  - control_voltage_min_vdc
+  - control_voltage_max_vdc
+  - load_voltage_min_vac
+  - load_voltage_max_vac
+  - rated_load_current_a_with_heatsink
 body: index.md
 pinouts:
   - id: ic
+    title: Screw-terminal connections
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.mouser.com/datasheet/2/657/sensata_cw24_series_panel_mount_relay_datasheet-2933636.pdf" }

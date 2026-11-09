@@ -5,40 +5,37 @@
     {
       "id": "1",
       "name": "OUT",
-      "type": "digital",
-      "direction": [
-        "analog",
-        "output"
-      ],
-      "description": "Pin OUT"
+      "type": "analog",
+      "direction": "output",
+      "description": "Amplifier output; its voltage is determined by the input difference, feedback, supply, and output swing limits."
     },
     {
       "id": "2",
       "name": "V-",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Negative supply rail, or ground when the device is operated from a single supply."
     },
     {
       "id": "3",
       "name": "IN+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN+"
+      "description": "Non-inverting amplifier input; a rising voltage here tends to raise the output within its operating range."
     },
     {
       "id": "4",
       "name": "IN-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin IN-"
+      "description": "Inverting amplifier input; feedback to this pin sets closed-loop gain and behavior."
     },
     {
       "id": "5",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive supply rail; connect within this device’s specified operating voltage range."
     }
   ],
   "layout": {

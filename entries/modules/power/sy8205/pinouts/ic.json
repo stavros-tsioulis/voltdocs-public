@@ -40,11 +40,8 @@
     {
       "id": "6",
       "name": "LX",
-      "type": "digital",
-      "direction": [
-        "power",
-        "power-out"
-      ],
+      "type": "power",
+      "direction": "power-out",
       "description": "Pin LX"
     }
   ],

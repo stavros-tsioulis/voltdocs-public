@@ -33,8 +33,8 @@ highlights:
   - efficiency_pct
   - interfaces
 pinouts:
-  - id: module
-    path: pinouts/module.json
+  - id: ic
+    path: pinouts/ic.json
 body: index.md
 assets:
   - id: datasheet

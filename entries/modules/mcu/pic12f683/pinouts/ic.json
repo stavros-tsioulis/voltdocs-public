@@ -7,56 +7,56 @@
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive Supply Voltage ($+2.0\\text{ V}$ to $+5.5\\text{ V}$ DC)"
     },
     {
       "id": "2",
       "name": "GP5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin GP5"
+      "description": "`T1CKI` (Timer1 Clock) / `OSC1` / `CLKIN`"
     },
     {
       "id": "3",
       "name": "GP4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin GP4"
+      "description": "`AN3` / `T1G` (Timer1 Gate) / `OSC2` / `CLKOUT`"
     },
     {
       "id": "4",
       "name": "GP3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin GP3"
+      "description": "`MCLR` (Master Clear / Reset) / `VPP` (Programming Voltage) (Input-only)"
     },
     {
       "id": "5",
       "name": "GP2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin GP2"
+      "description": "`AN2` / `T0CKI` / `INT` / `COUT` / `CCP1` (PWM Output)"
     },
     {
       "id": "6",
       "name": "GP1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin GP1"
+      "description": "`AN1` / `CIN-` / `VREF` / `ICSPCLK` (Programming Clock)"
     },
     {
       "id": "7",
       "name": "GP0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin GP0"
+      "description": "`AN0` / `CIN+` / `ICSPDAT` (Programming Data)"
     },
     {
       "id": "8",
       "name": "VSS",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VSS"
+      "description": "Common Ground reference ($0\\text{ V}$)"
     }
   ],
   "layout": {

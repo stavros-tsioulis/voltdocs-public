@@ -4,59 +4,59 @@
   "pins": [
     {
       "id": "1",
-      "name": "REF_FB",
+      "name": "REF_OUT",
       "type": "analog",
-      "direction": "input",
-      "description": "Pin REF_FB"
+      "direction": "output",
+      "description": "Output of the internal voltage-reference section; use the reference feedback pin to configure its operating point."
     },
     {
       "id": "2",
       "name": "OP_IN-",
       "type": "analog",
       "direction": "input",
-      "description": "Pin OP_IN-"
+      "description": "Inverting input of the operational amplifier; connect the feedback network here."
     },
     {
       "id": "3",
       "name": "OP_IN+",
       "type": "analog",
       "direction": "input",
-      "description": "Pin OP_IN+"
+      "description": "Non-inverting input of the operational amplifier."
     },
     {
       "id": "4",
       "name": "V-",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V-"
+      "description": "Negative supply rail, or ground in a single-supply circuit."
     },
     {
       "id": "5",
       "name": "BALANCE",
       "type": "analog",
       "direction": "input",
-      "description": "Pin BALANCE"
+      "description": "Offset-balance input for trimming the amplifier’s input offset."
     },
     {
       "id": "6",
       "name": "OP_OUT",
       "type": "analog",
       "direction": "output",
-      "description": "Pin OP_OUT"
+      "description": "Output of the operational-amplifier section."
     },
     {
       "id": "7",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive supply rail for the amplifier and reference sections."
     },
     {
       "id": "8",
       "name": "REF_OUT",
       "type": "analog",
       "direction": "output",
-      "description": "Pin REF_OUT"
+      "description": "Feedback input of the adjustable reference buffer; connect according to the selected reference circuit."
     }
   ],
   "layout": {

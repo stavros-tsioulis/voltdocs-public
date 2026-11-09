@@ -1,13 +1,19 @@
 id: interface.connectors.dc-barrel-jack-5-5x2-5mm
 revision: "1.0.0"
-title: "DC barrel jack 5.5x2.5mm"
+title: "DC barrel jack 5.5×2.5 mm"
 category: interface/connectors
-status: draft
-summary: "Slightly larger barrel jack variant used on some higher-current hobby power adapters."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Two-conductor DC coaxial power jack format with 5.5 mm outer sleeve and 2.5 mm center contact; some models add a switched contact."
+updatedAt: "2026-11-09"
+fields:
+  outer_diameter_mm: 5.5
+  center_contact_diameter_mm: 2.5
+  primary_conductors: 2
+  optional_switch_contact: true
+highlights: [outer_diameter_mm, center_contact_diameter_mm, primary_conductors]
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: reference
+    kind: reference
+    title: Manufacturer application reference
+    location: { type: external, url: "https://www2.sameskydevices.com/blog/how-to-select-a-dc-power-connector" }

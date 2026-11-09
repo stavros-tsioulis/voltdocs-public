@@ -2,12 +2,35 @@ id: actuators.motors.parallax-standard-servo
 revision: "1.0.0"
 title: "Parallax Standard Servo (900-00005)"
 category: actuators/motors
-status: draft
-summary: "Well-documented educational-robotics servo widely used with BASIC Stamp/Arduino tutorials; represents Parallax Continuous Rotation Servo (900-00008)."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Parallax 900-00005 standard position servo: current digital revision, 4–6 V supply, approximately 180° travel and 50 Hz pulse control."
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Parallax
+  ic_part_numbers: [900-00005]
+  operating_voltage_min_v: 4.0
+  operating_voltage_max_v: 6.0
+  torque_oz_in_at_6v: 38
+  operating_speed_s_60deg_at_6v: 0.19
+  rotation_angle_deg: 180
+  pwm_frequency_hz: 50
+  weight_g: 42
+  interfaces: [RC servo pulse]
+highlights:
+  - operating_voltage_min_v
+  - operating_voltage_max_v
+  - torque_oz_in_at_6v
+  - rotation_angle_deg
+  - pwm_frequency_hz
 body: index.md
 pinouts:
   - id: ic
+    title: Servo cable connections
     path: pinouts/ic.json
+assets:
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://www.parallax.com/products/parallax-standard-servo/" }
+  - id: wiring-guide
+    kind: reference
+    location: { type: external, url: "https://learn.parallax.com/courses/hacker-port-expansion/lessons/standard-servo-pen-lifter/" }

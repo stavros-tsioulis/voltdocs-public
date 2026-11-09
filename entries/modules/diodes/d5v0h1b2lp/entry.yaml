@@ -1,13 +1,30 @@
 id: diodes.d5v0h1b2lp
 revision: "1.0.0"
-title: "D5V0H1B2LP"
-category: diodes
-status: draft
-summary: "Bidirectional 5V ESD steering diode used to protect low-voltage data/GPIO lines."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "D5V0H1B2LP — 5.5 V bidirectional ESD protector"
+category: diodes/esd
+tags: [d5v0h1b2lp, esd, tvs, bidirectional]
+status: published
+summary: >-
+  Diodes Incorporated single-line bidirectional ESD diode in X1-DFN1006-2,
+  with 5.5 V maximum standoff and 12.5 V maximum clamping at 30 A (8/20 µs).
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Diodes Incorporated
+  package: X1-DFN1006-2
+  polarity: Bidirectional
+  protected_lines: 1
+  max_standoff_voltage_v: 5.5
+  max_clamping_voltage_at_30a_v: 12.5
+  typical_zero_bias_capacitance_pf: 85
+highlights:
+  - max_standoff_voltage_v
+  - max_clamping_voltage_at_30a_v
+  - typical_zero_bias_capacitance_pf
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.diodes.com/datasheet/download/D5V0H1B2LP.pdf" }

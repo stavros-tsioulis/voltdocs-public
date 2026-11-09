@@ -4,31 +4,31 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "LED+",
+      "type": "digital",
+      "direction": "input",
+      "description": "Input LED anode. Drive through a current-limiting resistor; recommended forward current is 5–30 mA."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "passive",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "name": "LED−",
+      "type": "digital",
+      "direction": "input",
+      "description": "Input LED cathode. Return for the control-side LED current."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "passive",
+      "name": "OUT1",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 3"
+      "description": "One terminal of the isolated normally-open AC/DC MOSFET output; pairs with pin 4."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "passive",
+      "name": "OUT2",
+      "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 4"
+      "description": "Other terminal of the isolated normally-open AC/DC MOSFET output; pairs with pin 3."
     }
   ],
   "layout": {
@@ -42,6 +42,7 @@
         "4",
         "3"
       ]
-    }
+    },
+    "label": "AQY212EH"
   }
 }

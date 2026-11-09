@@ -1,0 +1,46 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "3.3V",
+      "type": "power",
+      "direction": "passive",
+      "description": "Regulated 3.3 V board rail."
+    },
+    {
+      "id": "2",
+      "name": "PA13 / SWDIO",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "SWD debug data, connected to PA13."
+    },
+    {
+      "id": "3",
+      "name": "PA14 / SWCLK",
+      "type": "clock",
+      "direction": "input",
+      "description": "SWD debug clock, connected to PA14."
+    },
+    {
+      "id": "4",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
+    }
+  ],
+  "layout": {
+    "package": "module",
+    "sides": {
+      "top": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "label": "SWD header"
+  }
+}

@@ -32,13 +32,13 @@ highlights:
   - switching_frequency_khz
   - efficiency_pct
 pinouts:
-  - id: module
-    path: pinouts/module.json
+  - id: ic
+    path: pinouts/ic.json
 body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "http://www.xlsemi.com/datasheet/XL6009%20datasheet.pdf" }
+    location: { type: external, url: "https://www.electrokit.com/upload/quick/ea/c8/2f91_XL6009.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "http://www.xlsemi.com/product.html" }

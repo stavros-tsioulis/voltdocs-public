@@ -1,13 +1,33 @@
-id: diodes.fr207
+id: diode.rectifier.fr207
 revision: "1.0.0"
-title: "FR207"
-category: diodes
-status: draft
-summary: "2A/1000V fast recovery diode, higher-current sibling of FR107."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "FR207 — 2 A, 1000 V fast-recovery silicon rectifier"
+category: diodes/rectifiers
+tags: [fr207, diode, rectifier, fast-recovery, axial]
+status: published
+summary: >-
+  DO-15 axial fast-recovery silicon rectifier rated for 1000 V repetitive peak reverse voltage and
+  2 A average forward current under the datasheet's thermal conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Rectron (ratings shown)
+  package: DO-15 axial
+  diode_type: fast-recovery silicon rectifier
+  repetitive_peak_reverse_voltage_v: 1000
+  average_forward_current_a: 2
+  max_forward_voltage_v: 1.3
+  forward_voltage_test_current_a: 2
+  nonrepetitive_peak_surge_current_a: 70
+  max_reverse_recovery_time_ns: 500
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - average_forward_current_a
+  - max_forward_voltage_v
+  - nonrepetitive_peak_surge_current_a
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.rectron.com/public/product_datasheets/fr201-fr207.pdf" }

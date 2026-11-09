@@ -1,13 +1,30 @@
-id: diodes.1n5399
+id: diode.rectifier.1n5399
 revision: "1.0.0"
-title: "1N5399"
-category: diodes
-status: draft
-summary: "1.5A/1000V, commonly substituted for 1N4007 when extra voltage headroom is wanted; representative of the 1N539x family."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+title: "1N5399 — 1000 V rectifier"
+category: diodes/rectifiers
+tags: [1n5399, diode, rectifier, silicon, through-hole]
+status: published
+summary: >-
+  DO-41 (DO-204AL) axial standard silicon rectifier rated for 1000 V repetitive reverse voltage and 1.5 A average forward current under source conditions.
+updatedAt: "2026-11-09"
+fields:
+  manufacturer: Vishay General Semiconductor (ratings shown)
+  package: DO-41 (DO-204AL) axial
+  diode_type: standard silicon rectifier
+  repetitive_peak_reverse_voltage_v: 1000
+  max_average_forward_current_a: 1.5
+  max_forward_voltage_at_1p5a_v: 1.4
+  nonrepetitive_peak_surge_current_a: 50
+highlights:
+  - repetitive_peak_reverse_voltage_v
+  - max_average_forward_current_a
+  - max_forward_voltage_at_1p5a_v
+  - nonrepetitive_peak_surge_current_a
 body: index.md
 pinouts:
   - id: ic
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.vishay.com/docs/88514/1n5391.pdf" }
