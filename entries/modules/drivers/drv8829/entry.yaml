@@ -5,7 +5,7 @@ category: drivers/motor
 tags: [drv8829, drv8829pwp, motor-driver, h-bridge, high-current, brushed-dc, current-regulation, pwm, texas-instruments, htssop-28]
 status: published
 summary: >-
-  Texas Instruments high-current 45V 5A peak (3.5A RMS) single full-bridge brushed DC motor driver IC featuring internal fixed off-time PWM current regulation, low 0.3Ω RDS(on), and comprehensive system protection.
+  Texas Instruments single H-bridge motor driver in 28-pin HTSSOP with PowerPAD, operating from 8.2–45 V and rated up to 5 A peak or 3.5 A RMS with adequate PCB thermal design. Includes PWM current regulation and a five-bit current scaler.
 updatedAt: "2026-09-04"
 fields:
   manufacturer: Texas Instruments
@@ -17,10 +17,10 @@ fields:
   supply_voltage_max_v: 45.0
   peak_output_current_a: 5.0
   rms_output_current_a: 3.5
-  rds_on_ohm: 0.30
+  rds_on_ohm: 0.20 (typical high-side plus low-side at 25 °C)
   operating_temp_min_c: -40
   operating_temp_max_c: 85
-  interfaces: [PHASE/ENABLE Control, VREF Analog Input, ISEN Current Sense Terminal, ~nSLEEP~, ~nRESET~, ~nFAULT~]
+  interfaces: [PHASE/ENBL control, I0–I4 current scaler, VREF analog input, ISEN current-sense terminal, nSLEEP, nRESET, nFAULT]
 highlights:
   - driver_type
   - motor_type

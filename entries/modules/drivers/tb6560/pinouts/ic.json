@@ -4,178 +4,178 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "TQ2",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "direction": "input",
+      "description": "Torque/current scaling selection bit 2; internal pull-down."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "TQ1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "direction": "input",
+      "description": "Torque/current scaling selection bit 1; internal pull-down."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "CLK",
+      "type": "clock",
+      "direction": "input",
+      "description": "Step clock input; each valid pulse advances the microstep sequence."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "ENABLE",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "direction": "input",
+      "description": "Active-high output enable; low turns off all motor outputs."
     },
     {
       "id": "5",
-      "name": "Pin 5",
+      "name": "RESET",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "direction": "input",
+      "description": "Active-low reset input; returns the output sequence to its initial state."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "SGND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Control-block signal ground."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
+      "name": "OSC",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "description": "External CR oscillator connection that sets the chopper frequency."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "VMB",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor supply input for phase B."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "OUT_BM",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Phase-B motor output, minus side."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "PGNDB",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Phase-B power ground return."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "NFB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Phase-B winding-current sense resistor connection."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "name": "OUT_BP",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Phase-B motor output, plus side."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "name": "OUT_AM",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Phase-A motor output, minus side."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "NFA",
+      "type": "analog",
+      "direction": "input",
+      "description": "Phase-A winding-current sense resistor connection."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "PGNDA",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Phase-A power ground return."
     },
     {
       "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "name": "OUT_AP",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Phase-A motor output, plus side."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "MO",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "direction": "output",
+      "description": "Open-drain initial-state monitor output."
     },
     {
       "id": "18",
-      "name": "Pin 18",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "name": "VMA",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor supply input for phase A."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "Protect",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "direction": "output",
+      "description": "Open-drain thermal-protection indication; asserted high when thermal shutdown activates."
     },
     {
       "id": "20",
-      "name": "Pin 20",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "4.5–5.5 V control-circuit supply input."
     },
     {
       "id": "21",
-      "name": "Pin 21",
+      "name": "CW/CCW",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "direction": "input",
+      "description": "Direction select: low clockwise, high counterclockwise."
     },
     {
       "id": "22",
-      "name": "Pin 22",
+      "name": "M2",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "direction": "input",
+      "description": "Excitation/microstep mode selection bit 2; internal pull-down."
     },
     {
       "id": "23",
-      "name": "Pin 23",
+      "name": "M1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "direction": "input",
+      "description": "Excitation/microstep mode selection bit 1; internal pull-down."
     },
     {
       "id": "24",
-      "name": "Pin 24",
+      "name": "DCY2",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "direction": "input",
+      "description": "Current-decay mode selection bit 2; internal pull-down."
     },
     {
       "id": "25",
-      "name": "Pin 25",
+      "name": "DCY1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "direction": "input",
+      "description": "Current-decay mode selection bit 1; internal pull-down."
     }
   ],
   "layout": {
@@ -208,6 +208,7 @@
         "24",
         "25"
       ]
-    }
+    },
+    "label": "TB6560AHQ HZIP-25"
   }
 }

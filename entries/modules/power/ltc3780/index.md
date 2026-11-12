@@ -2,7 +2,7 @@
 
 The **LTC3780EG** (Linear Technology, now Analog Devices) is a high-performance, synchronous 4-switch buck-boost switching regulator controller IC supplied in a 24-lead SSOP package (`EG` suffix, $-40^\circ\text{C}$ to $+85^\circ\text{C}$). 
 
-Unlike standard buck regulators (which require $V_{IN} > V_{OUT}$) or boost regulators (which require $V_{IN} < V_{OUT}$), the LTC3780 seamlessly regulates an output voltage that can be **above, below, or equal to the input voltage** ($V_{IN} = 4.0\text{ V} \dots 36.0\text{ V}$, $V_{OUT} = 0.8\text{ V} \dots 30.0\text{ V}$) using a single power inductor. By driving four external N-channel power MOSFETs in a full H-bridge bridge configuration, the controller can deliver continuous currents of **$10\text{ A}$ or more** at peak efficiencies exceeding **$98\%$**.
+The LTC3780 regulates an output voltage above, below, or equal to the input using one inductor and four external N-channel MOSFETs. Analog Devices specifies a **4–36 V input range**, **0.8 V to below 30 V output range**, and designs with **up to 98% efficiency**. Output current depends on the chosen MOSFETs, inductor, sense resistor, board layout, and cooling; the IC itself has no fixed 10 A output rating.
 
 In maker, solar, and robotic projects, the LTC3780 is best known as the core controller of heavy-duty aluminum-heatsinked DC-DC modules (commonly titled "LTC3780 Automatic Step-Up/Step-Down Converter 10A"). These modules feature three multi-turn calibration trimpots:
 1. **Output Voltage ($V_{OUT}$):** Sets the regulated output voltage.
@@ -14,9 +14,9 @@ In maker, solar, and robotic projects, the LTC3780 is best known as the core con
 | Parameter | Value | Notes |
 |---|---|---|
 | **Controller Architecture** | 4-Switch Synchronous Buck-Boost | Single inductor, 4 external N-MOSFETs |
-| **Input Voltage Range ($V_{IN}$)** | $4.0\text{ V}$ to $36.0\text{ V}$ DC | Absolute maximum $40.0\text{ V}$ |
-| **Output Voltage Range ($V_{OUT}$)** | $0.8\text{ V}$ to $30.0\text{ V}$ DC | Set via feedback resistor divider |
-| **Continuous Output Current** | Up to $10.0\text{ A}$ (typ. module rating) | Scalable with external MOSFETs and cooling |
+| **Input Voltage Range ($V_{IN}$)** | $4.0\text{ V}$ to $36.0\text{ V}$ DC | 36 V is also the VIN absolute maximum; allow design margin |
+| **Output Voltage Range ($V_{OUT}$)** | Above $0.8\text{ V}$ and below $30.0\text{ V}$ DC | Set via feedback resistor divider |
+| **Continuous Output Current** | Set by external power stage | No IC-only current rating |
 | **Peak Electrical Efficiency** | Up to $98\%$ | Synchronous rectification on all 4 switches |
 | **Operating Frequency ($f_{OSC}$)** | $200\text{ kHz}$ to $400\text{ kHz}$ | Phase-lockable to external clock |
 | **Gate Drive Capability** | Strong $1.5\ \Omega$ drivers | Drives high-current logic/sub-logic MOSFETs |
@@ -29,18 +29,20 @@ In maker, solar, and robotic projects, the LTC3780 is best known as the core con
 
 | Pin | Name | Description | Pin | Name | Description |
 |---|---|---|---|---|---|
-| 1 | `PGOOD` | Power Good indicator (open-drain) | 13 | `VOSENSE` | Output voltage feedback input ($0.800\text{ V}$) |
-| 2 | `SS` | Soft-start programming pin | 14 | `SENSE-` | Current sense amplifier negative input |
-| 3 | `SBOOST4` | Gate driver boost for switch D | 15 | `SENSE+` | Current sense amplifier positive input |
-| 4 | `TG2` | Top gate drive output for switch D | 16 | `ITH` | Current control loop compensation node |
-| 5 | `SW2` | Switch node 2 (inductor to output) | 17 | `SGND` | Low-noise signal ground |
-| 6 | `BG2` | Bottom gate drive output for switch C | 18 | `PLLFLTR` | Phase-locked loop filter capacitor |
-| 7 | `PGND` | Power ground return for gate drivers | 19 | `PLLIN` | External synchronization clock input |
-| 8 | `BG1` | Bottom gate drive output for switch B | 20 | `FCB` | Forced continuous / Burst mode select |
-| 9 | `SW1` | Switch node 1 (input to inductor) | 21 | `EXTVCC` | External gate drive bias supply input |
-| 10 | `TG1` | Top gate drive output for switch A | 22 | `INTVCC` | Internal 6V LDO gate drive supply |
-| 11 | `BOOST1` | Gate driver boost for switch A | 23 | `VIN` | Main input supply sense pin |
-| 12 | `STBYMD` | Standby mode / micro-power control | 24 | `RUN` | Run / enable control input |
+| 1 | `PGOOD` | Open-drain power-good output | 24 | `BOOST1` | Floating supply for first top gate driver |
+| 2 | `SS` | Soft-start capacitor node | 23 | `TG1` | First top MOSFET gate drive |
+| 3 | `SENSE+` | Positive current-sense input | 22 | `SW1` | First switch node, BOOST1 capacitor return |
+| 4 | `SENSE−` | Negative current-sense input | 21 | `VIN` | Main controller supply input |
+| 5 | `ITH` | Current-control and compensation node | 20 | `EXTVCC` | Optional external driver bias input |
+| 6 | `VOSENSE` | Output-voltage feedback input | 19 | `INTVCC` | Internal 6 V regulator output |
+| 7 | `SGND` | Signal ground | 18 | `BG1` | First bottom MOSFET gate drive |
+| 8 | `RUN` | Run/shutdown control input | 17 | `PGND` | Gate-driver power ground |
+| 9 | `FCB` | Low-current operating-mode select | 16 | `BG2` | Second bottom MOSFET gate drive |
+| 10 | `PLLFLTR` | PLL filter and frequency-control node | 15 | `SW2` | Second switch node, BOOST2 capacitor return |
+| 11 | `PLLIN` | External clock synchronization input | 14 | `TG2` | Second top MOSFET gate drive |
+| 12 | `STBYMD` | Standby and internal-LDO control input | 13 | `BOOST2` | Floating supply for second top gate driver |
+
+The **SSOP-24 pin numbers above are for the LTC3780EG IC**, not for a converter module. A module's terminal ratings and potentiometer functions depend on its board design; verify those against that module's documentation. The LTC3780 is a controller with external MOSFETs and an inductor, so its output-current capability is set by the complete power stage.
 
 ### Common 10A breakout module terminal block
 

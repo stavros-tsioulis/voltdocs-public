@@ -6,155 +6,155 @@
       "id": "1",
       "name": "RST",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin RST"
+      "direction": "input",
+      "description": "Active-low module reset input; keep high for normal operation."
     },
     {
       "id": "2",
       "name": "ADC",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin ADC"
+      "description": "10-bit ADC input, 0–1 V at the bare module pad."
     },
     {
       "id": "3",
       "name": "EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin EN"
+      "description": "Active-high chip enable; hold high for normal operation."
     },
     {
       "id": "4",
       "name": "IO16",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin IO16"
+      "description": "GPIO16; can wake the chip from deep sleep by driving reset."
     },
     {
       "id": "5",
       "name": "IO14",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin IO14"
+      "description": "GPIO14 or HSPI clock."
     },
     {
       "id": "6",
       "name": "IO12",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin IO12"
+      "description": "GPIO12 or HSPI MISO."
     },
     {
       "id": "7",
       "name": "IO13",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin IO13"
+      "description": "GPIO13 or HSPI MOSI / UART0 CTS."
     },
     {
       "id": "8",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "3.0–3.6 V supply; regulator must support roughly 300 mA transmit peaks."
     },
     {
       "id": "9",
       "name": "CS0",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin CS0"
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "External SPI-flash chip-select connection; reserved for onboard flash."
     },
     {
       "id": "10",
       "name": "MISO",
       "type": "bus",
       "direction": "bidirectional",
-      "description": "Pin MISO"
+      "description": "External SPI-flash data connection; reserved for onboard flash."
     },
     {
       "id": "11",
       "name": "IO9",
-      "type": "digital",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Pin IO9"
+      "description": "GPIO9 shared with onboard flash; avoid general-purpose use."
     },
     {
       "id": "12",
       "name": "IO10",
-      "type": "digital",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Pin IO10"
+      "description": "GPIO10 shared with onboard flash; avoid general-purpose use."
     },
     {
       "id": "13",
       "name": "MOSI",
       "type": "bus",
       "direction": "bidirectional",
-      "description": "Pin MOSI"
+      "description": "External SPI-flash data connection; reserved for onboard flash."
     },
     {
       "id": "14",
       "name": "SCLK",
-      "type": "bus",
+      "type": "clock",
       "direction": "bidirectional",
-      "description": "Pin SCLK"
+      "description": "External SPI-flash clock connection; reserved for onboard flash."
     },
     {
       "id": "15",
       "name": "GND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Module supply and RF ground; connect to the PCB ground plane."
     },
     {
       "id": "16",
       "name": "IO15",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin IO15"
+      "description": "GPIO15 / HSPI CS; boot strap must be low at reset."
     },
     {
       "id": "17",
       "name": "IO2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin IO2"
+      "description": "GPIO2 / UART1 TXD; boot strap must be high at reset."
     },
     {
       "id": "18",
       "name": "IO0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin IO0"
+      "description": "GPIO0; high at reset boots flash, low enters UART download mode."
     },
     {
       "id": "19",
       "name": "IO4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin IO4"
+      "description": "GPIO4; general-purpose digital I/O, often assigned I²C SDA in software."
     },
     {
       "id": "20",
       "name": "IO5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin IO5"
+      "description": "GPIO5; general-purpose digital I/O, often assigned I²C SCL in software."
     },
     {
       "id": "21",
       "name": "RXD",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin RXD"
+      "direction": "input",
+      "description": "UART0 receive input / GPIO3; connect to host TX for serial flashing."
     },
     {
       "id": "22",
       "name": "TXD",
       "type": "digital",
       "direction": "output",
-      "description": "Pin TXD"
+      "description": "UART0 transmit output / GPIO1; connect to host RX for serial flashing."
     }
   ],
   "layout": {
@@ -188,6 +188,7 @@
         "16",
         "15"
       ]
-    }
+    },
+    "label": "ESP-12E (antenna at top)"
   }
 }

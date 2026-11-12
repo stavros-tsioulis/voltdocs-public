@@ -10,8 +10,8 @@ updatedAt: "2026-08-09"
 fields:
   manufacturer: Texas Instruments
   ic_part_numbers: [DRV8302, DRV8302DCAR]
-  package: 56-pin HTSSOP (PowerPAD)
-  supply_voltage_min_v: 6.0
+  package: DCA HTSSOP-56 with exposed PowerPAD ground (pin 57)
+  supply_voltage_min_v: 8.0
   supply_voltage_max_v: 60.0
   gate_drive_current_source_a: 1.7
   gate_drive_current_sink_a: 2.3
@@ -19,7 +19,7 @@ fields:
   current_shunt_amplifiers_count: 2
   operating_temp_min_c: -40
   operating_temp_max_c: 125
-  interfaces: [3-Phase Half-Bridge Gate Drivers (6x PWM Inputs), Hardware Pin Configuration (GAIN, M_PWM, M_OC, OC_ADJ), 2x Differential Current Sense Outputs (SO1, SO2)]
+  interfaces: [3-Phase Half-Bridge Gate Drivers (3 or 6 PWM inputs), Hardware Pin Configuration (GAIN, M_PWM, M_OC, OC_ADJ), 2 Differential Current-Shunt Amplifiers (SO1, SO2)]
 highlights:
   - supply_voltage_min_v
   - supply_voltage_max_v

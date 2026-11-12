@@ -9,8 +9,8 @@ summary: >-
 updatedAt: "2026-09-04"
 fields:
   manufacturer: Analog Devices / Linear Technology
-  ic_part_numbers: [LT3476, LT3476EUFD, LT3476IUFD]
-  package: 38-lead QFN (5mm × 7mm)
+  ic_part_numbers: [LT3476, LT3476EUHF, LT3476IUHF]
+  package: UHF 38-lead QFN (5 mm × 7 mm) with exposed ground pad
   channels: 4
   input_voltage_min_v: 2.8
   input_voltage_max_v: 16.0
@@ -22,7 +22,7 @@ fields:
   efficiency_pct: 96.0
   operating_temp_min_c: -40
   operating_temp_max_c: 125
-  interfaces: [4 Independent PWM Inputs (PWM1-PWM4), 4 Switch Terminals (SW1-SW4), 4 Current Sense Inputs (CAP1-CAP4), Frequency Set (RT)]
+  interfaces: [4 Independent PWM Inputs (PWM1-PWM4), 4 Internal Switch Nodes (SW1-SW4), High-Side Sense Pairs (CAP1-CAP4, LED1-LED4), Analog Current Adjust (VADJ1-VADJ4), Frequency Set (RT)]
 highlights:
   - channels
   - input_voltage_min_v

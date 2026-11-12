@@ -1,23 +1,23 @@
 id: driver.stepper.drv8880
 revision: "1.0"
-title: DRV8880 — Stepper Motor Driver with AutoTune
+title: DRV8880 — 2 A Stepper Motor Driver with Smart Tune
 category: drivers/stepper
-tags: [drv8880, stepper, driver, autotune, microstepping, texas-instruments, pololu, stepstick]
+tags: [drv8880, stepper, driver, smart-tune, microstepping, texas-instruments, htssop-28]
 status: published
 summary: >-
-  Texas Instruments DRV8880 microstepping stepper motor driver featuring AutoTune adaptive decay technology, up to 2.0A full-scale current, 6.5V to 45V motor supply, configurable torque scaling, and 1/16 microstepping.
+  Texas Instruments two-bridge stepper driver with Smart Tune current decay, up to 2.0 A full-scale or 1.4 A RMS current, a 6.5–45 V motor supply, torque scaling, and up to 1/16 microstepping. The pinout shown is for the PWP HTSSOP-28 package.
 updatedAt: "2026-09-04"
 fields:
   manufacturer: Texas Instruments
   ic_part_numbers: [DRV8880, DRV8880PWP, DRV8880PWPR, DRV8880RHRR]
-  package: 28-pin HTSSOP (PWP) with PowerPAD / 28-pin WQFN (RHR) / Breakout Carrier Module
+  package: 28-pin HTSSOP (PWP pinout shown); 28-pin WQFN (RHR) has different pin assignments
   load_voltage_min_v: 6.5
   load_voltage_max_v: 45.0
   logic_voltage_v: 3.3 (Internal V3P3 LDO, compatible with 3.3V and 5V MCU logic)
   continuous_current_per_phase_a: 1.4
-  peak_output_current_a: 2.0
+  peak_output_current_a: 2.5 (transient peak; 2.0 A full-scale)
   microstep_resolutions: [Full (100% or 71%), 1/2 (non-circular or circular), 1/4, 1/8, 1/16]
-  decay_modes: [AutoTune (Adaptive Dynamic Decay), Slow Decay, Mixed Decay (30% Fast / 70% Slow), Mixed Decay (60% Fast / 40% Slow)]
+  decay_modes: [Smart Tune via ATE, Slow Decay, Mixed Decay, Fast Decay]
   torque_dac_scaling: [100%, 75%, 50%, 25%]
   rds_on_mohm: 560
   operating_temp_min_c: -40

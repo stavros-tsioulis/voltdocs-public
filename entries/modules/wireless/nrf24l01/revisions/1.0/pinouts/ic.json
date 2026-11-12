@@ -4,143 +4,143 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "CE",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "direction": "input",
+      "description": "Chip-enable input; activates transmit or receive mode."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "CSN",
+      "type": "bus",
+      "direction": "input",
+      "description": "Active-low SPI chip-select input."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "SCK",
+      "type": "clock",
+      "direction": "input",
+      "description": "SPI serial clock input."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "MOSI",
+      "type": "bus",
+      "direction": "input",
+      "description": "SPI data input from the controller."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "MISO",
+      "type": "bus",
+      "direction": "output",
+      "description": "SPI data output to the controller; tri-stated when unselected."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "IRQ",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "direction": "output",
+      "description": "Active-low, maskable interrupt output."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "1.9–3.6 V supply input; decouple close to the package."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground return."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "XC2",
+      "type": "analog",
+      "direction": "output",
+      "description": "Crystal oscillator output, crystal terminal 2."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "XC1",
+      "type": "analog",
+      "direction": "input",
+      "description": "Crystal oscillator input, crystal terminal 1."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "VDD_PA",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal 1.8 V power-amplifier supply output; connect to the RF matching network as shown by Nordic."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
+      "name": "ANT1",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "description": "First differential RF antenna interface; connect through the specified matching network."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
+      "name": "ANT2",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "description": "Second differential RF antenna interface; connect through the specified matching network."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground return."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "1.9–3.6 V supply input; decouple close to the package."
     },
     {
       "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "name": "IREF",
+      "type": "analog",
+      "direction": "input",
+      "description": "Reference-current input; connect a 22 kΩ resistor to ground."
     },
     {
       "id": "17",
-      "name": "Pin 17",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground return."
     },
     {
       "id": "18",
-      "name": "Pin 18",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "1.9–3.6 V supply input; decouple close to the package."
     },
     {
       "id": "19",
-      "name": "Pin 19",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "name": "DVDD",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal digital-supply output for decoupling only."
     },
     {
       "id": "20",
-      "name": "Pin 20",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground return."
     }
   ],
   "layout": {
@@ -161,19 +161,20 @@
         "10"
       ],
       "right": [
-        "11",
-        "12",
-        "13",
+        "15",
         "14",
-        "15"
+        "13",
+        "12",
+        "11"
       ],
       "top": [
-        "16",
-        "17",
-        "18",
+        "20",
         "19",
-        "20"
+        "18",
+        "17",
+        "16"
       ]
-    }
+    },
+    "label": "nRF24L01 QFN-20"
   }
 }

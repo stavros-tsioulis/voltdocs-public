@@ -1,91 +1,30 @@
 ## Overview
 
-The **ESP32-S3-WROOM-1** is a high-performance Wi-Fi and Bluetooth 5 (LE) MCU module manufactured by Espressif Systems. Built around the **ESP32-S3** dual-core 32-bit **Xtensa LX7** processor running at up to **$240\text{ MHz}$**, it includes dedicated vector instructions designed to accelerate neural network computing and signal processing workloads (TinyML, speech recognition, face detection).
+The **ESP32-S3-WROOM-1** is an Espressif module built around a dual-core 240 MHz Xtensa LX7 MCU with 2.4 GHz Wi-Fi and Bluetooth 5 LE. The module includes a 40 MHz crystal, on-module SPI flash, RF matching, and a PCB antenna. Flash and optional PSRAM capacity depend on the orderable variant. The pinout here is the **41-pad module**, viewed from above; a DevKitC board has different header numbering.
 
-Equipped with **$512\text{ KB}$ of internal SRAM**, **$4\text{ MB}$ to $16\text{ MB}$ of Quad/Octal SPI Flash**, and up to **$8\text{ MB}$ of Octal SPI PSRAM**, it features a native **USB 2.0 OTG Full-Speed interface**, a DVP parallel camera interface, and an RGB/I8080 LCD interface. It is the dominant platform for smart displays, AI camera modules (ESP32-S3-CAM), and voice assistants.
+## Module pad map
 
-## Quick reference
+The antenna and its keepout zone are at the top of the module. Pads 1–14 run down the left edge, 15–26 run left to right along the bottom, 27–40 run up the right edge, and pad 41 is the center exposed ground pad.
 
-| | |
+| Pads | Signals |
 |---|---|
-| **CPU Core** | Dual-Core 32-bit Xtensa LX7 with Vector Extensions |
-| **Max Clock Frequency** | $240\text{ MHz}$ |
-| **Internal SRAM** | $520\text{ KB}$ ($512\text{ KB}$ usable) |
-| **On-Module Flash** | $4\text{ MB}$, $8\text{ MB}$, or $16\text{ MB}$ SPI Flash |
-| **On-Module PSRAM** | Up to $8\text{ MB}$ Octal SPI PSRAM (N8R8 / N16R8 variants) |
-| **Operating Voltage (`VDD`)** | 3.0 V to 3.6 V DC (3.3 V nominal) |
-| **Wireless Support** | Wi-Fi 802.11 b/g/n (2.4 GHz), Bluetooth 5.0 LE & Mesh |
-| **Camera & Display** | 8-bit to 16-bit DVP Camera Interface, RGB565 / I8080 LCD Driver |
-| **On-Chip USB** | Native USB 2.0 OTG Full-Speed Controller |
-| **GPIO Count** | 36 I/O pins |
-| **Package** | 41-pin SMD Castellated Module ($18 \times 25.5\text{ mm}$) / DevKitC-1 |
+| 1, 40, 41 | `GND`; pad 41 is the center exposed ground pad |
+| 2 | `3V3` supply, 3.0–3.6 V |
+| 3 | `EN` chip enable; keep at a defined level |
+| 4–7 | `IO4`, `IO5`, `IO6`, `IO7` |
+| 8–14 | `IO15`, `IO16`, `IO17`, `IO18`, `IO8`, `IO19`, `IO20` |
+| 15–26 | `IO3`, `IO46`, `IO9`, `IO10`, `IO11`, `IO12`, `IO13`, `IO14`, `IO21`, `IO47`, `IO48`, `IO45` |
+| 27–35 | `IO0`, `IO35`, `IO36`, `IO37`, `IO38`, `IO39`, `IO40`, `IO41`, `IO42` |
+| 36, 37 | `RXD0` (GPIO44), `TXD0` (GPIO43) |
+| 38, 39 | `IO2`, `IO1` |
 
-## Pinout (ESP32-S3-DevKitC-1 Header Layout)
+Most `IO` pads have software-selectable peripheral functions. Pads **13/14** are GPIO19/GPIO20 and can form the USB D−/D+ pair. Pads **27, 15, 26, and 16** expose GPIO0, GPIO3, GPIO45, and GPIO46 respectively; these have boot-strapping roles at reset. Check external pull resistors and attached circuits against the datasheet's boot table.
 
-```
-                       ┌─────────────┐
-                 [GND] │ 1        44 │ [GND]
-                [3.3V] │ 2        43 │ [3.3V]
-               [RESET] │ 3  ESP32 42 │ [GPIO44] (U0RXD)
-       (ADC1_0) [GPIO1]│ 4  -S3   41 │ [GPIO43] (U0TXD)
-       (ADC1_1) [GPIO2]│ 5        40 │ [GPIO42] (MTMS)
-       (ADC1_2) [GPIO3]│ 6        39 │ [GPIO41] (MTDI)
-       (ADC1_3) [GPIO4]│ 7        38 │ [GPIO40] (MTDO)
-       (ADC1_4) [GPIO5]│ 8        37 │ [GPIO39] (MTCK)
-       (ADC1_5) [GPIO6]│ 9        36 │ [GPIO38]
-       (ADC1_6) [GPIO7]│ 10       35 │ [GPIO37]
-       (ADC1_7) [GPIO8]│ 11       34 │ [GPIO36]
-       (ADC1_8) [GPIO9]│ 12       33 │ [GPIO35]
-      (ADC1_9) [GPIO10]│ 13       32 │ [GPIO0] (BOOT Button)
-               [GPIO11]│ 14       31 │ [GPIO45]
-               [GPIO12]│ 15       30 │ [GPIO48] (RGB LED)
-               [GPIO13]│ 16       29 │ [GPIO47]
-               [GPIO14]│ 17       28 │ [GPIO21] (USB D+)
-               [GPIO15]│ 18       27 │ [GPIO20] (USB D-)
-                       └─────────────┘
-```
+## Variant and layout notes
 
-## Specifications
+- On modules with **Octal SPI PSRAM**, pads **28–30** (`IO35`–`IO37`) are connected internally to PSRAM and cannot be used as ordinary external GPIO. This restriction does not automatically extend to every pad through IO38.
+- On the **N16R16VA** variant, `IO47` and `IO48` use a **1.8 V** logic domain. Other variants and flash/PSRAM combinations have different pin availability and temperature ratings; select the exact order code before assigning pads.
+- Provide a clean 3.3 V supply with local bypassing. Connect ground pads to the host PCB ground plane and follow Espressif's land pattern and antenna keepout guidance. The PCB antenna needs unobstructed clearance at the top of the module.
+- The module includes the RF and crystal circuitry, but the host still provides power, reset/enable control, and any USB or peripheral wiring it needs.
 
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Supply Voltage | $V_{DD}$ | 3.0 | 3.3 | 3.6 | V | DC |
-| Peak TX Current | $I_{TX\_MAX}$ | — | 240 | 355 | mA | 802.11b, $+20.5\text{ dBm}$ |
-| RX Current | $I_{RX}$ | — | 85 | 95 | mA | Wi-Fi active |
-| Deep Sleep Current | $I_{DS}$ | — | 7 | 20 | µA | RTC memory retained |
-| Light Sleep Current | $I_{LS}$ | — | 240 | — | µA | CPU paused |
-| GPIO Output Drive | $I_{IO}$ | -40 | — | +40 | mA | Absolute max single pin |
-
-## Example (Arduino ESP32 Core - Dual Core & Vector Math)
-
-```cpp
-#include "esp_dsp.h"
-
-// Onboard RGB LED on ESP32-S3-DevKitC-1 is connected to GPIO48
-const int rgbLedPin = 48;
-
-void setup() {
-  Serial.begin(115200);
-  pinMode(rgbLedPin, OUTPUT);
-
-  Serial.println("ESP32-S3 Dual-Core LX7 Vector Engine Initialized!");
-  Serial.printf("Free Heap: %d bytes\n", ESP.getFreeHeap());
-  Serial.printf("PSRAM Size: %d bytes\n", ESP.getPsramSize());
-}
-
-void loop() {
-  neopixelWrite(rgbLedPin, 0, 64, 128); // Cyan
-  delay(500);
-  neopixelWrite(rgbLedPin, 0, 0, 0);     // OFF
-  delay(500);
-}
-```
-
-## Common mistakes
-
-- **Using Octal PSRAM GPIOs (GPIO33 to GPIO37) on N8R8/N16R8 variants:** ESP32-S3 modules equipped with Octal SPI Flash or Octal PSRAM (e.g. `ESP32-S3-WROOM-1-N8R8`) internally use GPIO33, GPIO34, GPIO35, GPIO36, and GPIO37 for high-speed PSRAM bus communication. Attempting to use these GPIOs externally breaks PSRAM access.
-- **Boot failures due to insufficient power supply decoupling:** The ESP32-S3 draws high transient current spikes ($>350\text{ mA}$) during Wi-Fi transmission. Ensure the 3.3V power supply is decoupled with a low-ESR $10\ \mu\text{F}$ and $100\text{ nF}$ capacitor.
-
-## Notes
-
-- **ESP32-S3 vs ESP32-WROOM-32:** ESP32-S3 upgrades the CPU from Xtensa LX6 (240MHz) to LX7 (240MHz with vector instructions), upgrades Bluetooth from v4.2 to v5.0 LE, adds native USB 2.0 OTG, supports High-Speed Octal PSRAM/Flash, and adds DVP camera support.
+See the [Espressif WROOM-1/WROOM-1U datasheet](https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf) for the pad drawing, order-code matrix, power requirements, and layout dimensions.

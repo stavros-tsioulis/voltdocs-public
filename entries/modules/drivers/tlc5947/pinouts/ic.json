@@ -4,227 +4,234 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power ground."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "BLANK",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "direction": "input",
+      "description": "High forces all constant-current outputs off and resets the grayscale counter."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "SCLK",
+      "type": "clock",
+      "direction": "input",
+      "description": "Serial clock; SIN data are sampled on rising edges."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "SIN",
+      "type": "bus",
+      "direction": "input",
+      "description": "Serial grayscale-data input."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "OUT0",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 0; connect to LED cathode."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "OUT1",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 1; connect to LED cathode."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "OUT2",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 2; connect to LED cathode."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "OUT3",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 3; connect to LED cathode."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "OUT4",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 4; connect to LED cathode."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "OUT5",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 5; connect to LED cathode."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "OUT6",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 6; connect to LED cathode."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "name": "OUT7",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 7; connect to LED cathode."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "name": "OUT8",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 8; connect to LED cathode."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "OUT9",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 9; connect to LED cathode."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "OUT10",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 10; connect to LED cathode."
     },
     {
       "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "name": "OUT11",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 11; connect to LED cathode."
     },
     {
       "id": "17",
-      "name": "Pin 17",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "name": "OUT12",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 12; connect to LED cathode."
     },
     {
       "id": "18",
-      "name": "Pin 18",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "name": "OUT13",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 13; connect to LED cathode."
     },
     {
       "id": "19",
-      "name": "Pin 19",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "name": "OUT14",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 14; connect to LED cathode."
     },
     {
       "id": "20",
-      "name": "Pin 20",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "name": "OUT15",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 15; connect to LED cathode."
     },
     {
       "id": "21",
-      "name": "Pin 21",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "name": "OUT16",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 16; connect to LED cathode."
     },
     {
       "id": "22",
-      "name": "Pin 22",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "name": "OUT17",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 17; connect to LED cathode."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "name": "OUT18",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 18; connect to LED cathode."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "name": "OUT19",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 19; connect to LED cathode."
     },
     {
       "id": "25",
-      "name": "Pin 25",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "name": "OUT20",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 20; connect to LED cathode."
     },
     {
       "id": "26",
-      "name": "Pin 26",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "name": "OUT21",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 21; connect to LED cathode."
     },
     {
       "id": "27",
-      "name": "Pin 27",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "name": "OUT22",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 22; connect to LED cathode."
     },
     {
       "id": "28",
-      "name": "Pin 28",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "name": "OUT23",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Constant-current sink output channel 23; connect to LED cathode."
     },
     {
       "id": "29",
-      "name": "Pin 29",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "name": "SOUT",
+      "type": "bus",
+      "direction": "output",
+      "description": "Serial shift-register output for cascading devices."
     },
     {
       "id": "30",
-      "name": "Pin 30",
+      "name": "XLAT",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "direction": "input",
+      "description": "Rising edge transfers shift-register contents into grayscale latches."
     },
     {
       "id": "31",
-      "name": "Pin 31",
-      "type": "digital",
+      "name": "IREF",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 31"
+      "description": "Connect a current-setting resistor from IREF to ground."
     },
     {
       "id": "32",
-      "name": "Pin 32",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 32"
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.0\u20135.5 V device supply."
+    },
+    {
+      "id": "PAD",
+      "name": "Thermal pad",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Solder exposed underside pad to ground copper for heat removal."
     }
   ],
   "layout": {
@@ -238,9 +245,7 @@
         "5",
         "6",
         "7",
-        "8"
-      ],
-      "bottom": [
+        "8",
         "9",
         "10",
         "11",
@@ -251,25 +256,24 @@
         "16"
       ],
       "right": [
-        "17",
-        "18",
-        "19",
-        "20",
-        "21",
-        "22",
-        "23",
-        "24"
-      ],
-      "top": [
-        "25",
-        "26",
-        "27",
-        "28",
-        "29",
-        "30",
+        "32",
         "31",
-        "32"
+        "30",
+        "29",
+        "28",
+        "27",
+        "26",
+        "25",
+        "24",
+        "23",
+        "22",
+        "21",
+        "20",
+        "19",
+        "18",
+        "17"
       ]
-    }
+    },
+    "label": "TLC5947 DAP HTSSOP-32"
   }
 }

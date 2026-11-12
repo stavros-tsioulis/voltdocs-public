@@ -4,399 +4,433 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "IOVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "IOVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "GPIO0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "description": "User GPIO 0; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "GPIO1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "description": "User GPIO 1; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "GPIO2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "description": "User GPIO 2; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "5",
-      "name": "Pin 5",
+      "name": "GPIO3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "description": "User GPIO 3; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "DVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "DVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "7",
-      "name": "Pin 7",
+      "name": "GPIO4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "description": "User GPIO 4; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "GPIO5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "description": "User GPIO 5; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "GPIO6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "description": "User GPIO 6; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "GPIO7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "description": "User GPIO 7; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "IOVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "IOVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "GPIO8",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "description": "User GPIO 8; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "13",
-      "name": "Pin 13",
+      "name": "GPIO9",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "description": "User GPIO 9; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "14",
-      "name": "Pin 14",
+      "name": "GPIO10",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "description": "User GPIO 10; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "15",
-      "name": "Pin 15",
+      "name": "GPIO11",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "description": "User GPIO 11; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "GPIO12",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "description": "User GPIO 12; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "GPIO13",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "description": "User GPIO 13; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "GPIO14",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "description": "User GPIO 14; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "GPIO15",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "description": "User GPIO 15; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "20",
-      "name": "Pin 20",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "name": "IOVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "IOVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "21",
-      "name": "Pin 21",
-      "type": "digital",
+      "name": "XIN",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "description": "External crystal/clock connection."
     },
     {
       "id": "22",
-      "name": "Pin 22",
-      "type": "digital",
+      "name": "XOUT",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "description": "External crystal/clock connection."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "name": "DVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "DVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "24",
-      "name": "Pin 24",
+      "name": "SWCLK",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "direction": "input",
+      "description": "Serial Wire Debug SWCLK signal."
     },
     {
       "id": "25",
-      "name": "Pin 25",
+      "name": "SWDIO",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "description": "Serial Wire Debug SWDIO signal."
     },
     {
       "id": "26",
-      "name": "Pin 26",
+      "name": "RUN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "direction": "input",
+      "description": "Active-low reset and run control."
     },
     {
       "id": "27",
-      "name": "Pin 27",
+      "name": "GPIO16",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "description": "User GPIO 16; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "28",
-      "name": "Pin 28",
+      "name": "GPIO17",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "description": "User GPIO 17; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "29",
-      "name": "Pin 29",
+      "name": "GPIO18",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "description": "User GPIO 18; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "30",
-      "name": "Pin 30",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "name": "IOVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "IOVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "31",
-      "name": "Pin 31",
+      "name": "GPIO19",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 31"
+      "description": "User GPIO 19; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "32",
-      "name": "Pin 32",
+      "name": "GPIO20",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 32"
+      "description": "User GPIO 20; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "33",
-      "name": "Pin 33",
+      "name": "GPIO21",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 33"
+      "description": "User GPIO 21; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "34",
-      "name": "Pin 34",
+      "name": "GPIO22",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 34"
+      "description": "User GPIO 22; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "35",
-      "name": "Pin 35",
+      "name": "GPIO23",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 35"
+      "description": "User GPIO 23; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "36",
-      "name": "Pin 36",
+      "name": "GPIO24",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 36"
+      "description": "User GPIO 24; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "37",
-      "name": "Pin 37",
+      "name": "GPIO25",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 37"
+      "description": "User GPIO 25; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "38",
-      "name": "Pin 38",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 38"
+      "name": "IOVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "IOVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "39",
-      "name": "Pin 39",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 39"
+      "name": "DVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "DVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "40",
-      "name": "Pin 40",
+      "name": "GPIO26_ADC0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 40"
+      "description": "User GPIO 26; ADC channel ADC0; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "41",
-      "name": "Pin 41",
+      "name": "GPIO27_ADC1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 41"
+      "description": "User GPIO 27; ADC channel ADC1; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "42",
-      "name": "Pin 42",
+      "name": "GPIO28_ADC2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 42"
+      "description": "User GPIO 28; ADC channel ADC2; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "43",
-      "name": "Pin 43",
+      "name": "GPIO29_ADC3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 43"
+      "description": "User GPIO 29; ADC channel ADC3; multiplexed peripheral functions include PIO and serial interfaces."
     },
     {
       "id": "44",
-      "name": "Pin 44",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 44"
+      "name": "ADC_AVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "ADC_AVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "45",
-      "name": "Pin 45",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 45"
+      "name": "IOVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "IOVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "46",
-      "name": "Pin 46",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 46"
+      "name": "VREG_AVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "VREG_AVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "47",
-      "name": "Pin 47",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 47"
+      "name": "VREG_PGND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Internal regulator power ground; connect per reference design."
     },
     {
       "id": "48",
-      "name": "Pin 48",
-      "type": "digital",
+      "name": "VREG_LX",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 48"
+      "description": "Switching regulator inductor node."
     },
     {
       "id": "49",
-      "name": "Pin 49",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 49"
+      "name": "VREG_VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "VREG_VIN supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "50",
-      "name": "Pin 50",
-      "type": "digital",
+      "name": "VREG_FB",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 50"
+      "description": "Internal regulator feedback input; route per reference circuit."
     },
     {
       "id": "51",
-      "name": "Pin 51",
-      "type": "digital",
+      "name": "USB_DM",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 51"
+      "description": "USB 1.1 data D−."
     },
     {
       "id": "52",
-      "name": "Pin 52",
-      "type": "digital",
+      "name": "USB_DP",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 52"
+      "description": "USB 1.1 data D+."
     },
     {
       "id": "53",
-      "name": "Pin 53",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 53"
+      "name": "USB_OTP_VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "USB_OTP_VDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "54",
-      "name": "Pin 54",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 54"
+      "name": "QSPI_IOVDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "QSPI_IOVDD supply rail; connect and decouple according to the RP2350 datasheet."
     },
     {
       "id": "55",
-      "name": "Pin 55",
-      "type": "digital",
+      "name": "QSPI_SD3",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 55"
+      "description": "External QSPI flash interface signal QSPI_SD3."
     },
     {
       "id": "56",
-      "name": "Pin 56",
-      "type": "digital",
+      "name": "QSPI_SCLK",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 56"
+      "description": "External QSPI flash interface signal QSPI_SCLK."
+    },
+    {
+      "id": "57",
+      "name": "QSPI_SD0",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "External QSPI flash interface signal QSPI_SD0."
+    },
+    {
+      "id": "58",
+      "name": "QSPI_SD2",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "External QSPI flash interface signal QSPI_SD2."
+    },
+    {
+      "id": "59",
+      "name": "QSPI_SD1",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "External QSPI flash interface signal QSPI_SD1."
+    },
+    {
+      "id": "60",
+      "name": "QSPI_SS",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "External QSPI flash interface signal QSPI_SS."
+    },
+    {
+      "id": "61",
+      "name": "GND (exposed pad)",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Exposed thermal and ground pad; connect to ground plane."
     }
   ],
   "layout": {
-    "package": "ic",
     "sides": {
       "left": [
         "1",
@@ -412,10 +446,10 @@
         "11",
         "12",
         "13",
-        "14"
+        "14",
+        "15"
       ],
       "bottom": [
-        "15",
         "16",
         "17",
         "18",
@@ -428,11 +462,11 @@
         "25",
         "26",
         "27",
-        "28"
+        "28",
+        "29",
+        "30"
       ],
       "right": [
-        "29",
-        "30",
         "31",
         "32",
         "33",
@@ -444,12 +478,12 @@
         "39",
         "40",
         "41",
-        "42"
-      ],
-      "top": [
+        "42",
         "43",
         "44",
-        "45",
+        "45"
+      ],
+      "top": [
         "46",
         "47",
         "48",
@@ -460,8 +494,13 @@
         "53",
         "54",
         "55",
-        "56"
+        "56",
+        "57",
+        "58",
+        "59",
+        "60"
       ]
-    }
+    },
+    "package": "ic"
   }
 }

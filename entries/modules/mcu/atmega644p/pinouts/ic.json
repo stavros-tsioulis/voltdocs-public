@@ -7,280 +7,280 @@
       "name": "PB0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB0"
+      "description": "Port B0 GPIO; USART0 synchronous clock or Timer0 clock input; pin-change interrupt capable."
     },
     {
       "id": "2",
       "name": "PB1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB1"
+      "description": "Port B1 GPIO; Timer1 external clock or system clock output; pin-change interrupt capable."
     },
     {
       "id": "3",
       "name": "PB2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB2"
+      "description": "Port B2 GPIO; Analog comparator positive input or external interrupt 2; pin-change interrupt capable."
     },
     {
       "id": "4",
       "name": "PB3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB3"
+      "description": "Port B3 GPIO; Analog comparator negative input or Timer0 output compare A; pin-change interrupt capable."
     },
     {
       "id": "5",
       "name": "PB4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB4"
+      "description": "Port B4 GPIO; SPI slave select or Timer0 output compare B; pin-change interrupt capable."
     },
     {
       "id": "6",
       "name": "PB5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB5"
+      "description": "Port B5 GPIO; SPI MOSI data; pin-change interrupt capable."
     },
     {
       "id": "7",
       "name": "PB6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB6"
+      "description": "Port B6 GPIO; SPI MISO data; pin-change interrupt capable."
     },
     {
       "id": "8",
       "name": "PB7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB7"
+      "description": "Port B7 GPIO; SPI SCK clock; pin-change interrupt capable."
     },
     {
       "id": "9",
-      "name": "RESET'",
+      "name": "RESET",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RESET'"
+      "description": "Active-low reset input; a sufficiently long low pulse resets the MCU."
     },
     {
       "id": "10",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Digital supply input; connect to the operating supply and bypass locally to ground."
     },
     {
       "id": "11",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground return; connect both ground pins to the circuit ground."
     },
     {
       "id": "12",
       "name": "XTAL2",
       "type": "clock",
-      "direction": "bidirectional",
-      "description": "Pin XTAL2"
+      "direction": "output",
+      "description": "Output from the oscillator amplifier for an external crystal or resonator."
     },
     {
       "id": "13",
       "name": "XTAL1",
       "type": "clock",
-      "direction": "bidirectional",
-      "description": "Pin XTAL1"
+      "direction": "input",
+      "description": "Input to the oscillator amplifier or external clock input."
     },
     {
       "id": "14",
       "name": "PD0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD0"
+      "description": "Port D0 GPIO; USART0 receive data; pin-change interrupt capable."
     },
     {
       "id": "15",
       "name": "PD1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD1"
+      "description": "Port D1 GPIO; USART0 transmit data; pin-change interrupt capable."
     },
     {
       "id": "16",
       "name": "PD2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD2"
+      "description": "Port D2 GPIO; USART1 receive data or external interrupt 0; pin-change interrupt capable."
     },
     {
       "id": "17",
       "name": "PD3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD3"
+      "description": "Port D3 GPIO; USART1 transmit data or external interrupt 1; pin-change interrupt capable."
     },
     {
       "id": "18",
       "name": "PD4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD4"
+      "description": "Port D4 GPIO; USART1 synchronous clock or Timer1 output compare B; pin-change interrupt capable."
     },
     {
       "id": "19",
       "name": "PD5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD5"
+      "description": "Port D5 GPIO; Timer1 output compare A; pin-change interrupt capable."
     },
     {
       "id": "20",
       "name": "PD6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD6"
+      "description": "Port D6 GPIO; Timer2 output compare B or Timer1 input capture; pin-change interrupt capable."
     },
     {
       "id": "21",
       "name": "PD7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD7"
+      "description": "Port D7 GPIO; Timer2 output compare A; pin-change interrupt capable."
     },
     {
       "id": "22",
       "name": "PC0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC0"
+      "description": "Port C0 GPIO; TWI clock (SCL); pin-change interrupt capable."
     },
     {
       "id": "23",
       "name": "PC1",
-      "type": "analog",
+      "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC1"
+      "description": "Port C1 GPIO; TWI data (SDA); pin-change interrupt capable."
     },
     {
       "id": "24",
       "name": "PC2",
-      "type": "analog",
+      "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC2"
+      "description": "Port C2 GPIO; JTAG test clock (TCK); pin-change interrupt capable."
     },
     {
       "id": "25",
       "name": "PC3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC3"
+      "description": "Port C3 GPIO; JTAG test mode select (TMS); pin-change interrupt capable."
     },
     {
       "id": "26",
       "name": "PC4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC4"
+      "description": "Port C4 GPIO; JTAG test data output (TDO); pin-change interrupt capable."
     },
     {
       "id": "27",
       "name": "PC5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC5"
+      "description": "Port C5 GPIO; JTAG test data input (TDI); pin-change interrupt capable."
     },
     {
       "id": "28",
       "name": "PC6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC6"
+      "description": "Port C6 GPIO; Timer2 oscillator input (TOSC1); pin-change interrupt capable."
     },
     {
       "id": "29",
       "name": "PC7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC7"
+      "description": "Port C7 GPIO; Timer2 oscillator output (TOSC2); pin-change interrupt capable."
     },
     {
       "id": "30",
       "name": "AVCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin AVCC"
+      "description": "Analog supply for the ADC and Port A; connect to VCC even when the ADC is unused."
     },
     {
       "id": "31",
       "name": "GND",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground return; connect both ground pins to the circuit ground."
     },
     {
       "id": "32",
       "name": "AREF",
       "type": "analog",
       "direction": "input",
-      "description": "Pin AREF"
+      "description": "External ADC reference input; bypass as specified for the selected reference mode."
     },
     {
       "id": "33",
       "name": "PA7",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin PA7"
+      "description": "Port A7 GPIO and 10-bit ADC channel 7; pin-change interrupt capable."
     },
     {
       "id": "34",
       "name": "PA6",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin PA6"
+      "description": "Port A6 GPIO and 10-bit ADC channel 6; pin-change interrupt capable."
     },
     {
       "id": "35",
       "name": "PA5",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin PA5"
+      "description": "Port A5 GPIO and 10-bit ADC channel 5; pin-change interrupt capable."
     },
     {
       "id": "36",
       "name": "PA4",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin PA4"
+      "description": "Port A4 GPIO and 10-bit ADC channel 4; pin-change interrupt capable."
     },
     {
       "id": "37",
       "name": "PA3",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin PA3"
+      "description": "Port A3 GPIO and 10-bit ADC channel 3; pin-change interrupt capable."
     },
     {
       "id": "38",
       "name": "PA2",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin PA2"
+      "description": "Port A2 GPIO and 10-bit ADC channel 2; pin-change interrupt capable."
     },
     {
       "id": "39",
       "name": "PA1",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin PA1"
+      "description": "Port A1 GPIO and 10-bit ADC channel 1; pin-change interrupt capable."
     },
     {
       "id": "40",
       "name": "PA0",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin PA0"
+      "description": "Port A0 GPIO and 10-bit ADC channel 0; pin-change interrupt capable."
     }
   ],
   "layout": {

@@ -4,339 +4,339 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "VBAT",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Backup-domain supply; connect to VDD if no backup supply is used."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "PC13",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "description": "GPIO PC13; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
+      "name": "PC14-OSC32_IN",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "description": "Oscillator connection; use only with the corresponding external clock or crystal configuration."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
+      "name": "PC15-OSC32_OUT",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "description": "Oscillator connection; use only with the corresponding external clock or crystal configuration."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
+      "name": "PH0-OSC_IN",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "description": "Oscillator connection; use only with the corresponding external clock or crystal configuration."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
+      "name": "PH1-OSC_OUT",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "description": "Oscillator connection; use only with the corresponding external clock or crystal configuration."
     },
     {
       "id": "7",
-      "name": "Pin 7",
+      "name": "NRST",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "direction": "input",
+      "description": "Active-low system reset input."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "VSSA/VREF-",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference; VSSA is the analog ground and negative ADC reference."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "VDDA/VREF+",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Analog supply and positive ADC reference; decouple and connect per datasheet."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "PA0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "description": "GPIO PA0; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "11",
-      "name": "Pin 11",
+      "name": "PA1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "description": "GPIO PA1; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "PA2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "description": "GPIO PA2; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "13",
-      "name": "Pin 13",
+      "name": "PA3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "description": "GPIO PA3; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "14",
-      "name": "Pin 14",
+      "name": "PA4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "description": "GPIO PA4; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "15",
-      "name": "Pin 15",
+      "name": "PA5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "description": "GPIO PA5; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "PA6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "description": "GPIO PA6; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "PA7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "description": "GPIO PA7; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "PB0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "description": "GPIO PB0; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "PB1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "description": "GPIO PB1; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "20",
-      "name": "Pin 20",
+      "name": "PB2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "description": "GPIO PB2; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "21",
-      "name": "Pin 21",
+      "name": "PB10",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "description": "GPIO PB10; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "22",
-      "name": "Pin 22",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "name": "VCAP_1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator output; connect the required external capacitor to ground, do not use as a supply."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference; VSSA is the analog ground and negative ADC reference."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Digital supply; decouple each supply pair."
     },
     {
       "id": "25",
-      "name": "Pin 25",
+      "name": "PB12",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "description": "GPIO PB12; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "26",
-      "name": "Pin 26",
+      "name": "PB13",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "description": "GPIO PB13; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "27",
-      "name": "Pin 27",
+      "name": "PB14",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "description": "GPIO PB14; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "28",
-      "name": "Pin 28",
+      "name": "PB15",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "description": "GPIO PB15; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "29",
-      "name": "Pin 29",
+      "name": "PA8",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "description": "GPIO PA8; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "30",
-      "name": "Pin 30",
+      "name": "PA9",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "description": "GPIO PA9; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "31",
-      "name": "Pin 31",
+      "name": "PA10",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 31"
+      "description": "GPIO PA10; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "32",
-      "name": "Pin 32",
+      "name": "PA11",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 32"
+      "description": "GPIO PA11; USB OTG FS D- alternate function."
     },
     {
       "id": "33",
-      "name": "Pin 33",
+      "name": "PA12",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 33"
+      "description": "GPIO PA12; USB OTG FS D+ alternate function."
     },
     {
       "id": "34",
-      "name": "Pin 34",
+      "name": "PA13",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 34"
+      "description": "GPIO PA13; SWDIO/JTMS debug interface."
     },
     {
       "id": "35",
-      "name": "Pin 35",
+      "name": "PA14",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 35"
+      "description": "GPIO PA14; SWCLK/JTCK debug interface."
     },
     {
       "id": "36",
-      "name": "Pin 36",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 36"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference; VSSA is the analog ground and negative ADC reference."
     },
     {
       "id": "37",
-      "name": "Pin 37",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 37"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Digital supply; decouple each supply pair."
     },
     {
       "id": "38",
-      "name": "Pin 38",
+      "name": "PA15",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 38"
+      "description": "GPIO PA15; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "39",
-      "name": "Pin 39",
+      "name": "PB3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 39"
+      "description": "GPIO PB3; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "40",
-      "name": "Pin 40",
+      "name": "PB4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 40"
+      "description": "GPIO PB4; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "41",
-      "name": "Pin 41",
+      "name": "PB5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 41"
+      "description": "GPIO PB5; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "42",
-      "name": "Pin 42",
+      "name": "PB6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 42"
+      "description": "GPIO PB6; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "43",
-      "name": "Pin 43",
+      "name": "PB7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 43"
+      "description": "GPIO PB7; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "44",
-      "name": "Pin 44",
+      "name": "BOOT0",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 44"
+      "direction": "input",
+      "description": "Boot mode selection input, sampled during reset; set to the intended boot source."
     },
     {
       "id": "45",
-      "name": "Pin 45",
+      "name": "PB8",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 45"
+      "description": "GPIO PB8; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "46",
-      "name": "Pin 46",
+      "name": "PB9",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 46"
+      "description": "GPIO PB9; alternate peripheral and ADC functions depend on the selected pin configuration."
     },
     {
       "id": "47",
-      "name": "Pin 47",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 47"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference; VSSA is the analog ground and negative ADC reference."
     },
     {
       "id": "48",
-      "name": "Pin 48",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 48"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Digital supply; decouple each supply pair."
     }
   ],
   "layout": {

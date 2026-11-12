@@ -10,10 +10,10 @@ updatedAt: "2026-08-09"
 fields:
   manufacturer: Microchip Technology / Atmel
   ic_part_numbers: [ATmega32U4, ATmega32U4-AU, ATmega32U4-MU]
-  package: 44-pin TQFP / 44-pin QFN / Arduino Leonardo / Pro Micro Board
+  package: 44-pin TQFP / 44-pin QFN
   core: 8-bit AVR RISC
   max_clock_speed_mhz: 16
-  flash_memory_kb: 32 (4KB reserved for DFU/Caterina bootloader)
+  flash_memory_kb: 32
   sram_memory_kb: 2.5
   eeprom_memory_kb: 1
   operating_voltage_min_v: 2.7

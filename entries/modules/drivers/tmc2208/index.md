@@ -1,75 +1,61 @@
 ## Overview
 
-The **TMC2208** (TMC2208-LA) is an advanced 2-phase stepper motor driver IC manufactured by Trinamic (Analog Devices), widely used as a drop-in **SilentStepStick** breakout module for 3D printers (Ender 3, Prusa, Marlin/Klipper mainboards), CNC machines, and precision motion control robotics.
+The **TMC2208** is an Analog Devices/Trinamic two-phase stepper driver with integrated H-bridges, StealthChop2 quiet current control, SpreadCycle, STEP/DIR control, and optional single-wire UART configuration. It operates from a **4.75–36 V motor supply** and a separate **3.3 V or 5 V digital I/O supply**. The IC supports up to **2 A peak coil current** with suitable thermal design; the usable continuous current depends on the board and cooling. The pinout here is the **bare TMC2208-LA QFN-28**, viewed from above.
 
-Equipped with Trinamic's patented **StealthChop2** silent chopper technology, the TMC2208 eliminates audible stepper motor hum and high-pitched whining during standstill and slow movements. It supports motor supply voltages from **4.75V to 36V DC**, continuous phase currents up to **1.2A RMS** ($2.0\text{A}$ peak), **MicroPlyer 1/256-microstep interpolation**, and a single-wire **UART interface** for software-based current scaling, microstep setting, and diagnostic monitoring.
+## QFN-28 pinout
 
-## Quick reference
+```text
+               28 VS  27 BRB  26 OB1  25 NC  24 OA1  23 BRA  22 VS
+             ┌─────────────────────────────────────────────────────┐
+     OB2   1 │                                                     │ 21  OA2
+     ENN   2 │                                                     │ 20  NC
+     GND   3 │                                                     │ 19  DIR
+     CPO   4 │                    TMC2208                          │ 18  GND
+     CPI   5 │                                                     │ 17  VREF
+     VCP   6 │                                                     │ 16  STEP
+      NC   7 │                                                     │ 15  VCC_IO
+             └─────────────────────────────────────────────────────┘
+       8 5VOUT   9 MS1   10 MS2   11 DIAG   12 INDEX   13 CLK   14 PDN_UART
+                    Exposed underside pad = GND
+```
 
-| | |
+| Pin group | Purpose |
 |---|---|
-| **Motor Supply Voltage (`VM`)** | 4.75 V to 36 V DC |
-| **Logic Supply Voltage (`VIO`)** | 3.0 V to 5.25 V DC (3.3V and 5V compatible) |
-| **Phase Current Rating** | $1.2\text{ A}_{\text{RMS}}$ continuous ($2.0\text{ A}$ peak) |
-| **Microstep Resolutions** | 1, 1/2, 1/4, 1/8, 1/16 (Interpolated to 1/256 via MicroPlyer) |
-| **Chopper Modes** | StealthChop2 (Silent PWM) & SpreadCycle (High dynamic torque) |
-| **Configuration Modes** | Standalone OTP/MS1/MS2 pins OR Single-Wire UART Interface |
-| **Current Control** | Internal VREF Potentiometer OR UART Digital Scaling |
-| **Package** | 28-pin QFN ($5 \times 5\text{ mm}$) / SilentStepStick 16-pin Module |
+| `VS` 22, 28 | Motor power; bypass locally to the exposed ground pad |
+| `OB1` 26 / `OB2` 1 | Motor coil B outputs |
+| `OA1` 24 / `OA2` 21 | Motor coil A outputs |
+| `BRA` 23 / `BRB` 27 | Current-sense resistor returns for coils A/B; ground them in internal-sense mode |
+| `VCC_IO` 15 | Digital I/O supply for the host logic level |
+| `ENN` 2 | Active-low output enable; high leaves the outputs floating |
+| `STEP` 16 / `DIR` 19 | Step and direction control |
+| `PDN_UART` 14 | Standstill current control or optional single-wire UART |
+| `MS1` 9 / `MS2` 10 | Standalone microstep setting inputs |
+| `DIAG` 11 / `INDEX` 12 | Diagnostic and index-pulse outputs |
+| `CLK` 13 | Optional external clock; tie to ground for the internal clock |
+| `VREF` 17 | Analog current reference; function depends on sense mode |
+| `5VOUT` 8 | Internal 5 V regulator output, bypassed with 2.2–4.7 µF |
+| `CPO` 4 / `CPI` 5 / `VCP` 6 | Charge-pump capacitor connections |
+| `GND` 3, 18 and exposed pad | Ground and thermal return |
+| `NC` 7, 20, 25 | Unused pins; leave open or ground as specified by Trinamic |
 
-## Pinout (SilentStepStick 16-Pin Breakout Header)
+## Standalone microstep settings
 
-```
-                       ┌─────────────┐
-                 [EN] 1│ 1        16│ [VM] (Motor Power 4.75-36V)
-                [MS1] 2│            │15 [GND] (Motor Power GND)
-                [MS2] 3│  TMC2208   │14 [2B] (Motor Phase B)
-                [PDN] 4│ SilentStep │13 [2A] (Motor Phase B)
-               [UART] 5│   Stick    │12 [1A] (Motor Phase A)
-                [NC]  6│            │11 [1B] (Motor Phase A)
-               [STEP] 7│            │10 [VIO] (Logic Power 3.3/5V)
-                [DIR] 8│            │9  [GND] (Logic Power GND)
-                       └─────────────┘
-```
+With register overrides disabled, the internal pull-downs on MS1 and MS2 select:
 
-| Pin | Name | Type | Description |
-|---|---|---|---|
-| 1 | `EN` | Input | Enable Motor Driver (Low = Enable outputs; High = Disable) |
-| 2 | `MS1` | Input | Microstep Select Pin 1 (Pullup/Pulldown to GND/VIO) |
-| 3 | `MS2` | Input | Microstep Select Pin 2 (Pullup/Pulldown to GND/VIO) |
-| 4/5 | `PDN_UART` | I/O | Single-Wire UART Pin / Power Down Input |
-| 7 | `STEP` | Input | Step Pulse Input (Rising edge triggers microstep) |
-| 8 | `DIR` | Input | Direction Input (High/Low sets rotation direction) |
-| 10 | `VIO` | Power | Logic Power Supply (+3.0V to +5.25V DC) |
-| 11–14 | `1B, 1A, 2A, 2B` | Output | Motor Phase Connections (Phase A: 1A/1B, Phase B: 2A/2B) |
-| 15 | `GND` | Power | Power Ground |
-| 16 | `VM` | Power | Motor Power Supply (+4.75V to +36V DC) |
+| MS2 | MS1 | Step size |
+|---|---|---|
+| Low | Low | 1/8 |
+| Low | High | 1/2 |
+| High | Low | 1/4 |
+| High | High | 1/16 |
 
-## Specifications
+The driver can interpolate incoming steps to 1/256 microsteps through MicroPlyer. Additional current and step settings are available through UART. The `PDN_UART` pin combines standstill current reduction and UART data; configure the selected mode before wiring it to a host.
 
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Motor Supply Voltage | $V_M$ | 4.75 | 24.0 | 36.0 | V | DC |
-| Logic Supply Voltage | $V_{IO}$ | 3.0 | 3.3/5.0| 5.25 | V | DC |
-| Continuous Current per Phase| $I_{RMS}$ | — | 1.2 | 1.4 | A | $T_A = 25^\circ\text{C}$ with cooling |
-| Peak Output Current | $I_{PEAK}$ | — | — | 2.0 | A | Short peak duration |
-| RDS(on) MOSFET Switch | $R_{DS(on)}$| — | 280 | 320 | mΩ | $V_{VM} = 24\text{V}, T_J = 25^\circ\text{C}$ |
-| Step Frequency | $f_{STEP}$ | — | — | 500 | kHz | STEP input pin |
+## Layout and power notes
 
-## Current Adjustment via $V_{REF}$ Potentiometer
+- Bypass both VS motor-supply pins with nearby ceramic and bulk capacitors; Trinamic recommends at least 47 µF of bulk capacitance for the motor supply.
+- Connect the underside pad to the ground plane with thermal vias. It provides the power-driver and analog ground return as well as heat transfer.
+- Place the 22 nF capacitor directly between CPO and CPI, the 100 nF capacitor between VCP and VS, and the 2.2–4.7 µF capacitor from 5VOUT to ground.
+- Use a current setting and sense-resistor arrangement appropriate to the motor and PCB. External sense resistors give more precise regulation; internal MOSFET sensing requires BRA and BRB tied to ground.
 
-In standalone mode, the maximum phase current $I_{RMS}$ is set via the small onboard potentiometer ($V_{REF}$):
-
-$$ I_{RMS} = \frac{V_{REF}}{1.414} \times 0.71 \approx V_{REF} \times 0.5 \text{ (Amps)} $$
-
-$$\text{For example, setting } V_{REF} = 1.6\text{V} \implies I_{RMS} \approx 0.8\text{A}.$$
-
-## Common mistakes
-
-- **Disconnecting motor while driver is powered:** Disconnecting a stepper motor connector while $V_M$ power is applied creates inductive back-EMF spikes that destroy the internal MOSFETs.
-- **Forgetting motor bulk decoupling capacitor:** Always place a **$100\ \mu\text{F}$ electrolytic capacitor** between $V_M$ and $GND$ directly near the driver module pins to absorb voltage spikes.
-- **Overheating without a heatsink:** Running currents above $0.8\text{A}$ without attaching an aluminum heatsink and cooling fan will trigger thermal shutdown ($150^\circ\text{C}$).
-
-## Notes
-
-- **TMC2208 vs A4988 vs TMC2209:** A4988 is loud with 1/16 microstepping; TMC2208 adds silent StealthChop2 and 1/256 interpolation; TMC2209 adds StallGuard4 sensorless homing and higher continuous current capability ($1.7\text{A}$ RMS).
+A SilentStepStick or other carrier adds its own connector, capacitors, and current-setting circuit. Check that board's schematic for header pin order and VREF calibration. See the [TMC2208 family datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2202_TMC2208_TMC2224_datasheet_rev1.14.pdf) for electrical limits, application circuits, and UART settings.

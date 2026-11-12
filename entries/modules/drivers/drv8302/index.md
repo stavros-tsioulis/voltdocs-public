@@ -1,47 +1,35 @@
 ## Overview
 
-The **DRV8302** (DRV8302DCAR) is an integrated 3-phase gate driver IC manufactured by Texas Instruments. It is the hardware-configured companion to the DRV8301, used extensively in VESC (Vedder Electronic Speed Controller) boards, electric skateboard controllers, e-bike drives, and high-power BLDC robotics.
+The **DRV8302** is the hardware-configured companion to TI's DRV8301. It drives six **external N-channel MOSFET gates** for a three-phase motor bridge and includes two current-shunt amplifiers and a 1.5 A buck converter. Its gate-driver supply operates from **8–60 V**. The **1.7 A source / 2.3 A sink** ratings refer to peak gate-drive current, not motor current. This page describes the **DCA HTSSOP-56** package, including exposed ground PowerPAD pin 57.
 
-Unlike the DRV8301 which uses SPI software registers, the DRV8302 configures overcurrent thresholds, amplifier gains, and PWM modes directly via physical **hardware pins** (`GAIN`, `M_PWM`, `M_OC`, `OC_ADJ`). Operating on **6.0V to 60.0V DC** ($2\text{S} \dots 14\text{S}$ LiPo batteries), it features a **1.5A step-down buck regulator**, two low-offset current-shunt amplifiers, and 6-channel PWM inputs.
+## HTSSOP-56 connections
 
-## Quick reference
-
-| | |
-|---|---|
-| **Power Supply Voltage (`PVDD`)**| 6.0 V to 60.0 V DC (65V absolute maximum) |
-| **Gate Drive Current** | $1.7\text{ A}$ Peak Source / $2.3\text{ A}$ Peak Sink |
-| **Control Mode** | Hardware Pin Configured (No SPI required) |
-| **Integrated Buck Regulator** | Adjustable $1.5\text{ A}$ output (3.3V or 5.0V step-down supply) |
-| **Current Sense Amplifiers** | 2x Independent differential current-shunt amplifiers ($10, 20, 40, 80\text{ V/V}$ selectable gain) |
-| **Protection Features** | Overcurrent Protection (OCP), Overtemperature (OTS), Short-Circuit, UVLO |
-| **Package** | 56-pin HTSSOP (PowerPAD down) |
-
-## Hardware Configuration Pins
-
-| Pin Name | Pin Function | Selectable States & Settings |
+| Lead(s) | Signal(s) | Purpose |
 |---|---|---|
-| `GAIN` | Amplifier Gain Select | GND = 10 V/V, 3.3V = 20 V/V, Open = 40 V/V, Reserved = 80 V/V |
-| `M_PWM` | PWM Mode Input | GND = 6-channel PWM input mode; 3.3V = 3-channel PWM input mode |
-| `M_OC` | Overcurrent Mode | GND = Cycle-by-cycle limiter; 3.3V = OCP Off; Open = Latch Shutoff |
-| `OC_ADJ` | Overcurrent Threshold | Analog voltage set via resistor divider to GND |
-| `nOCTW` | Fault Warning | Open-drain overcurrent & thermal warning output |
-| `nFAULT` | Fault Shutdown | Open-drain fault interrupt output |
+| 1–4 | `RT_CLK`, `COMP`, `VSENSE`, `PWRGD` | Buck timing/clock, compensation, voltage feedback, power-good output |
+| 5, 6 | `nOCTW`, `nFAULT` | Open-drain warning and fault outputs; use external pull-ups |
+| 7 | `DTC` | Dead-time adjustment resistor |
+| 8–11 | `M_PWM`, `M_OC`, `GAIN`, `OC_ADJ` | Hardware PWM mode, overcurrent mode, amplifier gain, and trip threshold |
+| 12 | `DC_CAL` | Shunt-amplifier offset calibration input |
+| 13–15 | `GVDD`, `CP1`, `CP2` | Gate-drive regulator bypass and charge-pump capacitor |
+| 16 | `EN_GATE` | Gate-driver and current-amplifier enable |
+| 17–22 | `INH_A`, `INL_A`, `INH_B`, `INL_B`, `INH_C`, `INL_C` | Three high/low PWM input pairs |
+| 23, 27, 28 | `DVDD`, `AVDD`, `AGND` | Internal regulator bypass outputs and analog ground |
+| 24–26 | `REF`, `SO1`, `SO2` | Shunt-amplifier reference and outputs |
+| 29 | `PVDD1` | Gate-driver and analog supply |
+| 30–33 | `SP2`, `SN2`, `SP1`, `SN1` | Differential current-shunt inputs |
+| 34–38 | `SL_C`, `GL_C`, `SH_C`, `GH_C`, `BST_C` | Phase-C source sense, gate drives, and bootstrap |
+| 39–43 | `SL_B`, `GL_B`, `SH_B`, `GH_B`, `BST_B` | Phase-B equivalents |
+| 44–48 | `SL_A`, `GL_A`, `SH_A`, `GH_A`, `BST_A` | Phase-A equivalents |
+| 49 | `BIAS` | Bias resistor or capacitor to ground per TI |
+| 50, 51 / 52 / 53, 54 | `PH` / `BST_BK` / `PVDD2` | Buck switch node, bootstrap, and buck supply |
+| 55, 56 | `EN_BUCK`, `SS_TR` | Buck enable and soft-start/tracking input |
+| Exposed 57 | `GND` | Electrical and thermal ground pad |
 
-## Specifications
+## Hardware setup
 
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Operating Supply Voltage | $V_{PVDD}$ | 6.0 | 24.0/48.0| 60.0 | V | DC |
-| Gate Drive Source Current| $I_{SOURCE}$| 1.0 | 1.7 | — | A | $V_{BST} - V_{SH} = 10\text{V}$ |
-| Gate Drive Sink Current | $I_{SINK}$ | 1.3 | 2.3 | — | A | $V_{SH} = 10\text{V}$ |
-| Current Sense Amp Gain | $G_{CSA}$ | 10 | 20 | 80 | V/V | Hardware pin setting via `GAIN` |
-| Buck Output Current | $I_{BUCK}$ | — | 1.5 | — | A | Step-down converter |
+Drive `M_PWM` low for **six independent PWM inputs**. Drive it high for **three PWM inputs at `INH_A/B/C`**, with complementary low-side signals generated inside the IC. `M_OC` low selects cycle-by-cycle limiting; high shuts down the affected channel on overcurrent. `GAIN` low selects **10 V/V**, high selects **40 V/V** for the current-shunt amplifiers. Set `OC_ADJ` with a voltage divider to choose the overcurrent trip point. These pins need defined levels; use the voltage thresholds in the datasheet.
 
-## Common mistakes
+`PVDD1` powers the gate driver and analog section, while `PVDD2` powers the buck converter. Bypass both and provide the external buck inductor, bootstrap, feedback, and compensation parts. `DVDD`, `AVDD`, and `GVDD` are internal regulator outputs requiring local capacitors; they are not general external supplies. Route the shunt inputs close to their resistors, use pull-ups for the open-drain status pins, and solder PowerPAD 57 to ground copper with thermal vias.
 
-- **Leaving `GAIN` or `M_OC` pins floating without checking default states:** Because DRV8302 relies on pin states instead of SPI registers, leaving configuration pins un-connected can trigger latching overcurrent modes. Always tie `GAIN`, `M_PWM`, and `M_OC` to hard logic levels.
-- **High $di/dt$ switching noise on current-sense lines:** Ensure current-shunt traces (`SP1`/`SN1` and `SP2`/`SN2`) are routed as differential pairs away from high-current motor phases.
-
-## Notes
-
-- **DRV8302 vs DRV8301:** DRV8302 is hardware pin-configured (ideal for simple microcontrollers without SPI drivers); DRV8301 uses 4-wire SPI registers for software configuration and detailed fault diagnostics.
+See the [TI DRV8302 datasheet](https://www.ti.com/lit/ds/symlink/drv8302.pdf) for switching truth tables, power sequencing, and component values.

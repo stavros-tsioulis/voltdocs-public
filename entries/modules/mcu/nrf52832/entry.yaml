@@ -10,7 +10,7 @@ updatedAt: "2026-08-09"
 fields:
   manufacturer: Nordic Semiconductor
   ic_part_numbers: [nRF52832, nRF52832-QFAA, nRF52832-CIAA]
-  package: 48-pin QFN (6 x 6 mm) / 50-ball WLCSP
+  package: 48-pin QFN (6 x 6 mm); WLCSP variant has separate ball numbering
   core: ARM 32-bit Cortex-M4 with FPU
   max_clock_speed_mhz: 64
   flash_memory_kb: 512
@@ -42,7 +42,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://infocenter.nordicsemi.com/pdf/nRF52832_PS_v1.4.pdf" }
+    location: { type: external, url: "https://docs.nordicsemi.com/r/bundle/ps_nrf52832" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.nordicsemi.com/Products/nRF52832" }

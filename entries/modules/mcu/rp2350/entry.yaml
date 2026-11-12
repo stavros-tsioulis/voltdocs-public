@@ -10,7 +10,7 @@ updatedAt: "2026-08-09"
 fields:
   manufacturer: Raspberry Pi Ltd
   ic_part_numbers: [RP2350, RP2350A, RP2350B, RP2354A, RP2354B]
-  package: 56-pin QFN (7 x 7 mm) / 80-pin QFN (10 x 10 mm) / Raspberry Pi Pico 2
+  package: 60-pin QFN (7 x 7 mm) for RP2350A/RP2354A; 80-pin QFN (10 x 10 mm) for B variants
   core: Selectable Dual ARM Cortex-M33 or Dual Hazard3 RISC-V
   max_clock_speed_mhz: 150
   sram_memory_kb: 520 (10-bank SRAM)

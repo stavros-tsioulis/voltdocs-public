@@ -4,269 +4,276 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
+      "name": "VC1",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "description": "Error-amplifier compensation node for channel 1."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "LED1",
+      "type": "analog",
+      "direction": "input",
+      "description": "Channel 1 LED current-sense input; Kelvin-connect to external sense resistor."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "CAP1",
+      "type": "analog",
+      "direction": "input",
+      "description": "Channel 1 LED current-sense input; Kelvin-connect to external sense resistor."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "CAP2",
+      "type": "analog",
+      "direction": "input",
+      "description": "Channel 2 LED current-sense input; Kelvin-connect to external sense resistor."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "LED2",
+      "type": "analog",
+      "direction": "input",
+      "description": "Channel 2 LED current-sense input; Kelvin-connect to external sense resistor."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "RT",
+      "type": "analog",
+      "direction": "input",
+      "description": "External resistor to ground programs switching frequency."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "REF",
+      "type": "power",
+      "direction": "power-out",
+      "description": "1.05 V reference output; bypass locally."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "LED3",
+      "type": "analog",
+      "direction": "input",
+      "description": "Channel 3 LED current-sense input; Kelvin-connect to external sense resistor."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "CAP3",
+      "type": "analog",
+      "direction": "input",
+      "description": "Channel 3 LED current-sense input; Kelvin-connect to external sense resistor."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "CAP4",
+      "type": "analog",
+      "direction": "input",
+      "description": "Channel 4 LED current-sense input; Kelvin-connect to external sense resistor."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "LED4",
+      "type": "analog",
+      "direction": "input",
+      "description": "Channel 4 LED current-sense input; Kelvin-connect to external sense resistor."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
+      "name": "VC4",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "description": "Error-amplifier compensation node for channel 4."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
+      "name": "VC3",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "description": "Error-amplifier compensation node for channel 3."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "VADJ4",
+      "type": "analog",
+      "direction": "input",
+      "description": "Analog current adjustment input for channel 4."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "VADJ3",
+      "type": "analog",
+      "direction": "input",
+      "description": "Analog current adjustment input for channel 3."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "PWM4",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "direction": "input",
+      "description": "Independent PWM dimming control for channel 4."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "PWM3",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "direction": "input",
+      "description": "Independent PWM dimming control for channel 3."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "SHDN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "direction": "input",
+      "description": "Master shutdown control; high enables the IC."
     },
     {
       "id": "19",
-      "name": "Pin 19",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Unused lead; may connect to exposed ground pad for heat spreading."
     },
     {
       "id": "20",
-      "name": "Pin 20",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Unused lead; may connect to exposed ground pad for heat spreading."
     },
     {
       "id": "21",
-      "name": "Pin 21",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Unused lead; may connect to exposed ground pad for heat spreading."
     },
     {
       "id": "22",
-      "name": "Pin 22",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "name": "SW4",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal switch node for channel 4; connect to inductor and rectifier."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "name": "SW4",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal switch node for channel 4; connect to inductor and rectifier."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "name": "SW3",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal switch node for channel 3; connect to inductor and rectifier."
     },
     {
       "id": "25",
-      "name": "Pin 25",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "name": "SW3",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal switch node for channel 3; connect to inductor and rectifier."
     },
     {
       "id": "26",
-      "name": "Pin 26",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "name": "SW2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal switch node for channel 2; connect to inductor and rectifier."
     },
     {
       "id": "27",
-      "name": "Pin 27",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "name": "SW2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal switch node for channel 2; connect to inductor and rectifier."
     },
     {
       "id": "28",
-      "name": "Pin 28",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "name": "SW1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal switch node for channel 1; connect to inductor and rectifier."
     },
     {
       "id": "29",
-      "name": "Pin 29",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "name": "SW1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal switch node for channel 1; connect to inductor and rectifier."
     },
     {
       "id": "30",
-      "name": "Pin 30",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Unused lead; may connect to exposed ground pad for heat spreading."
     },
     {
       "id": "31",
-      "name": "Pin 31",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 31"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Unused lead; may connect to exposed ground pad for heat spreading."
     },
     {
       "id": "32",
-      "name": "Pin 32",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 32"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Unused lead; may connect to exposed ground pad for heat spreading."
     },
     {
       "id": "33",
-      "name": "Pin 33",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 33"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "2.8\u201316 V IC input supply; bypass locally."
     },
     {
       "id": "34",
-      "name": "Pin 34",
+      "name": "PWM2",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 34"
+      "direction": "input",
+      "description": "Independent PWM dimming control for channel 2."
     },
     {
       "id": "35",
-      "name": "Pin 35",
+      "name": "PWM1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 35"
+      "direction": "input",
+      "description": "Independent PWM dimming control for channel 1."
     },
     {
       "id": "36",
-      "name": "Pin 36",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 36"
+      "name": "VADJ2",
+      "type": "analog",
+      "direction": "input",
+      "description": "Analog current adjustment input for channel 2."
     },
     {
       "id": "37",
-      "name": "Pin 37",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 37"
+      "name": "VADJ1",
+      "type": "analog",
+      "direction": "input",
+      "description": "Analog current adjustment input for channel 1."
     },
     {
       "id": "38",
-      "name": "Pin 38",
-      "type": "digital",
+      "name": "VC2",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 38"
+      "description": "Error-amplifier compensation node for channel 2."
+    },
+    {
+      "id": "39",
+      "name": "Exposed pad / GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Signal and power ground; solder to PCB ground plane."
     }
   ],
   "layout": {
@@ -281,43 +288,44 @@
         "6",
         "7",
         "8",
-        "9"
-      ],
-      "bottom": [
+        "9",
         "10",
         "11",
-        "12",
+        "12"
+      ],
+      "bottom": [
         "13",
         "14",
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "right": [
-        "19",
-        "20",
-        "21",
-        "22",
-        "23",
-        "24",
-        "25",
+        "31",
+        "30",
+        "29",
+        "28",
+        "27",
         "26",
-        "27"
+        "25",
+        "24",
+        "23",
+        "22",
+        "21",
+        "20"
       ],
       "top": [
-        "28",
-        "29",
-        "30",
-        "31",
-        "32",
-        "33",
-        "34",
-        "35",
-        "36",
+        "38",
         "37",
-        "38"
+        "36",
+        "35",
+        "34",
+        "33",
+        "32"
       ]
-    }
+    },
+    "label": "LT3476 UHF QFN-38 (top view)"
   }
 }

@@ -4,290 +4,290 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground connection."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "3V3",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.0\u20133.6 V module power input; provide local decoupling."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "EN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "direction": "input",
+      "description": "Chip enable: high enables the module, low powers it off; do not float."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "IO4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "5",
-      "name": "Pin 5",
+      "name": "IO5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "IO6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "7",
-      "name": "Pin 7",
+      "name": "IO7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "IO15",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "IO16",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "IO17",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "11",
-      "name": "Pin 11",
+      "name": "IO18",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "IO8",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "13",
-      "name": "Pin 13",
+      "name": "IO19",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "description": "GPIO19, ADC2 channel 8, or USB D-."
     },
     {
       "id": "14",
-      "name": "Pin 14",
+      "name": "IO20",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "description": "GPIO20, ADC2 channel 9, or USB D+."
     },
     {
       "id": "15",
-      "name": "Pin 15",
+      "name": "IO3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "description": "Multiplexed GPIO and boot-strapping input; check reset-state requirements."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "IO46",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "description": "Multiplexed GPIO and boot-strapping input; check reset-state requirements."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "IO9",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "IO10",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "IO11",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "20",
-      "name": "Pin 20",
+      "name": "IO12",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "21",
-      "name": "Pin 21",
+      "name": "IO13",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "22",
-      "name": "Pin 22",
+      "name": "IO14",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "23",
-      "name": "Pin 23",
+      "name": "IO21",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "24",
-      "name": "Pin 24",
+      "name": "IO47",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "description": "GPIO; these pads use 1.8 V logic on the N16R16VA variant."
     },
     {
       "id": "25",
-      "name": "Pin 25",
+      "name": "IO48",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "description": "GPIO; these pads use 1.8 V logic on the N16R16VA variant."
     },
     {
       "id": "26",
-      "name": "Pin 26",
+      "name": "IO45",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "description": "Multiplexed GPIO and boot-strapping input; check reset-state requirements."
     },
     {
       "id": "27",
-      "name": "Pin 27",
+      "name": "IO0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "description": "Multiplexed GPIO and boot-strapping input; check reset-state requirements."
     },
     {
       "id": "28",
-      "name": "Pin 28",
+      "name": "IO35",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "description": "GPIO; unavailable as general I/O on variants with Octal SPI PSRAM."
     },
     {
       "id": "29",
-      "name": "Pin 29",
+      "name": "IO36",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "description": "GPIO; unavailable as general I/O on variants with Octal SPI PSRAM."
     },
     {
       "id": "30",
-      "name": "Pin 30",
+      "name": "IO37",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "description": "GPIO; unavailable as general I/O on variants with Octal SPI PSRAM."
     },
     {
       "id": "31",
-      "name": "Pin 31",
+      "name": "IO38",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 31"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "32",
-      "name": "Pin 32",
+      "name": "IO39",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 32"
+      "description": "Multiplexed GPIO or JTAG debug signal."
     },
     {
       "id": "33",
-      "name": "Pin 33",
+      "name": "IO40",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 33"
+      "description": "Multiplexed GPIO or JTAG debug signal."
     },
     {
       "id": "34",
-      "name": "Pin 34",
+      "name": "IO41",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 34"
+      "description": "Multiplexed GPIO or JTAG debug signal."
     },
     {
       "id": "35",
-      "name": "Pin 35",
+      "name": "IO42",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 35"
+      "description": "Multiplexed GPIO or JTAG debug signal."
     },
     {
       "id": "36",
-      "name": "Pin 36",
-      "type": "digital",
+      "name": "RXD0",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 36"
+      "description": "UART0 RXD default function; also GPIO44."
     },
     {
       "id": "37",
-      "name": "Pin 37",
-      "type": "digital",
+      "name": "TXD0",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 37"
+      "description": "UART0 TXD default function; also GPIO43."
     },
     {
       "id": "38",
-      "name": "Pin 38",
+      "name": "IO2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 38"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "39",
-      "name": "Pin 39",
+      "name": "IO1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 39"
+      "description": "Multiplexed GPIO; see the module datasheet for ADC, touch, and peripheral functions."
     },
     {
       "id": "40",
-      "name": "Pin 40",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 40"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground connection."
     },
     {
       "id": "41",
-      "name": "Pin 41",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 41"
+      "name": "EPAD",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground connection; center pad 41 is the exposed underside ground pad."
     }
   ],
   "layout": {
@@ -320,10 +320,10 @@
         "22",
         "23",
         "24",
-        "25"
+        "25",
+        "26"
       ],
       "right": [
-        "41",
         "40",
         "39",
         "38",
@@ -337,9 +337,9 @@
         "30",
         "29",
         "28",
-        "27",
-        "26"
+        "27"
       ]
-    }
+    },
+    "label": "ESP32-S3-WROOM-1 module (top view); pad 41 = center ground"
   }
 }

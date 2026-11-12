@@ -1,10 +1,10 @@
 ## Overview
 
-The **TB6560** (specifically the TB6560AHQ / TB6560AFG) is a monolithic bipolar stepper motor driver IC manufactured by Toshiba, housed in a heavy-tab 25-pin multi-watt package (HZIP25). It served as the foundation for an entire generation of DIY CNC routers, mill retrofits, plasma tables, and 3D printing equipment.
+The **TB6560AHQ** is a Toshiba bipolar stepper motor driver in a 25-lead HZIP package. The related **TB6560AFG** uses a 64-pin HQFP with a different pinout and a lower peak-current limit. The interactive pinout here is for the AHQ package.
 
 Designed to drive medium-to-large high-torque NEMA 17, NEMA 23, and NEMA 24 bipolar stepper motors, the TB6560 delivers up to $3.0\text{ A}$ continuous ($3.5\text{ A}$ peak) current per phase across a motor supply voltage span from $4.5\text{ V}$ to $34.0\text{ V}$ DC. It incorporates an internal decoder supporting 1-phase, 2-phase, 1-2 phase, and microstepping down to 1/16-step excitation modes, alongside programmable current decay (0%, 25%, 50%, 100%) and torque attenuation (100%, 75%, 50%, 20%).
 
-In hobbyist and industrial automation contexts, the chip is most commonly encountered on dedicated single-axis breakout driver modules (the popular "TB6560 3A Red/Blue Driver Board") and multi-axis DB25 parallel-port CNC controller shields. These modules integrate high-speed optocouplers (`6N137` / `PC817`) for full galvanic isolation between delicate microcontroller or PC parallel-port lines and noisy motor power rails.
+The IC is also used on single-axis CNC breakout modules and multi-axis controller boards. Module connectors, optocouplers, switches, and supply ratings vary by board; check the module's own schematic before using the screw-terminal example below.
 
 ## Quick reference
 
@@ -17,7 +17,7 @@ In hobbyist and industrial automation contexts, the chip is most commonly encoun
 | **Microstep Resolutions** | Full (1/1), Half (1/2), 1/4, 1/8, 1/16 | Configured via `M1`, `M2` inputs |
 | **Decay Modes** | 0% (Fast), 25%, 50%, 100% (Slow) | Configured via `DCY1`, `DCY2` inputs |
 | **MOSFET $R_{DS(ON)}$** | $600\text{ m}\Omega$ typical | High-side + low-side total at $25^\circ\text{C}$ |
-| **Control Signal Interface** | Optocoupled `CLK`, `CW`, `ENABLE` | Compatible with $3.3\text{V}$ and $5\text{V}$ logic levels |
+| **Control Signal Interface** | Direct `CLK`, `CW/CCW`, `ENABLE`, and `RESET` logic inputs | Optocouplers are board-level additions |
 
 ## Terminals
 
@@ -44,19 +44,21 @@ On standalone single-axis TB6560 CNC breakout modules, connections are made via 
 
 | Pin | Name | Description | Pin | Name | Description |
 |---|---|---|---|---|---|
-| 1 | `NC` | No connection | 14 | `CW` | Clockwise / Direction input |
-| 2 | `TQ1` | Torque setting input 1 | 15 | `MO` | Electrical angle monitor output |
-| 3 | `TQ2` | Torque setting input 2 | 16 | `RESET` | Reset input (active-low) |
-| 4 | `VMA` | Motor supply for phase A | 17 | `ENABLE` | Output enable input |
-| 5 | `OUTA+` | Phase A non-inverting output | 18 | `OSC` | Chopper oscillator capacitor pin |
-| 6 | `NFA` | Phase A current sense resistor | 19 | `VDD` | Logic supply ($+5\text{ V}$) |
-| 7 | `OUTA-` | Phase A inverting output | 20 | `VMB` | Motor supply for phase B |
-| 8 | `PGNDA` | Power ground for phase A | 21 | `OUTB+` | Phase B non-inverting output |
-| 9 | `DCY1` | Decay setting input 1 | 22 | `NFB` | Phase B current sense resistor |
-| 10 | `DCY2` | Decay setting input 2 | 23 | `OUTB-` | Phase B inverting output |
-| 11 | `M1` | Microstep setting input 1 | 24 | `PGNDB` | Power ground for phase B |
-| 12 | `M2` | Microstep setting input 2 | 25 | `SGND` | Signal ground reference |
-| 13 | `CLK` | Clock / Step pulse input | FIN | `FIN` | Metal heatsink mounting tab |
+| 1 | `TQ2` | Torque/current setting bit 2 | 14 | `NFA` | Phase-A current-sense resistor connection |
+| 2 | `TQ1` | Torque/current setting bit 1 | 15 | `PGNDA` | Phase-A power ground |
+| 3 | `CLK` | Step clock input | 16 | `OUT_AP` | Phase-A plus motor output |
+| 4 | `ENABLE` | Active-high motor-output enable | 17 | `MO` | Open-drain initial-state monitor |
+| 5 | `RESET` | Active-low sequence reset | 18 | `VMA` | Phase-A motor supply |
+| 6 | `SGND` | Logic signal ground | 19 | `Protect` | Open-drain thermal-protection indicator |
+| 7 | `OSC` | Chopper CR oscillator connection | 20 | `VDD` | 4.5–5.5 V logic supply |
+| 8 | `VMB` | Phase-B motor supply | 21 | `CW/CCW` | Direction input |
+| 9 | `OUT_BM` | Phase-B minus motor output | 22 | `M2` | Excitation-mode bit 2 |
+| 10 | `PGNDB` | Phase-B power ground | 23 | `M1` | Excitation-mode bit 1 |
+| 11 | `NFB` | Phase-B current-sense resistor connection | 24 | `DCY2` | Decay-mode bit 2 |
+| 12 | `OUT_BP` | Phase-B plus motor output | 25 | `DCY1` | Decay-mode bit 1 |
+| 13 | `OUT_AM` | Phase-A minus motor output | | | |
+
+The HZIP-25 leads form two staggered rows along one edge of the package: odd numbers on one row and even numbers on the other. **No pin is NC on the TB6560AHQ.** This numbering is different from the 64-pin TB6560AFG, and the bare IC has no optocouplers or DIP switches. Consult the [Toshiba TB6560AHQ/AFG datasheet](https://dosya.motorobit.com/pdf/TB6560AHQ.pdf) for the physical lead pattern, current-sense resistor sizing, and power sequencing.
 
 ## The technical core
 

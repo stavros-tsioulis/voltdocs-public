@@ -4,227 +4,234 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
+      "name": "LNA_IN",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "description": "2.4 GHz RF input/output; connect through the specified antenna matching network."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "VDD3P3",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.3 V supply domain; follow Espressif power and decoupling guidance."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "VDD3P3",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.3 V supply domain; follow Espressif power and decoupling guidance."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
+      "name": "XTAL_32K_P / GPIO0",
+      "type": "clock",
       "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "description": "32 kHz crystal connection or GPIO/ADC input."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
+      "name": "XTAL_32K_N / GPIO1",
+      "type": "clock",
       "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "description": "32 kHz crystal connection or GPIO/ADC input."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "GPIO2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "description": "Multiplexed general-purpose I/O; check boot strapping and alternate functions."
     },
     {
       "id": "7",
-      "name": "Pin 7",
+      "name": "CHIP_EN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "direction": "input",
+      "description": "Chip enable and reset input; low holds the chip disabled."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "GPIO3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "description": "Multiplexed general-purpose I/O; check boot strapping and alternate functions."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "MTMS / GPIO4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "description": "JTAG signal or GPIO alternate function."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "MTDI / GPIO5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "description": "JTAG signal or GPIO alternate function."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "VDD3P3_RTC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.3 V supply domain; follow Espressif power and decoupling guidance."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "MTCK / GPIO6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "description": "JTAG signal or GPIO alternate function."
     },
     {
       "id": "13",
-      "name": "Pin 13",
+      "name": "MTDO / GPIO7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "description": "JTAG signal or GPIO alternate function."
     },
     {
       "id": "14",
-      "name": "Pin 14",
+      "name": "GPIO8",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "description": "Multiplexed general-purpose I/O; check boot strapping and alternate functions."
     },
     {
       "id": "15",
-      "name": "Pin 15",
+      "name": "GPIO9",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "description": "Multiplexed general-purpose I/O; check boot strapping and alternate functions."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "GPIO10",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "description": "Multiplexed general-purpose I/O; check boot strapping and alternate functions."
     },
     {
       "id": "17",
-      "name": "Pin 17",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "name": "VDD3P3_CPU",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.3 V supply domain; follow Espressif power and decoupling guidance."
     },
     {
       "id": "18",
-      "name": "Pin 18",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "name": "VDD_SPI / GPIO11",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.3 V supply domain; follow Espressif power and decoupling guidance."
     },
     {
       "id": "19",
-      "name": "Pin 19",
-      "type": "digital",
+      "name": "SPIHD / GPIO12",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "description": "SPI0/1 flash interface signal; also has GPIO alternate function on the bare ESP32-C3."
     },
     {
       "id": "20",
-      "name": "Pin 20",
-      "type": "digital",
+      "name": "SPIWP / GPIO13",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "description": "SPI0/1 flash interface signal; also has GPIO alternate function on the bare ESP32-C3."
     },
     {
       "id": "21",
-      "name": "Pin 21",
-      "type": "digital",
+      "name": "SPICS0 / GPIO14",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "description": "SPI0/1 flash interface signal; also has GPIO alternate function on the bare ESP32-C3."
     },
     {
       "id": "22",
-      "name": "Pin 22",
-      "type": "digital",
+      "name": "SPICLK / GPIO15",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "description": "SPI0/1 flash interface signal; also has GPIO alternate function on the bare ESP32-C3."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
+      "name": "SPID / GPIO16",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "description": "SPI0/1 flash interface signal; also has GPIO alternate function on the bare ESP32-C3."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
+      "name": "SPIQ / GPIO17",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "description": "SPI0/1 flash interface signal; also has GPIO alternate function on the bare ESP32-C3."
     },
     {
       "id": "25",
-      "name": "Pin 25",
-      "type": "digital",
+      "name": "GPIO18 / USB_D-",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "description": "GPIO or USB Serial/JTAG data line."
     },
     {
       "id": "26",
-      "name": "Pin 26",
-      "type": "digital",
+      "name": "GPIO19 / USB_D+",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "description": "GPIO or USB Serial/JTAG data line."
     },
     {
       "id": "27",
-      "name": "Pin 27",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "name": "U0RXD / GPIO20",
+      "type": "bus",
+      "direction": "input",
+      "description": "UART0 receive input; can be configured as GPIO20."
     },
     {
       "id": "28",
-      "name": "Pin 28",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "name": "U0TXD / GPIO21",
+      "type": "bus",
+      "direction": "output",
+      "description": "UART0 transmit output; can be configured as GPIO21."
     },
     {
       "id": "29",
-      "name": "Pin 29",
-      "type": "digital",
+      "name": "XTAL_N",
+      "type": "clock",
       "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "description": "Main crystal oscillator connection."
     },
     {
       "id": "30",
-      "name": "Pin 30",
-      "type": "digital",
+      "name": "XTAL_P",
+      "type": "clock",
       "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "description": "Main crystal oscillator connection."
     },
     {
       "id": "31",
-      "name": "Pin 31",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 31"
+      "name": "VDDA",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.3 V supply domain; follow Espressif power and decoupling guidance."
     },
     {
       "id": "32",
-      "name": "Pin 32",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 32"
+      "name": "VDDA",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.3 V supply domain; follow Espressif power and decoupling guidance."
+    },
+    {
+      "id": "33",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Exposed ground pad; solder to the PCB ground plane."
     }
   ],
   "layout": {
@@ -251,25 +258,26 @@
         "16"
       ],
       "right": [
-        "17",
-        "18",
-        "19",
-        "20",
-        "21",
-        "22",
+        "24",
         "23",
-        "24"
+        "22",
+        "21",
+        "20",
+        "19",
+        "18",
+        "17"
       ],
       "top": [
-        "25",
-        "26",
-        "27",
-        "28",
-        "29",
-        "30",
+        "32",
         "31",
-        "32"
+        "30",
+        "29",
+        "28",
+        "27",
+        "26",
+        "25"
       ]
-    }
+    },
+    "label": "ESP32-C3 QFN-32 (top view)"
   }
 }

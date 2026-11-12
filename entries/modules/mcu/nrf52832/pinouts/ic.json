@@ -4,339 +4,346 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "DEC1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator decoupling node; connect only the specified capacitor to ground."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "P0.00/XL1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "description": "GPIO P0.00; optional 32.768 kHz crystal connection."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "P0.01/XL2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "description": "GPIO P0.01; optional 32.768 kHz crystal connection."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "P0.02/AIN0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "description": "GPIO P0.02; SAADC/COMP analog input 0."
     },
     {
       "id": "5",
-      "name": "Pin 5",
+      "name": "P0.03/AIN1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "description": "GPIO P0.03; SAADC/COMP analog input 1."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "P0.04/AIN2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "description": "GPIO P0.04; SAADC/COMP analog input 2."
     },
     {
       "id": "7",
-      "name": "Pin 7",
+      "name": "P0.05/AIN3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "description": "GPIO P0.05; SAADC/COMP analog input 3."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "P0.06",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "description": "GPIO P0.06."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "P0.07",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "description": "GPIO P0.07."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "P0.08",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "description": "GPIO P0.08."
     },
     {
       "id": "11",
-      "name": "Pin 11",
+      "name": "NFC1/P0.09",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "description": "GPIO NFC1; NFC antenna terminal by default."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "NFC2/P0.10",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "description": "GPIO NFC2; NFC antenna terminal by default."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Main power supply; decouple at each supply lead."
     },
     {
       "id": "14",
-      "name": "Pin 14",
+      "name": "P0.11",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "description": "GPIO P0.11."
     },
     {
       "id": "15",
-      "name": "Pin 15",
+      "name": "P0.12",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "description": "GPIO P0.12."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "P0.13",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "description": "GPIO P0.13."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "P0.14/TRACEDATA3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "description": "GPIO P0.14; trace interface function."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "P0.15/TRACEDATA2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "description": "GPIO P0.15; trace interface function."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "P0.16/TRACEDATA1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "description": "GPIO P0.16; trace interface function."
     },
     {
       "id": "20",
-      "name": "Pin 20",
+      "name": "P0.17",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "description": "GPIO P0.17."
     },
     {
       "id": "21",
-      "name": "Pin 21",
+      "name": "P0.18/SWO",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "description": "GPIO P0.18; trace interface function."
     },
     {
       "id": "22",
-      "name": "Pin 22",
+      "name": "P0.19",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "description": "GPIO P0.19."
     },
     {
       "id": "23",
-      "name": "Pin 23",
+      "name": "P0.20/TRACECLK",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "description": "GPIO P0.20; trace interface function."
     },
     {
       "id": "24",
-      "name": "Pin 24",
+      "name": "P0.21/nRESET",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "description": "GPIO P0.21; configurable active-low reset."
     },
     {
       "id": "25",
-      "name": "Pin 25",
+      "name": "SWDCLK",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "direction": "input",
+      "description": "Serial Wire Debug clock input."
     },
     {
       "id": "26",
-      "name": "Pin 26",
+      "name": "SWDIO",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "description": "Serial Wire Debug data input/output."
     },
     {
       "id": "27",
-      "name": "Pin 27",
+      "name": "P0.22",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "description": "GPIO P0.22."
     },
     {
       "id": "28",
-      "name": "Pin 28",
+      "name": "P0.23",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "description": "GPIO P0.23."
     },
     {
       "id": "29",
-      "name": "Pin 29",
+      "name": "P0.24",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "description": "GPIO P0.24."
     },
     {
       "id": "30",
-      "name": "Pin 30",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "name": "ANT",
+      "type": "analog",
+      "direction": "output",
+      "description": "Single-ended 2.4 GHz radio antenna connection; use the specified RF matching network."
     },
     {
       "id": "31",
-      "name": "Pin 31",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 31"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground; connect to the ground plane."
     },
     {
       "id": "32",
-      "name": "Pin 32",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 32"
+      "name": "DEC2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator decoupling node; connect only the specified capacitor to ground."
     },
     {
       "id": "33",
-      "name": "Pin 33",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 33"
+      "name": "DEC3",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator decoupling node; connect only the specified capacitor to ground."
     },
     {
       "id": "34",
-      "name": "Pin 34",
-      "type": "digital",
+      "name": "XC1",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 34"
+      "description": "32 MHz crystal connection."
     },
     {
       "id": "35",
-      "name": "Pin 35",
-      "type": "digital",
+      "name": "XC2",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 35"
+      "description": "32 MHz crystal connection."
     },
     {
       "id": "36",
-      "name": "Pin 36",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 36"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Main power supply; decouple at each supply lead."
     },
     {
       "id": "37",
-      "name": "Pin 37",
+      "name": "P0.25",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 37"
+      "description": "GPIO P0.25."
     },
     {
       "id": "38",
-      "name": "Pin 38",
+      "name": "P0.26",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 38"
+      "description": "GPIO P0.26."
     },
     {
       "id": "39",
-      "name": "Pin 39",
+      "name": "P0.27",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 39"
+      "description": "GPIO P0.27."
     },
     {
       "id": "40",
-      "name": "Pin 40",
+      "name": "P0.28/AIN4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 40"
+      "description": "GPIO P0.28; SAADC/COMP analog input 4."
     },
     {
       "id": "41",
-      "name": "Pin 41",
+      "name": "P0.29/AIN5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 41"
+      "description": "GPIO P0.29; SAADC/COMP analog input 5."
     },
     {
       "id": "42",
-      "name": "Pin 42",
+      "name": "P0.30/AIN6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 42"
+      "description": "GPIO P0.30; SAADC/COMP analog input 6."
     },
     {
       "id": "43",
-      "name": "Pin 43",
+      "name": "P0.31/AIN7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 43"
+      "description": "GPIO P0.31; SAADC/COMP analog input 7."
     },
     {
       "id": "44",
-      "name": "Pin 44",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 44"
+      "name": "NC",
+      "type": "other",
+      "direction": "passive",
+      "description": "No connect; leave unconnected."
     },
     {
       "id": "45",
-      "name": "Pin 45",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 45"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground; connect to the ground plane."
     },
     {
       "id": "46",
-      "name": "Pin 46",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 46"
+      "name": "DEC4",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator decoupling node; connect only the specified capacitor to ground."
     },
     {
       "id": "47",
-      "name": "Pin 47",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 47"
+      "name": "DCC",
+      "type": "power",
+      "direction": "power-out",
+      "description": "DC/DC regulator output; connect external inductor/capacitors per Nordic reference circuit."
     },
     {
       "id": "48",
-      "name": "Pin 48",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 48"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Main power supply; decouple at each supply lead."
+    },
+    {
+      "id": "49",
+      "name": "VSS (exposed pad)",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Exposed die pad; connect to ground for proper device operation."
     }
   ],
   "layout": {

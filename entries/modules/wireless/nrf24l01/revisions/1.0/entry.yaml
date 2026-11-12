@@ -5,7 +5,7 @@ category: wireless/2.4ghz
 tags: [nrf24l01, rf, 2.4ghz, transceiver, spi, nordic]
 status: deprecated
 summary: >-
-  Original nRF24L01 silicon release. Supports 1 Mbps and 2 Mbps air data rates; lacks 250 kbps mode, Received Power Detector (RPD), and dynamic payload length features.
+  Original Nordic nRF24L01 transceiver in QFN-20. Supports 1 and 2 Mbps air data rates, dynamic payload length, and selective acknowledgments; its carrier-detect register differs from the nRF24L01+ Received Power Detector.
 fields:
   manufacturer: Nordic Semiconductor
   ic_part_numbers: [nRF24L01]
@@ -35,4 +35,4 @@ assets:
     location: { type: external, url: https://cdn.voltdocs.dev/voltdocs/nRF24L01.256.webp }
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://sparkfun.com/datasheets/Components/SMD/nRF24L01_rev1_1.pdf" }
+    location: { type: external, url: "https://devzone.nordicsemi.com/cfs-file/__key/support-attachments/beef5d1b77644c448dabff31668f3a47-aad1a46f307945a7b0204fd969e86bdf/content.pdf" }

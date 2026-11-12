@@ -1,74 +1,37 @@
 ## Overview
 
-The **ATmega2560** is a high-performance, low-power 8-bit AVR RISC microcontroller IC manufactured by Microchip Technology (formerly Atmel). Featuring **$256\text{ KB}$ of Flash memory**, **$8\text{ KB}$ of SRAM**, and **$4\text{ KB}$ of EEPROM**, it is best known as the core processor of the **Arduino Mega 2560 R3** development board.
-
-With **86 general-purpose I/O lines**, 16 analog input channels (10-bit ADC), 15 PWM outputs, 4 hardware USART serial ports, and a hardware SPI and $I^2C$ controller, it is a staple for complex 3D printer controllers (RAMPS 1.4), robotics control systems, multi-sensor weather stations, and automation rigs.
+The **ATmega2560** is an 8-bit AVR microcontroller with 256 KB flash, 8 KB SRAM, 4 KB EEPROM, four USARTs, and a 16-channel 10-bit ADC. This entry's pinout is for the **100-lead TQFP IC**. The 100-ball CBGA uses ball coordinates, and the Arduino Mega 2560 has a separate board-header map.
 
 ## Quick reference
 
-| | |
+| Parameter | Value |
 |---|---|
-| **CPU Core** | 8-bit AVR RISC |
-| **Max Clock Frequency** | $16\text{ MHz}$ (at $5\text{V}$) / $20\text{ MHz}$ max |
-| **Flash Memory** | $256\text{ KB}$ ($8\text{ KB}$ used by bootloader) |
-| **SRAM** | $8\text{ KB}$ |
-| **EEPROM** | $4\text{ KB}$ |
-| **Operating Voltage (`VCC`)** | 4.5 V to 5.5 V DC (for 16 MHz operation) |
-| **GPIO Count** | 86 I/O pins |
-| **ADC Channels** | 16 channels (10-bit resolution) |
-| **PWM Outputs** | 15 channels |
-| **Hardware USARTs** | 4 independent serial ports (`Serial`, `Serial1`, `Serial2`, `Serial3`) |
-| **Package** | 100-pin TQFP ($14 \times 14\text{ mm}$) / Arduino Mega 2560 Board |
+| Core clock | Up to 16 MHz for the ATmega2560 speed grade |
+| Supply | 4.5–5.5 V for ATmega2560 at 16 MHz |
+| Memory | 256 KB flash, 8 KB SRAM, 4 KB EEPROM |
+| Digital I/O | Up to 86 lines |
+| Analog inputs | 16 channels, 10-bit ADC (PF0–PF7 and PK0–PK7) |
+| Serial interfaces | Four USARTs, SPI, TWI (I²C) |
+| Package shown | 100-lead TQFP |
 
-## Pinout (Arduino Mega 2560 Board Pin Groups)
+Application flash available after installing a bootloader depends on its size and the boot-section fuse settings; there is no fixed 8 KB reservation in the bare IC.
 
-```
-                         Arduino Mega 2560 Headers
-                   ┌──────────────────────────────────┐
-     (Power)       │ 5V, 3.3V, GND, VIN, RESET        │
-     (Analog Inputs)│ A0 – A15 (16x 10-bit ADC)        │
-     (Digital I/O) │ D0 – D53 (PWM on 2–13, 44–46)    │
-     (Communication)│ 4x USART (Serial 0-3), SPI, I2C │
-                   └──────────────────────────────────┘
-```
+## Pin groups
 
-## Specifications
+| TQFP leads | Function | Design guidance |
+|---|---|---|
+| 10, 31, 61, 80; 11, 32, 62, 81 | VCC; GND | Connect every digital supply and ground lead and place local decoupling capacitors. |
+| 100, 99, 98 | AVCC, GND, AREF | Supply AVCC even when the ADC is unused. Filter the analog rail and decouple AREF according to the selected reference. |
+| 30, 33, 34 | RESET, XTAL2, XTAL1 | Active-low reset and external clock/crystal connections. Select the clock source with the fuses. |
+| 19–22 | PB0–PB3 | SPI SS, SCK, MOSI, MISO alternate functions. |
+| 43–46 | PD0–PD3 | TWI SCL/SDA and USART1 RX/TX alternate functions. |
+| 2–3; 12–13; 63–64 | PE0–PE1; PH0–PH1; PJ0–PJ1 | USART0, USART2, and USART3 receive/transmit pins. |
+| 90–97; 82–89 | PF0–PF7; PK0–PK7 | ADC0–ADC7 and ADC8–ADC15. |
+| 51–60, 70–78 | External memory signals | Port C and Port A provide address and multiplexed address/data signals when the external memory interface is enabled. |
 
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Supply Voltage | $V_{CC}$ | 4.5 | 5.0 | 5.5 | V | 16 MHz operation |
-| Active Supply Current | $I_{CC}$ | — | 10 | 20 | mA | 16 MHz at 5.0V |
-| Power-down Current | $I_{PD}$ | — | 0.1 | 2.0 | µA | $WDT$ disabled, 5.0V |
-| DC Current per I/O Pin | $I_{DC}$ | -40 | — | +40 | mA | Maximum rating per pin |
-| ADC Clock Frequency | $f_{ADC}$ | 50 | 200 | 1000 | kHz | 10-bit resolution |
+## Design notes
 
-## Example (Arduino Code - 4x Hardware Serial Monitor)
-
-```cpp
-void setup() {
-  // Initialize all 4 hardware serial ports at different baud rates
-  Serial.begin(115200); // Main USB Serial (Pins 0 & 1)
-  Serial1.begin(9600);  // Serial 1 (Pins 19 RX1, 18 TX1) - e.g. GPS
-  Serial2.begin(9600);  // Serial 2 (Pins 17 RX2, 16 TX2) - e.g. Bluetooth
-  Serial3.begin(9600);  // Serial 3 (Pins 15 RX3, 14 TX3) - e.g. RS485
-
-  Serial.println("ATmega2560 Quad-USART Initialized!");
-}
-
-void loop() {
-  // Relay data from Serial1 (GPS) to USB Serial
-  while (Serial1.available()) {
-    char c = Serial1.read();
-    Serial.write(c);
-  }
-}
-```
-
-## Common mistakes
-
-- **Attempting to run at 16 MHz from a 3.3V power rail:** The ATmega2560 safe operating frequency chart specifies a minimum supply of $4.5\text{V}$ for $16\text{ MHz}$ operation. Running at $3.3\text{V}$ requires reducing clock speed to $\le 8\text{ MHz}$.
-- **Exceeding total VCC/GND bus current limits:** While individual GPIO pins can sink/source up to $40\text{ mA}$, the total combined current through all $V_{CC}$ or $GND$ supply pins must not exceed **$200\text{ mA}$**.
-
-## Notes
-
-- **ATmega2560 vs ATmega328P:** ATmega2560 provides 8x Flash ($256\text{ KB}$ vs $32\text{ KB}$), 4x SRAM ($8\text{ KB}$ vs $2\text{ KB}$), 4x USARTs (vs 1), and 86 GPIOs (vs 23).
+- Compare the TQFP lead number with the pinout JSON before wiring a peripheral. Arduino digital pin numbers are board mappings and do not equal IC lead numbers.
+- Keep the SPI programming pins and RESET accessible if in-system programming is required.
+- The datasheet's 40 mA GPIO value is an absolute maximum. Size loads against the recommended output-current and aggregate supply limits.
+- The lower-voltage ATmega2560V speed grade has its own frequency-versus-voltage limits; do not apply the 16 MHz ATmega2560 rating to a lower-voltage design.

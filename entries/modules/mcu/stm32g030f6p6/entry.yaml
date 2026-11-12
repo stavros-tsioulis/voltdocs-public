@@ -9,7 +9,7 @@ summary: >-
 updatedAt: "2026-08-25"
 fields:
   manufacturer: STMicroelectronics
-  ic_part_numbers: [STM32G030F6P6, STM32G030F6P6TR, STM32G031F6P6]
+  ic_part_numbers: [STM32G030F6P6, STM32G030F6P6TR]
   package: 20-pin TSSOP (TSSOP-20 / 6.5 x 4.4 mm)
   core: ARM 32-bit Cortex-M0+
   max_clock_speed_mhz: 64
@@ -17,9 +17,9 @@ fields:
   sram_memory_kb: 8 (with hardware parity check)
   operating_voltage_min_v: 2.0
   operating_voltage_max_v: 3.6
-  gpio_count: 18 (Up to 16 5V-tolerant)
-  adc_channels: 16 (12-bit resolution, 0.4 µs / 2.5 Msps with hardware oversampling)
-  timers: 7 (1x 16-bit advanced motor-control timer, 4x 16-bit GP timers, 1x LPTIM, 1x SysTick)
+  gpio_count: 17 (package leads excluding NRST; several internal ports share leads)
+  adc_channels: 14 distinct external analog leads (12-bit, up to 2.5 Msps; some channels share a lead)
+  timers: 8 (TIM1, TIM3, TIM14, TIM16, TIM17, two watchdogs, SysTick)
   interfaces: [2x I2C (Fast Mode+ 1MHz), 2x SPI (32 Mbps), 2x USART, SWD Debug]
   operating_temp_min_c: -40
   operating_temp_max_c: 85

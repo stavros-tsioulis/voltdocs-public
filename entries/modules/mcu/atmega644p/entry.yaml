@@ -46,7 +46,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-42724-8-bit-AVR-Microcontroller-ATmega644P_Datasheet.pdf" }
+    location: { type: external, url: "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-42744-ATmega644P_Datasheet.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.microchip.com/en-us/product/ATmega644P" }

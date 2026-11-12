@@ -5,30 +5,28 @@ category: power/buck-boost
 tags: [ltc3780, ltc3780eg, buck-boost, "4-switch", synchronous, controller, linear-technology, analog-devices, high-power, solar, ssop-24, module]
 status: published
 summary: >-
-  Linear Technology (Analog Devices) LTC3780EG high-efficiency synchronous 4-switch buck-boost switching regulator controller in SSOP-24 package, regulating 0.8V-30V output from 4V-36V input at up to 10A+ with up to 98% efficiency.
+  Analog Devices LTC3780EG synchronous four-switch buck-boost controller in SSOP-24, supporting a 4–36 V input, a regulated output from 0.8 V to below 30 V, and a 200–400 kHz phase-lockable switching frequency. Output current depends on the external power stage.
 updatedAt: "2026-09-04"
 fields:
   manufacturer: Analog Devices / Linear Technology
   ic_part_numbers: [LTC3780EG, LTC3780, LTC3780IG, LTC3780EUH]
-  package: 24-lead SSOP (LTC3780EG) / 32-lead QFN / Heavy-Duty Buck-Boost Module
+  package: 24-lead SSOP (LTC3780EG pinout shown); 32-lead QFN has different pin assignments
   regulator_type: Synchronous 4-Switch Buck-Boost Controller
   input_voltage_v_min: 4.0
   input_voltage_v_max: 36.0
   output_voltage_v_min: 0.8
   output_voltage_v_max: 30.0
-  output_current_a_max: 10.0
-  switching_frequency_khz: 300
-  efficiency_pct: 95 - 98
+  switching_frequency_khz: 200–400 (phase-lockable range)
+  efficiency_pct: Up to 98 in suitable converter designs
   operating_temp_min_c: -40
   operating_temp_max_c: 85
-  interfaces: [DC Input, Regulated DC Output, External Gate Drive (TG1, BG1, TG2, BG2), PGOOD, RUN/SS]
+  interfaces: [External MOSFET gate drives, PGOOD, RUN, PLLIN, current-sense inputs]
 highlights:
   - regulator_type
   - input_voltage_v_min
   - input_voltage_v_max
   - output_voltage_v_min
   - output_voltage_v_max
-  - output_current_a_max
   - switching_frequency_khz
   - efficiency_pct
   - interfaces

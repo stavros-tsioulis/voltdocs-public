@@ -10,7 +10,7 @@ updatedAt: "2026-08-09"
 fields:
   manufacturer: Texas Instruments
   ic_part_numbers: [TLC5947, TLC5947DAP, TLC5947RHBT]
-  package: 32-pin HTSSOP / 32-pin QFN
+  package: DAP 32-pin HTSSOP with exposed thermal pad
   supply_voltage_min_v: 3.0
   supply_voltage_max_v: 5.5
   output_voltage_max_v: 30.0
@@ -21,7 +21,7 @@ fields:
   internal_oscillator_mhz: 4.0
   operating_temp_min_c: -40
   operating_temp_max_c: 85
-  interfaces: [4-Wire Serial Interface (SIN, SCLK, LAT, BLANK), Daisy-Chain Serial Output SOUT]
+  interfaces: [Serial Interface (SIN, SCLK, XLAT, BLANK), Daisy-Chain Serial Output SOUT]
 highlights:
   - supply_voltage_min_v
   - supply_voltage_max_v

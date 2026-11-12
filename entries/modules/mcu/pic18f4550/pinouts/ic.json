@@ -4,283 +4,283 @@
   "pins": [
     {
       "id": "1",
-      "name": "MCLR'",
+      "name": "MCLR / VPP / RE3",
       "type": "digital",
       "direction": "input",
-      "description": "Pin MCLR'"
+      "description": "Active-low reset and ICSP programming voltage input; optionally RE3 input."
     },
     {
       "id": "2",
       "name": "RA0",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RA0"
+      "description": "RA0 GPIO; ADC input AN0."
     },
     {
       "id": "3",
       "name": "RA1",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RA1"
+      "description": "RA1 GPIO; ADC input AN1."
     },
     {
       "id": "4",
       "name": "RA2",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RA2"
+      "description": "RA2 GPIO; ADC AN2 or negative voltage reference."
     },
     {
       "id": "5",
       "name": "RA3",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RA3"
+      "description": "RA3 GPIO; ADC AN3 or positive voltage reference."
     },
     {
       "id": "6",
       "name": "RA4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RA4"
+      "description": "RA4 GPIO; Timer0 clock input, comparator output, or USB receive-control signal."
     },
     {
       "id": "7",
       "name": "RA5",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RA5"
+      "description": "RA5 GPIO; ADC AN4, SPI slave select, or high/low-voltage detect input."
     },
     {
       "id": "8",
       "name": "RE0",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RE0"
+      "description": "RE0 GPIO; ADC AN5 or streaming parallel port clock 1."
     },
     {
       "id": "9",
       "name": "RE1",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RE1"
+      "description": "RE1 GPIO; ADC AN6 or streaming parallel port clock 2."
     },
     {
       "id": "10",
       "name": "RE2",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RE2"
+      "description": "RE2 GPIO; ADC AN7 or streaming parallel port output enable."
     },
     {
       "id": "11",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive MCU supply input; connect and bypass both VDD pins."
     },
     {
       "id": "12",
       "name": "VSS",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VSS"
+      "description": "Ground return; connect both VSS pins to circuit ground."
     },
     {
       "id": "13",
-      "name": "OSC1",
+      "name": "OSC1 / CLKI",
       "type": "clock",
-      "direction": "bidirectional",
-      "description": "Pin OSC1"
+      "direction": "input",
+      "description": "Primary oscillator input or external clock input."
     },
     {
       "id": "14",
-      "name": "OSC2",
+      "name": "OSC2 / CLKO / RA6",
       "type": "clock",
       "direction": "bidirectional",
-      "description": "Pin OSC2"
+      "description": "Oscillator output, clock output, or RA6 GPIO, depending on oscillator configuration."
     },
     {
       "id": "15",
       "name": "RC0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RC0"
+      "description": "RC0 GPIO; Timer1 oscillator output or Timer1/3 clock input."
     },
     {
       "id": "16",
       "name": "RC1",
-      "type": "analog",
+      "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RC1"
+      "description": "RC1 GPIO; Timer1 oscillator input, CCP2, or USB output enable."
     },
     {
       "id": "17",
       "name": "RC2",
-      "type": "analog",
+      "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RC2"
+      "description": "RC2 GPIO; CCP1 or ECCP PWM output P1A."
     },
     {
       "id": "18",
       "name": "VUSB",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin VUSB"
+      "type": "power",
+      "direction": "bidirectional",
+      "description": "USB transceiver 3.3 V rail: internal regulator output when enabled, or external 3.0–3.6 V input when disabled; requires a local filter capacitor."
     },
     {
       "id": "19",
       "name": "RD0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RD0"
+      "description": "RD0 GPIO or streaming parallel port data bit 0."
     },
     {
       "id": "20",
       "name": "RD1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RD1"
+      "description": "RD1 GPIO or streaming parallel port data bit 1."
     },
     {
       "id": "21",
       "name": "RD2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RD2"
+      "description": "RD2 GPIO or streaming parallel port data bit 2."
     },
     {
       "id": "22",
       "name": "RD3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RD3"
+      "description": "RD3 GPIO or streaming parallel port data bit 3."
     },
     {
       "id": "23",
       "name": "RC4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RC4"
+      "description": "RC4 GPIO; USB D− differential data line."
     },
     {
       "id": "24",
       "name": "RC5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RC5"
+      "description": "RC5 GPIO; USB D+ differential data line."
     },
     {
       "id": "25",
       "name": "RC6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RC6"
+      "description": "RC6 GPIO; EUSART transmit data or synchronous clock."
     },
     {
       "id": "26",
       "name": "RC7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RC7"
+      "description": "RC7 GPIO; EUSART receive data, synchronous data, or SPI data output."
     },
     {
       "id": "27",
       "name": "RD4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RD4"
+      "description": "RD4 GPIO or streaming parallel port data bit 4."
     },
     {
       "id": "28",
       "name": "RD5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RD5"
+      "description": "RD5 GPIO or streaming parallel port data bit 5 or ECCP output P1B."
     },
     {
       "id": "29",
       "name": "RD6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RD6"
+      "description": "RD6 GPIO or streaming parallel port data bit 6 or ECCP output P1C."
     },
     {
       "id": "30",
       "name": "RD7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RD7"
+      "description": "RD7 GPIO or streaming parallel port data bit 7 or ECCP output P1D."
     },
     {
       "id": "31",
       "name": "VSS",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VSS"
+      "description": "Ground return; connect both VSS pins to circuit ground."
     },
     {
       "id": "32",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive MCU supply input; connect and bypass both VDD pins."
     },
     {
       "id": "33",
       "name": "RB0",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RB0"
+      "description": "RB0 GPIO; ADC AN12, external interrupt 0, SPI data input, or I2C data."
     },
     {
       "id": "34",
       "name": "RB1",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RB1"
+      "description": "RB1 GPIO; ADC AN10, external interrupt 1, SPI clock, or I2C clock."
     },
     {
       "id": "35",
       "name": "RB2",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RB2"
+      "description": "RB2 GPIO; ADC AN8, external interrupt 2, or USB transceiver output."
     },
     {
       "id": "36",
       "name": "RB3",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RB3"
+      "description": "RB3 GPIO; ADC AN9, alternate CCP2 output, or USB transceiver output."
     },
     {
       "id": "37",
       "name": "RB4",
-      "type": "digital",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Pin RB4"
+      "description": "RB4 GPIO; ADC AN11 or keyboard interrupt input."
     },
     {
       "id": "38",
       "name": "RB5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RB5"
+      "description": "RB5 GPIO; Keyboard interrupt input or low-voltage programming input."
     },
     {
       "id": "39",
       "name": "RB6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RB6"
+      "description": "RB6 GPIO; ICSP programming clock (PGC) or keyboard interrupt input."
     },
     {
       "id": "40",
       "name": "RB7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RB7"
+      "description": "RB7 GPIO; ICSP programming data (PGD) or keyboard interrupt input."
     }
   ],
   "layout": {

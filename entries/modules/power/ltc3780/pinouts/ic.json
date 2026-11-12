@@ -4,171 +4,171 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "PGOOD",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "direction": "output",
+      "description": "Open-drain power-good output; pulls low when output feedback is outside ±7.5% of regulation."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "SS",
+      "type": "analog",
+      "direction": "input",
+      "description": "Soft-start capacitor node; controls the ramp of the current limit during startup."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "SENSE+",
+      "type": "analog",
+      "direction": "input",
+      "description": "Positive input to current-sense and reverse-current comparators."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "SENSE−",
+      "type": "analog",
+      "direction": "input",
+      "description": "Negative input to current-sense and reverse-current comparators."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
+      "name": "ITH",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "description": "Error-amplifier compensation and current-control threshold node."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "VOSENSE",
+      "type": "analog",
+      "direction": "input",
+      "description": "Output-voltage feedback input from a resistor divider at VOUT."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "SGND",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Signal ground for feedback and compensation; join to power ground at one point."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "RUN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "direction": "input",
+      "description": "Enable input; below 1.5 V shuts down switching circuitry; do not exceed 6 V."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "FCB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Operating-mode selection input for forced continuous, Burst/skip-cycle, or discontinuous operation."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "PLLFLTR",
+      "type": "analog",
+      "direction": "input",
+      "description": "PLL low-pass filter or oscillator-frequency control node."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "PLLIN",
+      "type": "clock",
+      "direction": "input",
+      "description": "External synchronization clock input for the phase-locked loop."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "name": "STBYMD",
+      "type": "analog",
+      "direction": "input",
+      "description": "Standby and internal-LDO control input; low holds soft-start low."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "name": "BOOST2",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Floating supply for top gate driver 2; connect bootstrap capacitor to SW2."
     },
     {
       "id": "14",
-      "name": "Pin 14",
+      "name": "TG2",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "direction": "output",
+      "description": "Top N-channel MOSFET gate-drive output for switch pair 2."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
+      "name": "SW2",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "description": "Switch node 2 and bootstrap capacitor return for BOOST2."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "BG2",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "direction": "output",
+      "description": "Bottom N-channel MOSFET gate-drive output for switch pair 2."
     },
     {
       "id": "17",
-      "name": "Pin 17",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "name": "PGND",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Power ground return for gate drivers and input/driver bypass capacitors."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "BG1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "direction": "output",
+      "description": "Bottom N-channel MOSFET gate-drive output for switch pair 1."
     },
     {
       "id": "19",
-      "name": "Pin 19",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "name": "INTVCC",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal 6 V regulator output for control and gate drivers; bypass to ground with at least 4.7 µF."
     },
     {
       "id": "20",
-      "name": "Pin 20",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "name": "EXTVCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Optional external gate-driver bias input; maximum 7 V and must remain below VIN."
     },
     {
       "id": "21",
-      "name": "Pin 21",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Main 4–36 V supply input; filter and bypass to SGND as specified in the datasheet."
     },
     {
       "id": "22",
-      "name": "Pin 22",
-      "type": "digital",
+      "name": "SW1",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "description": "Switch node 1 and bootstrap capacitor return for BOOST1."
     },
     {
       "id": "23",
-      "name": "Pin 23",
+      "name": "TG1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "direction": "output",
+      "description": "Top N-channel MOSFET gate-drive output for switch pair 1."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "name": "BOOST1",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Floating supply for top gate driver 1; connect bootstrap capacitor to SW1."
     }
   ],
   "layout": {
@@ -202,6 +202,7 @@
         "14",
         "13"
       ]
-    }
+    },
+    "label": "LTC3780EG SSOP-24"
   }
 }

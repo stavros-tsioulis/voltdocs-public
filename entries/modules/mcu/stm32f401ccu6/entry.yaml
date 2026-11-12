@@ -10,7 +10,7 @@ updatedAt: "2026-08-09"
 fields:
   manufacturer: STMicroelectronics
   ic_part_numbers: [STM32F401CCU6, STM32F401CCU6TR, STM32F401CEU6]
-  package: 48-pin UFQFPN (7 x 7 mm) / Black Pill V3.0 Board
+  package: 48-pin UFQFPN (7 x 7 mm)
   core: ARM 32-bit Cortex-M4 with FPU and DSP
   max_clock_speed_mhz: 84
   flash_memory_kb: 256
@@ -18,7 +18,7 @@ fields:
   operating_voltage_min_v: 1.7
   operating_voltage_max_v: 3.6
   gpio_count: 36
-  adc_channels: 16 (12-bit resolution)
+  adc_channels: 10 external inputs on UFQFPN48 (12-bit ADC)
   timers: 11 (16-bit and 32-bit)
   interfaces: [USB 2.0 OTG FS, 3x I2C, 4x SPI/I2S, 3x USART]
   operating_temp_min_c: -40

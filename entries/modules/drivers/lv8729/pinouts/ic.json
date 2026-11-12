@@ -4,311 +4,318 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "VM",
+      "type": "power",
+      "direction": "power-in",
+      "description": "9\u201332 V motor supply input; connect all motor-supply pins."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "VREG2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator output; connect its prescribed bypass capacitor."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "VREG1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator output; connect its prescribed bypass capacitor."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "ST",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "direction": "input",
+      "description": "Chip standby enable; low enters standby."
     },
     {
       "id": "7",
-      "name": "Pin 7",
+      "name": "MD1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "direction": "input",
+      "description": "Microstep mode select 1."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "MD2",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "direction": "input",
+      "description": "Microstep mode select 2."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "MD3",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "direction": "input",
+      "description": "Microstep mode select 3."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "OE",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "direction": "input",
+      "description": "Motor output enable control."
     },
     {
       "id": "11",
-      "name": "Pin 11",
+      "name": "RST",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "direction": "input",
+      "description": "Internal sequence reset input."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "13",
-      "name": "Pin 13",
+      "name": "FR",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "direction": "input",
+      "description": "Forward/reverse direction input."
     },
     {
       "id": "14",
-      "name": "Pin 14",
+      "name": "STP",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "direction": "input",
+      "description": "Step-clock pulse input."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
+      "name": "OSC1",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "description": "Oscillator capacitor connection for chopper timing."
     },
     {
       "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
+      "name": "OSC2",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "description": "Oscillator capacitor connection for hold-current timing."
     },
     {
       "id": "17",
-      "name": "Pin 17",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "EMO",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "direction": "output",
+      "description": "Error monitor output."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "DOWN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "direction": "output",
+      "description": "Hold-current switching output."
     },
     {
       "id": "20",
-      "name": "Pin 20",
+      "name": "MO",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "direction": "output",
+      "description": "Excitation-position monitor output."
     },
     {
       "id": "21",
-      "name": "Pin 21",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "name": "VREF",
+      "type": "analog",
+      "direction": "input",
+      "description": "0\u20133 V current-reference input; output current also depends on sense resistors."
     },
     {
       "id": "22",
-      "name": "Pin 22",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "name": "SGND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Signal ground for control and reference circuits."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "name": "OUT2B",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor winding terminal 2B."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "name": "OUT2B",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor winding terminal 2B."
     },
     {
       "id": "25",
-      "name": "Pin 25",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "name": "PGND2",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power ground."
     },
     {
       "id": "26",
-      "name": "Pin 26",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "27",
-      "name": "Pin 27",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "28",
-      "name": "Pin 28",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "name": "VM2",
+      "type": "power",
+      "direction": "power-in",
+      "description": "9\u201332 V motor supply input; connect all motor-supply pins."
     },
     {
       "id": "29",
-      "name": "Pin 29",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "name": "VM2",
+      "type": "power",
+      "direction": "power-in",
+      "description": "9\u201332 V motor supply input; connect all motor-supply pins."
     },
     {
       "id": "30",
-      "name": "Pin 30",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "name": "RF2",
+      "type": "analog",
+      "direction": "input",
+      "description": "Current-sense resistor connection for winding 2."
     },
     {
       "id": "31",
-      "name": "Pin 31",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 31"
+      "name": "RF2",
+      "type": "analog",
+      "direction": "input",
+      "description": "Current-sense resistor connection for winding 2."
     },
     {
       "id": "32",
-      "name": "Pin 32",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 32"
+      "name": "OUT2A",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor winding terminal 2A."
     },
     {
       "id": "33",
-      "name": "Pin 33",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 33"
+      "name": "OUT2A",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor winding terminal 2A."
     },
     {
       "id": "34",
-      "name": "Pin 34",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 34"
+      "name": "OUT1B",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor winding terminal 1B."
     },
     {
       "id": "35",
-      "name": "Pin 35",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 35"
+      "name": "OUT1B",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor winding terminal 1B."
     },
     {
       "id": "36",
-      "name": "Pin 36",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 36"
+      "name": "RF1",
+      "type": "analog",
+      "direction": "input",
+      "description": "Current-sense resistor connection for winding 1."
     },
     {
       "id": "37",
-      "name": "Pin 37",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 37"
+      "name": "RF1",
+      "type": "analog",
+      "direction": "input",
+      "description": "Current-sense resistor connection for winding 1."
     },
     {
       "id": "38",
-      "name": "Pin 38",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 38"
+      "name": "VM1",
+      "type": "power",
+      "direction": "power-in",
+      "description": "9\u201332 V motor supply input; connect all motor-supply pins."
     },
     {
       "id": "39",
-      "name": "Pin 39",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 39"
+      "name": "VM1",
+      "type": "power",
+      "direction": "power-in",
+      "description": "9\u201332 V motor supply input; connect all motor-supply pins."
     },
     {
       "id": "40",
-      "name": "Pin 40",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 40"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "41",
-      "name": "Pin 41",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 41"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "42",
-      "name": "Pin 42",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 42"
+      "name": "PGND1",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power ground."
     },
     {
       "id": "43",
-      "name": "Pin 43",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 43"
+      "name": "OUT1A",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor winding terminal 1A."
     },
     {
       "id": "44",
-      "name": "Pin 44",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 44"
+      "name": "OUT1A",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor winding terminal 1A."
+    },
+    {
+      "id": "PAD",
+      "name": "Exposed die pad",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Solder underside thermal pad to ground copper per onsemi PCB guidance."
     }
   ],
   "layout": {
@@ -362,6 +369,7 @@
         "24",
         "23"
       ]
-    }
+    },
+    "label": "LV8729V SSOP44K, top view"
   }
 }

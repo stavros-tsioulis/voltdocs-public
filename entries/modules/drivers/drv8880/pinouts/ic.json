@@ -4,199 +4,206 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
+      "name": "CPL",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "description": "Charge-pump switching terminal; connect a VM-rated 0.1 µF capacitor to CPH."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
+      "name": "CPH",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "description": "Charge-pump switching terminal; connect a VM-rated 0.1 µF capacitor to CPL."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "VCP",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Charge-pump output; connect a 0.47 µF, 16 V capacitor to VM."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "VM",
+      "type": "power",
+      "direction": "power-in",
+      "description": "6.5–45 V motor supply; bypass this VM lead locally to ground."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "AOUT1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "First output of winding-A H-bridge."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "AISEN",
+      "type": "analog",
+      "direction": "input",
+      "description": "Winding-A current-sense lead; connect sense resistor to ground."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "AOUT2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Second output of winding-A H-bridge."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "BOUT2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Second output of winding-B H-bridge."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "BISEN",
+      "type": "analog",
+      "direction": "input",
+      "description": "Winding-B current-sense lead; connect sense resistor to ground."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "BOUT1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "First output of winding-B H-bridge."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "VM",
+      "type": "power",
+      "direction": "power-in",
+      "description": "6.5–45 V motor supply; bypass this VM lead locally to ground."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Device ground return."
     },
     {
       "id": "13",
-      "name": "Pin 13",
+      "name": "ATE",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "direction": "input",
+      "description": "Smart Tune enable; pull high before power-up or waking from sleep; internal pull-down."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "VREF",
+      "type": "analog",
+      "direction": "input",
+      "description": "Full-scale winding-current reference input."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "V3P3",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal 3.3 V regulator output; bypass to ground with 0.47 µF; 10 mA maximum external load."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "TOFF",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "direction": "input",
+      "description": "Three-level selection of current-chopper off-time."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "nSLEEP",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "direction": "input",
+      "description": "Active-low low-power sleep input; internal pull-down."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "nFAULT",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "direction": "output",
+      "description": "Active-low open-drain fault indication; requires an external pull-up."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "DECAY1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "direction": "input",
+      "description": "Decay-mode selection bit 1 when Smart Tune is disabled; three-level input."
     },
     {
       "id": "20",
-      "name": "Pin 20",
+      "name": "DECAY0",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "direction": "input",
+      "description": "Decay-mode selection bit 0 when Smart Tune is disabled; three-level input."
     },
     {
       "id": "21",
-      "name": "Pin 21",
+      "name": "ENABLE",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "direction": "input",
+      "description": "Active-high output and indexer enable; internal pull-down."
     },
     {
       "id": "22",
-      "name": "Pin 22",
+      "name": "DIR",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "direction": "input",
+      "description": "Stepper direction input; internal pull-down."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "name": "STEP",
+      "type": "clock",
+      "direction": "input",
+      "description": "Rising edge advances the microstep indexer; internal pull-down."
     },
     {
       "id": "24",
-      "name": "Pin 24",
+      "name": "M1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "direction": "input",
+      "description": "Microstepping mode selection bit 1; three-level input."
     },
     {
       "id": "25",
-      "name": "Pin 25",
+      "name": "M0",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "direction": "input",
+      "description": "Microstepping mode selection bit 0; three-level input."
     },
     {
       "id": "26",
-      "name": "Pin 26",
+      "name": "TRQ1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "direction": "input",
+      "description": "Torque-current scaling bit 1; internal pull-down."
     },
     {
       "id": "27",
-      "name": "Pin 27",
+      "name": "TRQ0",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "direction": "input",
+      "description": "Torque-current scaling bit 0; internal pull-down."
     },
     {
       "id": "28",
-      "name": "Pin 28",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Device ground return."
+    },
+    {
+      "id": "PAD",
+      "name": "Thermal pad / GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Exposed underside thermal pad; connect to PCB ground copper."
     }
   ],
   "layout": {
@@ -234,6 +241,7 @@
         "16",
         "15"
       ]
-    }
+    },
+    "label": "DRV8880 PWP HTSSOP-28"
   }
 }

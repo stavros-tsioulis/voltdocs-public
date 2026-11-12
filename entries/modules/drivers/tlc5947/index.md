@@ -1,63 +1,40 @@
 ## Overview
 
-The **TLC5947** is a 24-channel constant-current sink LED driver IC manufactured by Texas Instruments. It features individually programmable **12-bit (4,096 step) PWM grayscale brightness control** for each of its 24 outputs.
+The **TLC5947** is a 24-channel constant-current LED sink driver. Each output has a 12-bit (4096-step) grayscale PWM value, and a single resistor at `IREF` sets the full-scale current for all channels. The IC operates from **3.0–5.5 V**; LED output pins may see up to **30 V** in the recommended operating range. The pinout below is for the **TLC5947DAP 32-pin HTSSOP** package, viewed from above. The RHB VQFN variant has a different pin numbering.
 
-Widely featured on Adafruit 24-channel PWM LED breakout boards, the TLC5947 is designed for LED matrix displays, RGB LED mood lighting, backlighting, and servo control arrays. Operating from **3.0V to 5.5V DC**, its open-drain constant-current outputs withstand up to **30V DC**, allowing multiple series-connected LEDs per channel. Peak current across all channels is set globally using a single external resistor ($R_{IREF}$).
+## DAP HTSSOP-32 pinout
 
-## Quick reference
+```text
+                    ┌───────────────────┐
+          GND     1 │                   │ 32  VCC
+          BLANK   2 │                   │ 31  IREF
+          SCLK    3 │                   │ 30  XLAT
+          SIN     4 │     TLC5947DAP    │ 29  SOUT
+          OUT0    5 │                   │ 28  OUT23
+          OUT1    6 │                   │ 27  OUT22
+             ...    │                   │     ...
+          OUT10  15 │                   │ 18  OUT13
+          OUT11  16 │                   │ 17  OUT12
+                    └───────────────────┘
+                  Exposed underside thermal pad
+```
 
-| | |
+| Pins | Function |
 |---|---|
-| **Supply Voltage (`VCC`)** | 3.0 V to 5.5 V DC |
-| **Output Voltage Limit (`VOUT`)**| Up to 30.0 V DC (Open-drain constant-current outputs) |
-| **LED Channels** | 24 Open-Drain Constant-Current Outputs (`OUT0` to `OUT23`) |
-| **PWM Grayscale Resolution**| 12-bit (4096 brightness levels per output channel) |
-| **Constant Current Range** | $2.0\text{ mA}$ to $30.0\text{ mA}$ per channel (Set via $R_{IREF}$) |
-| **Serial Interface Speed** | Up to $30.0\text{ MHz}$ (`SCLK`) |
-| **Internal Oscillator** | $4.0\text{ MHz}$ internal PWM clock oscillator |
-| **Package** | 32-pin HTSSOP (Pad Down) / 32-pin QFN |
+| 1 `GND`, 32 `VCC` | Ground and 3.0–5.5 V IC supply |
+| 2 `BLANK` | High forces all sinks off and resets the grayscale counter; low allows PWM output |
+| 3 `SCLK`, 4 `SIN` | Serial clock and grayscale data input; input data shift on the rising clock edge |
+| 5–28 `OUT0`–`OUT23` | Constant-current sink outputs for LED cathodes, in ascending channel order |
+| 29 `SOUT` | Serial data output for cascading another TLC5947 |
+| 30 `XLAT` | Rising edge transfers shifted data to the grayscale latches |
+| 31 `IREF` | Resistor to ground sets the full-scale output current |
 
-## Pinout (HTSSOP-32 Package)
+Connect LED anodes to a suitable LED supply and cathodes to the sink outputs. The **30 V** output rating is a limit on the voltage at each `OUTn` pin, not the IC's `VCC` supply. Each channel supports **2–30 mA** in the recommended operating range. A standalone device accepts up to **30 MHz** SCLK; TI specifies **15 MHz** for cascaded devices with a 50% clock duty cycle.
 
-```
-                       ┌─────────────┐
-                 [GND] 1│ 1        32│ [VCC] (+3.0V to +5.5V)
-                [BLANK] 2│            │31 [SOUT] (Daisy-Chain Out)
-                 [SCLK] 3│            │30 [IREF] (Current Set Resistor)
-                  [SIN] 4│  TLC5947   │29 [LAT] (Latch Pulse Input)
-                 [OUT0] 5│  HTSSOP-32 │28 [OUT23]
-                 [OUT1] 6│            │27 [OUT22]
-                  ...   │            │...
-                [OUT11] 16│            │17 [OUT12]
-                       └─────────────┘
-```
+## Current setting and data transfer
 
-| Pin | Name | Type | Description |
-|---|---|---|---|
-| 1 | `GND` | Power | Ground reference (0 V) |
-| 2 | `BLANK` | Input | Blanking Control Input (High = Turn off all outputs; Low = Enable PWM) |
-| 3 | `SCLK` | Input | Serial Data Clock Input |
-| 4 | `SIN` | Input | Serial Data Input |
-| 5–16 | `OUT0`–`OUT11` | Output | Channels 0 to 11 Constant-Current Sink Outputs |
-| 17–28 | `OUT12`–`OUT23` | Output | Channels 12 to 23 Constant-Current Sink Outputs |
-| 29 | `LAT` | Input | Latch Pulse Input (Rising edge transfers shift register data into PWM latches) |
-| 30 | `IREF` | Input | Reference Current Setting Pin (Connect resistor $R_{IREF}$ to GND) |
-| 31 | `SOUT` | Output | Serial Data Output for Daisy-Chaining (Connect to `SIN` of next TLC5947) |
-| 32 | `VCC` | Power | Power Supply Input (+3.0V to +5.5V DC) |
+The datasheet's ideal current formula is **I(OUT) = 41 × 1.20 V / R(IREF)**. For a 20 mA full-scale setting, this gives about **2.46 kΩ** from IREF to ground. Check output voltage and package dissipation at the selected current, especially when many LEDs are on simultaneously.
 
-## Output Current Formula
+Shift 24 × 12 = **288 bits** of grayscale data through `SIN` using `SCLK`; pulse `XLAT` high to transfer the shifted frame. `SOUT` presents data on the falling clock edge for daisy chaining. The internal oscillator repeats the stored PWM frame without continuous serial traffic. Keep `BLANK` at a defined level so the outputs behave predictably.
 
-The maximum constant-current sink capability ($I_{MAX}$) per channel is programmed via a single resistor $R_{IREF}$ connected between `IREF` (Pin 30) and `GND`:
-
-$$ I_{MAX} = \frac{V_{IREF}}{R_{IREF}} \times 41.5 \approx \frac{1.20\text{V}}{R_{IREF}} \times 41.5 = \frac{49.8}{R_{IREF}} \text{ (Amps)} $$
-
-$$\text{For } I_{MAX} = 20\text{ mA} \implies R_{IREF} \approx \frac{49.8}{0.020\text{A}} \approx 2.49\text{ k}\Omega.$$
-
-## Common mistakes
-
-- **Leaving `BLANK` (Pin 2) floating:** `BLANK` disables all outputs when HIGH. If left floating, internal noise causes unexpected dimming or flashing. Connect `BLANK` to MCU GPIO or pull LOW to GND.
-- **Exceeding package thermal dissipation limit:** Operating 24 channels simultaneously at $30\text{ mA}$ with high voltage drop ($V_{DS} > 3\text{V}$) generates significant heat ($24 \times 0.03\text{A} \times 3\text{V} = 2.16\text{ W}$). Ensure the PowerPAD thermal pad is soldered to a large PCB ground plane.
-
-## Notes
-
-- **TLC5947 vs PCA9685:** TLC5947 has 24 channels, 12-bit PWM, and constant-current outputs (no series LED resistors needed); PCA9685 has 16 channels, 12-bit PWM, and voltage-driven open-drain outputs (requires external resistors).
+Solder the exposed thermal pad to PCB copper for heat dissipation and bypass VCC near the package. Consult the [TI TLC5947 datasheet](https://www.ti.com/lit/ds/symlink/tlc5947.pdf) for the RHB pin map, exact timing, thermal limits, and application circuit.

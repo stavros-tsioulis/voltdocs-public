@@ -4,395 +4,402 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "RT_CLK",
+      "type": "analog",
+      "direction": "input",
+      "description": "Buck timing resistor or external clock."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "COMP",
+      "type": "analog",
+      "direction": "input",
+      "description": "Buck error-amplifier compensation node."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "VSENSE",
+      "type": "analog",
+      "direction": "input",
+      "description": "Buck output-voltage feedback input."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "PWRGD",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "direction": "output",
+      "description": "Open-drain status output; requires external pull-up."
     },
     {
       "id": "5",
-      "name": "Pin 5",
+      "name": "nOCTW",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "direction": "output",
+      "description": "Open-drain status output; requires external pull-up."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "nFAULT",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "direction": "output",
+      "description": "Open-drain status output; requires external pull-up."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "DTC",
+      "type": "analog",
+      "direction": "input",
+      "description": "Dead-time adjustment resistor input."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "M_PWM",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "direction": "input",
+      "description": "Selects six-PWM or three-PWM mode."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "M_OC",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "direction": "input",
+      "description": "Selects cycle-by-cycle current limiting or channel shutdown."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "GAIN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "direction": "input",
+      "description": "Selects current-shunt amplifier gain of 10 or 40 V/V."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "OC_ADJ",
+      "type": "analog",
+      "direction": "input",
+      "description": "Hardware overcurrent-trip threshold input."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "DC_CAL",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "direction": "input",
+      "description": "High shorts shunt-amplifier inputs for offset calibration."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "name": "GVDD",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator output; bypass locally and do not use to power external loads."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
+      "name": "CP1",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "description": "Bootstrap or charge-pump capacitor connection."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
+      "name": "CP2",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "description": "Bootstrap or charge-pump capacitor connection."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "EN_GATE",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "direction": "input",
+      "description": "Enables gate drivers and shunt amplifiers."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "INH_A",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "direction": "input",
+      "description": "Phase A high-side PWM control input."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "INL_A",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "direction": "input",
+      "description": "Phase A low-side PWM control input."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "INH_B",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "direction": "input",
+      "description": "Phase B high-side PWM control input."
     },
     {
       "id": "20",
-      "name": "Pin 20",
+      "name": "INL_B",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "direction": "input",
+      "description": "Phase B low-side PWM control input."
     },
     {
       "id": "21",
-      "name": "Pin 21",
+      "name": "INH_C",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "direction": "input",
+      "description": "Phase C high-side PWM control input."
     },
     {
       "id": "22",
-      "name": "Pin 22",
+      "name": "INL_C",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "direction": "input",
+      "description": "Phase C low-side PWM control input."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "name": "DVDD",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator output; bypass locally and do not use to power external loads."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "name": "REF",
+      "type": "analog",
+      "direction": "input",
+      "description": "Current-shunt amplifier output-bias reference input."
     },
     {
       "id": "25",
-      "name": "Pin 25",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "name": "SO1",
+      "type": "analog",
+      "direction": "output",
+      "description": "Current-shunt amplifier output SO1."
     },
     {
       "id": "26",
-      "name": "Pin 26",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "name": "SO2",
+      "type": "analog",
+      "direction": "output",
+      "description": "Current-shunt amplifier output SO2."
     },
     {
       "id": "27",
-      "name": "Pin 27",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "name": "AVDD",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator output; bypass locally and do not use to power external loads."
     },
     {
       "id": "28",
-      "name": "Pin 28",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "name": "AGND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Analog ground; connect to exposed PowerPAD ground."
     },
     {
       "id": "29",
-      "name": "Pin 29",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "name": "PVDD1",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Supply input; bypass to ground as specified by TI."
     },
     {
       "id": "30",
-      "name": "Pin 30",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "name": "SP2",
+      "type": "analog",
+      "direction": "input",
+      "description": "Differential current-shunt amplifier input SP2."
     },
     {
       "id": "31",
-      "name": "Pin 31",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 31"
+      "name": "SN2",
+      "type": "analog",
+      "direction": "input",
+      "description": "Differential current-shunt amplifier input SN2."
     },
     {
       "id": "32",
-      "name": "Pin 32",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 32"
+      "name": "SP1",
+      "type": "analog",
+      "direction": "input",
+      "description": "Differential current-shunt amplifier input SP1."
     },
     {
       "id": "33",
-      "name": "Pin 33",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 33"
+      "name": "SN1",
+      "type": "analog",
+      "direction": "input",
+      "description": "Differential current-shunt amplifier input SN1."
     },
     {
       "id": "34",
-      "name": "Pin 34",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 34"
+      "name": "SL_C",
+      "type": "analog",
+      "direction": "input",
+      "description": "External MOSFET source/switch-node sense for phase C."
     },
     {
       "id": "35",
-      "name": "Pin 35",
+      "name": "GL_C",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 35"
+      "direction": "output",
+      "description": "External low-side MOSFET gate drive for phase C."
     },
     {
       "id": "36",
-      "name": "Pin 36",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 36"
+      "name": "SH_C",
+      "type": "analog",
+      "direction": "input",
+      "description": "External MOSFET source/switch-node sense for phase C."
     },
     {
       "id": "37",
-      "name": "Pin 37",
+      "name": "GH_C",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 37"
+      "direction": "output",
+      "description": "External high-side MOSFET gate drive for phase C."
     },
     {
       "id": "38",
-      "name": "Pin 38",
-      "type": "digital",
+      "name": "BST_C",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 38"
+      "description": "Bootstrap or charge-pump capacitor connection."
     },
     {
       "id": "39",
-      "name": "Pin 39",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 39"
+      "name": "SL_B",
+      "type": "analog",
+      "direction": "input",
+      "description": "External MOSFET source/switch-node sense for phase B."
     },
     {
       "id": "40",
-      "name": "Pin 40",
+      "name": "GL_B",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 40"
+      "direction": "output",
+      "description": "External low-side MOSFET gate drive for phase B."
     },
     {
       "id": "41",
-      "name": "Pin 41",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 41"
+      "name": "SH_B",
+      "type": "analog",
+      "direction": "input",
+      "description": "External MOSFET source/switch-node sense for phase B."
     },
     {
       "id": "42",
-      "name": "Pin 42",
+      "name": "GH_B",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 42"
+      "direction": "output",
+      "description": "External high-side MOSFET gate drive for phase B."
     },
     {
       "id": "43",
-      "name": "Pin 43",
-      "type": "digital",
+      "name": "BST_B",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 43"
+      "description": "Bootstrap or charge-pump capacitor connection."
     },
     {
       "id": "44",
-      "name": "Pin 44",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 44"
+      "name": "SL_A",
+      "type": "analog",
+      "direction": "input",
+      "description": "External MOSFET source/switch-node sense for phase A."
     },
     {
       "id": "45",
-      "name": "Pin 45",
+      "name": "GL_A",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 45"
+      "direction": "output",
+      "description": "External low-side MOSFET gate drive for phase A."
     },
     {
       "id": "46",
-      "name": "Pin 46",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 46"
+      "name": "SH_A",
+      "type": "analog",
+      "direction": "input",
+      "description": "External MOSFET source/switch-node sense for phase A."
     },
     {
       "id": "47",
-      "name": "Pin 47",
+      "name": "GH_A",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 47"
+      "direction": "output",
+      "description": "External high-side MOSFET gate drive for phase A."
     },
     {
       "id": "48",
-      "name": "Pin 48",
-      "type": "digital",
+      "name": "BST_A",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 48"
+      "description": "Bootstrap or charge-pump capacitor connection."
     },
     {
       "id": "49",
-      "name": "Pin 49",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 49"
+      "name": "BIAS",
+      "type": "analog",
+      "direction": "input",
+      "description": "Bias network; connect resistor or capacitor to ground per TI."
     },
     {
       "id": "50",
-      "name": "Pin 50",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 50"
+      "name": "PH",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal buck high-side switch node; connect to output inductor."
     },
     {
       "id": "51",
-      "name": "Pin 51",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 51"
+      "name": "PH",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal buck high-side switch node; connect to output inductor."
     },
     {
       "id": "52",
-      "name": "Pin 52",
-      "type": "digital",
+      "name": "BST_BK",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 52"
+      "description": "Bootstrap or charge-pump capacitor connection."
     },
     {
       "id": "53",
-      "name": "Pin 53",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 53"
+      "name": "PVDD2",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Supply input; bypass to ground as specified by TI."
     },
     {
       "id": "54",
-      "name": "Pin 54",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 54"
+      "name": "PVDD2",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Supply input; bypass to ground as specified by TI."
     },
     {
       "id": "55",
-      "name": "Pin 55",
+      "name": "EN_BUCK",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 55"
+      "direction": "input",
+      "description": "Buck-converter enable; low disables."
     },
     {
       "id": "56",
-      "name": "Pin 56",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 56"
+      "name": "SS_TR",
+      "type": "analog",
+      "direction": "input",
+      "description": "Buck soft-start/tracking capacitor input."
+    },
+    {
+      "id": "57",
+      "name": "GND PowerPAD",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Exposed ground pad; solder to PCB ground plane with thermal vias."
     }
   ],
   "layout": {
@@ -458,6 +465,7 @@
         "30",
         "29"
       ]
-    }
+    },
+    "label": "DRV8302 DCA HTSSOP-56, top view"
   }
 }

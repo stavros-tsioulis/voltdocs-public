@@ -4,199 +4,206 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "OB2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor coil B output 2."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "ENN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "direction": "input",
+      "description": "Active-low driver enable; high leaves all motor outputs floating."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground lead; connect to ground plane near the package."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
+      "name": "CPO",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "description": "Charge-pump capacitor output; connect a 22 nF capacitor to CPI."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
+      "name": "CPI",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "description": "Charge-pump capacitor input; connect a 22 nF capacitor to CPO."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
+      "name": "VCP",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "description": "Charge-pump voltage; connect a 100 nF capacitor to VS."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Unused lead; leave open or connect to ground as specified by Trinamic."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "5VOUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal 5 V regulator output; bypass with 2.2–4.7 µF to ground."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "MS1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "direction": "input",
+      "description": "Standalone microstep-resolution bit 1; internal pull-down."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "MS2",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "direction": "input",
+      "description": "Standalone microstep-resolution bit 2; internal pull-down."
     },
     {
       "id": "11",
-      "name": "Pin 11",
+      "name": "DIAG",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "direction": "output",
+      "description": "Diagnostic output, high on a driver error."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "INDEX",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "direction": "output",
+      "description": "Configurable motor index pulse output."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "name": "CLK",
+      "type": "clock",
+      "direction": "input",
+      "description": "Optional external clock input; tie to ground when using internal clock."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
+      "name": "PDN_UART",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "description": "Power-down/standstill current control input or single-wire UART data."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "VCC_IO",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.3 V or 5 V digital I/O supply input."
     },
     {
       "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "name": "STEP",
+      "type": "clock",
+      "direction": "input",
+      "description": "Step pulse input; active edge advances the microstep counter."
     },
     {
       "id": "17",
-      "name": "Pin 17",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "name": "VREF",
+      "type": "analog",
+      "direction": "input",
+      "description": "Analog current-scaling reference or reference-current input for internal sense mode."
     },
     {
       "id": "18",
-      "name": "Pin 18",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground lead; connect to ground plane near the package."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "DIR",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "direction": "input",
+      "description": "Direction input; internal pull-down."
     },
     {
       "id": "20",
-      "name": "Pin 20",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Unused lead; leave open or connect to ground as specified by Trinamic."
     },
     {
       "id": "21",
-      "name": "Pin 21",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "name": "OA2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor coil A output 2."
     },
     {
       "id": "22",
-      "name": "Pin 22",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "name": "VS",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor supply input; decouple close to the exposed ground pad."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "name": "BRA",
+      "type": "analog",
+      "direction": "input",
+      "description": "Coil-A current-sense resistor connection; tie to ground in internal-sense mode."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "name": "OA1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor coil A output 1."
     },
     {
       "id": "25",
-      "name": "Pin 25",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Unused lead; leave open or connect to ground as specified by Trinamic."
     },
     {
       "id": "26",
-      "name": "Pin 26",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "name": "OB1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor coil B output 1."
     },
     {
       "id": "27",
-      "name": "Pin 27",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "name": "BRB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Coil-B current-sense resistor connection; tie to ground in internal-sense mode."
     },
     {
       "id": "28",
-      "name": "Pin 28",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "name": "VS",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor supply input; decouple close to the exposed ground pad."
+    },
+    {
+      "id": "PAD",
+      "name": "Exposed pad / GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Underside ground and thermal pad; connect to ground plane with thermal vias."
     }
   ],
   "layout": {
@@ -221,23 +228,24 @@
         "14"
       ],
       "right": [
-        "15",
-        "16",
-        "17",
-        "18",
-        "19",
+        "21",
         "20",
-        "21"
+        "19",
+        "18",
+        "17",
+        "16",
+        "15"
       ],
       "top": [
-        "22",
-        "23",
-        "24",
-        "25",
-        "26",
+        "28",
         "27",
-        "28"
+        "26",
+        "25",
+        "24",
+        "23",
+        "22"
       ]
-    }
+    },
+    "label": "TMC2208 QFN-28"
   }
 }

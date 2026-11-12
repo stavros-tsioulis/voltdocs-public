@@ -10,7 +10,7 @@ updatedAt: "2026-08-09"
 fields:
   manufacturer: Microchip Technology / Atmel
   ic_part_numbers: [ATmega2560, ATmega2560-16AU, ATmega2560-16CU]
-  package: 100-pin TQFP (14 x 14 mm) / 100-ball CBGA / Arduino Mega 2560 Board
+  package: 100-pin TQFP (14 x 14 mm); CBGA variant has separate ball numbering
   core: 8-bit AVR RISC
   max_clock_speed_mhz: 16
   flash_memory_kb: 256

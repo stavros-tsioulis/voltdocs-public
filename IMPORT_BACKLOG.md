@@ -354,7 +354,7 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `TLC5947` | 24-Channel PWM LED Driver | Texas Instruments | Tier 3 | 24-channel 12-bit PWM LED driver in Adafruit breakout boards, niche vs TLC5940. | imported | pending |
 | `DRV8301` | 3-Phase BLDC Gate Driver | Texas Instruments | Tier 3 | 3-phase gate driver with current sense used in VESC-style open-source BLDC designs, niche. | imported | pending |
 | `DRV8302` | 3-Phase BLDC Gate Driver | Texas Instruments | Tier 3 | Widely used in VESC-based electric skateboard/robotics controllers, niche. | imported | pending |
-| `MBI6001` | AC Mains LED Driver | Macroblock | Tier 3 | AC-mains-input LED driver for mains-powered LED bulb/strip projects, niche. | imported | pending |
+| `MBI6001N2N` | Transformerless AC/DC Constant-Current LED Driver | Macroblock | Tier 3 | Verified 200–260 V AC, approximately 16 mA DIP-14 LED-string driver. | imported | pending |
 | `ADXL345` | Accelerometer | Analog Devices | Tier 3 | Popular bare digital 3-axis accelerometer chip for motion-sensing projects, niche vs MPU6050. | imported | complete |
 | `74HC283` | Adder | TI/Nexperia | Tier 3 | 4-bit binary full adder, classic discrete-logic arithmetic part, niche today. | imported | pending |
 | `LM337` | Adjustable Negative Regulator | Texas Instruments | Tier 3 | Merges LM337/LM337T; negative-voltage complement to LM317, niche dual-rail use. | imported | pending |

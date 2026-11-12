@@ -1,68 +1,35 @@
 ## Overview
 
-The **DRV8301** (DRV8301DCAR) is an integrated 3-phase gate driver IC manufactured by Texas Instruments. It is famous in open-source hardware communities as the foundational motor gate driver chip powering **VESC (Vedder Electronic Speed Controller)** electric skateboard motor controllers, high-power drones, combat robotics, and industrial BLDC servo drives.
+The **DRV8301** is a Texas Instruments three-phase gate driver for six **external N-channel MOSFETs**. It integrates two differential current-shunt amplifiers, a 1.5 A buck converter, charge-pump/bootstrap circuits, and SPI configuration and fault reporting. The gate-driver supply operates over **6–60 V**; the 1.7 A source and 2.3 A sink figures describe **peak gate-drive current**, not motor phase current. The pinout below is the **DCA HTSSOP-56** package with exposed PowerPAD pin 57.
 
-Operating across a wide supply voltage range of **6.0V to 60.0V DC** ($2\text{S} \dots 14\text{S}$ LiPo batteries), the DRV8301 drives six external N-channel power MOSFETs arranged in a 3-phase inverter bridge with peak currents up to **1.7A source / 2.3A sink**. It incorporates an integrated **1.5A step-down buck regulator** (powering the system MCU at 3.3V or 5V), **two low-offset current-shunt amplifiers** for Field Oriented Control (FOC) current sensing, and an **SPI interface** for fault diagnostics and configuration.
+## HTSSOP-56 connections
 
-## Quick reference
-
-| | |
-|---|---|
-| **Power Supply Voltage (`PVDD`)**| 6.0 V to 60.0 V DC (65V absolute maximum) |
-| **Gate Drive Current** | $1.7\text{ A}$ Peak Source / $2.3\text{ A}$ Peak Sink |
-| **Integrated Buck Converter** | Adjustable $1.5\text{ A}$ output (3.3V or 5.0V step-down LDO supply) |
-| **Current Sense Amplifiers** | 2x Independent programmable-gain current-shunt amplifiers |
-| **PWM Control Modes** | 6-channel PWM inputs (Independent High/Low side control per phase) |
-| **Protection Features** | Overcurrent Protection (OCP), Overtemperature (OTS), Short-Circuit, UVLO |
-| **SPI Interface** | 4-wire SPI slave interface for fault reporting & register programming |
-| **Package** | 56-pin HTSSOP (PowerPAD down) |
-
-## Pinout & System Architecture (HTSSOP-56 Package)
-
-```
-       +6V to +60V Power Battery Rail
-                  │
-        ┌─────────┴─────────┐
-        │     DRV8301       │ ──► [Phase A Gate High/Low] ──► 2x N-Channel FETs ──► Motor Phase A
-        │  3-Phase Driver   │ ──► [Phase B Gate High/Low] ──► 2x N-Channel FETs ──► Motor Phase B
-        │   + Buck Reg      │ ──► [Phase C Gate High/Low] ──► 2x N-Channel FETs ──► Motor Phase C
-        └────┬──────────┬───┘
-             │          │
-   3.3V Power Out   SPI Diagnostics
-   (Powers MCU)     & Config (nCS, SCLK, SDI, SDO)
-```
-
-## Key Pins
-
-| Pin Name | Function | Description |
+| Lead(s) | Signal(s) | Purpose |
 |---|---|---|
-| `PVDD1`, `PVDD2` | Power Supply | Main battery power supply inputs (6V to 60V DC) |
-| `BST_A`, `BST_B`, `BST_C` | Bootstrap | Bootstrap capacitor connections for High-side N-FET driving |
-| `GH_A`, `GL_A` | Gate Drive | Phase A High-side (`GH_A`) & Low-side (`GL_A`) MOSFET Gate outputs |
-| `GH_B`, `GL_B` | Gate Drive | Phase B High-side (`GH_B`) & Low-side (`GL_B`) MOSFET Gate outputs |
-| `GH_C`, `GL_C` | Gate Drive | Phase C High-side (`GH_C`) & Low-side (`GL_C`) MOSFET Gate outputs |
-| `PWM_H_A`, `PWM_L_A` | Control Input | Phase A High/Low PWM inputs from MCU |
-| `SO1`, `SO2` | Analog Output | Current Shunt Amplifier 1 & 2 analog outputs to MCU ADC pins |
-| `SCLK`, `SDI`, `SDO`, `nSCS` | SPI Bus | SPI communication interface pins for status & register setup |
-| `nOCTW`, `nFAULT` | Fault Interrupt | Open-drain fault and overtemperature warning interrupt outputs |
-| `VSENSE` | Power | Buck converter feedback voltage sense pin |
+| 1–4 | `RT_CLK`, `COMP`, `VSENSE`, `PWRGD` | Buck frequency/clock, compensation, voltage feedback, power-good output |
+| 5, 6 | `nOCTW`, `nFAULT` | Open-drain warning and fault outputs; add pull-ups |
+| 7 | `DTC` | Dead-time adjustment resistor |
+| 8–11 | `nSCS`, `SDI`, `SDO`, `SCLK` | SPI chip select, data in/out, and clock |
+| 12 | `DC_CAL` | Shunt-amplifier offset calibration input |
+| 13–15 | `GVDD`, `CP1`, `CP2` | Gate-drive regulator bypass and charge-pump capacitor |
+| 16 | `EN_GATE` | Gate-driver and current-amplifier enable |
+| 17–22 | `INH_A`, `INL_A`, `INH_B`, `INL_B`, `INH_C`, `INL_C` | Three high/low PWM input pairs |
+| 23, 27, 28 | `DVDD`, `AVDD`, `AGND` | Internal regulator bypass outputs and analog ground |
+| 24–26 | `REF`, `SO1`, `SO2` | Current-amplifier bias reference and outputs |
+| 29 | `PVDD1` | Gate-driver and analog supply |
+| 30–33 | `SP2`, `SN2`, `SP1`, `SN1` | Differential shunt-amplifier inputs |
+| 34–38 | `SL_C`, `GL_C`, `SH_C`, `GH_C`, `BST_C` | Phase-C low/high source sense, gate drives, and bootstrap |
+| 39–43 | `SL_B`, `GL_B`, `SH_B`, `GH_B`, `BST_B` | Phase-B equivalents |
+| 44–48 | `SL_A`, `GL_A`, `SH_A`, `GH_A`, `BST_A` | Phase-A equivalents |
+| 49 | `VDD_SPI` | 3.3 V or 5 V SPI logic supply from the host |
+| 50, 51 / 52 / 53, 54 | `PH` / `BST_BK` / `PVDD2` | Buck switch node, bootstrap, and separate buck supply |
+| 55, 56 | `EN_BUCK`, `SS_TR` | Buck enable and soft-start/tracking input |
+| Exposed 57 | `GND` | Electrical and thermal ground pad |
 
-## Specifications
+## Connection notes
 
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Operating Supply Voltage | $V_{PVDD}$ | 6.0 | 24.0/48.0| 60.0 | V | DC |
-| Gate Drive Source Current| $I_{SOURCE}$| 1.0 | 1.7 | — | A | $V_{BST} - V_{SH} = 10\text{V}$ |
-| Gate Drive Sink Current | $I_{SINK}$ | 1.3 | 2.3 | — | A | $V_{SH} = 10\text{V}$ |
-| Current Sense Gain Options| $G_{CSA}$ | 10 | 20 | 80 | V/V | Programmable via SPI (10, 20, 40, 80 V/V) |
-| Buck Output Voltage | $V_{BUCK}$ | 3.3 | 3.3 | 5.0 | V | Adjustable via resistor divider |
-| Buck Output Current | $I_{BUCK}$ | — | 1.5 | — | A | Step-down converter |
+Supply and bypass `PVDD1` for the gate driver and `PVDD2` for the buck converter. The two supplies are separate pins; follow TI's voltage and sequencing guidance for the application. `DVDD`, `AVDD`, and `GVDD` are internal regulator outputs that require their specified capacitors; TI does not rate DVDD or AVDD as external load supplies. Give the SPI interface its own `VDD_SPI` logic supply matching the MCU.
 
-## Common mistakes
+Use `EN_GATE` for the motor gate driver and `EN_BUCK` for the buck converter. The buck requires its external inductor, bootstrap capacitor, compensation, and feedback network. Route `SP1/SN1` and `SP2/SN2` to the shunt resistors with short, quiet traces. `nFAULT`, `nOCTW`, and `PWRGD` are open-drain outputs requiring pull-ups. Solder PowerPAD 57 to the ground plane and add thermal vias.
 
-- **Inadequate PCB PowerPAD Thermal Soldering:** The thermal pad beneath the 56-pin HTSSOP package dissipates gate drive heat. Incomplete ground plane copper coverage or bad reflow leads to thermal shutdown.
-- **Excessive parasitic inductance on current shunt leads:** High $di/dt$ switching noise can corrupt the current sense amplifier inputs (`SP1`/`SN1` and `SP2`/`SN2`). Route current sense traces as tightly matched differential pairs away from high-power switching nodes.
-
-## Notes
-
-- **DRV8301 vs DRV8302 vs DRV8323:** DRV8301 has SPI interface + 2 current sense amps; DRV8302 uses hardware pins instead of SPI; DRV8323 supports higher voltages ($100\text{V}$) with smart gate drive architecture (IDRIVE).
+See the [TI DRV8301 datasheet](https://www.ti.com/lit/ds/symlink/drv8301.pdf) for the application circuit, SPI registers, power-up sequence, and layout requirements.

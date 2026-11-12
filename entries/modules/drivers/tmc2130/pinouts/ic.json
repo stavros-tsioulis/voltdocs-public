@@ -4,255 +4,262 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "CLK",
+      "type": "clock",
+      "direction": "input",
+      "description": "Optional external clock; ground for the internal clock."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "CSN_CFG3",
+      "type": "bus",
+      "direction": "input",
+      "description": "Active-low SPI chip select or standalone configuration input."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "SCK_CFG2",
+      "type": "clock",
+      "direction": "input",
+      "description": "SPI clock or standalone configuration input."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "SDI_CFG1",
+      "type": "bus",
+      "direction": "input",
+      "description": "SPI data input or standalone configuration input."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
+      "name": "SDO_CFG0",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "description": "SPI data output or standalone configuration input."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "STEP",
+      "type": "clock",
+      "direction": "input",
+      "description": "STEP pulse input."
     },
     {
       "id": "7",
-      "name": "Pin 7",
+      "name": "DIR",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "direction": "input",
+      "description": "Direction input."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "VCC_IO",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.3 V or 5 V digital I/O supply."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "DNC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Do not connect; leave open."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "SPI_MODE",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "direction": "input",
+      "description": "High selects SPI; low selects standalone CFG mode. Internal pull-up."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Unused lead; connect to ground as specified by Trinamic."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "name": "GNDP",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power ground; connect to ground plane near pin."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "name": "OB1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor coil B output 1."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "BRB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Coil-B current-sense resistor connection."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "OB2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor coil B output 2."
     },
     {
       "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "name": "VS",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor supply input; bypass close to GNDP."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "DCO",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "description": "DcStep ready output."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "DCEN_CFG4",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "direction": "input",
+      "description": "DcStep enable in SPI mode or standalone configuration input."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "DCIN_CFG5",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "direction": "input",
+      "description": "DcStep gate for axis synchronization or standalone configuration input."
     },
     {
       "id": "20",
-      "name": "Pin 20",
+      "name": "DIAG0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "description": "Configurable diagnostics output; add pull-up in open-drain mode."
     },
     {
       "id": "21",
-      "name": "Pin 21",
+      "name": "DIAG1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "description": "Configurable diagnostics output; add pull-up in open-drain mode."
     },
     {
       "id": "22",
-      "name": "Pin 22",
+      "name": "DRV_ENN_CFG6",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "direction": "input",
+      "description": "Active-low power-stage enable or standalone configuration input."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "name": "AIN_IREF",
+      "type": "analog",
+      "direction": "input",
+      "description": "Analog current reference or internal-sense reference-current input."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "name": "GNDA",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Analog ground; connect to ground plane."
     },
     {
       "id": "25",
-      "name": "Pin 25",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "name": "5VOUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal 5 V regulator output; bypass to GNDA."
     },
     {
       "id": "26",
-      "name": "Pin 26",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "5 V internal logic and charge-pump supply; bypass to ground."
     },
     {
       "id": "27",
-      "name": "Pin 27",
-      "type": "digital",
+      "name": "CPO",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "description": "Charge-pump capacitor output."
     },
     {
       "id": "28",
-      "name": "Pin 28",
-      "type": "digital",
+      "name": "CPI",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "description": "Charge-pump capacitor input; connect 22 nF to CPO."
     },
     {
       "id": "29",
-      "name": "Pin 29",
-      "type": "digital",
+      "name": "VCP",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "description": "Charge-pump voltage; connect 100 nF to VS."
     },
     {
       "id": "30",
-      "name": "Pin 30",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "name": "VSA",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Analog supply for internal 5 V regulator; normally tied to VS."
     },
     {
       "id": "31",
-      "name": "Pin 31",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 31"
+      "name": "VS",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor supply input; bypass close to GNDP."
     },
     {
       "id": "32",
-      "name": "Pin 32",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 32"
+      "name": "OA2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor coil A output 2."
     },
     {
       "id": "33",
-      "name": "Pin 33",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 33"
+      "name": "BRA",
+      "type": "analog",
+      "direction": "input",
+      "description": "Coil-A current-sense resistor connection."
     },
     {
       "id": "34",
-      "name": "Pin 34",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 34"
+      "name": "OA1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor coil A output 1."
     },
     {
       "id": "35",
-      "name": "Pin 35",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 35"
+      "name": "GNDP",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power ground; connect to ground plane near pin."
     },
     {
       "id": "36",
-      "name": "Pin 36",
+      "name": "TST_MODE",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 36"
+      "direction": "input",
+      "description": "Test mode input; tie directly to ground."
+    },
+    {
+      "id": "PAD",
+      "name": "GNDD exposed pad",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Underside digital ground and thermal pad; connect to ground plane with vias."
     }
   ],
   "layout": {
@@ -281,27 +288,28 @@
         "18"
       ],
       "right": [
-        "19",
-        "20",
-        "21",
-        "22",
-        "23",
-        "24",
-        "25",
+        "27",
         "26",
-        "27"
+        "25",
+        "24",
+        "23",
+        "22",
+        "21",
+        "20",
+        "19"
       ],
       "top": [
-        "28",
-        "29",
-        "30",
-        "31",
-        "32",
-        "33",
-        "34",
+        "36",
         "35",
-        "36"
+        "34",
+        "33",
+        "32",
+        "31",
+        "30",
+        "29",
+        "28"
       ]
-    }
+    },
+    "label": "TMC2130-LA QFN-36, top view"
   }
 }

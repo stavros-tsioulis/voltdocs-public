@@ -4,199 +4,206 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground pin; connect to PCB ground."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "EN/UVLO",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "direction": "input",
+      "description": "Enable and undervoltage-lockout control."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "VREF",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Buffered 2 V reference output."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "CTRL_T",
+      "type": "analog",
+      "direction": "input",
+      "description": "Thermal current-reduction control input."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground pin; connect to PCB ground."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "CTRL_H",
+      "type": "analog",
+      "direction": "input",
+      "description": "High LED-current level and overcurrent setting."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "CTRL_L",
+      "type": "analog",
+      "direction": "input",
+      "description": "Low LED-current level setting."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
+      "name": "SS",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "description": "Soft-start capacitor connection."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground pin; connect to PCB ground."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "FB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Output-voltage feedback for open-LED overvoltage protection."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "SENSE+",
+      "type": "analog",
+      "direction": "input",
+      "description": "Average current-loop sense input; Kelvin-connect to external sense resistor."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "name": "SENSE-",
+      "type": "analog",
+      "direction": "input",
+      "description": "Average current-loop sense input; Kelvin-connect to external sense resistor."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
+      "name": "VCL",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "description": "Current-loop compensation for the low or high current setting."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
+      "name": "VCH",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "description": "Current-loop compensation for the low or high current setting."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "RT",
+      "type": "analog",
+      "direction": "input",
+      "description": "Resistor to ground sets the 200 kHz\u20131 MHz switching frequency."
     },
     {
       "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "name": "SYNC",
+      "type": "clock",
+      "direction": "input",
+      "description": "External synchronization clock input; ground when unused."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "CTRL_SEL",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "direction": "input",
+      "description": "Select high or low regulated current level."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "PWM",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "direction": "input",
+      "description": "PWM LED dimming input."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "PWMGH",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "direction": "output",
+      "description": "External MOSFET gate-drive output."
     },
     {
       "id": "20",
-      "name": "Pin 20",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground pin; connect to PCB ground."
     },
     {
       "id": "21",
-      "name": "Pin 21",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground pin; connect to PCB ground."
     },
     {
       "id": "22",
-      "name": "Pin 22",
+      "name": "PWMGL",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "direction": "output",
+      "description": "External MOSFET gate-drive output."
     },
     {
       "id": "23",
-      "name": "Pin 23",
+      "name": "HG",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "direction": "output",
+      "description": "External MOSFET gate-drive output."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
+      "name": "SW",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "description": "Switch node and lower rail of floating high-side gate driver."
     },
     {
       "id": "25",
-      "name": "Pin 25",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "name": "CBOOT",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Floating high-side gate-driver supply; connect bootstrap network."
     },
     {
       "id": "26",
-      "name": "Pin 26",
+      "name": "LG",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "direction": "output",
+      "description": "External MOSFET gate-drive output."
     },
     {
       "id": "27",
-      "name": "Pin 27",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "name": "VCC_INT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Regulated internal 5 V output for logic and gate-drive supply."
     },
     {
       "id": "28",
-      "name": "Pin 28",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "6\u201336 V input supply; bypass locally."
+    },
+    {
+      "id": "29",
+      "name": "Exposed pad / GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Exposed ground pad; solder to PCB ground copper."
     }
   ],
   "layout": {
@@ -208,10 +215,10 @@
         "3",
         "4",
         "5",
-        "6",
-        "7"
+        "6"
       ],
       "bottom": [
+        "7",
         "8",
         "9",
         "10",
@@ -221,23 +228,24 @@
         "14"
       ],
       "right": [
-        "15",
-        "16",
-        "17",
-        "18",
-        "19",
+        "22",
+        "21",
         "20",
-        "21"
+        "19",
+        "18",
+        "17",
+        "16",
+        "15"
       ],
       "top": [
-        "22",
-        "23",
-        "24",
-        "25",
-        "26",
+        "28",
         "27",
-        "28"
+        "26",
+        "25",
+        "24",
+        "23"
       ]
-    }
+    },
+    "label": "LT3743 UFD QFN-28, top view"
   }
 }

@@ -4,115 +4,143 @@
   "pins": [
     {
       "id": "1",
-      "name": "PA1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin PA1"
-    },
-    {
-      "id": "2",
-      "name": "PA2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin PA2"
-    },
-    {
-      "id": "3",
-      "name": "PA3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin PA3"
-    },
-    {
-      "id": "4",
-      "name": "PA4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin PA4"
-    },
-    {
-      "id": "5",
-      "name": "PF4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin PF4"
-    },
-    {
-      "id": "6",
-      "name": "PF2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin PF2"
-    },
-    {
-      "id": "7",
-      "name": "PA13",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin PA13"
-    },
-    {
-      "id": "8",
-      "name": "PA14",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin PA14"
-    },
-    {
-      "id": "9",
       "name": "VSS",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VSS"
+      "description": "Ground reference for the MCU and its digital and analog circuits."
     },
     {
-      "id": "10",
-      "name": "VDD",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VDD"
-    },
-    {
-      "id": "11",
-      "name": "PB5",
+      "id": "2",
+      "name": "PA13 / SWDIO",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB5"
+      "description": "Serial Wire Debug data after reset; can be reassigned as GPIO or peripheral I/O."
     },
     {
-      "id": "12",
-      "name": "PB4",
+      "id": "3",
+      "name": "PA14 / SWCLK",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB4"
+      "description": "Serial Wire Debug clock after reset; can be reassigned as GPIO or peripheral I/O."
     },
     {
-      "id": "13",
-      "name": "PA7",
+      "id": "4",
+      "name": "PB3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA7"
+      "description": "GPIO with comparator input and USART, SPI, or timer alternate functions."
     },
     {
-      "id": "14",
+      "id": "5",
+      "name": "PB6 / PF4-BOOT0",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "Shared package lead for PB6 GPIO or PF4 boot-mode input; BOOT0 has an internal pull-down."
+    },
+    {
+      "id": "6",
       "name": "PA6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA6"
+      "description": "GPIO and ADC input 6; alternate functions include SPI MISO and timer break input."
     },
     {
-      "id": "15",
+      "id": "7",
       "name": "PA5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA5"
+      "description": "GPIO and ADC input 5; alternate functions include SPI SCK and low-power timer input."
     },
     {
-      "id": "16",
+      "id": "8",
+      "name": "PF0 / OSC_IN",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO or external oscillator input; also supports USART RX and I2C SDA."
+    },
+    {
+      "id": "9",
+      "name": "PF1 / OSC_OUT",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO or external oscillator output; also supports USART TX and I2C SCL."
+    },
+    {
+      "id": "10",
+      "name": "PF2 / NRST",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO or active-low external reset, selected through option bytes."
+    },
+    {
+      "id": "11",
       "name": "PA0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA0"
+      "description": "GPIO and ADC input 0; supports USART CTS, timer output, and SPI MISO."
+    },
+    {
+      "id": "12",
+      "name": "PA1",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO and ADC input 1; supports SPI SCK or MOSI, timer output, and USART RTS."
+    },
+    {
+      "id": "13",
+      "name": "PA2",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO and ADC input 2; supports SPI MOSI or SCK, USART TX, and I2C SDA."
+    },
+    {
+      "id": "14",
+      "name": "PA3",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO and ADC input 3; supports USART RX, SPI MOSI, and I2C SCL."
+    },
+    {
+      "id": "15",
+      "name": "PA4",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO and ADC input 4; supports SPI NSS and USART clock."
+    },
+    {
+      "id": "16",
+      "name": "PA7",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO and ADC input 7; supports USART TX, I2C SDA, and timer output."
+    },
+    {
+      "id": "17",
+      "name": "PB0",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with SPI NSS, timer output, and comparator output alternate functions."
+    },
+    {
+      "id": "18",
+      "name": "PB2",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with USART RX and comparator input alternate functions."
+    },
+    {
+      "id": "19",
+      "name": "PB1",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO and ADC input 9; supports timer output and comparator input."
+    },
+    {
+      "id": "20",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "1.7–5.5 V external supply; place a local bypass capacitor to VSS."
     }
   ],
   "layout": {
@@ -126,18 +154,23 @@
         "5",
         "6",
         "7",
-        "8"
+        "8",
+        "9",
+        "10"
       ],
       "right": [
+        "20",
+        "19",
+        "18",
+        "17",
         "16",
         "15",
         "14",
         "13",
         "12",
-        "11",
-        "10",
-        "9"
+        "11"
       ]
-    }
+    },
+    "label": "PY32F002AF15P TSSOP-20"
   }
 }

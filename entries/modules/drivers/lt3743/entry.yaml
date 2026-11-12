@@ -5,29 +5,27 @@ category: drivers/led
 tags: [lt3743, lt3743euf, lt3743efe, led-driver, step-down, buck, synchronous, high-current, 20a, dlp-projector, analog-devices, linear-technology, qfn-28, tssop-28]
 status: published
 summary: >-
-  Analog Devices / Linear Technology synchronous step-down DC/DC LED driver controller (6V to 36V input) delivering up to 20A continuous LED current with fast 3-state PWM dimming (3000:1 ratio) and high efficiency for DLP projectors and high-power illumination.
+  Analog Devices synchronous step-down LED controller for 6–36 V input, external power MOSFETs, and fast three-state current control. A 20 A LED application is shown in the datasheet.
 updatedAt: "2026-08-14"
 fields:
   manufacturer: Analog Devices / Linear Technology
   ic_part_numbers: [LT3743, LT3743EUFD, LT3743IUFD, LT3743EFE, LT3743IFE]
-  package: 28-lead QFN (4mm × 5mm) / 28-lead TSSOP with Exposed Pad (FE-28)
+  package: UFD 28-lead QFN (4 mm × 5 mm) with exposed ground pad
   driver_type: Synchronous Step-Down High-Current LED Driver Controller
   input_voltage_min_v: 6.0
   input_voltage_max_v: 36.0
-  output_current_max_a: 20.0
+  demonstrated_led_current_a: 20.0
   dimming_ratio: 3000:1
   switching_frequency_khz_max: 1000
-  efficiency_pct: 94.0
   operating_temp_min_c: -40
   operating_temp_max_c: 125
-  interfaces: [PWM Dimming (PWM, CTRL_SEL, CTRL_L, CTRL_H), Gate Drive Outputs (TG, BG), Current Sense (SENSEP, SENSEN), Output Voltage Sense (VOUT)]
+  interfaces: [PWM and CTRL_SEL Dimming, Analog Current Control (CTRL_L, CTRL_H, CTRL_T), Gate Drives (HG, LG, PWMGH, PWMGL), Current Sense (SENSE+, SENSE-)]
 highlights:
   - driver_type
   - input_voltage_min_v
   - input_voltage_max_v
-  - output_current_max_a
+  - demonstrated_led_current_a
   - dimming_ratio
-  - efficiency_pct
   - interfaces
 pinouts:
   - id: ic

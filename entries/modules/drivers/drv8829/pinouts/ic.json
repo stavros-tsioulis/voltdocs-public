@@ -4,199 +4,206 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
+      "name": "CP1",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "description": "Charge-pump flying-capacitor terminal 1; connect 0.01 µF to CP2."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
+      "name": "CP2",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "description": "Charge-pump flying-capacitor terminal 2; connect 0.01 µF to CP1."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
+      "name": "VCP",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "description": "High-side gate-drive charge-pump node; connect reservoir components to VM as specified."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "VM",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor supply input, 8.2–45 V; connect both VM leads to the same supply."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "OUT1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "First H-bridge motor output; join both OUT1 leads on the PCB."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "ISEN",
+      "type": "analog",
+      "direction": "input",
+      "description": "Low-side current-sense connection; join both ISEN leads and connect to sense resistor."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "OUT2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Second H-bridge motor output; join both OUT2 leads on the PCB."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "OUT2",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Second H-bridge motor output; join both OUT2 leads on the PCB."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "ISEN",
+      "type": "analog",
+      "direction": "input",
+      "description": "Low-side current-sense connection; join both ISEN leads and connect to sense resistor."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "OUT1",
+      "type": "power",
+      "direction": "power-out",
+      "description": "First H-bridge motor output; join both OUT1 leads on the PCB."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "VM",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor supply input, 8.2–45 V; connect both VM leads to the same supply."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "name": "VREF",
+      "type": "analog",
+      "direction": "input",
+      "description": "Current-control reference input; join both VREF leads on the PCB."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "name": "VREF",
+      "type": "analog",
+      "direction": "input",
+      "description": "Current-control reference input; join both VREF leads on the PCB."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Device ground; connect to ground plane and exposed PowerPAD."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "V3P3OUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal 3.3 V regulator output; bypass with 0.47 µF; load no more than 1 mA."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "nRESET",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "direction": "input",
+      "description": "Active-low reset; initializes logic and disables bridge outputs."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "nSLEEP",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "direction": "input",
+      "description": "Active-low low-power sleep input."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "nFAULT",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "direction": "output",
+      "description": "Active-low open-drain fault indicator for overcurrent or overtemperature."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "DECAY",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "direction": "input",
+      "description": "Three-state decay-mode select: low slow, open mixed, high fast."
     },
     {
       "id": "20",
-      "name": "Pin 20",
+      "name": "PHASE",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "direction": "input",
+      "description": "Bridge direction input; high drives OUT1 high and OUT2 low."
     },
     {
       "id": "21",
-      "name": "Pin 21",
+      "name": "ENBL",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "direction": "input",
+      "description": "Active-high H-bridge enable input."
     },
     {
       "id": "22",
-      "name": "Pin 22",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection."
     },
     {
       "id": "23",
-      "name": "Pin 23",
+      "name": "I0",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "direction": "input",
+      "description": "Bit 0 of the five-bit winding-current scaler; internal pull-down."
     },
     {
       "id": "24",
-      "name": "Pin 24",
+      "name": "I1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "direction": "input",
+      "description": "Bit 1 of the five-bit winding-current scaler; internal pull-down."
     },
     {
       "id": "25",
-      "name": "Pin 25",
+      "name": "I2",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "direction": "input",
+      "description": "Bit 2 of the five-bit winding-current scaler; internal pull-down."
     },
     {
       "id": "26",
-      "name": "Pin 26",
+      "name": "I3",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "direction": "input",
+      "description": "Bit 3 of the five-bit winding-current scaler; internal pull-down."
     },
     {
       "id": "27",
-      "name": "Pin 27",
+      "name": "I4",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "direction": "input",
+      "description": "Bit 4 of the five-bit winding-current scaler; internal pull-down."
     },
     {
       "id": "28",
-      "name": "Pin 28",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Device ground; connect to ground plane and exposed PowerPAD."
+    },
+    {
+      "id": "PAD",
+      "name": "PowerPAD / GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Exposed underside thermal pad; solder to PCB ground plane for heat removal."
     }
   ],
   "layout": {
@@ -234,6 +241,7 @@
         "16",
         "15"
       ]
-    }
+    },
+    "label": "DRV8829 PWP HTSSOP-28"
   }
 }

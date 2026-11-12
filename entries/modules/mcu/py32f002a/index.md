@@ -1,79 +1,45 @@
 ## Overview
 
-The **PY32F002A** is an ultra-low-cost 32-bit ARM Cortex-M0+ microcontroller manufactured by Puya Semiconductor (Shanghai). Available in **TSSOP-20, SOP-16, and ultra-compact SOP-8** packages, it made headlines globally for offering a 32-bit ARM processor and modern peripherals at a unit price below **$\$0.10** in modest volumes.
-
-Unlike traditional STM32 microcontrollers that are restricted to $2.0\text{V} \dots 3.6\text{V}$, the PY32F002A supports an ultra-wide supply voltage operating range from **$1.7\text{V}$ all the way to $5.5\text{V}$ DC**, allowing direct drop-in integration into both 3.3V battery systems and 5V legacy/automotive circuits without level shifters. Packing **$20\text{ KB}$ Flash**, **$3\text{ KB}$ SRAM**, a **12-bit $1.0\text{ Msps}$ ADC**, a 16-bit advanced motor-control timer, and standard serial buses (USART, SPI, I2C), it is supported by open-source toolchains (GCC, PyOCD, and the `Puya-Arduino` core) as a modern replacement for 8-bit ATtiny and 8051 chips.
+The **PY32F002A** is a Puya Cortex-M0+ microcontroller family rated for a 1.7–5.5 V external supply and a maximum 24 MHz CPU clock. Family members provide up to 20 KB Flash and 3 KB SRAM, a 12-bit ADC, two comparators, USART, SPI, I2C, and Serial Wire Debug. Pin assignments vary substantially by package. The interactive pinout and connections below are specifically for **PY32F002AF15P in TSSOP-20**; use the Puya datasheet for SOP-8, SOP-16, QFN-16, and QFN-20 parts.
 
 ## Quick reference
 
-| | |
+| Property | Value |
 |---|---|
-| **CPU Core** | ARM 32-bit Cortex-M0+ RISC |
-| **Package Options** | TSSOP-20 (PY32F002AL15S) / SOP-8 / SOP-16 / QFN-20 |
-| **Max Clock Frequency** | $24\text{ MHz}$ (Internal factory RC, overclockable to $48\text{ MHz}$) |
-| **Flash Memory** | $20\text{ KB}$ (32KB physically on die in many batches) |
-| **SRAM** | $3\text{ KB}$ high-speed SRAM |
-| **Supply Voltage Range** | **$1.7\text{ V}$ to $5.5\text{ V}$ DC** (Direct 5V and 3.3V compatible) |
-| **Analog Peripherals** | 12-bit 1 Msps SAR ADC (up to 9 channels) + 2x Analog Comparators |
-| **Advanced Timer** | 1x 16-bit Motor Control Timer (TIM1) with 4 complementary PWM outputs |
-| **Digital Interfaces** | 1x USART, 1x SPI, 1x I2C, 1x Low-Power Timer (LPTIM) |
-| **Programming / Debug** | Standard Serial Wire Debug (SWD: `SWCLK` / `SWDIO` via J-Link / DAPLink / ST-Link) |
+| Core | ARM Cortex-M0+ |
+| Maximum system clock | 24 MHz |
+| External supply | 1.7–5.5 V, applied to VCC |
+| Flash / SRAM | Up to 20 KB / 3 KB, depending on order code |
+| ADC | 12-bit; nine external channels on the TSSOP-20 pinout |
+| Interfaces | USART1, SPI1, I2C, SWD |
+| Operating temperature | −40 to +85 °C |
 
-## Pinout (TSSOP-20 Package)
+## TSSOP-20 pinout
 
-```
-                       ┌───┴───┐
-      (BOOT0) PB7 / BOOT0 1│ 1   20│ PA14 (SWCLK / USART1_TX)
- (OSC_IN) PF0 / PA0       2│       │19 PA13 (SWDIO / IR_OUT)
-(OSC_OUT) PF1 / PA1       3│       │18 PA10 (USART1_RX / TIM1_CH3)
-        (Active-Low) NRST 4│ PY32F │17 PA9  (USART1_TX / TIM1_CH2 / I2C_SCL)
-                     VDD  5│ 002A  │16 PB6  (TIM1_CH3N / I2C_SCL)
-     (ADC_IN0) PA0        6│ TSSOP │15 VSS  (Ground 0V)
-     (ADC_IN1) PA1        7│  -20  │14 PB3  (TIM1_CH1N / SPI1_SCK)
-     (ADC_IN2) PA2        8│       │13 PA7  (ADC_IN7 / TIM1_CH1N / SPI1_MOSI)
-     (ADC_IN3) PA3        9│       │12 PA6  (ADC_IN6 / TIM3_CH1 / SPI1_MISO)
-     (ADC_IN4) PA4       10│       │11 PA5  (ADC_IN5 / TIM1_CH1 / SPI1_SCK)
-                       └───────┘
+```text
+              ┌──────────────────────────┐
+      VSS   1  │                          │ 20  VCC
+PA13/SWDIO  2  │                          │ 19  PB1
+PA14/SWCLK  3  │                          │ 18  PB2
+      PB3   4  │                          │ 17  PB0
+PB6/BOOT0   5  │  PY32F002AF15P          │ 16  PA7
+      PA6   6  │                          │ 15  PA4
+      PA5   7  │                          │ 14  PA3
+PF0/OSC_IN  8  │                          │ 13  PA2
+PF1/OSC_OUT 9  │                          │ 12  PA1
+ PF2/NRST  10  │                          │ 11  PA0
+              └──────────────────────────┘
 ```
 
-## Minimal Circuit & Flashing Connections
+Pin 5 is a shared **PB6 / PF4-BOOT0** lead. Pin 10 can be configured as **PF2 GPIO or NRST** through option bytes. After reset, pins 2 and 3 provide SWDIO and SWCLK respectively; leave them available for programming and debugging until firmware and option-byte behavior is established.
 
-```
-                    +1.7V to +5.5V DC (e.g. 3.3V or 5.0V Rail)
-                              │
-               ┌──────────────┴───────────────┐
-               │                              │
-         [Pin 5: VDD]                         │
-               │                        [ 10kΩ Pull-Down ]
-        [ 100nF Cap ]                         │
-               │                       [Pin 1: PB7 / BOOT0]
-         [Pin 15: VSS] ───────────────────────┼─── Common System GND
-                              │               │
-  DAPLink / J-Link / ST-Link  │               │
-  ┌─────────────────────────┐ │               │
-  │ SWCLK ──────────────────┼─┼───────────────► [Pin 20: PA14 / SWCLK]
-  │ SWDIO ──────────────────┼─┼───────────────► [Pin 19: PA13 / SWDIO]
-  │ NRST (Optional) ────────┼─┼───────────────► [Pin 4: NRST] ──[ 100nF Cap ]── GND
-  │ GND ────────────────────┼─┴───────────────► Common Ground
-  └─────────────────────────┘
-```
+## Basic power and debug connections
 
-## Comparison: PY32F002A vs STM32F030 vs ATtiny85
+- Connect **pin 20 VCC** to a supply within 1.7–5.5 V and **pin 1 VSS** to ground. Place a 100 nF ceramic bypass capacitor close to these leads.
+- Connect a compatible SWD probe's **SWDIO to pin 2**, **SWCLK to pin 3**, and ground to pin 1. If using the reset line, connect the probe's reset signal to **pin 10** while that lead is configured as NRST.
+- The BOOT0 function on pin 5 has an internal pull-down according to Puya's pin table. Check boot-mode settings before adding external strapping or reusing the lead as PB6.
+- GPIO and peripheral functions are multiplexed. Confirm the alternate-function mapping and pin electrical limits in the datasheet before assigning a signal.
 
-| Feature | Puya PY32F002A | ST STM32F030F4 | Microchip ATtiny85 |
-|---|---|---|---|
-| **Core Architecture** | 32-bit Cortex-M0+ | 32-bit Cortex-M0 | 8-bit AVR RISC |
-| **Max Clock Speed** | $24\text{ MHz} \dots 48\text{ MHz}$ | $48\text{ MHz}$ | $20\text{ MHz}$ |
-| **Flash / RAM** | $20\text{ KB} / 3\text{ KB}$ | $16\text{ KB} / 4\text{ KB}$ | $8\text{ KB} / 512\text{ B}$ |
-| **Operating Voltage** | **$1.7\text{V} \dots 5.5\text{V}$** | $2.4\text{V} \dots 3.6\text{V}$ | $2.7\text{V} \dots 5.5\text{V}$ |
-| **ADC Resolution** | 12-bit ($1.0\text{ Msps}$) | 12-bit ($1.0\ \mu\text{s}$) | 10-bit ($15\text{ ksps}$) |
-| **Typical Cost** | **$\approx \$0.10$** | $\approx \$0.45$ | $\approx \$1.10$ |
+## Source
 
-## Common mistakes
-
-- **Assuming 3.3V-only limits like STM32:** Developers accustomed to ST chips often add unnecessary 3.3V regulators. The PY32F002A runs natively at full 5.0V logic.
-- **Using outdated OpenOCD forks:** Official OpenOCD releases may not recognize Puya's custom CoreSight device IDs out-of-the-box. Use PyOCD with the `py32f0` CMSIS pack or standard DAPLink / J-Link with the `py32f0-template` configuration.
-
-## Notes
-
-- **Arduino Core:** Supported via the community **Arduino-Puya** core in the Arduino IDE and PlatformIO.
+- [Puya PY32F002A datasheet, pin configuration and pin definition table](https://download.py32.org/Datasheet/en/PY32F002A_Datasheet_V0.2.pdf)

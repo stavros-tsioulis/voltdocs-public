@@ -1,89 +1,35 @@
 ## Overview
 
-The **ESP32-C3** is a low-power, high-integration 32-bit System-on-Chip (SoC) manufactured by Espressif Systems. Powered by an open-standard **32-bit single-core RISC-V (RV32IMC)** microcontroller operating at up to **$160\text{ MHz}$**, it is designed as a pin-compatible, low-cost successor to the classic ESP8266.
+The **ESP32-C3** is a single-core, 160 MHz RISC-V microcontroller with 2.4 GHz Wi-Fi, Bluetooth 5 LE, 400 KB SRAM, and USB Serial/JTAG. This entry describes the **32-lead QFN chip** with exposed ground pad, viewed from above. It does not use a development board's header numbering. The bare ESP32-C3 needs external SPI flash; some related chip variants integrate flash inside the package.
 
-Equipped with **$400\text{ KB}$ of SRAM**, **$384\text{ KB}$ of ROM**, integrated **2.4 GHz Wi-Fi (802.11 b/g/n)**, **Bluetooth 5.0 (LE)**, and a native **USB Serial/JTAG controller**, it delivers secure connectivity (AES-128/256, RSA, ECC, and digital signatures) for budget smart home devices (ESPHome/Home Assistant, Matter).
+## QFN-32 lead map
 
-## Quick reference
+| Leads | Signals | Use |
+|---|---|---|
+| 1 | `LNA_IN` | 2.4 GHz RF path to the antenna network |
+| 2, 3 | `VDD3P3` | Main 3.3 V supply |
+| 4, 5 | `XTAL_32K_P / GPIO0`, `XTAL_32K_N / GPIO1` | Optional 32 kHz crystal, GPIO, or ADC1 channels 0–1 |
+| 6, 8 | `GPIO2`, `GPIO3` | GPIO and ADC1 channels 2–3; GPIO2 is a strapping pin |
+| 7 | `CHIP_EN` | Chip enable/reset input |
+| 9, 10, 12, 13 | `MTMS / GPIO4`, `MTDI / GPIO5`, `MTCK / GPIO6`, `MTDO / GPIO7` | JTAG or GPIO |
+| 11 | `VDD3P3_RTC` | RTC supply domain |
+| 14–16 | `GPIO8`, `GPIO9`, `GPIO10` | GPIO; GPIO8 and GPIO9 have boot-strapping roles |
+| 17 | `VDD3P3_CPU` | CPU supply domain |
+| 18 | `VDD_SPI / GPIO11` | Flash supply or configured GPIO function |
+| 19–24 | `SPIHD / GPIO12`, `SPIWP / GPIO13`, `SPICS0 / GPIO14`, `SPICLK / GPIO15`, `SPID / GPIO16`, `SPIQ / GPIO17` | SPI0/1 flash interface on the bare chip |
+| 25, 26 | `GPIO18 / USB_D-`, `GPIO19 / USB_D+` | GPIO or USB Serial/JTAG data pair |
+| 27, 28 | `U0RXD / GPIO20`, `U0TXD / GPIO21` | UART0 receive/transmit or GPIO |
+| 29, 30 | `XTAL_N`, `XTAL_P` | Main crystal oscillator connections |
+| 31, 32 | `VDDA` | Analog supply |
+| 33 | `GND` exposed pad | Ground and thermal pad beneath the package |
 
-| | |
-|---|---|
-| **CPU Core** | 32-bit Single-Core RISC-V RV32IMC processor |
-| **Max Clock Frequency** | $160\text{ MHz}$ |
-| **SRAM** | $400\text{ KB}$ |
-| **ROM** | $384\text{ KB}$ |
-| **Flash Memory** | Embedded $4\text{ MB}$ (FN4/FH4) or external SPI Flash up to $16\text{ MB}$ |
-| **Operating Voltage (`VDD`)** | 3.0 V to 3.6 V DC (3.3 V nominal) |
-| **Wireless Support** | Wi-Fi 802.11 b/g/n (up to 150 Mbps), Bluetooth 5.0 LE |
-| **On-Chip USB** | Integrated USB Serial/JTAG Controller |
-| **GPIO Count** | 22 I/O pins |
-| **ADC Channels** | 6 channels (12-bit ADC) |
-| **Package** | 32-pin QFN ($5 \times 5\text{ mm}$) / ESP32-C3 SuperMini PCB |
+Lead numbers run counterclockwise around the package in Espressif's top-view drawing. The 16-GPIO FH4X and FH4AZ variants leave leads 19–24 unbonded; check the exact orderable part before designing a PCB.
 
-## Pinout (ESP32-C3 SuperMini Development Board Layout)
+## Design notes
 
-```
-                       ┌─────────────┐
-        (GPIO0 / ADC1_0) 1│ 1   16│ 5V (Power Input)
-        (GPIO1 / ADC1_1) 2│       │15 GND
-        (GPIO2 / ADC1_2) 3│ ESP32 │14 3V3 (3.3V Output)
-        (GPIO3 / ADC1_3) 4│ -C3   │13 GPIO10
-        (GPIO4 / ADC1_4) 5│ Super │12 GPIO9 (BOOT Button)
-        (GPIO5 / ADC2_0) 6│ Mini  │11 GPIO8 (Onboard LED)
-        (GPIO6 / SDA)    7│       │10 GPIO21 (TX)
-        (GPIO7 / SCL)    8│       │9  GPIO20 (RX)
-                       └─────────────┘
-```
+- Supply the required power domains within the datasheet's **3.0–3.6 V** operating range and decouple each domain close to its pins. GPIOs are 3.3 V domain signals, not 5 V inputs.
+- The bare chip needs a suitable antenna matching path from `LNA_IN`, a main crystal, and a bootable flash connection. An ESP32-C3 module or board already includes some of these parts and exposes a different connector pinout.
+- `GPIO2`, `GPIO8`, and `GPIO9` are strapping pins. Their levels around reset affect boot behavior; check attached circuits and the datasheet's strapping table.
+- USB Serial/JTAG uses `GPIO18` and `GPIO19`; UART0 uses leads 27 and 28 by default. Pin multiplexing can assign many peripheral functions to GPIOs, subject to flash, USB, and boot restrictions.
 
-## Specifications
-
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Supply Voltage | $V_{DD}$ | 3.0 | 3.3 | 3.6 | V | DC supply |
-| Wi-Fi Peak TX Current | $I_{TX}$ | — | 290 | 350 | mA | 802.11b, $+21\text{ dBm}$ |
-| Wi-Fi RX Current | $I_{RX}$ | — | 82 | 90 | mA | 802.11g/n active |
-| Deep Sleep Current | $I_{DS}$ | — | 5 | 15 | µA | RTC timer active |
-| Light Sleep Current | $I_{LS}$ | — | 130 | — | µA | CPU paused |
-| Max Output Drive | $I_{IO}$ | -28 | — | +28 | mA | Single GPIO pin |
-
-## Example (Arduino ESP32 Core - Wi-Fi Scanner & Blinking LED)
-
-```cpp
-#include <WiFi.h>
-
-// Onboard LED on ESP32-C3 SuperMini is connected to GPIO8 (Active LOW)
-const int ledPin = 8;
-
-void setup() {
-  pinMode(ledPin, OUTPUT);
-  Serial.begin(115200);
-  
-  WiFi.mode(WIFI_STA);
-  WiFi.disconnect();
-  delay(100);
-
-  Serial.println("ESP32-C3 RISC-V Wi-Fi Scanner Ready!");
-}
-
-void loop() {
-  digitalWrite(ledPin, LOW); // LED ON
-  
-  int n = WiFi.scanNetworks();
-  Serial.printf("Found %d networks\n", n);
-  for (int i = 0; i < n; ++i) {
-    Serial.printf("%d: %s (%d dBm)\n", i + 1, WiFi.SSID(i).c_str(), WiFi.RSSI(i));
-  }
-  
-  digitalWrite(ledPin, HIGH); // LED OFF
-  delay(5000);
-}
-```
-
-## Common mistakes
-
-- **Holding GPIO9 LOW during boot:** GPIO9 is a strapping pin on the ESP32-C3. If held LOW during power-up or reset, the chip enters SPI flash download mode instead of booting normal user firmware.
-- **Driving 5V signals directly into GPIOs:** Unlike older AVR microcontrollers, ESP32-C3 GPIO pins are **NOT 5V tolerant**. Exceeding 3.6V on any I/O pin damages the chip.
-
-## Notes
-
-- **ESP32-C3 vs ESP8266 vs ESP32-S3:** ESP32-C3 is a single-core 160MHz RISC-V MCU with Wi-Fi + BLE 5; ESP8266 is an older 80MHz Tensilica MCU with Wi-Fi only; ESP32-S3 is a dual-core 240MHz Xtensa LX7 MCU with vector instructions for AI.
+See the [Espressif ESP32-C3 series datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf) for the package drawing, variant comparison, power scheme, and PCB recommendations.

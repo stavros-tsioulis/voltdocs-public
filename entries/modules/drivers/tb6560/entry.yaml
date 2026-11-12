@@ -5,25 +5,25 @@ category: drivers/stepper
 tags: [tb6560, tb6560ahq, tb6560afg, stepper, driver, microstepping, cnc, toshiba, high-power]
 status: published
 summary: >-
-  Toshiba TB6560 bipolar stepper motor driver IC and industrial breakout module providing 4.5V to 34V DC supply, up to 3.5A peak current, optocoupler-isolated inputs, and excitation modes down to 1/16 microstepping.
+  Toshiba TB6560AHQ bipolar stepper driver in HZIP-25, with 4.5–34 V motor supply, 4.5–5.5 V logic supply, and up to 3.5 A peak output current per phase. The bare IC has logic inputs; isolation depends on the breakout board.
 updatedAt: "2026-09-04"
 fields:
   manufacturer: Toshiba
   ic_part_numbers: [TB6560AHQ, TB6560AFG, TB6560]
-  package: 25-pin HZIP (ZIP-25 with fin) / 64-pin HQFP / CNC Breakout Box Module
+  package: 25-pin HZIP (TB6560AHQ pinout shown); TB6560AFG uses a different 64-pin HQFP pinout
   load_voltage_min_v: 4.5
   load_voltage_max_v: 34.0
   logic_voltage_min_v: 4.5
   logic_voltage_max_v: 5.5
   continuous_current_per_phase_a: 3.0
-  peak_output_current_a: 3.5
+  peak_output_current_a: 3.5 (TB6560AHQ only; TB6560AFG is 2.5 A)
   microstep_resolutions: [1/1 (2-phase), 1/2 (1-2 phase), 1/4 (W1-2 phase), 1/8 (2W1-2 phase), 1/16 (4W1-2 phase)]
   decay_modes: [0% (Fast decay), 25%, 50%, 100% (Slow decay)]
   torque_dac_scaling: [100%, 75%, 50%, 20%]
   rds_on_mohm: 600
   operating_temp_min_c: -30
   operating_temp_max_c: 85
-  interfaces: [Optocoupled CLK/CW/EN Inputs, DIP Switch Mode Configuration]
+  interfaces: [CLK step input, CW/CCW direction input, ENABLE, RESET, logic mode inputs]
 highlights:
   - load_voltage_min_v
   - load_voltage_max_v
@@ -47,7 +47,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://toshiba.semicon-storage.com/info/TB6560AHQ_datasheet_en_20141001.pdf" }
+    location: { type: external, url: "https://dosya.motorobit.com/pdf/TB6560AHQ.pdf" }
   - id: product-page
     kind: reference
-    location: { type: external, url: "https://toshiba.semicon-storage.com" }
+    location: { type: external, url: "https://toshiba.semicon-storage.com/eu/semiconductor/product/general-purpose-logic-ics/detail.TB6560AHQ.html" }

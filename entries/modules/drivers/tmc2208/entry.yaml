@@ -1,6 +1,6 @@
 id: driver.stepper.tmc2208
 revision: "1.0"
-title: TMC2208 — Ultra-Silent Stepper Motor Driver IC / Module
+title: TMC2208 — Quiet Stepper Motor Driver IC
 category: drivers/stepper
 tags: [tmc2208, tmc2208-la, trinamic, stepper-driver, stealthchop2, spreadcycle, silentstepstick, 3d-printer, silent-driver, uart]
 status: published
@@ -10,14 +10,14 @@ updatedAt: "2026-08-09"
 fields:
   manufacturer: Trinamic / Analog Devices
   ic_part_numbers: [TMC2208, TMC2208-LA, SilentStepStick TMC2208]
-  package: 28-pin QFN (5 x 5 mm) / StepStick Breakout Module
+  package: 28-pin QFN (5 × 5 mm) with exposed ground pad; carrier connectors vary by board
   motor_supply_voltage_min_v: 4.75
   motor_supply_voltage_max_v: 36.0
   logic_supply_voltage_min_v: 3.0
   logic_supply_voltage_max_v: 5.25
   phase_current_rms_a: 1.2
   phase_current_peak_a: 2.0
-  microstep_native_resolutions: [1/1, 1/2, 1/4, 1/8, 1/16]
+  microstep_native_resolutions: [1/2, 1/4, 1/8, 1/16 via MS1/MS2; additional resolutions via UART]
   microstep_interpolated_resolution: 1/256 (MicroPlyer)
   operating_modes: [StealthChop2 (Silent), SpreadCycle (Dynamic Power)]
   operating_temp_min_c: -40
@@ -38,7 +38,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2202_TMC2208_TMC2224_datasheet_rev1.08.pdf" }
+    location: { type: external, url: "https://www.analog.com/media/en/technical-documentation/data-sheets/TMC2202_TMC2208_TMC2224_datasheet_rev1.14.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.analog.com/en/products/tmc2208.html" }

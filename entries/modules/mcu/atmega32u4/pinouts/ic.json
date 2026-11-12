@@ -4,311 +4,311 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "PE6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "description": "GPIO port PE6. External interrupt 6 / analog comparator input."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "UVCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "USB pad regulator input supply."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
+      "name": "D-",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "description": "USB full-speed data D-; use 22 \u03a9 series resistor."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
+      "name": "D+",
+      "type": "bus",
       "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "description": "USB full-speed data D+; use 22 \u03a9 series resistor."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "UGND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "USB pad ground."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "UCAP",
+      "type": "power",
+      "direction": "power-out",
+      "description": "USB regulator output; connect 1 \u00b5F capacitor to ground."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "VBUS",
+      "type": "analog",
+      "direction": "input",
+      "description": "USB VBUS monitor input."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "PB0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "description": "GPIO port PB0. SPI slave select."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "PB1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "description": "GPIO port PB1. SPI clock."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "PB2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "description": "GPIO port PB2. SPI MOSI."
     },
     {
       "id": "11",
-      "name": "Pin 11",
+      "name": "PB3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "description": "GPIO port PB3. SPI MISO."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "PB7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "description": "GPIO port PB7. See datasheet for peripheral alternate functions."
     },
     {
       "id": "13",
-      "name": "Pin 13",
+      "name": "RESET",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "direction": "input",
+      "description": "Active-low hardware reset."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Digital supply input."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
     },
     {
       "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "name": "XTAL2",
+      "type": "clock",
+      "direction": "output",
+      "description": "Crystal oscillator output."
     },
     {
       "id": "17",
-      "name": "Pin 17",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "name": "XTAL1",
+      "type": "clock",
+      "direction": "input",
+      "description": "Crystal oscillator input."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "PD0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "description": "GPIO port PD0. I2C/TWI SCL."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "PD1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "description": "GPIO port PD1. I2C/TWI SDA."
     },
     {
       "id": "20",
-      "name": "Pin 20",
+      "name": "PD2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "description": "GPIO port PD2. USART1 RXD."
     },
     {
       "id": "21",
-      "name": "Pin 21",
+      "name": "PD3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "description": "GPIO port PD3. USART1 TXD."
     },
     {
       "id": "22",
-      "name": "Pin 22",
+      "name": "PD5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "description": "GPIO port PD5. See datasheet for peripheral alternate functions."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "name": "AVCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Analog/ADC supply; connect to VCC with appropriate filtering."
     },
     {
       "id": "25",
-      "name": "Pin 25",
+      "name": "PD4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "description": "GPIO port PD4. ADC8 / timer input."
     },
     {
       "id": "26",
-      "name": "Pin 26",
+      "name": "PD6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "description": "GPIO port PD6. ADC9 / timer output."
     },
     {
       "id": "27",
-      "name": "Pin 27",
+      "name": "PD7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "description": "GPIO port PD7. ADC10 / timer output."
     },
     {
       "id": "28",
-      "name": "Pin 28",
+      "name": "PB4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "description": "GPIO port PB4. ADC11."
     },
     {
       "id": "29",
-      "name": "Pin 29",
+      "name": "PB5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "description": "GPIO port PB5. ADC12."
     },
     {
       "id": "30",
-      "name": "Pin 30",
+      "name": "PB6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "description": "GPIO port PB6. ADC13."
     },
     {
       "id": "31",
-      "name": "Pin 31",
+      "name": "PC6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 31"
+      "description": "GPIO port PC6. See datasheet for peripheral alternate functions."
     },
     {
       "id": "32",
-      "name": "Pin 32",
+      "name": "PC7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 32"
+      "description": "GPIO port PC7. See datasheet for peripheral alternate functions."
     },
     {
       "id": "33",
-      "name": "Pin 33",
+      "name": "PE2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 33"
+      "description": "GPIO port PE2. Hardware boot (HWB) input."
     },
     {
       "id": "34",
-      "name": "Pin 34",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 34"
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Digital supply input."
     },
     {
       "id": "35",
-      "name": "Pin 35",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 35"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
     },
     {
       "id": "36",
-      "name": "Pin 36",
+      "name": "PF7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 36"
+      "description": "GPIO port PF7. See datasheet for peripheral alternate functions."
     },
     {
       "id": "37",
-      "name": "Pin 37",
+      "name": "PF6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 37"
+      "description": "GPIO port PF6. See datasheet for peripheral alternate functions."
     },
     {
       "id": "38",
-      "name": "Pin 38",
+      "name": "PF5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 38"
+      "description": "GPIO port PF5. See datasheet for peripheral alternate functions."
     },
     {
       "id": "39",
-      "name": "Pin 39",
+      "name": "PF4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 39"
+      "description": "GPIO port PF4. See datasheet for peripheral alternate functions."
     },
     {
       "id": "40",
-      "name": "Pin 40",
+      "name": "PF1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 40"
+      "description": "GPIO port PF1. See datasheet for peripheral alternate functions."
     },
     {
       "id": "41",
-      "name": "Pin 41",
+      "name": "PF0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 41"
+      "description": "GPIO port PF0. See datasheet for peripheral alternate functions."
     },
     {
       "id": "42",
-      "name": "Pin 42",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 42"
+      "name": "AREF",
+      "type": "analog",
+      "direction": "input",
+      "description": "ADC external reference input."
     },
     {
       "id": "43",
-      "name": "Pin 43",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 43"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference."
     },
     {
       "id": "44",
-      "name": "Pin 44",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 44"
+      "name": "AVCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Analog/ADC supply; connect to VCC with appropriate filtering."
     }
   ],
   "layout": {
@@ -341,31 +341,32 @@
         "22"
       ],
       "right": [
-        "23",
-        "24",
-        "25",
-        "26",
-        "27",
-        "28",
-        "29",
-        "30",
-        "31",
+        "33",
         "32",
-        "33"
+        "31",
+        "30",
+        "29",
+        "28",
+        "27",
+        "26",
+        "25",
+        "24",
+        "23"
       ],
       "top": [
-        "34",
-        "35",
-        "36",
-        "37",
-        "38",
-        "39",
-        "40",
-        "41",
-        "42",
+        "44",
         "43",
-        "44"
+        "42",
+        "41",
+        "40",
+        "39",
+        "38",
+        "37",
+        "36",
+        "35",
+        "34"
       ]
-    }
+    },
+    "label": "ATmega32U4 44-pin TQFP/QFN, top view"
   }
 }

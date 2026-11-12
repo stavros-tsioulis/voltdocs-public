@@ -1,25 +1,25 @@
 id: mcu.arm.py32f002a
 revision: "1.0"
-title: PY32F002A — Sub-$0.10 32-Bit ARM Cortex-M0+ Microcontroller (Wide 1.7V–5.5V)
+title: PY32F002A — 20 KB Cortex-M0+ Microcontroller
 category: mcu/arm
-tags: [py32f002a, py32, arm, cortex-m0+, puya, 32-bit, ultra-low-cost, 5v-tolerant, tssop-20, sop-8, swd]
+tags: [py32f002a, py32, arm, cortex-m0+, puya, 32-bit, tssop-20, sop-8, swd]
 status: published
 summary: >-
-  Puya Semiconductor sub-$0.10 32-bit ARM Cortex-M0+ microcontroller with 20KB Flash, 3KB SRAM, 12-bit 1Msps ADC, wide 1.7V to 5.5V supply voltage operating window, and hardware I2C/SPI/USART.
+  Puya Cortex-M0+ microcontroller with up to 20 KB Flash, 3 KB SRAM, a 12-bit ADC, 1.7–5.5 V supply range, and USART, SPI, and I2C interfaces. The pinout shown is for the TSSOP-20 PY32F002AF15P.
 updatedAt: "2026-08-25"
 fields:
   manufacturer: Puya Semiconductor
   ic_part_numbers: [PY32F002AL15S6TU, PY32F002AW15U6TR, PY32F002AF15P6TU]
-  package: 20-pin TSSOP (TSSOP-20) / SOP-8 / SOP-16 / QFN-20
+  package: TSSOP-20 pinout shown; SOP-8, SOP-16, QFN-16, and QFN-20 variants have different pin assignments
   core: ARM 32-bit Cortex-M0+
-  max_clock_speed_mhz: 24 (Internal RC / up to 48MHz PLL)
+  max_clock_speed_mhz: 24
   flash_memory_kb: 20
   sram_memory_kb: 3
   operating_voltage_min_v: 1.7
   operating_voltage_max_v: 5.5
-  gpio_count: 18 (TSSOP-20) / 6 (SOP-8)
-  adc_channels: 9 (12-bit resolution, 1.0 Msps)
-  timers: 4 (1x 16-bit advanced motor-control timer, 1x GP timer, 1x LPTIM, 1x SysTick)
+  gpio_count: 18 (TSSOP-20, including shared debug/reset pins)
+  adc_channels: 9 (12-bit, TSSOP-20)
+  timers: TIM1, LPTIM, SysTick, and independent watchdog
   interfaces: [1x USART, 1x SPI, 1x I2C, SWD Debug]
   operating_temp_min_c: -40
   operating_temp_max_c: 85
@@ -44,7 +44,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.puyasemi.com/uploadfiles/2023/02/PY32F002A_Datasheet_V1.1_EN.pdf" }
+    location: { type: external, url: "https://download.py32.org/Datasheet/en/PY32F002A_Datasheet_V0.2.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.puyasemi.com/cpzx1/info_267_itemid_1084.html" }

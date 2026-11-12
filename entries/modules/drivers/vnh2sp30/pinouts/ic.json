@@ -4,213 +4,234 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "OUTA",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor output A; connect to the motor terminal."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Not connected internally; leave open."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor and bridge supply input, 5.5\u201316 V operating range."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Not connected internally; leave open."
     },
     {
       "id": "5",
-      "name": "Pin 5",
+      "name": "INA",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "direction": "input",
+      "description": "Bridge direction/brake logic input A."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "ENA/DIAGA",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "description": "External pull-up enables this bridge leg; device pulls low to indicate a fault."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Not connected internally; leave open."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "PWM",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "direction": "input",
+      "description": "PWM input controlling the low-side switches; up to 20 kHz."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "CS",
+      "type": "analog",
+      "direction": "output",
+      "description": "Current-sense output sources current proportional to motor current."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "ENB/DIAGB",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "description": "External pull-up enables this bridge leg; device pulls low to indicate a fault."
     },
     {
       "id": "11",
-      "name": "Pin 11",
+      "name": "INB",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "direction": "input",
+      "description": "Bridge direction/brake logic input B."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Not connected internally; leave open."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor and bridge supply input, 5.5\u201316 V operating range."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Not connected internally; leave open."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "OUTB",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor output B; connect to the motor terminal."
     },
     {
       "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "name": "OUTB",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor output B; connect to the motor terminal."
     },
     {
       "id": "17",
-      "name": "Pin 17",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Not connected internally; leave open."
     },
     {
       "id": "18",
-      "name": "Pin 18",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "name": "GNDB",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power ground; connect GNDA and GNDB together externally."
     },
     {
       "id": "19",
-      "name": "Pin 19",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "name": "GNDB",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power ground; connect GNDA and GNDB together externally."
     },
     {
       "id": "20",
-      "name": "Pin 20",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "name": "GNDB",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power ground; connect GNDA and GNDB together externally."
     },
     {
       "id": "21",
-      "name": "Pin 21",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 21"
+      "name": "OUTB",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor output B; connect to the motor terminal."
     },
     {
       "id": "22",
-      "name": "Pin 22",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 22"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Not connected internally; leave open."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 23"
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor and bridge supply input, 5.5\u201316 V operating range."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 24"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Not connected internally; leave open."
     },
     {
       "id": "25",
-      "name": "Pin 25",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 25"
+      "name": "OUTA",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor output A; connect to the motor terminal."
     },
     {
       "id": "26",
-      "name": "Pin 26",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 26"
+      "name": "GNDA",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power ground; connect GNDA and GNDB together externally."
     },
     {
       "id": "27",
-      "name": "Pin 27",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 27"
+      "name": "GNDA",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power ground; connect GNDA and GNDB together externally."
     },
     {
       "id": "28",
-      "name": "Pin 28",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 28"
+      "name": "GNDA",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Power ground; connect GNDA and GNDB together externally."
     },
     {
       "id": "29",
-      "name": "Pin 29",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 29"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Not connected internally; leave open."
     },
     {
       "id": "30",
-      "name": "Pin 30",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 30"
+      "name": "OUTA",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Motor output A; connect to the motor terminal."
+    },
+    {
+      "id": "SLUG1",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Exposed supply heat slug; electrically VCC."
+    },
+    {
+      "id": "SLUG2",
+      "name": "OUTB",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Exposed motor-B heat slug; electrically OUTB."
+    },
+    {
+      "id": "SLUG3",
+      "name": "OUTA",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Exposed motor-A heat slug; electrically OUTA."
     }
   ],
   "layout": {
@@ -250,6 +271,7 @@
         "17",
         "16"
       ]
-    }
+    },
+    "label": "VNH2SP30 MultiPowerSO-30"
   }
 }

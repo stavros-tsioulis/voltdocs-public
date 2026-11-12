@@ -4,143 +4,143 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "PB7/PB8",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "description": "Shared package lead for PB7 and PB8; select compatible functions and never drive the bonded ports against each other."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "PB9/PC14",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "description": "Shared package lead for PB9 and PC14/OSC32_IN; PC14 may serve as the 32 kHz oscillator input."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "PC15",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "description": "PC15/OSC32_OUT GPIO or 32 kHz oscillator output; limited drive capability."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "VDD/VDDA",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Combined digital and analog 2.0–3.6 V supply; bypass close to the package."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "VSS/VSSA",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Combined digital and analog ground return."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "NRST",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "direction": "input",
+      "description": "Active-low reset input with embedded weak pull-up."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
+      "name": "PA0",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "description": "GPIO or ADC_IN0; also supports SPI2_SCK and USART2_CTS."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
+      "name": "PA1",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "description": "GPIO or ADC_IN1; also supports SPI1_SCK and USART2_RTS."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
+      "name": "PA2",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "description": "GPIO or ADC_IN2; also supports USART2_TX and SPI1_MOSI."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
+      "name": "PA3",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "description": "GPIO or ADC_IN3; also supports USART2_RX and SPI2_MISO."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
+      "name": "PA4",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "description": "GPIO or ADC_IN4; also supports SPI1_NSS and TIM14_CH1."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
+      "name": "PA5",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "description": "GPIO or ADC_IN5; also supports SPI1_SCK."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
+      "name": "PA6",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "description": "GPIO or ADC_IN6; also supports SPI1_MISO, TIM3_CH1, and TIM16_CH1."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
+      "name": "PA7",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "description": "GPIO or ADC_IN7; also supports SPI1_MOSI, TIM3_CH2, and TIM1_CH1N."
     },
     {
       "id": "15",
-      "name": "Pin 15",
+      "name": "PB0/PB1/PB2/PA8",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "description": "Shared package lead for PB0, PB1, PB2 and PA8; functions include ADC_IN8–10 and TIM1_CH1."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "PA11[PA9]",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "description": "PA11 package lead; PA9 can be remapped here by SYSCFG. Supports TIM1_CH4 and USART1_CTS."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "PA12[PA10]",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 17"
+      "description": "PA12 package lead; PA10 can be remapped here by SYSCFG. Supports USART1_RTS and TIM1_ETR."
     },
     {
       "id": "18",
-      "name": "Pin 18",
+      "name": "PA13",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 18"
+      "description": "Serial-wire debug data SWDIO at reset; also GPIO or ADC_IN17."
     },
     {
       "id": "19",
-      "name": "Pin 19",
+      "name": "PA14/PA15",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 19"
+      "description": "Shared lead for PA14-BOOT0 and PA15; SWCLK is on PA14 at reset."
     },
     {
       "id": "20",
-      "name": "Pin 20",
+      "name": "PB3/PB4/PB5/PB6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 20"
+      "description": "Shared package lead for PB3, PB4, PB5, and PB6; choose one compatible alternate function."
     }
   ],
   "layout": {
@@ -170,6 +170,7 @@
         "12",
         "11"
       ]
-    }
+    },
+    "label": "STM32G030F6P6 TSSOP-20"
   }
 }
