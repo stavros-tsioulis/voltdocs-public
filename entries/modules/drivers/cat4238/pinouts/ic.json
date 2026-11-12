@@ -5,37 +5,37 @@
     {
       "id": "1",
       "name": "SW",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin SW"
+      "type": "other",
+      "direction": "output",
+      "description": "Internal boost power-switch drain; connect to the inductor and rectifier diode switching node."
     },
     {
       "id": "2",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference; connect to the ground plane."
     },
     {
       "id": "3",
       "name": "FB",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "LED current feedback input; connect to the last LED cathode and current-setting resistor."
     },
     {
       "id": "4",
       "name": "SHDN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SHDN"
+      "description": "Active-low shutdown input; drive high to enable the LED driver or apply PWM for dimming."
     },
     {
       "id": "5",
       "name": "VIN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VIN"
+      "description": "Input supply voltage for the boost driver; bypass to ground near the pin."
     }
   ],
   "layout": {

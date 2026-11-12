@@ -1,13 +1,29 @@
 id: passives.fuses.mini-blade-fuse-15a
 revision: "1.0.0"
-title: "Mini blade fuse 15A (APM/ATM)"
+title: "Littelfuse MINI 297 — 15 A Blade Fuse"
 category: passives/fuses
-status: draft
-summary: "Compact mini blade fuse used in modern vehicle fuse boxes and 12V hobby builds."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Blue Littelfuse 297-series MINI automotive blade fuse, 15 A at 32 V DC with a 1 kA interrupting rating at 32 V DC."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Littelfuse
+  part_number: 0297015 (packaging suffix varies)
+  device_type: automotive MINI blade fuse
+  rated_current_a: 15
+  rated_voltage_vdc: 32
+  interrupt_rating_a_at_32vdc: 1000
+  housing_color: blue
+highlights:
+  - rated_current_a
+  - rated_voltage_vdc
+  - interrupt_rating_a_at_32vdc
+  - housing_color
 body: index.md
 pinouts:
   - id: ic
+    title: Nonpolarized blade terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1" }

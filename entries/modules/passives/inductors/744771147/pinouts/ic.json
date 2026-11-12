@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "1",
+      "name": "WINDING START",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "Terminal at the dot-marked start of the single winding; connect into the converter or filter path."
     },
     {
       "id": "2",
-      "name": "2",
+      "name": "WINDING END",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "Opposite terminal of the same winding; completes the series inductor path."
     }
   ],
   "layout": {
@@ -26,6 +26,7 @@
       "right": [
         "2"
       ]
-    }
+    },
+    "label": "Two-terminal single winding"
   }
 }

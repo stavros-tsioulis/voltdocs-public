@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "1",
+      "name": "BEAD END A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "First nonpolarized termination; connect to one side of the rail or line being filtered."
     },
     {
       "id": "2",
-      "name": "2",
+      "name": "BEAD END B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "Second nonpolarized termination; completes the series path through the bead."
     }
   ],
   "layout": {
@@ -26,6 +26,7 @@
       "right": [
         "2"
       ]
-    }
+    },
+    "label": "Two-terminal passive component"
   }
 }

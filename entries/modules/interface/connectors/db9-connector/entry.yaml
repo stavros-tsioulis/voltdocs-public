@@ -1,13 +1,24 @@
 id: interface.connectors.db9-connector
 revision: "1.0.0"
-title: "DB9 connector"
+title: "DE-9 (DB9) — RS-232 DTE Connector"
 category: interface/connectors
-status: draft
-summary: "Still used for RS-232 serial interfacing with older equipment and CNC controllers."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Nine-contact DE-9 D-sub connector; the documented pinout is the conventional RS-232 DTE assignment, while other protocols can reuse the same shell."
+updatedAt: "2026-11-10"
+fields:
+  connector_family: D-sub
+  contact_count: 9
+  documented_interface: RS-232 DTE
+  shell_connection: separate from signal ground
+highlights:
+  - contact_count
+  - documented_interface
 body: index.md
 pinouts:
   - id: ic
+    title: Conventional RS-232 DTE signals
     path: pinouts/ic.json
+assets:
+  - id: interface_reference
+    kind: datasheet
+    location: { type: external, url: "https://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_UT232R-500.pdf" }

@@ -1,59 +1,49 @@
 ## Overview
 
-The **MBI6001** (MBI6001-N1N) is an offline high-voltage constant-current LED driver IC manufactured by Macroblock. Designed specifically for mains-powered LED lighting fixtures (such as GU10/E27 LED bulbs, T8 LED tubes, downlights, and architectural LED strips), it operates directly from rectified AC mains power.
+The **MBI6001N2N** is a transformerless constant-current driver for a series LED string connected to **200–260 V AC mains**. The manufacturer specifies about **16 mA average LED current** and an LED-string voltage up to **140 V** at 220 V AC. It is a 14-pin DIP device; the LED current is a train of pulses whose peak and duty are adjusted by external resistors.
 
-Handling input DC voltages up to **$500\text{ Volts}$** (from rectified $85\text{V} \dots 265\text{V}$ AC mains), the MBI6001 delivers constant current outputs up to **$350\text{ mA}$** with high electrical efficiency ($> 90\%$). Output current is set precisely using an external current sense resistor ($R_{EXT}$).
+The circuit is **not isolated from mains**. Its LED outputs and control pins must be treated as live. Macroblock's application circuit explicitly has no earth-ground pin.
 
 ## Quick reference
 
-| | |
+| Parameter | Value |
 |---|---|
-| **Input DC Voltage Limit (`HV`)**| Up to $500\text{ V}$ DC |
-| **AC Mains Input Range** | $85\text{ V}$ to $265\text{ V}$ AC (50/60 Hz) |
-| **Output Current Capability** | Adjustable up to $350\text{ mA}$ (Set by external resistor $R_{EXT}$) |
-| **System Efficiency** | $> 90\%$ typical |
-| **Protection Features** | Thermal Foldback, Open-LED Protection, Short-LED Protection |
-| **Dimming** | Compatible with TRIAC line-voltage dimmers and PWM dimming inputs |
-| **Package** | 8-pin SOP / DIP-8 |
+| Part / package | MBI6001N2N, 14-pin DIP |
+| Specified AC input | 200–260 V RMS, 220 V nominal |
+| Typical average LED current | 16 mA at the datasheet's 220 V test condition |
+| LED-string voltage | 2–140 V in the electrical-characteristics table |
+| Operating ambient temperature | −20 to +50 °C |
+| Absolute maximum AC transient | 400 V; stress rating, not normal operation |
 
-## Pinout (SOP-8 Package)
+## Pinout (DIP-14, top view)
 
+```text
+             ┌───────────────┐
+    AC IN~   │ 1          14 │ AC IN~
+        PC   │ 2          13 │ NC
+      OUT+   │ 3          12 │ V−
+        DA   │ 4          11 │ NC
+        NC   │ 5          10 │ HV
+      OUT−   │ 6           9 │ HV
+        NC   │ 7           8 │ HV
+             └───────────────┘
 ```
-             ┌───┴───┐
-        GND 1│ 1   8 │ HV (High Voltage Input up to 500V)
-       REXT 2│       │ 7 NC
-        PWM 3│MBI6001│ 6 DRAIN (Internal Power MOSFET Drain)
-       VDD  4│       │ 5 CS (Current Sense Input)
-             └───────┘
-```
 
-| Pin | Name | Type | Description |
-|---|---|---|---|
-| 1 | `GND` | Power | Ground reference (0 V) |
-| 2 | `REXT` | Input | Constant Current Programming Pin (Connect resistor $R_{EXT}$ to GND) |
-| 3 | `PWM` | Input | PWM Dimming Control Input (Pull HIGH for 100% brightness) |
-| 4 | `VDD` | Power | Internal Low Voltage Supply Output |
-| 5 | `CS` | Input | Peak Current Sense Input |
-| 6 | `DRAIN` | Output | Internal High-Voltage Power MOSFET Drain Connection |
-| 7 | `NC` | Unused | No Connection (High-voltage clearance pin) |
-| 8 | `HV` | Power | High-Voltage Rectified DC Input (+100V to +500V DC) |
+| Pin | Name | Function |
+|---|---|---|
+| 1, 14 | `AC IN~` | Two AC mains input terminals. |
+| 2 | `PC` | Adjusts peak current with an external resistor to `V−`. |
+| 3, 6 | `OUT+`, `OUT−` | LED-string anode and cathode connections. |
+| 4 | `DA` | Adjusts duty and average current with an external resistor to `OUT−`. |
+| 5, 7, 11, 13 | `NC` | No connection. |
+| 8–10 | `HV` | Internal high-voltage pins; retain clearance and prevent contact. |
+| 12 | `V−` | Internal low reference for the peak-current network, not protective earth. |
 
-## Output Current Formula
+## Application notes
 
-The output constant current ($I_{OUT}$) is programmed via external resistor $R_{EXT}$ connected to Pin 2:
+- Use the manufacturer's typical circuit for the mains, LED string, and the `DA`/`PC` resistor networks. `DA` controls average output current, while `PC` adjusts pulse peak current. The datasheet does not give a simple universal resistor-to-current formula.
+- The specified 16 mA is conditional. Macroblock notes that output current varies with LED-string voltage and with AC line voltage; a 220 V design cannot be assumed to deliver the same current throughout 200–260 V.
+- Verify LED peak-current tolerance as well as average current. The output is pulsed, and the manufacturer recommends LEDs rated for the resulting peak forward current.
+- Provide a fully insulated enclosure and suitable mains-rated parts and spacing. There is no safe ground-referenced breadboard connection for this non-isolated circuit.
 
-$$ I_{OUT} = \frac{V_{REXT}}{R_{EXT}} \times K_I \approx \frac{1.20\text{V}}{R_{EXT}} \times 250 $$
-
-## Safety & High-Voltage Warning
-
-> [!CAUTION]
-> High Voltage Danger!
-> Circuits utilizing the MBI6001 connect directly to non-isolated **$120\text{V} / 230\text{V}$ AC Mains voltage**. Touching any portion of the PCB while powered poses severe electrical shock hazards. Always use an isolation transformer and protective enclosures during testing.
-
-## Common mistakes
-
-- **Omitting input EMI filter and surge varistor:** Rectified mains spikes easily exceed $500\text{V}$ during power-on transients. Always include a MOV (metal oxide varistor) and EMI choke at the AC input.
-
-## Notes
-
-- **MBI6001 vs HV9910:** MBI6001 incorporates internal thermal foldback protection that automatically reduces current if the LED heatsink temperature exceeds safe thresholds.
+Source: [Macroblock MBI6001N2N preliminary datasheet](https://www.ic72.com/pdf_file/m/539487.pdf).

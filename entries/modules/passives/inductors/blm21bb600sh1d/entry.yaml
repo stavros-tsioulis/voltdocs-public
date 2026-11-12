@@ -1,13 +1,30 @@
 id: passives.inductors.blm21bb600sh1d
 revision: "1.0.0"
-title: "BLM21BB600SH1D"
+title: "Murata BLM21BB600SH1D — 60 Ω Ferrite Bead"
 category: passives/inductors
-status: draft
-summary: "Low-DCR EMI suppression bead popular for filtering power supply lines without significant voltage drop."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Murata 0805 automotive chip ferrite bead for high-speed signal-line EMI suppression: 60 Ω ±25% at 100 MHz, 800 mA rated current at 125 °C, and 0.13 Ω maximum initial DC resistance."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Murata
+  part_number: BLM21BB600SH1D
+  device_type: chip ferrite bead
+  impedance_ohm_at_100mhz: 60
+  impedance_tolerance_percent: 25
+  rated_current_ma_at_125c: 800
+  dc_resistance_ohm_max_initial: 0.13
+  package: 0805 2012 metric
+highlights:
+  - impedance_ohm_at_100mhz
+  - rated_current_ma_at_125c
+  - dc_resistance_ohm_max_initial
+  - package
 body: index.md
 pinouts:
   - id: ic
+    title: Two-terminal ferrite bead
     path: pinouts/ic.json
+assets:
+  - id: specification
+    kind: datasheet
+    location: { type: external, url: "https://www.murata.com/products/productdata/8796740354078/QNFA9102.pdf" }

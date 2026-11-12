@@ -5,170 +5,198 @@
     {
       "id": "1",
       "name": "VSS",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin VSS"
+      "description": "Logic and LED-current ground return."
     },
     {
       "id": "2",
-      "name": "VDD",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VDD"
+      "name": "COM0/AD",
+      "type": "digital",
+      "direction": "output",
+      "description": "Active-low display common 0; also drives the address-source signal during reset and key scan."
     },
     {
       "id": "3",
-      "name": "ROW0",
+      "name": "COM1/KS0",
       "type": "digital",
       "direction": "output",
-      "description": "Pin ROW0"
+      "description": "Active-low display common 1; active-high key-scan source during key scanning."
     },
     {
       "id": "4",
-      "name": "ROW1",
+      "name": "COM2/KS1",
       "type": "digital",
       "direction": "output",
-      "description": "Pin ROW1"
+      "description": "Active-low display common 2; active-high key-scan source during key scanning."
     },
     {
       "id": "5",
-      "name": "ROW2",
+      "name": "COM3/KS2",
       "type": "digital",
       "direction": "output",
-      "description": "Pin ROW2"
+      "description": "Active-low display common 3; active-high key-scan source during key scanning."
     },
     {
       "id": "6",
-      "name": "ROW3",
+      "name": "COM4",
       "type": "digital",
       "direction": "output",
-      "description": "Pin ROW3"
+      "description": "Active-low display common 4 for the multiplexed LED matrix."
     },
     {
       "id": "7",
-      "name": "ROW4",
+      "name": "COM5",
       "type": "digital",
       "direction": "output",
-      "description": "Pin ROW4"
+      "description": "Active-low display common 5 for the multiplexed LED matrix."
     },
     {
       "id": "8",
-      "name": "ROW5",
+      "name": "COM6",
       "type": "digital",
       "direction": "output",
-      "description": "Pin ROW5"
+      "description": "Active-low display common 6 for the multiplexed LED matrix."
     },
     {
       "id": "9",
-      "name": "ROW6",
+      "name": "COM7",
       "type": "digital",
       "direction": "output",
-      "description": "Pin ROW6"
+      "description": "Active-low display common 7 for the multiplexed LED matrix."
     },
     {
       "id": "10",
-      "name": "ROW7",
+      "name": "ROW15/K13/INT",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin ROW7"
+      "direction": "bidirectional",
+      "description": "ROW15 active-high LED row or K13 key-scan input; configurable interrupt output."
     },
     {
       "id": "11",
-      "name": "ROW8",
+      "name": "ROW14/K12",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin ROW8"
+      "direction": "bidirectional",
+      "description": "ROW14 active-high LED row output; K12 key-scan input during scanning."
     },
     {
       "id": "12",
-      "name": "ROW9",
+      "name": "ROW13/K11",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin ROW9"
+      "direction": "bidirectional",
+      "description": "ROW13 active-high LED row output; K11 key-scan input during scanning."
     },
     {
       "id": "13",
-      "name": "ROW10",
+      "name": "ROW12/K10",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin ROW10"
+      "direction": "bidirectional",
+      "description": "ROW12 active-high LED row output; K10 key-scan input during scanning."
     },
     {
       "id": "14",
-      "name": "ROW11",
+      "name": "ROW11/K9",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin ROW11"
+      "direction": "bidirectional",
+      "description": "ROW11 active-high LED row output; K9 key-scan input during scanning."
     },
     {
       "id": "15",
-      "name": "ROW12",
+      "name": "ROW10/K8",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin ROW12"
+      "direction": "bidirectional",
+      "description": "ROW10 active-high LED row output; K8 key-scan input during scanning."
     },
     {
       "id": "16",
-      "name": "ROW13",
+      "name": "ROW9/K7",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin ROW13"
+      "direction": "bidirectional",
+      "description": "ROW9 active-high LED row output; K7 key-scan input during scanning."
     },
     {
       "id": "17",
-      "name": "ROW14",
+      "name": "ROW8/K6",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin ROW14"
+      "direction": "bidirectional",
+      "description": "ROW8 active-high LED row output; K6 key-scan input during scanning."
     },
     {
       "id": "18",
-      "name": "ROW15",
+      "name": "ROW7/K5",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin ROW15"
+      "direction": "bidirectional",
+      "description": "ROW7 active-high LED row output; K5 key-scan input during scanning."
     },
     {
       "id": "19",
-      "name": "COM3",
+      "name": "ROW6/K4",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin COM3"
+      "direction": "bidirectional",
+      "description": "ROW6 active-high LED row output; K4 key-scan input during scanning."
     },
     {
       "id": "20",
-      "name": "COM2",
+      "name": "ROW5/K3",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin COM2"
+      "direction": "bidirectional",
+      "description": "ROW5 active-high LED row output; K3 key-scan input during scanning."
     },
     {
       "id": "21",
-      "name": "COM1",
+      "name": "ROW4/K2",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin COM1"
+      "direction": "bidirectional",
+      "description": "ROW4 active-high LED row output; K2 key-scan input during scanning."
     },
     {
       "id": "22",
-      "name": "COM0",
+      "name": "ROW3/K1",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin COM0"
+      "direction": "bidirectional",
+      "description": "ROW3 active-high LED row output; K1 key-scan input during scanning."
     },
     {
       "id": "23",
-      "name": "SCL",
-      "type": "bus",
+      "name": "ROW2/A0",
+      "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin SCL"
+      "description": "ROW2 active-high LED row output; A0 address-selection input sampled for the I²C address."
     },
     {
       "id": "24",
+      "name": "ROW1/A1",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "ROW1 active-high LED row output; A1 address-selection input sampled for the I²C address."
+    },
+    {
+      "id": "25",
+      "name": "ROW0/A2",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "ROW0 active-high LED row output; A2 address-selection input sampled for the I²C address."
+    },
+    {
+      "id": "26",
+      "name": "SCL",
+      "type": "clock",
+      "direction": "input",
+      "description": "I²C serial clock input; input high must meet the datasheet threshold."
+    },
+    {
+      "id": "27",
       "name": "SDA",
       "type": "bus",
       "direction": "bidirectional",
-      "description": "Pin SDA"
+      "description": "Bidirectional open-drain I²C serial data; use a pull-up to a valid logic level."
+    },
+    {
+      "id": "28",
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Positive 4.5–5.5 V supply for the controller."
     }
   ],
   "layout": {
@@ -186,9 +214,15 @@
         "9",
         "10",
         "11",
-        "12"
+        "12",
+        "13",
+        "14"
       ],
       "right": [
+        "28",
+        "27",
+        "26",
+        "25",
         "24",
         "23",
         "22",
@@ -198,10 +232,9 @@
         "18",
         "17",
         "16",
-        "15",
-        "14",
-        "13"
+        "15"
       ]
-    }
+    },
+    "label": "HT16K33 28-pin SOP-A top-view pin assignment (Holtek Rev. 1.10)"
   }
 }

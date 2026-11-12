@@ -7,196 +7,203 @@
       "name": "DCD",
       "type": "digital",
       "direction": "input",
-      "description": "Pin DCD"
+      "description": "Active-low data-carrier-detect modem input; may be left open if unused."
     },
     {
       "id": "2",
       "name": "RI",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RI"
+      "description": "Active-low ring-indicator modem input; may be left open if unused."
     },
     {
       "id": "3",
       "name": "GND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground reference; connect to the USB and UART return."
     },
     {
       "id": "4",
       "name": "D+",
       "type": "bus",
       "direction": "bidirectional",
-      "description": "Pin D+"
+      "description": "USB 2.0 full-speed positive data line."
     },
     {
       "id": "5",
       "name": "D-",
       "type": "bus",
       "direction": "bidirectional",
-      "description": "Pin D-"
+      "description": "USB 2.0 full-speed negative data line."
     },
     {
       "id": "6",
       "name": "VDD",
       "type": "power",
-      "direction": "power-in",
-      "description": "Pin VDD"
+      "direction": "bidirectional",
+      "description": "3.0–3.6 V supply input in self-powered mode, or 3.3 V regulator output in bus-powered mode."
     },
     {
       "id": "7",
       "name": "REGIN",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin REGIN"
+      "type": "power",
+      "direction": "power-in",
+      "description": "Internal regulator input; connect to USB 5 V VBUS for bus-powered operation."
     },
     {
       "id": "8",
       "name": "VBUS",
       "type": "digital",
       "direction": "input",
-      "description": "Pin VBUS"
+      "description": "USB bus-voltage sense; connect to the connector VBUS line."
     },
     {
       "id": "9",
-      "name": "RST'",
+      "name": "RST",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RST'"
+      "direction": "bidirectional",
+      "description": "Active-low reset; open-drain power-on-reset output or external reset input."
     },
     {
       "id": "10",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection on CP2102; leave open or tie to VDD as allowed by the datasheet."
     },
     {
       "id": "11",
-      "name": "SUSPEND'",
+      "name": "SUSPEND_N",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin SUSPEND'"
+      "direction": "output",
+      "description": "Active-low USB suspend indication; low while suspended."
     },
     {
       "id": "12",
       "name": "SUSPEND",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin SUSPEND"
+      "direction": "output",
+      "description": "Active-high USB suspend indication; high while suspended."
     },
     {
       "id": "13",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection on CP2102; leave open or tie to VDD as allowed by the datasheet."
     },
     {
       "id": "14",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection on CP2102; leave open or tie to VDD as allowed by the datasheet."
     },
     {
       "id": "15",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection on CP2102; leave open or tie to VDD as allowed by the datasheet."
     },
     {
       "id": "16",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection on CP2102; leave open or tie to VDD as allowed by the datasheet."
     },
     {
       "id": "17",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection on CP2102; leave open or tie to VDD as allowed by the datasheet."
     },
     {
       "id": "18",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection on CP2102; leave open or tie to VDD as allowed by the datasheet."
     },
     {
       "id": "19",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection on CP2102; leave open or tie to VDD as allowed by the datasheet."
     },
     {
       "id": "20",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection on CP2102; leave open or tie to VDD as allowed by the datasheet."
     },
     {
       "id": "21",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection on CP2102; leave open or tie to VDD as allowed by the datasheet."
     },
     {
       "id": "22",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection on CP2102; leave open or tie to VDD as allowed by the datasheet."
     },
     {
       "id": "23",
       "name": "CTS",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CTS"
+      "description": "Active-low clear-to-send hardware flow-control input."
     },
     {
       "id": "24",
       "name": "RTS",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin RTS"
+      "direction": "output",
+      "description": "Active-low ready-to-send hardware flow-control output."
     },
     {
       "id": "25",
       "name": "RXD",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin RXD"
+      "direction": "input",
+      "description": "UART receive-data input; connect to the other device’s TX output."
     },
     {
       "id": "26",
       "name": "TXD",
       "type": "digital",
       "direction": "output",
-      "description": "Pin TXD"
+      "description": "UART transmit-data output; connect to the other device’s RX input."
     },
     {
       "id": "27",
       "name": "DSR",
       "type": "digital",
       "direction": "input",
-      "description": "Pin DSR"
+      "description": "Active-low data-set-ready modem input."
     },
     {
       "id": "28",
       "name": "DTR",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin DTR"
+      "direction": "output",
+      "description": "Active-low data-terminal-ready modem output."
+    },
+    {
+      "id": "EP",
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Exposed ground pad; solder to the ground plane for electrical and thermal connection."
     }
   ],
   "layout": {
@@ -221,23 +228,24 @@
         "14"
       ],
       "right": [
-        "15",
-        "16",
-        "17",
-        "18",
-        "19",
+        "21",
         "20",
-        "21"
+        "19",
+        "18",
+        "17",
+        "16",
+        "15"
       ],
       "top": [
-        "22",
-        "23",
-        "24",
-        "25",
-        "26",
+        "28",
         "27",
-        "28"
+        "26",
+        "25",
+        "24",
+        "23",
+        "22"
       ]
-    }
+    },
+    "label": "CP2102 QFN-28 (top view)"
   }
 }

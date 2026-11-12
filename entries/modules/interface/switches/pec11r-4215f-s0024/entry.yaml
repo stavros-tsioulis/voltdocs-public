@@ -1,13 +1,26 @@
 id: interface.switches.pec11r-4215f-s0024
 revision: "1.0.0"
-title: "Bourns PEC11R-4215F-S0024"
+title: "Bourns PEC11R-4215F-S0024 Incremental Encoder"
 category: interface/switches
-status: draft
-summary: "Popular 12mm incremental encoder with push switch, a frequent upgrade recommendation over cheap EC11 clones; represents PEC11H, PEC12R, PEC16, Adafruit 377."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "12 mm contacting rotary encoder with A/B quadrature contacts, common, and an integrated momentary push switch."
+updatedAt: "2026-11-10"
+fields:
+  series: PEC11R
+  output: 2-bit quadrature contact
+  push_switch: momentary SPST
+  shaft_length_mm: 15
+  pulses_per_revolution: 24
+highlights:
+  - series
+  - output
+  - push_switch
 body: index.md
 pinouts:
   - id: ic
+    title: Contact functions
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.bourns.com/docs/Product-Datasheets/pec11R.pdf" }

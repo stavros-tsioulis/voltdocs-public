@@ -1,13 +1,26 @@
 id: interface.switches.mts-102
 revision: "1.0.0"
-title: "MTS-102"
+title: "MTS-102 Miniature SPDT ON–ON Toggle"
 category: interface/switches
-status: draft
-summary: "Ubiquitous 3-pin SPDT ON-ON mini toggle switch, default choice for hobbyist power/mode switching; represents MTS-101, MTS-103, MTS-202, MTS-203, SMTS-102."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Three-terminal panel-mount SPDT toggle with two maintained ON positions; center contact selects one of two outer throws."
+updatedAt: "2026-11-10"
+fields:
+  contact_form: SPDT
+  positions: ON–ON
+  terminal_count: 3
+  mounting: threaded panel bushing
+  rating: supplier-and-variant-dependent
+highlights:
+  - contact_form
+  - positions
+  - terminal_count
 body: index.md
 pinouts:
   - id: ic
+    title: Electrical contacts
     path: pinouts/ic.json
+assets:
+  - id: source
+    kind: reference
+    location: { type: external, url: "https://www.bituoelec.com/mini-toggle-switch/" }

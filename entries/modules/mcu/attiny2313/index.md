@@ -1,6 +1,6 @@
 ## Overview
 
-The **ATtiny2313** (ATtiny2313A) is a classic 20-pin 8-bit AVR RISC microcontroller manufactured by Microchip Technology (originally Atmel) in a **DIP-20** through-hole and **SOIC-20** surface-mount package. Serving as the modernized replacement for the vintage AT90S2313, it provides a generous **18 GPIO lines** and a **full hardware USART** in a narrow 20-pin format.
+The **ATtiny2313** (ATtiny2313A) is a 20-pin 8-bit AVR microcontroller manufactured by Microchip Technology (originally Atmel) in **PDIP-20** and **SOIC-20** packages. It has a full hardware USART and 18 programmable I/O lines, although PA2 is used for reset by default.
 
 Operating from **$1.8\text{V}$ to $5.5\text{V}$ DC** at up to **$20\text{ MHz}$**, the ATtiny2313 features **$2\text{ KB}$ Flash**, **$128\text{ Bytes}$ SRAM**, **$128\text{ Bytes}$ EEPROM**, an 8-bit timer, a 16-bit timer with **4 PWM outputs**, an analog comparator, and a Universal Serial Interface (**USI** supporting SPI and I2C). Because of its built-in hardware UART transceiver, it was prominently featured across 2000s DIY electronics magazines (*Nuts & Volts, Elektor, Circuit Cellar*) for dedicated serial display controllers, LED matrix drivers, frequency counters, and MIDI processors.
 
@@ -15,7 +15,7 @@ Operating from **$1.8\text{V}$ to $5.5\text{V}$ DC** at up to **$20\text{ MHz}$*
 | **SRAM** | $128\text{ Bytes}$ internal RAM |
 | **EEPROM** | $128\text{ Bytes}$ non-volatile data storage |
 | **Supply Voltage Range** | $1.8\text{ V}$ to $5.5\text{ V}$ DC ($2.7\text{V} \dots 5.5\text{V}$ for $10\text{MHz}$, $4.5\text{V} \dots 5.5\text{V}$ for $20\text{MHz}$) |
-| **GPIO Count** | 18 Programmable I/O lines |
+| **GPIO Count** | 17 available with reset enabled; 18 if the reset fuse is disabled |
 | **Hardware USART** | Full duplex hardware UART (Pins `PD0/RXD`, `PD1/TXD`) |
 | **PWM Channels** | 4 PWM channels (`OC0A`, `OC0B`, `OC1A`, `OC1B`) |
 | **Serial Bus** | USI (Universal Serial Interface for SPI / I2C) |
@@ -25,7 +25,7 @@ Operating from **$1.8\text{V}$ to $5.5\text{V}$ DC** at up to **$20\text{ MHz}$*
 ```
                             ┌───┴───┐
       (Active-Low/dW) PA2 1│ 1   20│ VCC (+1.8V to +5.5V)
-             (RXD) PD0 2│       │19 PB7 (UCSK / SCL / SCK)
+             (RXD) PD0 2│       │19 PB7 (USCK / SCL / SCK)
              (TXD) PD1 3│       │18 PB6 (DO / MISO)
            (XTAL2) PA1 4│ATtiny │17 PB5 (DI / SDA / MOSI)
            (XTAL1) PA0 5│ 2313  │16 PB4 (OC1B / PCINT4)
@@ -39,7 +39,7 @@ Operating from **$1.8\text{V}$ to $5.5\text{V}$ DC** at up to **$20\text{ MHz}$*
 
 | Pin | Name | Type | Description |
 |---|---|---|---|
-| 1 | `PA2 / RESET` | GPIO / Reset | Active-LOW Reset / `dW` (debugWIRE) / `PCINT9` |
+| 1 | `PA2 / RESET` | GPIO / Reset | Active-LOW Reset / `dW` (debugWIRE) / `PCINT10`; GPIO requires disabling reset with the fuse |
 | 2 | `PD0 / RXD` | GPIO / Digital | Hardware UART Receive `RXD` / `PCINT11` |
 | 3 | `PD1 / TXD` | GPIO / Digital | Hardware UART Transmit `TXD` / `PCINT12` |
 | 4, 5 | `PA1`, `PA0` | GPIO / Clock | Crystal Oscillator pins (`XTAL2`, `XTAL1`) |
@@ -51,7 +51,7 @@ Operating from **$1.8\text{V}$ to $5.5\text{V}$ DC** at up to **$20\text{ MHz}$*
 | 14, 15, 16| `PB2`-`PB4` | GPIO / Digital | PWM Channels `OC0A`, `OC1A`, `OC1B` |
 | 17 | `PB5 / MOSI` | GPIO / SPI | `MOSI` (ISP) / USI Data Input `DI` / I2C `SDA` |
 | 18 | `PB6 / MISO` | GPIO / SPI | `MISO` (ISP) / USI Data Output `DO` |
-| 19 | `PB7 / SCK` | GPIO / SPI | `SCK` (ISP) / USI Clock `UCSK` / I2C `SCL` |
+| 19 | `PB7 / SCK` | GPIO / SPI | `SCK` (ISP) / USI Clock `USCK` / I2C `SCL` |
 | 20 | `VCC` | Power | Supply Voltage ($+1.8\text{ V}$ to $+5.5\text{ V}$ DC) |
 
 ## Minimal Serial Communications Hookup

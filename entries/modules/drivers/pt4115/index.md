@@ -62,4 +62,4 @@ $$\text{For } I_{LED} = 700\text{ mA } (3\text{W LED}) \implies R_S = \frac{0.10
 
 ## Notes
 
-- **PT4115 vs AL8807 vs CN7511:** All three are 30V step-down LED drivers; PT4115 is packaged in SOT-89-5 and remains the budget standard on open-source hardware modules.
+- **PT4115 vs AL8807:** Both are switching step-down LED drivers; compare their package, current limit, and dimming requirements before substituting one for the other. The CN5711 is a separate 2.8–6 V linear driver and is not a drop-in buck-driver replacement.

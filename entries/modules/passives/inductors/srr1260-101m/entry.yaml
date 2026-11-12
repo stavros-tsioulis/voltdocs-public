@@ -1,13 +1,32 @@
 id: passives.inductors.srr1260-101m
 revision: "1.0.0"
-title: "SRR1260-101M"
+title: "Bourns SRR1260-101M — 100 µH Inductor"
 category: passives/inductors
-status: draft
-summary: "Common shielded SMD choice for compact DC-DC converter modules built by hobbyists."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Shielded 100 µH ±20% SMD power inductor with 180 mΩ maximum DC resistance, 1.70 A maximum RMS current, and 1.70 A typical saturation current."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Bourns
+  part_number: SRR1260-101M
+  device_type: shielded surface-mount power inductor
+  inductance_uh: 100
+  inductance_tolerance_percent: 20
+  dc_resistance_mohm_max: 180
+  rms_current_a_max: 1.70
+  saturation_current_a_typ: 1.70
+  self_resonant_frequency_mhz_typ: 6.07
+  package: SRR1260 12.5 x 12.5 x 6.0 mm nominal
+highlights:
+  - inductance_uh
+  - dc_resistance_mohm_max
+  - rms_current_a_max
+  - saturation_current_a_typ
 body: index.md
 pinouts:
   - id: ic
+    title: Single-winding terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.bourns.com/docs/product-datasheets/srr1260.pdf" }

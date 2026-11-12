@@ -6,127 +6,127 @@
       "id": "1",
       "name": "RA2",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA2"
+      "direction": "bidirectional",
+      "description": "RA2 GPIO or comparator analog input AN2; also voltage-reference output VREF."
     },
     {
       "id": "2",
       "name": "RA3",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA3"
+      "direction": "bidirectional",
+      "description": "RA3 GPIO or comparator analog input AN3 and comparator output CMP1."
     },
     {
       "id": "3",
       "name": "RA4",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA4"
+      "direction": "bidirectional",
+      "description": "RA4 GPIO, Timer0 external clock T0CKI, or comparator output CMP2; open-drain output needs a pull-up."
     },
     {
       "id": "4",
       "name": "RA5",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RA5"
+      "description": "RA5 input-only GPIO when MCLR is disabled; otherwise active-low reset and VPP programming input."
     },
     {
       "id": "5",
       "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference and supply return."
     },
     {
       "id": "6",
       "name": "RB0",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB0"
+      "direction": "bidirectional",
+      "description": "RB0 GPIO or external interrupt INT input."
     },
     {
       "id": "7",
       "name": "RB1",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB1"
+      "direction": "bidirectional",
+      "description": "RB1 GPIO or USART receive RX / synchronous data DT."
     },
     {
       "id": "8",
       "name": "RB2",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB2"
+      "direction": "bidirectional",
+      "description": "RB2 GPIO or USART transmit TX / synchronous clock CK."
     },
     {
       "id": "9",
       "name": "RB3",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB3"
+      "direction": "bidirectional",
+      "description": "RB3 GPIO or CCP1 capture, compare, and PWM signal."
     },
     {
       "id": "10",
       "name": "RB4",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB4"
+      "direction": "bidirectional",
+      "description": "RB4 GPIO, interrupt-on-change input, or low-voltage programming PGM."
     },
     {
       "id": "11",
       "name": "RB5",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB5"
+      "direction": "bidirectional",
+      "description": "RB5 GPIO with interrupt-on-change capability."
     },
     {
       "id": "12",
       "name": "RB6",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB6"
+      "direction": "bidirectional",
+      "description": "RB6 GPIO, Timer1 oscillator output or external clock input, and ICSP programming clock PGC."
     },
     {
       "id": "13",
       "name": "RB7",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB7"
+      "direction": "bidirectional",
+      "description": "RB7 GPIO, Timer1 oscillator input, and ICSP programming data PGD."
     },
     {
       "id": "14",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive 2.0–5.5 V supply; decouple close to VSS."
     },
     {
       "id": "15",
       "name": "RA6",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA6"
+      "direction": "bidirectional",
+      "description": "RA6 GPIO or OSC2/CLKOUT, depending on oscillator configuration."
     },
     {
       "id": "16",
       "name": "RA7",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA7"
+      "direction": "bidirectional",
+      "description": "RA7 GPIO or OSC1/CLKIN, depending on oscillator configuration."
     },
     {
       "id": "17",
       "name": "RA0",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA0"
+      "direction": "bidirectional",
+      "description": "RA0 GPIO or comparator analog input AN0."
     },
     {
       "id": "18",
       "name": "RA1",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA1"
+      "direction": "bidirectional",
+      "description": "RA1 GPIO or comparator analog input AN1."
     }
   ],
   "layout": {

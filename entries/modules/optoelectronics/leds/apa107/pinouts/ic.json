@@ -4,45 +4,45 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "1 · SDI",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 1"
+      "direction": "input",
+      "description": "Serial color data input from the controller or preceding HD107S pixel."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 2"
+      "name": "2 · CKI",
+      "type": "clock",
+      "direction": "input",
+      "description": "Serial clock input for the clocked pixel protocol."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 3"
+      "name": "3 · GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Ground return shared by power and control signals."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 4"
+      "name": "4 · VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Positive 5 V nominal supply for pixel logic and LED drivers."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 5"
+      "name": "5 · CKO",
+      "type": "clock",
+      "direction": "output",
+      "description": "Clock output to the next pixel in a cascade."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "6 · SDO",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 6"
+      "direction": "output",
+      "description": "Serial color data output to the next pixel in a cascade."
     }
   ],
   "layout": {
@@ -58,6 +58,7 @@
         "5",
         "4"
       ]
-    }
+    },
+    "label": "APA107-5050 datasheet pad numbers; verify footprint orientation"
   }
 }

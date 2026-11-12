@@ -1,91 +1,55 @@
 ## Overview
 
-The **MSP430G2553** is a 16-bit ultra-low-power RISC microcontroller manufactured by Texas Instruments. Available in an easy-to-prototype through-hole **DIP-20** package (as well as TSSOP-20 and QFN-32), it is the premier microcontroller that shipped with the iconic **TI MSP-EXP430G2 LaunchPad** evaluation kit.
-
-Operating from **$1.8\text{V}$ to $3.6\text{V}$ DC** at up to **$16\text{ MHz}$**, the MSP430G2553 is renowned for its energy-saving architectures: drawing just **$0.1\ \mu\text{A}$ in RAM-retention standby (LPM4)**, **$0.5\ \mu\text{A}$ in real-time clock mode (LPM3)**, and **$230\ \mu\text{A}/\text{MHz}$ in active mode**. Featuring an 8-channel 10-bit $200\text{ ksps}$ ADC with internal temperature sensor, dual 16-bit timers, hardware Universal Serial Communication Interface (**USCI** supporting hardware UART, SPI, and I2C), and capacitive-touch PinOsc hardware, it is a staple for battery-powered data loggers, wireless sensors, and energy-harvesting gadgets.
+The **MSP430G2553** is a 16-bit low-power microcontroller with 16 KB flash, 512 B RAM, two Timer_A modules, an eight-channel 10-bit ADC, a comparator, and USCI peripherals for UART, SPI, and I²C. Its digitally controlled oscillator can run up to 16 MHz, and the 20-pin versions expose 16 GPIO-capable pins. The device operates from 1.8–3.6 V.
 
 ## Quick reference
 
-| | |
+| Parameter | Value |
 |---|---|
-| **CPU Core** | 16-bit MSP430 RISC Architecture |
-| **Package** | 20-pin DIP (DIP-20 / N20) / 20-pin TSSOP / 32-pin QFN |
-| **Max Clock Frequency** | $16\text{ MHz}$ (Calibrated internal DCO) |
-| **Flash Memory** | $16\text{ KB}$ non-volatile program memory |
-| **SRAM** | $512\text{ Bytes}$ high-speed RAM |
-| **Supply Voltage Range** | $1.8\text{ V}$ to $3.6\text{ V}$ DC ($4.1\text{ V}$ absolute max) |
-| **Low-Power Modes** | LPM3 (RTC): $0.5\ \mu\text{A}$ / LPM4 (Off): $0.1\ \mu\text{A}$ |
-| **Analog Peripherals** | 10-bit 200 ksps SAR ADC (8 channels) + Temp Sensor + Comparator |
-| **Serial Communication** | USCI_A0 (UART / IrDA / SPI) + USCI_B0 (SPI / I2C) |
-| **Debugging Interface** | Spy-Bi-Wire (2-wire JTAG: `SBWTDIO` / `SBWTCK`) |
+| Package shown | 20-pin PDIP (`IN20`) or TSSOP (`IPW20`), top view |
+| Core / maximum clock | 16-bit MSP430 / 16 MHz |
+| Flash / RAM | 16 KB / 512 B |
+| Supply | 1.8–3.6 V |
+| ADC | 10-bit, up to 200 ksps, A0–A7 |
+| Timers | Two 16-bit Timer_A modules, three capture/compare channels each |
+| Serial interfaces | USCI_A0 UART/SPI; USCI_B0 SPI/I²C |
+| Programming | Spy-Bi-Wire on `RST/SBWTDIO` and `TEST/SBWTCK` |
 
-## Pinout (DIP-20 Package)
+## Pinout (20-pin PDIP/TSSOP, top view)
 
-```
-                       ┌───┴───┐
-                  VCC 1│ 1   20│ GND (DVSS)
-     (A0/PinOsc) P1.0 2│       │19 P2.7 (XOUT)
-(TA0.0/UCA0RXD) P1.1 3│       │18 P2.6 (XIN)
-(TA0.1/UCA0TXD) P1.2 4│       │17 TEST / SBWTCK
-       (ADC10CLK) P1.3 5│MSP430│16 RST / NMI / SBWTDIO
-(TA0.1/UCB0CLK) P1.4 6│ G2553 │15 P1.7 (UCB0SDA / SCLK)
-(TA0.0/UCB0SOMI)P1.5 7│       │14 P1.6 (UCB0SCL / MISO / TA0.1)
-                 P2.0 8│       │13 P2.5 (TA1.2)
-                 P2.1 9│       │12 P2.4 (TA1.2)
-                 P2.2 10│      │11 P2.3 (TA1.0)
-                       └───────┘
+```text
+              ┌──────────────────┐
+       DVCC   │ 1             20 │ DVSS
+       P1.0   │ 2             19 │ XIN/P2.6
+       P1.1   │ 3             18 │ XOUT/P2.7
+       P1.2   │ 4             17 │ TEST/SBWTCK
+       P1.3   │ 5             16 │ RST/NMI/SBWTDIO
+       P1.4   │ 6             15 │ P1.7
+       P1.5   │ 7             14 │ P1.6
+       P2.0   │ 8             13 │ P2.5
+       P2.1   │ 9             12 │ P2.4
+       P2.2   │10             11 │ P2.3
+              └──────────────────┘
 ```
 
-| Pin | Name | Primary & Multiplexed Functions |
+| Pins | Signal | Useful alternate functions |
 |---|---|---|
-| 1 | `VCC` | Power Supply ($+1.8\text{ V}$ to $+3.6\text{ V}$ DC) |
-| 2 | `P1.0` | GPIO / ADC Input `A0` / Capacitive Touch `PinOsc` / Red LED on LaunchPad |
-| 3 | `P1.1` | GPIO / `TA0.0` / UART Receive `UCA0RXD` / ADC `A1` |
-| 4 | `P1.2` | GPIO / `TA0.1` / UART Transmit `UCA0TXD` / ADC `A2` |
-| 5 | `P1.3` | GPIO / ADC `A3` / Push Button on LaunchPad |
-| 6 | `P1.4` | GPIO / `TA0.1` / SPI `UCB0CLK` / ADC `A4` |
-| 7 | `P1.5` | GPIO / `TA0.0` / SPI `UCB0SOMI` / I2C / ADC `A5` |
-| 8, 9, 10 | `P2.0`-`P2.2` | Port 2 GPIOs / Timer1_A Outputs |
-| 11, 12, 13 | `P2.3`-`P2.5` | Port 2 GPIOs / Timer1_A Outputs |
-| 14 | `P1.6` | GPIO / `TA0.1` / SPI `UCB0SOMI` / I2C `UCB0SCL` / ADC `A6` / Green LED |
-| 15 | `P1.7` | GPIO / SPI `UCB0SIMO` / I2C `UCB0SDA` / ADC `A7` |
-| 16 | `RST` | Reset (Active Low) / `SBWTDIO` (Spy-Bi-Wire Data) |
-| 17 | `TEST` | Test Mode Select / `SBWTCK` (Spy-Bi-Wire Clock) |
-| 18, 19 | `P2.6`, `P2.7` | GPIO / $32.768\text{ kHz}$ Crystal Inputs (`XIN`, `XOUT`) |
-| 20 | `GND` | Common Ground ($0\text{ V}$) |
+| 1, 20 | `DVCC`, `DVSS` | 1.8–3.6 V supply and ground; bypass near the IC. |
+| 2, 5 | `P1.0`, `P1.3` | ADC A0/A3, comparator inputs; P1.0 also ACLK/Timer0 clock, P1.3 also ADC clock/reference. |
+| 3, 4 | `P1.1`, `P1.2` | USCI_A0 UART RX/TX or SPI SOMI/SIMO; ADC A1/A2; Timer0_A. |
+| 6, 7 | `P1.4`, `P1.5` | USCI_B0 SPI STE/clock, USCI_A0 clock/STE; ADC A4/A5. |
+| 8–13 | `P2.0`–`P2.5` | GPIO and Timer1_A capture/compare channels. |
+| 14, 15 | `P1.6`, `P1.7` | USCI_B0 I²C SCL/SDA or SPI SOMI/SIMO; ADC A6/A7. |
+| 16, 17 | `RST/NMI/SBWTDIO`, `TEST/SBWTCK` | Reset/NMI and two-wire programming/debug. |
+| 18, 19 | `XOUT/P2.7`, `XIN/P2.6` | 32.768 kHz crystal pins or GPIO; P2.6 also has Timer0_A function. |
 
-## Minimal Standalone Breadboard Circuit
+## Connections and setup
 
-```
-                      +3.3V DC (From MCP1700 or 2x AA Batteries)
-                         │
-                         ├───[ 100nF Ceramic ]───┐
-                         │                       │
-     LaunchPad / FET ────┼────────[ 47kΩ ]───┐   │
-     Debugger Header     │                   │   │
-                         │             [Pin 1: VCC]
-                         │                   │
-   [SBWTDIO / RST] ──────┼─────────────► [Pin 16: RST]
-                         │                   │
-                         │             [ 1.1nF Cap ] (Keep <= 2.2nF for SBW)
-                         │                   │
-   [SBWTCK / TEST] ──────┼─────────────► [Pin 17: TEST]
-                         │                   │
-   [GND] ────────────────┴─────────────► [Pin 20: GND] ─── System GND
-```
+- Decouple `DVCC` to `DVSS` close to pins 1 and 20. Keep the supply and GPIO signals within the datasheet's 1.8–3.6 V operating range.
+- For UART, connect `P1.1/UCA0RXD` to the other device's TX and `P1.2/UCA0TXD` to its RX. For I²C, use `P1.6/UCB0SCL` and `P1.7/UCB0SDA` with suitable pull-ups to the chosen I/O supply.
+- For a 32.768 kHz crystal, connect it across `XIN/P2.6` (pin 19) and `XOUT/P2.7` (pin 18) with the load network specified for the crystal and clock configuration. Those pins can serve as GPIO when the crystal oscillator is unused.
+- Expose `RST/SBWTDIO` (pin 16), `TEST/SBWTCK` (pin 17), supply, and ground for Spy-Bi-Wire programming. Avoid a large reset-filter capacitor that would distort the debug data signal.
 
-## Low-Power Modes (LPM)
+The 32-pin QFN and 28-pin TSSOP variants have different physical pin numbers; use their package diagrams in the TI datasheet rather than this 20-pin map.
 
-1. **Active Mode:** CPU and all peripherals active ($\sim 230\ \mu\text{A}/\text{MHz}$ at $3.0\text{V}$).
-2. **LPM0:** CPU disabled, DCO and clocks active ($\sim 55\ \mu\text{A}$).
-3. **LPM3:** CPU and high-speed DCO disabled; $32.768\text{ kHz}$ low-speed crystal (ACLK) running for RTC wakeups ($\sim 0.5\ \mu\text{A}$).
-4. **LPM4:** All clocks stopped; full RAM contents retained; wake up by external GPIO interrupt within $< 1\ \mu\text{s}$ ($\sim 0.1\ \mu\text{A}$).
-
-## Common mistakes
-
-- **Connecting to 5V power or 5V logic signals:** The MSP430G2553 is strictly a **$3.6\text{V}$ max device**. Connecting $5.0\text{V}$ power or driving GPIOs with 5V TTL logic directly will destroy the chip's internal clamping diodes. Use a 3.3V regulator and logic level shifters.
-- **Placing too large a capacitor on the RST pin during Spy-Bi-Wire debugging:** The reset pin is multiplexed with the high-speed `SBWTDIO` programming data line. If the pull-up filter capacitor on RST exceeds **$2.2\text{ nF}$**, programming tools (LaunchPad / MSP-FET) will fail to communicate. Use a **$47\text{ k}\Omega$ pull-up resistor** and a **$1.0\text{ nF}$** capacitor.
-
-## Notes
-
-- **Software Ecosystem:** Programmable via TI Code Composer Studio (CCS), IAR Embedded Workbench, GCC (`msp430-elf-gcc`), and the open-source **Energia** (Arduino-compatible framework).
+Source: [Texas Instruments MSP430G2x53/G2x13 datasheet](https://www.ti.com/lit/ds/symlink/msp430g2553.pdf).

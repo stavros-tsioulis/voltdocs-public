@@ -3,29 +3,30 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "A",
+      "id": "anode",
+      "name": "A · ANODE",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "direction": "passive",
+      "description": "Positive-side LED lead; connect through a series current limit."
     },
     {
-      "id": "2",
-      "name": "K",
+      "id": "cathode",
+      "name": "K · CATHODE",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "direction": "passive",
+      "description": "Negative-side LED lead identified in the Kingbright package drawing."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "anode"
       ],
       "right": [
-        "2"
+        "cathode"
       ]
-    }
+    },
+    "label": "Electrical polarity; use package drawing to identify physical leads"
   }
 }

@@ -4,28 +4,61 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "name": "1 · BO",
+      "type": "digital",
+      "direction": "output",
+      "description": "Backup data output to the next WS2813B-V5/W pixel."
     },
     {
       "id": "2",
-      "name": "K",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "name": "2 · VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "5 V nominal pixel supply; check the specified range."
+    },
+    {
+      "id": "3",
+      "name": "3 · DO",
+      "type": "digital",
+      "direction": "output",
+      "description": "Primary serial data output to the next pixel."
+    },
+    {
+      "id": "4",
+      "name": "4 · DIN",
+      "type": "digital",
+      "direction": "input",
+      "description": "Primary 800 kb/s serial color-data input."
+    },
+    {
+      "id": "5",
+      "name": "5 · GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Common signal and supply ground."
+    },
+    {
+      "id": "6",
+      "name": "6 · BIN",
+      "type": "digital",
+      "direction": "input",
+      "description": "Backup data input; first pixel connection follows the reference circuit."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "4",
+        "5",
+        "6"
       ],
       "right": [
-        "2"
+        "3",
+        "2",
+        "1"
       ]
-    }
+    },
+    "label": "WS2813B-V5/W top-view pad numbers; verify corner mark"
   }
 }

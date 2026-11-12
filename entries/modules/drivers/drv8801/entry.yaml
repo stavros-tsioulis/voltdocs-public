@@ -5,7 +5,7 @@ category: drivers/motor
 tags: [drv8801, drv8801rty, motor-driver, h-bridge, dc-motor, current-sense, brushed-dc, pololu, texas-instruments, qfn-16]
 status: published
 summary: >-
-  Texas Instruments single full-bridge brushed DC motor driver IC delivering up to 2.8A peak (1.5A RMS) across 8V to 38V with PHASE/ENABLE control, proportional current sensing output (VPROPI), brake mode, and low-power sleep state.
+  Texas Instruments single full-bridge brushed DC motor driver IC delivering up to 2.8A peak (1.5A RMS) across 8V to 38V with PHASE/ENABLE and MODE controls, proportional current sensing output (VPROPI), brake mode, and low-power sleep state.
 updatedAt: "2026-09-04"
 fields:
   manufacturer: Texas Instruments
@@ -20,7 +20,7 @@ fields:
   rds_on_ohm: 0.65
   operating_temp_min_c: -40
   operating_temp_max_c: 85
-  interfaces: [PHASE/ENABLE Control, BRAKE, ~nSLEEP~, ~nFAULT~, Current Proportional Output (VPROPI)]
+  interfaces: [PHASE/ENABLE Control, MODE1/MODE2, ~nSLEEP~, ~nFAULT~, Current Proportional Output (VPROPI)]
 highlights:
   - driver_type
   - motor_type

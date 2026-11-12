@@ -1,13 +1,25 @@
 id: passives.inductors.ft82-43
 revision: "1.0.0"
-title: "FT82-43"
+title: "Fair-Rite FT82-43 — 43-Material Ferrite Toroid"
 category: passives/inductors
-status: draft
-summary: "Popular mid-size toroid for QRP transceiver and balun projects among hobbyists."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Unwound 43-material ferrite toroid (5943000601), 21.00 mm nominal outside diameter and 470 nH/turn² inductance factor; winding determines final electrical ratings."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Fair-Rite
+  part_number: "5943000601"
+  core_type: 43-material ferrite toroid
+  outer_diameter_mm_nominal: 21.00
+  inner_diameter_mm_nominal: 13.20
+  height_mm_nominal: 6.35
+  inductance_factor_nh_per_turn_squared: 470
+  inductance_factor_tolerance_percent: 20
+highlights:
+  - outer_diameter_mm_nominal
+  - inner_diameter_mm_nominal
+  - inductance_factor_nh_per_turn_squared
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: manufacturer_data
+    kind: datasheet
+    location: { type: external, url: "https://fair-rite.com/product/toroids-5943000601/" }

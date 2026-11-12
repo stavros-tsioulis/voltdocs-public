@@ -1,13 +1,29 @@
 id: optoelectronics.leds.hd107s
 revision: "1.0.0"
-title: "HD107S"
+title: "Newstar HD107S-5050 — Clocked RGB LED"
 category: optoelectronics/leds
-status: draft
-summary: "High-speed APA102-family addressable LED used for POV displays needing high refresh rates."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Six-pad, 5 V clocked addressable RGB LED with separate data and clock in/out pins, 8-bit color channels, 5-bit global brightness, and a specified PWM rate above 26 kHz."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Newstar LED
+  part_number: HD107S-5050
+  led_colors: RGB
+  package: 5050-class, six-pad surface mount
+  nominal_supply_v: 5
+  pwm_frequency_khz: ">26"
+  channel_grayscale_bits: 8
+  global_brightness_bits: 5
+highlights:
+  - package
+  - nominal_supply_v
+  - pwm_frequency_khz
 body: index.md
 pinouts:
   - id: ic
+    title: Six-pad clock and data connections
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.hd107s-led.com/wp-content/uploads/sites/48/2020/04/HD107S-RGB-LED-5050.pdf" }

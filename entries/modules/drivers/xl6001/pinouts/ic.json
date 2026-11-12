@@ -4,50 +4,77 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "EN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "direction": "input",
+      "description": "Enable input; high turns the driver on, low turns it off, and floating defaults high."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "3.6–24 V supply input; bypass locally to ground."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "FB",
+      "type": "analog",
+      "direction": "input",
+      "description": "LED-current feedback input; nominal regulation threshold is 0.22 V."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "SW",
+      "type": "power",
+      "direction": "output",
+      "description": "First internal power-switch output; join to pin 6 at the switch node."
+    },
+    {
+      "id": "6",
+      "name": "SW",
+      "type": "power",
+      "direction": "output",
+      "description": "Second internal power-switch output; join to pin 5."
+    },
+    {
+      "id": "7",
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "First ground pin; connect with pin 8 to the return plane."
+    },
+    {
+      "id": "8",
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Second ground pin; connect with pin 7."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
-      "bottom": [
+      "left": [
         "1",
         "2",
         "3",
-        "4",
+        "4"
+      ],
+      "right": [
+        "8",
+        "7",
+        "6",
         "5"
       ]
-    }
+    },
+    "label": "XL6001 SOP-8"
   }
 }

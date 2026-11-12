@@ -4,101 +4,108 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "VINA",
+      "type": "power",
+      "direction": "power-in",
+      "description": "1.8–5.5 V control-stage supply; decouple close to GND."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Control and logic ground reference."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "FB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Adjustable TPS63020 feedback input; connect to VOUT for fixed-output TPS63021."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "VOUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Regulated output pin; connect with pin 5 to the output capacitor and load."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "VOUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Second regulated output pin; connect with pin 4."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
+      "name": "L2",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "description": "First L2 switch pin; connect with pin 7 to one end of the inductor."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
+      "name": "L2",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "description": "Second L2 switch pin; connect with pin 6."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
+      "name": "L1",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "description": "First L1 switch pin; connect with pin 9 to the other end of the inductor."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
+      "name": "L1",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "description": "Second L1 switch pin; connect with pin 8."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Power-stage supply pin; connect with pin 11 and bypass to PGND."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Second power-stage supply pin; connect with pin 10."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "EN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "direction": "input",
+      "description": "Enable input; high enables and low disables. Do not leave open."
     },
     {
       "id": "13",
-      "name": "Pin 13",
+      "name": "PS/SYNC",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "direction": "input",
+      "description": "Low enables Power Save, high disables it, or apply a clock to synchronize. Do not leave open."
     },
     {
       "id": "14",
-      "name": "Pin 14",
+      "name": "PG",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "direction": "output",
+      "description": "Open-drain power-good output; may be left open if unused."
+    },
+    {
+      "id": "EP",
+      "name": "PGND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Exposed thermal pad is the power-ground connection; solder to the PCB ground plane."
     }
   ],
   "layout": {

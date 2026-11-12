@@ -1,13 +1,26 @@
 id: interface.switches.219-4lpst
 revision: "1.0.0"
-title: "219-4LPST"
+title: "CTS 219-4LPST Four-Position SMD DIP Switch"
 category: interface/switches
-status: draft
-summary: "Widely referenced through-hole DIP switch used for hobbyist address/config selection on PCBs; represents KDC-A04, A6S-4104-N, E-Switch EG1218."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Four independent SPST slide switches in a low-profile, gull-wing surface-mount DIP body for configuration inputs."
+updatedAt: "2026-11-10"
+fields:
+  switch_sections: 4
+  contact_form: 4 × SPST
+  mounting: surface mount, gull-wing
+  pitch_mm: 2.54
+  switching_rating: 100 mA at 20 V DC
+highlights:
+  - switch_sections
+  - contact_form
+  - mounting
 body: index.md
 pinouts:
   - id: ic
+    title: Contact functions
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.ctscorp.com/Files/DataSheets/Switches/DIP-Switches/CTS-Switches-DIP-219-Series-Datasheet.pdf" }

@@ -4,59 +4,59 @@
   "pins": [
     {
       "id": "1",
-      "name": "PD6",
+      "name": "PD6/PA1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD6"
+      "description": "Shared SOP-8 I/O lead: PD6 supports ADC6 or USART RX; PA1 supports ADC1 or oscillator input."
     },
     {
       "id": "2",
       "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference and supply return."
     },
     {
       "id": "3",
-      "name": "PA1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin PA1"
-    },
-    {
-      "id": "4",
       "name": "PA2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA2"
+      "description": "GPIO with ADC0, oscillator output, or timer function."
     },
     {
-      "id": "5",
+      "id": "4",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive 2.7–5.5 V supply."
+    },
+    {
+      "id": "5",
+      "name": "PC1",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with I2C SDA or SPI NSS function."
     },
     {
       "id": "6",
-      "name": "PC1",
-      "type": "analog",
+      "name": "PC2",
+      "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC1"
+      "description": "GPIO with I2C SCL, USART RTS, or timer break function."
     },
     {
       "id": "7",
-      "name": "PC2",
-      "type": "analog",
+      "name": "PC4",
+      "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC2"
+      "description": "GPIO with ADC2, timer output, or clock output."
     },
     {
       "id": "8",
-      "name": "PD4",
+      "name": "PD4/PD5/PD1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD4"
+      "description": "Shared SOP-8 I/O lead with SPI clock, USART TX, ADC5/7, and SWIO debug functions."
     }
   ],
   "layout": {

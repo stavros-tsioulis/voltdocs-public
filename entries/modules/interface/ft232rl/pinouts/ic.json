@@ -7,196 +7,196 @@
       "name": "TXD",
       "type": "digital",
       "direction": "output",
-      "description": "Pin TXD"
+      "description": "UART transmit-data output; connect to the target receive input."
     },
     {
       "id": "2",
       "name": "DTR#",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin DTR#"
+      "direction": "output",
+      "description": "Active-low data-terminal-ready modem-control output."
     },
     {
       "id": "3",
       "name": "RTS#",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RTS#"
+      "direction": "output",
+      "description": "Active-low request-to-send hardware-flow-control output."
     },
     {
       "id": "4",
       "name": "VCCIO",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCCIO"
+      "description": "1.8–5.25 V UART and CBUS I/O supply; sets the output logic level."
     },
     {
       "id": "5",
       "name": "RXD",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin RXD"
+      "direction": "input",
+      "description": "UART receive-data input; connect to the target transmit output."
     },
     {
       "id": "6",
       "name": "RI#",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin RI#"
+      "direction": "input",
+      "description": "Active-low ring-indicator modem input; can initiate remote wake-up when enabled."
     },
     {
       "id": "7",
       "name": "GND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Device ground; connect with pins 18 and 21."
     },
     {
       "id": "8",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection; leave open."
     },
     {
       "id": "9",
       "name": "DSR#",
       "type": "digital",
       "direction": "input",
-      "description": "Pin DSR#"
+      "description": "Active-low data-set-ready modem-control input."
     },
     {
       "id": "10",
       "name": "DCD#",
       "type": "digital",
       "direction": "input",
-      "description": "Pin DCD#"
+      "description": "Active-low data-carrier-detect modem-control input."
     },
     {
       "id": "11",
       "name": "CTS#",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CTS#"
+      "description": "Active-low clear-to-send hardware-flow-control input."
     },
     {
       "id": "12",
       "name": "CBUS4",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin CBUS4"
+      "direction": "output",
+      "description": "EEPROM-configurable CBUS output; factory default is SLEEP#."
     },
     {
       "id": "13",
       "name": "CBUS2",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin CBUS2"
+      "direction": "bidirectional",
+      "description": "EEPROM-configurable CBUS pin; factory default is TXDEN."
     },
     {
       "id": "14",
       "name": "CBUS3",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin CBUS3"
+      "direction": "bidirectional",
+      "description": "EEPROM-configurable CBUS pin; factory default is PWREN#."
     },
     {
       "id": "15",
       "name": "USBDP",
       "type": "bus",
       "direction": "bidirectional",
-      "description": "Pin USBDP"
+      "description": "USB full-speed D+ line, with internal series and pull-up resistors."
     },
     {
       "id": "16",
       "name": "USBDM",
       "type": "bus",
       "direction": "bidirectional",
-      "description": "Pin USBDM"
+      "description": "USB full-speed D− line, with an internal series resistor."
     },
     {
       "id": "17",
       "name": "3V3OUT",
-      "type": "digital",
+      "type": "power",
       "direction": "output",
-      "description": "Pin 3V3OUT"
+      "description": "Internal 3.3 V regulator output; decouple to ground with 100 nF; up to 50 mA external load."
     },
     {
       "id": "18",
       "name": "GND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Device ground; connect with pins 7 and 21."
     },
     {
       "id": "19",
       "name": "RESET#",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RESET#"
+      "description": "Active-low reset input; leave open or pull up to VCC if unused."
     },
     {
       "id": "20",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Core supply: 4.0–5.25 V with internal oscillator; 3.3 V requires external oscillator."
     },
     {
       "id": "21",
       "name": "GND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Device ground; connect with pins 7 and 18."
     },
     {
       "id": "22",
       "name": "CBUS1",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin CBUS1"
+      "direction": "bidirectional",
+      "description": "EEPROM-configurable CBUS pin; factory default is RXLED#."
     },
     {
       "id": "23",
       "name": "CBUS0",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin CBUS0"
+      "direction": "bidirectional",
+      "description": "EEPROM-configurable CBUS pin; factory default is TXLED#."
     },
     {
       "id": "24",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection; leave open."
     },
     {
       "id": "25",
       "name": "AGND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin AGND"
+      "description": "Analogue ground for the internal clock multiplier; connect to ground."
     },
     {
       "id": "26",
       "name": "TEST",
       "type": "digital",
       "direction": "input",
-      "description": "Pin TEST"
+      "description": "Factory test input; tie directly to ground for normal operation."
     },
     {
       "id": "27",
       "name": "OSCI",
       "type": "clock",
-      "direction": "bidirectional",
-      "description": "Pin OSCI"
+      "direction": "input",
+      "description": "Optional 12 MHz external oscillator input; leave open when using the internal oscillator."
     },
     {
       "id": "28",
       "name": "OSCO",
       "type": "clock",
-      "direction": "bidirectional",
-      "description": "Pin OSCO"
+      "direction": "output",
+      "description": "Optional 12 MHz oscillator output; leave open when using the internal oscillator."
     }
   ],
   "layout": {
@@ -234,6 +234,7 @@
         "16",
         "15"
       ]
-    }
+    },
+    "label": "FT232RL SSOP-28"
   }
 }

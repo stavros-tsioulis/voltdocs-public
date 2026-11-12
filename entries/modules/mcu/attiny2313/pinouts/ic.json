@@ -7,140 +7,140 @@
       "name": "PA2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA2"
+      "description": "PA2 active-low RESET and debugWIRE by default; GPIO only after disabling reset with the fuse; PCINT10."
     },
     {
       "id": "2",
       "name": "PD0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD0"
+      "description": "PD0 GPIO, hardware USART RXD input, or PCINT11."
     },
     {
       "id": "3",
       "name": "PD1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD1"
+      "description": "PD1 GPIO, hardware USART TXD output, or PCINT12."
     },
     {
       "id": "4",
       "name": "PA1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA1"
+      "description": "PA1 GPIO, crystal oscillator XTAL2 output, or PCINT9."
     },
     {
       "id": "5",
       "name": "PA0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA0"
+      "description": "PA0 GPIO, crystal oscillator XTAL1 or external clock CLKI input, or PCINT8."
     },
     {
       "id": "6",
       "name": "PD2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD2"
+      "description": "PD2 GPIO, external interrupt INT0, synchronous USART clock XCK, clock output, or PCINT13."
     },
     {
       "id": "7",
       "name": "PD3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD3"
+      "description": "PD3 GPIO, external interrupt INT1, or PCINT14."
     },
     {
       "id": "8",
       "name": "PD4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD4"
+      "description": "PD4 GPIO, Timer0 external clock T0 input, or PCINT15."
     },
     {
       "id": "9",
       "name": "PD5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD5"
+      "description": "PD5 GPIO, Timer0 OC0B output, Timer1 external clock T1 input, or PCINT16."
     },
     {
       "id": "10",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference and supply return."
     },
     {
       "id": "11",
       "name": "PD6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD6"
+      "description": "PD6 GPIO, Timer1 input capture ICP, or PCINT17."
     },
     {
       "id": "12",
       "name": "PB0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB0"
+      "description": "PB0 GPIO, analog comparator AIN0 input, or PCINT0."
     },
     {
       "id": "13",
       "name": "PB1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB1"
+      "description": "PB1 GPIO, analog comparator AIN1 input, or PCINT1."
     },
     {
       "id": "14",
       "name": "PB2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB2"
+      "description": "PB2 GPIO, Timer0 OC0A output, or PCINT2."
     },
     {
       "id": "15",
       "name": "PB3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB3"
+      "description": "PB3 GPIO, Timer1 OC1A output, or PCINT3."
     },
     {
       "id": "16",
       "name": "PB4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB4"
+      "description": "PB4 GPIO, Timer1 OC1B output, or PCINT4."
     },
     {
       "id": "17",
       "name": "PB5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB5"
+      "description": "PB5 GPIO, SPI MOSI, USI DI, I2C SDA, or PCINT5."
     },
     {
       "id": "18",
       "name": "PB6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB6"
+      "description": "PB6 GPIO, SPI MISO, USI DO, or PCINT6."
     },
     {
       "id": "19",
       "name": "PB7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB7"
+      "description": "PB7 GPIO, SPI SCK, USI USCK, I2C SCL, or PCINT7."
     },
     {
       "id": "20",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive 1.8–5.5 V supply; decouple close to GND."
     }
   ],
   "layout": {

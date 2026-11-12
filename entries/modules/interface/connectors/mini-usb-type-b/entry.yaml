@@ -1,13 +1,26 @@
 id: interface.connectors.mini-usb-type-b
 revision: "1.0.0"
-title: "Mini-USB Type-B"
+title: "USB 2.0 Mini-B Receptacle"
 category: interface/connectors
-status: draft
-summary: "Legacy compact 5-pin USB connector used on early Arduino Nano, digital cameras and MP3 players."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Five-contact USB 2.0 Mini-B device receptacle with VBUS, D−, D+, ID, and GND; PCB shell tabs and footprint depend on the chosen part."
+updatedAt: "2026-11-10"
+fields:
+  standard: USB 2.0
+  connector_type: Mini-B receptacle
+  interface_contact_count: 5
+  bus_power_v_nominal: 5
+  mounting: manufacturer-dependent
+highlights:
+  - connector_type
+  - interface_contact_count
+  - bus_power_v_nominal
 body: index.md
 pinouts:
   - id: ic
+    title: Five USB interface contacts
     path: pinouts/ic.json
+assets:
+  - id: usb_specification
+    kind: datasheet
+    location: { type: external, url: "https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019.pdf" }

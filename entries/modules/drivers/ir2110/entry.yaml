@@ -44,7 +44,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.infineon.com/dgdl/Infineon-IR2110-DS-v01_00-EN.pdf?fileId=5546d462533600a4015355c803331681" }
+    location: { type: external, url: "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ir2110-datasheet-en.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.infineon.com/cms/en/product/power/gate-driver-ics/ir2110/" }

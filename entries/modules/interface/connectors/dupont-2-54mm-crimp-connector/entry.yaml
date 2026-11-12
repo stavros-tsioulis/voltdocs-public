@@ -1,13 +1,23 @@
 id: interface.connectors.dupont-2-54mm-crimp-connector
 revision: "1.0.0"
-title: "Dupont 2.54mm crimp connector housings + pins"
+title: "2.54 mm Crimp Housings and Contacts (Dupont Style)"
 category: interface/connectors
-status: draft
-summary: "The classic Arduino/breadboard jumper-wire connector family every prototyper's bin needs to make custom-length jumpers; sold as KF2510, branded equivalent by Harwin (M20 series)."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Unshrouded 2.54 mm crimp-contact housings for jumper leads and pin headers; cavity count, wire gauge, and contact rating depend on the selected parts."
+updatedAt: "2026-11-10"
+fields:
+  nominal_pitch_mm: 2.54
+  typical_mating_pin_mm: 0.64 square
+  termination: crimp contact in insulating housing
+  position_count: part-dependent
+  signal_assignment: application-dependent
+highlights:
+  - nominal_pitch_mm
+  - termination
+  - signal_assignment
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: harwin_m20
+    kind: reference
+    location: { type: external, url: "https://cdn.harwin.com/pdfs/C001XX_M20_Series_Connectors.pdf" }

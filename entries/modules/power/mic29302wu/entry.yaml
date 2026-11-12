@@ -43,7 +43,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://ww1.microchip.com/downloads/en/DeviceDoc/MIC29150-29300-29500-29750-High-Current-LDO-Regulator-DS20006509A.pdf" }
+    location: { type: external, url: "https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/MIC2915x-30x-50x-75x-High-Current-Low-Dropout-Regulators-DS20005685B.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.microchip.com/en-us/product/MIC29302" }

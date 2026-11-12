@@ -1,13 +1,30 @@
 id: passives.fuses.ato-10a-blade-fuse
 revision: "1.0.0"
-title: "ATO 10A blade fuse"
+title: "Littelfuse ATOF 10 A Blade Fuse"
 category: passives/fuses
-status: draft
-summary: "Standard color-coded automotive blade fuse family (3/5/7.5/10/15/20/25/30A ratings all cited); one of the most-replaced automotive fuses and default choice for DIY 12V projects."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Red Littelfuse 287-series ATOF standard blade fuse rated 10 A and 32 V DC, with a 1 kA interrupting rating at 32 V DC."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Littelfuse
+  part_number: 0287010 (packaging suffix varies)
+  device_type: automotive blade fuse
+  rated_current_a: 10
+  rated_voltage_vdc: 32
+  interrupt_rating_a_at_32vdc: 1000
+  housing_color: red
+  package: standard ATOF blade
+highlights:
+  - rated_current_a
+  - rated_voltage_vdc
+  - interrupt_rating_a_at_32vdc
+  - housing_color
 body: index.md
 pinouts:
   - id: ic
+    title: Nonpolarized blade terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.littelfuse.com/assetdocs/littelfuse-datasheet-287-atof?assetguid=43dcdce8-8ca2-426f-8998-7e566f048d40" }

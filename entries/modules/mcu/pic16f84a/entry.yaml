@@ -16,7 +16,7 @@ fields:
   flash_memory_words: 1024 (1.75 KB, 14-bit words)
   sram_memory_bytes: 68
   eeprom_memory_bytes: 64
-  operating_voltage_min_v: 4.0 (2.0V on PIC16LF84A)
+  operating_voltage_min_v: 2.0
   operating_voltage_max_v: 5.5
   gpio_count: 13 (RA0 to RA4, RB0 to RB7)
   timers: 1 (Timer0 8-bit with 8-bit prescaler)

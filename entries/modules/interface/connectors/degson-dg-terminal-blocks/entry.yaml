@@ -1,13 +1,23 @@
 id: interface.connectors.degson-dg-terminal-blocks
 revision: "1.0.0"
-title: "Degson DG terminal blocks"
+title: "DEGSON DG-Series PCB Terminal Blocks"
 category: interface/connectors
-status: draft
-summary: "Budget-friendly screw-terminal series commonly sourced as an alternative to Phoenix Contact parts."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "DEGSON DG-series screw-clamp PCB terminal blocks; pitch, pole count, wire capacity, and electrical ratings depend on the exact ordering number."
+updatedAt: "2026-11-10"
+fields:
+  connector_type: PCB screw terminal block
+  example_series: DG500-5.08
+  example_pitch_mm: 5.08
+  pole_count: part-dependent
+  signal_assignment: application-dependent
+highlights:
+  - connector_type
+  - example_series
+  - example_pitch_mm
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: manufacturer_data
+    kind: datasheet
+    location: { type: external, url: "https://degson.com/content/details_552_878950.html" }

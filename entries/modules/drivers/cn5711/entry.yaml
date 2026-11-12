@@ -1,0 +1,40 @@
+id: driver.led.cn5711
+revision: "1.0"
+title: CN5711 — 1.5 A Linear Constant-Current LED Driver
+category: drivers/led
+tags: [cn5711, consonance, led-driver, linear-led, constant-current, 1.5a, pwm-dimming, esop-8]
+status: published
+summary: >-
+  Consonance 2.8–6 V linear constant-current LED driver with an internal pass transistor, up to 1.5 A programmed LED current, thermal current regulation, and an enable pin in an exposed-pad eSOP-8 package.
+updatedAt: "2026-11-12"
+fields:
+  manufacturer: Consonance Electronics
+  ic_part_numbers: [CN5711]
+  package: eSOP-8 with exposed ground pad
+  supply_voltage_min_v: 2.8
+  supply_voltage_max_v: 6.0
+  output_current_max_a: 1.5
+  output_current_accuracy_pct: 5
+  dropout_voltage_at_1_5a_v: 0.37
+  dimming_support: PWM on CE below 2 kHz; analog current adjustment via ISET network
+  operating_temp_min_c: -40
+  operating_temp_max_c: 85
+  interfaces: [Supply Input VCC, LED Current Output, Current Set ISET, Chip Enable CE]
+highlights:
+  - supply_voltage_min_v
+  - supply_voltage_max_v
+  - output_current_max_a
+  - dropout_voltage_at_1_5a_v
+  - dimming_support
+  - interfaces
+pinouts:
+  - id: ic
+    path: pinouts/ic.json
+body: index.md
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://w2.electrodragon.com/Chip-cn-dat/CONSONANCE-dat/CN5711-dat/CN5711-DS.pdf" }
+  - id: product-page
+    kind: reference
+    location: { type: external, url: "https://consonance-elec.com/120.html" }

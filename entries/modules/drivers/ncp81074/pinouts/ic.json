@@ -4,38 +4,59 @@
   "pins": [
     {
       "id": "1",
-      "name": "IN",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin IN"
+      "name": "IN+",
+      "type": "digital",
+      "direction": "input",
+      "description": "Non-inverting logic input; tie to VDD if unused."
     },
     {
       "id": "2",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Driver ground; connect close to the power MOSFET source."
     },
     {
       "id": "3",
-      "name": "EN",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin EN"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Second driver-ground connection; connect close to the power MOSFET source."
     },
     {
       "id": "4",
-      "name": "VDD",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VDD"
+      "name": "OUTL",
+      "type": "digital",
+      "direction": "output",
+      "description": "Gate-discharge sink output; connect to the MOSFET gate through the turn-off path."
     },
     {
       "id": "5",
-      "name": "OUT",
+      "name": "OUTH",
+      "type": "digital",
+      "direction": "output",
+      "description": "Gate-charge source output; connect to the MOSFET gate through the turn-on path."
+    },
+    {
+      "id": "6",
+      "name": "VDD",
       "type": "power",
-      "direction": "power-out",
-      "description": "Pin OUT"
+      "direction": "power-in",
+      "description": "Gate-driver supply input; operate from 4.5 V to 20 V."
+    },
+    {
+      "id": "7",
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Second gate-driver supply connection; bypass to GND."
+    },
+    {
+      "id": "8",
+      "name": "IN−",
+      "type": "digital",
+      "direction": "input",
+      "description": "Inverting logic input; tie to GND if unused."
     }
   ],
   "layout": {
@@ -44,11 +65,14 @@
       "left": [
         "1",
         "2",
-        "3"
+        "3",
+        "4"
       ],
       "right": [
-        "5",
-        "4"
+        "8",
+        "7",
+        "6",
+        "5"
       ]
     }
   }

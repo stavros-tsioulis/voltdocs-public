@@ -7,112 +7,112 @@
       "name": "nSLEEP",
       "type": "digital",
       "direction": "input",
-      "description": "Pin nSLEEP"
+      "description": "Active-low sleep control; high enables the driver, low enters low-power sleep."
     },
     {
       "id": "2",
       "name": "AOUT1",
-      "type": "digital",
+      "type": "other",
       "direction": "output",
-      "description": "Pin AOUT1"
+      "description": "Bridge A power output 1; connect to one terminal of motor or winding A."
     },
     {
       "id": "3",
       "name": "AISEN",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin AISEN"
+      "type": "analog",
+      "direction": "output",
+      "description": "Bridge A low-side sense connection; connect through a sense resistor to ground, or directly to ground without current regulation."
     },
     {
       "id": "4",
       "name": "AOUT2",
-      "type": "digital",
+      "type": "other",
       "direction": "output",
-      "description": "Pin AOUT2"
+      "description": "Bridge A power output 2; connect to the other terminal of motor or winding A."
     },
     {
       "id": "5",
       "name": "BOUT2",
-      "type": "digital",
+      "type": "other",
       "direction": "output",
-      "description": "Pin BOUT2"
+      "description": "Bridge B power output 2; connect to a motor or winding B terminal."
     },
     {
       "id": "6",
       "name": "BISEN",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin BISEN"
+      "type": "analog",
+      "direction": "output",
+      "description": "Bridge B low-side sense connection; connect through a sense resistor to ground, or directly to ground without current regulation."
     },
     {
       "id": "7",
       "name": "BOUT1",
-      "type": "digital",
+      "type": "other",
       "direction": "output",
-      "description": "Pin BOUT1"
+      "description": "Bridge B power output 1; connect to a motor or winding B terminal."
     },
     {
       "id": "8",
       "name": "nFAULT",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin nFAULT"
+      "direction": "output",
+      "description": "Active-low, open-drain fault indicator; requires an external pull-up resistor."
     },
     {
       "id": "9",
       "name": "BIN1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin BIN1"
+      "description": "Bridge B control input 1; controls BOUT1."
     },
     {
       "id": "10",
       "name": "BIN2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin BIN2"
+      "description": "Bridge B control input 2; controls BOUT2."
     },
     {
       "id": "11",
       "name": "VREF",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin VREF"
+      "description": "Reference voltage that sets the full-scale current chopping threshold."
     },
     {
       "id": "12",
       "name": "VM",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin VM"
+      "type": "power",
+      "direction": "power-in",
+      "description": "Motor power supply input; bypass to ground close to the device."
     },
     {
       "id": "13",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Device ground; connect this pin and the exposed pad to ground."
     },
     {
       "id": "14",
       "name": "VINT",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin VINT"
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal regulator output; bypass to ground with a 2.2 µF capacitor."
     },
     {
       "id": "15",
       "name": "AIN2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin AIN2"
+      "description": "Bridge A tri-level control input 2; controls AOUT2."
     },
     {
       "id": "16",
       "name": "AIN1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin AIN1"
+      "description": "Bridge A tri-level control input 1; controls AOUT1."
     }
   ],
   "layout": {

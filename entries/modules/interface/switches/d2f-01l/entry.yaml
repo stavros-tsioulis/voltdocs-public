@@ -1,13 +1,26 @@
 id: interface.switches.d2f-01l
 revision: "1.0.0"
-title: "D2F-01L"
+title: "Omron D2F-01L Hinge-Lever Microswitch"
 category: interface/switches
-status: draft
-summary: "Classic lever microswitch ubiquitous as 3D-printer endstops and DIY CNC limit switches; represents KW11-3Z, V-156-1C25."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Gold-contact SPDT ultra-subminiature microswitch with a hinge lever, suitable for low-current detection circuits; COM changes between NC and NO."
+updatedAt: "2026-11-10"
+fields:
+  contact_form: SPDT
+  actuator: hinge lever
+  contact_material: gold alloy
+  minimum_applicable_load: 1 mA at 5 VDC
+  rated_resistive_load: 0.1 A at 30 VDC
+highlights:
+  - contact_form
+  - actuator
+  - contact_material
 body: index.md
 pinouts:
   - id: ic
+    title: Electrical contacts
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_data
+    kind: datasheet
+    location: { type: external, url: "https://components.omron.com/sites/default/files/datasheet_pdf/B036-E1_0.pdf" }

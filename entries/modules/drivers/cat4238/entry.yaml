@@ -35,7 +35,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/cat4238-d.pdf" }
+    location: { type: external, url: "https://www.onsemi.com/download/data-sheet/pdf/cat4238-d.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.onsemi.com/products/power-management/led-drivers/boost-led-drivers/cat4238" }

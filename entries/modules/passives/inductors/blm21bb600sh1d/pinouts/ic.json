@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "1",
+      "name": "BEAD END A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "First solder termination of the nonpolarized bead; connect in series with the signal line."
     },
     {
       "id": "2",
-      "name": "2",
+      "name": "BEAD END B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "Second solder termination; completes the signal path through the ferrite bead."
     }
   ],
   "layout": {
@@ -26,6 +26,7 @@
       "right": [
         "2"
       ]
-    }
+    },
+    "label": "Two-terminal nonpolarized ferrite bead"
   }
 }

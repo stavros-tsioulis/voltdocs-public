@@ -13,7 +13,7 @@ Featuring a low combined $R_{DS(ON)}$ of **$0.3\ \Omega$** (high-side + low-side
 | **Motor Supply Voltage ($V_{BB}$)** | $8.0\text{ V}$ to $40.0\text{ V}$ DC |
 | **Peak Output Current** | Up to $3.5\text{ A}$ peak ($R_{DS(ON)} = 0.3\ \Omega$) |
 | **Control Logic** | 2-Pin PWM Input Interface (`IN1`, `IN2`) |
-| **Current Limiting** | Internal PWM current control set by `VREF` and sense resistor `ISEN` |
+| **Current Limiting** | Internal PWM current control set by `VREF` and sense resistor `LSS` |
 | **Protection Features** | Overcurrent Protection (OCP), Undervoltage Lockout (UVLO), Thermal Shutdown |
 
 ## Pinout (SOIC-8 EP Package)
@@ -21,7 +21,7 @@ Featuring a low combined $R_{DS(ON)}$ of **$0.3\ \Omega$** (high-side + low-side
 ```
         ┌──────────┐
     GND ─│ 1      8 │─ OUT2
-    IN2 ─│ 2  EP  7 │─ ISEN
+    IN2 ─│ 2  EP  7 │─ LSS
     IN1 ─│ 3      6 │─ OUT1
    VREF ─│ 4      5 │─ VBB
         └──────────┘
@@ -35,21 +35,21 @@ Featuring a low combined $R_{DS(ON)}$ of **$0.3\ \Omega$** (high-side + low-side
 | 4 | `VREF` | Analog reference voltage input setting internal PWM current limit threshold |
 | 5 | `VBB` | Motor power supply input (+8.0V to +40.0V DC) |
 | 6 | `OUT1` | Full-bridge DMOS output 1 (connected to motor terminal 1) |
-| 7 | `ISEN` | Current sense node (connects low-side MOSFET sources to GND via sense resistor) |
+| 7 | `LSS` | Current sense node (connects low-side MOSFET sources to GND via sense resistor) |
 | 8 | `OUT2` | Full-bridge DMOS output 2 (connected to motor terminal 2) |
 
 ## Control Logic Truth Table
 
 | `IN1` | `IN2` | `OUT1` | `OUT2` | Function / Mode |
 |---|---|---|---|---|
-| Low (`0`) | Low (`0`) | High-Z | High-Z | **Coast** (Slow decay / Off) |
+| Low (`0`) | Low (`0`) | High-Z | High-Z | **Coast** (outputs high impedance; standby after about 1 ms) |
 | Low (`0`) | High (`1`) | Low | High | **Reverse** |
 | High (`1`) | Low (`0`) | High | Low | **Forward** |
-| High (`1`) | High (`1`) | Low | Low | **Brake** (Fast decay) |
+| High (`1`) | High (`1`) | Low | Low | **Brake** (slow decay) |
 
 ## Current Limiting Calculation
 
-The maximum trip current ($I_{TRIP}$) for internal PWM current control is determined by the analog voltage on `VREF` and the value of the current sense resistor ($R_{SENSE}$) connected between `ISEN` (Pin 7) and `GND`:
+The maximum trip current ($I_{TRIP}$) for internal PWM current control is determined by the analog voltage on `VREF` and the value of the current sense resistor ($R_{SENSE}$) connected between `LSS` (Pin 7) and `GND`:
 
 $$ I_{TRIP} = \frac{V_{REF}}{10 \times R_{SENSE}} $$
 

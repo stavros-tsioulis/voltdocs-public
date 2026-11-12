@@ -4,115 +4,115 @@
   "pins": [
     {
       "id": "1",
-      "name": "1OE'",
+      "name": "DIS A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1OE'"
+      "description": "Active-high disable for buffers 1–4; high puts their outputs in high impedance."
     },
     {
       "id": "2",
-      "name": "1A1",
+      "name": "A1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A1"
+      "description": "Data input for buffer 1."
     },
     {
       "id": "3",
-      "name": "1Y1",
+      "name": "Y1",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y1"
+      "description": "Three-state output for buffer 1; follows A1 when DIS A is low."
     },
     {
       "id": "4",
-      "name": "1A2",
+      "name": "A2",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A2"
+      "description": "Data input for buffer 2."
     },
     {
       "id": "5",
-      "name": "1Y2",
+      "name": "Y2",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y2"
+      "description": "Three-state output for buffer 2; follows A2 when DIS A is low."
     },
     {
       "id": "6",
-      "name": "1A3",
+      "name": "A3",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A3"
+      "description": "Data input for buffer 3."
     },
     {
       "id": "7",
-      "name": "1Y3",
+      "name": "Y3",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y3"
+      "description": "Three-state output for buffer 3; follows A3 when DIS A is low."
     },
     {
       "id": "8",
       "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground and negative supply reference."
     },
     {
       "id": "9",
-      "name": "1A4",
+      "name": "Y4",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin 1A4"
+      "direction": "output",
+      "description": "Three-state output for buffer 4; follows A4 when DIS A is low."
     },
     {
       "id": "10",
-      "name": "1Y4",
+      "name": "A4",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin 1Y4"
+      "direction": "input",
+      "description": "Data input for buffer 4."
     },
     {
       "id": "11",
-      "name": "2A1",
+      "name": "Y5",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin 2A1"
+      "direction": "output",
+      "description": "Three-state output for buffer 5; follows A5 when DIS B is low."
     },
     {
       "id": "12",
-      "name": "2Y1",
+      "name": "A5",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin 2Y1"
+      "direction": "input",
+      "description": "Data input for buffer 5."
     },
     {
       "id": "13",
-      "name": "2A2",
+      "name": "Y6",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin 2A2"
+      "direction": "output",
+      "description": "Three-state output for buffer 6; follows A6 when DIS B is low."
     },
     {
       "id": "14",
-      "name": "2Y2",
+      "name": "A6",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin 2Y2"
+      "direction": "input",
+      "description": "Data input for buffer 6."
     },
     {
       "id": "15",
-      "name": "2OE'",
+      "name": "DIS B",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2OE'"
+      "description": "Active-high disable for buffers 5–6; high puts their outputs in high impedance."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive supply voltage."
     }
   ],
   "layout": {

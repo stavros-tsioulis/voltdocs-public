@@ -5,23 +5,24 @@ category: drivers/display
 tags: [ht16k33, led-driver, matrix, 16x8, 7-segment, 14-segment, i2c, adafruit, backpack, holtek, sop-28]
 status: published
 summary: >-
-  Holtek memory-mapped multi-function LED controller IC driving up to 128 LEDs (16x8 matrix or 4-digit 7-segment / 14-segment displays) with 16-step dimming over I2C interface, widely used in Adafruit LED backpacks.
-updatedAt: "2026-08-08"
+  Holtek I²C LED-matrix driver with key scanning and 16-step dimming. The 28-pin package exposes a 16×8 matrix; the 24-pin package exposes a 12×8 matrix and has a different pin assignment.
+updatedAt: "2026-11-10"
 fields:
   manufacturer: Holtek Semiconductors
   ic_part_numbers: [HT16K33, HT16K33-SOP28, HT16K33-SOP24]
   package: 28-pin SOP / 24-pin SOP / Adafruit LED Backpack Breakout Module
   supply_voltage_min_v: 4.5
   supply_voltage_max_v: 5.5
-  operating_voltage_v: 5.0 (3.3V I2C logic compatible)
-  led_matrix_size: 16x8 (Up to 128 individual LEDs or 8x 7-segment digits)
-  keyscan_matrix_size: 13x3 (Up to 39 key switches)
+  operating_voltage_v: 5.0 nominal
+  led_matrix_size: 16x8 on 28-pin; 12x8 on 24-pin
+  keyscan_matrix_size: 13x3 on 28-pin; 10x3 on 24-pin
   dimming_steps: 16 (4-bit PWM brightness control)
   i2c_speed_khz: 400
-  i2c_addresses: [0x70, 0x71, 0x72, 0x73, 0x74, 0x75, 0x76, 0x77]
+  i2c_addresses_sop28: [0x70, 0x71, 0x72, 0x73, 0x74, 0x75, 0x76, 0x77]
+  i2c_addresses_sop24: [0x70, 0x71, 0x72, 0x73]
   operating_temp_min_c: -40
   operating_temp_max_c: 85
-  interfaces: [I2C (SDA, SCL), 16 Anode/Segment outputs (A0-A15), 8 Cathode/COM outputs (C0-C7)]
+  interfaces: [I2C (SDA, SCL), active-high ROW outputs, active-low COM outputs, key scan]
 highlights:
   - supply_voltage_min_v
   - supply_voltage_max_v
@@ -31,12 +32,16 @@ highlights:
   - interfaces
 pinouts:
   - id: ic
+    title: 28-pin SOP-A
     path: pinouts/ic.json
+  - id: sop24
+    title: 24-pin SOP-A
+    path: pinouts/sop24.json
 body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.holtek.com/documents/10179/116711/HT16K33v120.pdf" }
+    location: { type: external, url: "https://cdn-shop.adafruit.com/datasheets/ht16K33v110.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.holtek.com/productdetail/-/vg/HT16K33" }

@@ -1,13 +1,26 @@
 id: interface.switches.kailh-box-white
 revision: "1.0.0"
-title: "Kailh Box White"
+title: "Kailh BOX White Mechanical Keyswitch"
 category: interface/switches
-status: draft
-summary: "Popular clicky switch in the DIY/custom keyboard community for its crisp tactile click."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Clicky momentary keyboard switch with two electrical contacts; the documented BOX White has nominal 45 gf actuation force and 1.8 mm pre-travel."
+updatedAt: "2026-11-10"
+fields:
+  switch_action: momentary SPST-NO
+  feel: clicky
+  operating_force_gf: 45 ± 15
+  pretravel_mm: 1.8 ± 0.3
+  total_travel_mm: 3.6 ± 0.3
+highlights:
+  - switch_action
+  - feel
+  - operating_force_gf
 body: index.md
 pinouts:
   - id: ic
+    title: Electrical contacts
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_data
+    kind: datasheet
+    location: { type: external, url: "https://www.kailh.net/collections/all-products/products/kailh-box-switch-set" }

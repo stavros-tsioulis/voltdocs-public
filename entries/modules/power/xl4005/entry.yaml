@@ -5,7 +5,7 @@ category: power/buck
 tags: [xl4005, xl4005e1, xlsemi, buck, step-down, regulator, switching, power, 5a, 300khz, to-263]
 status: published
 summary: >-
-  XLSEMI 5A 300kHz step-down (buck) DC-DC converter IC with built-in N-channel power MOSFET and up to 95% conversion efficiency.
+  XLSEMI 5A 300kHz step-down (buck) DC-DC converter IC with a built-in N-channel power MOSFET.
 updatedAt: "2026-08-12"
 fields:
   manufacturer: XLSEMI
@@ -18,7 +18,6 @@ fields:
   output_voltage_v_max: 30.0
   output_current_a_max: 5.0
   switching_frequency_khz: 300
-  efficiency_pct: 90 - 95
   operating_temp_min_c: -40
   operating_temp_max_c: 125
   interfaces: [DC Input, DC Output, High-Current Switch Node]
@@ -30,7 +29,6 @@ highlights:
   - output_voltage_v_max
   - output_current_a_max
   - switching_frequency_khz
-  - efficiency_pct
   - interfaces
 pinouts:
   - id: ic
@@ -39,7 +37,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "http://www.xlsemi.com/datasheet/XL4005%20datasheet.pdf" }
+    location: { type: external, url: "https://www.xlsemi.com/datasheet/XL4005-EN.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "http://www.xlsemi.com/product.html" }

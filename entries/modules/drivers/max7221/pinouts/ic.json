@@ -7,168 +7,168 @@
       "name": "DIN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin DIN"
+      "description": "Serial data input; bits enter the 16-bit shift register on rising CLK edges while CS is low."
     },
     {
       "id": "2",
       "name": "DIG0",
       "type": "digital",
       "direction": "output",
-      "description": "Pin DIG0"
+      "description": "Digit 0 common-cathode drive output; sinks segment current when selected and is high impedance when off on MAX7221."
     },
     {
       "id": "3",
       "name": "DIG4",
       "type": "digital",
       "direction": "output",
-      "description": "Pin DIG4"
+      "description": "Digit 4 common-cathode drive output; sinks segment current when selected and is high impedance when off on MAX7221."
     },
     {
       "id": "4",
       "name": "GND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground return; both GND pins must connect to the board ground plane."
     },
     {
       "id": "5",
       "name": "DIG6",
       "type": "digital",
       "direction": "output",
-      "description": "Pin DIG6"
+      "description": "Digit 6 common-cathode drive output; sinks segment current when selected and is high impedance when off on MAX7221."
     },
     {
       "id": "6",
       "name": "DIG2",
       "type": "digital",
       "direction": "output",
-      "description": "Pin DIG2"
+      "description": "Digit 2 common-cathode drive output; sinks segment current when selected and is high impedance when off on MAX7221."
     },
     {
       "id": "7",
       "name": "DIG3",
       "type": "digital",
       "direction": "output",
-      "description": "Pin DIG3"
+      "description": "Digit 3 common-cathode drive output; sinks segment current when selected and is high impedance when off on MAX7221."
     },
     {
       "id": "8",
       "name": "DIG7",
       "type": "digital",
       "direction": "output",
-      "description": "Pin DIG7"
+      "description": "Digit 7 common-cathode drive output; sinks segment current when selected and is high impedance when off on MAX7221."
     },
     {
       "id": "9",
       "name": "GND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground return; both GND pins must connect to the board ground plane."
     },
     {
       "id": "10",
       "name": "DIG5",
       "type": "digital",
       "direction": "output",
-      "description": "Pin DIG5"
+      "description": "Digit 5 common-cathode drive output; sinks segment current when selected and is high impedance when off on MAX7221."
     },
     {
       "id": "11",
       "name": "DIG1",
       "type": "digital",
       "direction": "output",
-      "description": "Pin DIG1"
+      "description": "Digit 1 common-cathode drive output; sinks segment current when selected and is high impedance when off on MAX7221."
     },
     {
       "id": "12",
-      "name": "LOAD",
+      "name": "CS",
       "type": "digital",
       "direction": "input",
-      "description": "Pin LOAD"
+      "description": "Active-low chip select for MAX7221; clocking occurs while low and the 16-bit word latches on its rising edge."
     },
     {
       "id": "13",
       "name": "CLK",
-      "type": "digital",
+      "type": "clock",
       "direction": "input",
-      "description": "Pin CLK"
+      "description": "Serial clock input, up to 10 MHz; data enters on rising edges while CS is low."
     },
     {
       "id": "14",
       "name": "SEG_A",
       "type": "digital",
       "direction": "output",
-      "description": "Pin SEG_A"
+      "description": "Segment a current-source output for the selected digit; high impedance when off on MAX7221."
     },
     {
       "id": "15",
       "name": "SEG_F",
       "type": "digital",
       "direction": "output",
-      "description": "Pin SEG_F"
+      "description": "Segment f current-source output for the selected digit; high impedance when off on MAX7221."
     },
     {
       "id": "16",
       "name": "SEG_B",
       "type": "digital",
       "direction": "output",
-      "description": "Pin SEG_B"
+      "description": "Segment b current-source output for the selected digit; high impedance when off on MAX7221."
     },
     {
       "id": "17",
       "name": "SEG_G",
       "type": "digital",
       "direction": "output",
-      "description": "Pin SEG_G"
+      "description": "Segment g current-source output for the selected digit; high impedance when off on MAX7221."
     },
     {
       "id": "18",
       "name": "SEG_C",
       "type": "digital",
       "direction": "output",
-      "description": "Pin SEG_C"
+      "description": "Segment c current-source output for the selected digit; high impedance when off on MAX7221."
     },
     {
       "id": "19",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Positive 5 V supply; bypass locally to both GND pins."
     },
     {
       "id": "20",
       "name": "SEG_E",
       "type": "digital",
       "direction": "output",
-      "description": "Pin SEG_E"
+      "description": "Segment e current-source output for the selected digit; high impedance when off on MAX7221."
     },
     {
       "id": "21",
       "name": "SEG_DP",
       "type": "digital",
       "direction": "output",
-      "description": "Pin SEG_DP"
+      "description": "Decimal point current-source output for the selected digit; high impedance when off on MAX7221."
     },
     {
       "id": "22",
       "name": "SEG_D",
       "type": "digital",
       "direction": "output",
-      "description": "Pin SEG_D"
+      "description": "Segment d current-source output for the selected digit; high impedance when off on MAX7221."
     },
     {
       "id": "23",
       "name": "ISET",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin ISET"
+      "description": "Segment current-setting node; connect to V+ through the specified RSET resistor."
     },
     {
       "id": "24",
       "name": "DOUT",
       "type": "digital",
       "direction": "output",
-      "description": "Pin DOUT"
+      "description": "Serial data output for cascading; data shifts out on falling CLK edges."
     }
   ],
   "layout": {

@@ -1,13 +1,24 @@
 id: actuators.motors.130-size-dc-motor
 revision: "1.0.0"
-title: "130 size DC motor"
+title: "130-Size Brushed DC Motor"
 category: actuators/motors
-status: draft
-summary: "Classic small toy-grade brushed DC motor found in countless beginner electronics/robotics kits."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Two-terminal 130-size brushed DC motor family; voltage, speed, and stall current depend on the winding. Pololu item 1117 is a documented 6 V example."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: "Multiple; Pololu example"
+  device_type: "brushed DC motor"
+  representative_part: "Pololu item 1117"
+  motor_terminals: 2
+highlights:
+  - device_type
+  - representative_part
 body: index.md
 pinouts:
   - id: ic
+    title: Basic motor terminals
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_example
+    kind: datasheet
+    location: { type: external, url: "https://www.pololu.com/product/1117/" }

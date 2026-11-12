@@ -1,39 +1,29 @@
 ## Overview
 
-Yellow 5mm THT LED from the widely used Kingbright L-7113 family found in most component assortments.
+The Kingbright **L-7113SYC-E** is a water-clear, super-bright yellow LED in a **5 mm** T-1¾ through-hole body. This entry uses Kingbright's part-specific **December 2002** datasheet; the `-E` intensity bin is different from later `-J3` and `-H` variants, so do not substitute their optical ratings.
 
 ## Quick reference
 
-| | |
+| Parameter | Value |
 |---|---|
-| **Type** | |
-| **Forward voltage** `Vf` | |
-| **Max forward current** `If` | |
-| **Reverse voltage** `Vr` | |
+| Dominant wavelength | 595 nm typical at 20 mA |
+| Luminous intensity | 1300 mcd minimum, 1600 mcd typical at 20 mA |
+| Viewing angle | 20° full angle at half intensity |
+| Forward voltage | 2.0 V typical, 2.5 V maximum at 20 mA |
+| Maximum DC forward current | 30 mA at 25 °C |
+| Maximum reverse voltage | 5 V |
+| Operating/storage temperature | −40 °C to +85 °C |
 
-## Polarity
+## Polarity and wiring
 
-> [!INFO] The band / flat / shorter leg marks the **cathode** (−).
+The cathode is explicitly marked in the package drawing; the opposite lead is the anode. Put a current-limiting resistor in series and check polarity before soldering, especially if leads have been trimmed.
 
-## Key parameters
+For a 5 V supply and 10 mA target, `(5 V − 2.0 V) / 0.010 A = 300 Ω`; a 330 Ω resistor gives approximately 9 mA at the typical forward voltage. Recalculate for voltage tolerance and brightness needs. The 30 mA DC limit is a maximum at 25 °C, not a target. If a microcontroller pin drives the LED, check its output-current limit.
 
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Forward voltage | Vf | | | | V | at If = … |
-| Forward current | If | | | | mA | |
-| Reverse voltage | Vr | | | | V | |
+## Mounting notes
 
-## Forward & reverse characteristics
+The package drawing gives 2.54 mm lead spacing. Avoid applying force at the epoxy body and observe the datasheet's 260 °C, 5-second soldering limit specified 2 mm below the package base. The archived 2002 document is the available part-specific source; verify current sourcing and any later revision before a new production design.
 
-## Typical circuits
+## Source
 
-```
-```
-
-## Common mistakes
-
-- 
-
-## Notes
-
-- 
+- [Kingbright L-7113SYC-E datasheet, DSAC1511 Rev. V.1](https://datasheet.datasheetarchive.com/originals/library/Datasheets-UD8/DSARS0026113.pdf), manufacturer-authored archived copy.

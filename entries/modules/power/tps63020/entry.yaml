@@ -5,7 +5,7 @@ category: power/buck-boost
 tags: [tps63020, tps63020dsjr, ti, buck-boost, high-current, 4a-switch, single-inductor, li-ion, vson-14]
 status: published
 summary: >-
-  Texas Instruments high-current single-inductor buck-boost converter with 4A switches delivering up to 3A output in buck mode at 96% efficiency.
+  Texas Instruments single-inductor buck-boost converter with a typical 4A switch-current limit and up to 3A output capability under suitable conditions.
 updatedAt: "2026-08-12"
 fields:
   manufacturer: Texas Instruments
@@ -18,7 +18,6 @@ fields:
   output_voltage_v_max: 5.5
   output_current_a_max: 3.0
   switching_frequency_khz: 2400
-  efficiency_pct: 90 - 96
   operating_temp_min_c: -40
   operating_temp_max_c: 85
   interfaces: [DC Input, DC Output, Dual Switch Nodes L1 & L2]
@@ -30,7 +29,6 @@ highlights:
   - output_voltage_v_max
   - output_current_a_max
   - switching_frequency_khz
-  - efficiency_pct
   - interfaces
 pinouts:
   - id: ic

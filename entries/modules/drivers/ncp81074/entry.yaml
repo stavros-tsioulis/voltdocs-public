@@ -21,7 +21,7 @@ fields:
   propagation_delay_ns: 15.0
   operating_temp_min_c: -40
   operating_temp_max_c: 140
-  interfaces: [Dual Inputs (IN+, IN-) or (EN, IN), Split Outputs (OUTH, OUTL) or Single (OUT)]
+  interfaces: [Dual inputs (IN+ and IN−), split gate outputs (OUTH and OUTL)]
 highlights:
   - driver_type
   - supply_voltage_min_v
@@ -38,7 +38,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.onsemi.com/pdf/datasheet/ncp81074-d.pdf" }
+    location: { type: external, url: "https://www.onsemi.com/download/data-sheet/pdf/ncp81074-d.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.onsemi.com/products/power-management/gate-drivers/ncp81074" }

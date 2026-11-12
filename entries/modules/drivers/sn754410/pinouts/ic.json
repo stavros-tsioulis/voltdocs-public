@@ -7,112 +7,112 @@
       "name": "1,2EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1,2EN"
+      "description": "Active-high enable for driver channels 1 and 2; low disables both outputs to high impedance."
     },
     {
       "id": "2",
       "name": "1A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 1A"
+      "description": "Non-inverting logic input for driver channel 1; its output follows this logic level while the channel pair is enabled."
     },
     {
       "id": "3",
       "name": "1Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 1Y"
+      "description": "Power output for driver channel 1; wire with its paired channel output for a full H-bridge."
     },
     {
       "id": "4",
       "name": "GND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground and heat-sink connection; tie all four ground pins to a ground copper area."
     },
     {
       "id": "5",
       "name": "GND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground and heat-sink connection; tie all four ground pins to a ground copper area."
     },
     {
       "id": "6",
       "name": "2Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 2Y"
+      "description": "Power output for driver channel 2; wire with its paired channel output for a full H-bridge."
     },
     {
       "id": "7",
       "name": "2A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 2A"
+      "description": "Non-inverting logic input for driver channel 2; its output follows this logic level while the channel pair is enabled."
     },
     {
       "id": "8",
       "name": "VCC2",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC2"
+      "description": "4.5–36 V output-stage supply for the connected motors or inductive loads."
     },
     {
       "id": "9",
       "name": "3,4EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 3,4EN"
+      "description": "Active-high enable for driver channels 3 and 4; low disables both outputs to high impedance."
     },
     {
       "id": "10",
       "name": "3A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 3A"
+      "description": "Non-inverting logic input for driver channel 3; its output follows this logic level while the channel pair is enabled."
     },
     {
       "id": "11",
       "name": "3Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 3Y"
+      "description": "Power output for driver channel 3; wire with its paired channel output for a full H-bridge."
     },
     {
       "id": "12",
       "name": "GND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground and heat-sink connection; tie all four ground pins to a ground copper area."
     },
     {
       "id": "13",
       "name": "GND",
-      "type": "power",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground and heat-sink connection; tie all four ground pins to a ground copper area."
     },
     {
       "id": "14",
       "name": "4Y",
       "type": "digital",
       "direction": "output",
-      "description": "Pin 4Y"
+      "description": "Power output for driver channel 4; wire with its paired channel output for a full H-bridge."
     },
     {
       "id": "15",
       "name": "4A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin 4A"
+      "description": "Non-inverting logic input for driver channel 4; its output follows this logic level while the channel pair is enabled."
     },
     {
       "id": "16",
       "name": "VCC1",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC1"
+      "description": "5 V logic supply for the input and enable circuitry; keep separate from the motor/load rail."
     }
   ],
   "layout": {

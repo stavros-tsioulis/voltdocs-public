@@ -3,29 +3,30 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "Pin 1",
+      "id": "a",
+      "name": "CAP A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "First copper-alloy end cap; fits one contact of a rated midget-fuse holder."
     },
     {
-      "id": "2",
-      "name": "Pin 2",
+      "id": "b",
+      "name": "CAP B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "Second copper-alloy end cap; fits the other contact of a rated midget-fuse holder."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "a"
       ],
       "right": [
-        "2"
+        "b"
       ]
-    }
+    },
+    "label": "Nonpolarized two-terminal cartridge fuse"
   }
 }

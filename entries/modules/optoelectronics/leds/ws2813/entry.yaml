@@ -1,13 +1,29 @@
 id: optoelectronics.leds.ws2813
 revision: "1.0.0"
-title: "WS2813"
+title: "Worldsemi WS2813B-V5/W — 5 V Dual-Signal RGB LED"
 category: optoelectronics/leds
-status: draft
-summary: "WS2812B variant with backup data line so a single dead pixel doesn't break the chain, popular for larger installations."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Six-pad 5 V addressable RGB pixel with primary and backup data inputs and outputs. The WS2813B-V5/W variant uses 24-bit GRB data at up to 800 kb/s."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Worldsemi
+  part_number: WS2813B-V5/W
+  led_colors: RGB
+  package: 5050-class, six-pad surface mount
+  nominal_supply_v: 5
+  supply_range_v: 3.7 to 5.3
+  data_rate_kbps: 800
+  color_order: GRB
+highlights:
+  - package
+  - nominal_supply_v
+  - color_order
 body: index.md
 pinouts:
   - id: ic
+    title: WS2813B-V5/W six-pad pinout
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.world-semi.com/web/userfiles/productfile/WS2813B-V5WDatasheet_V6.0_EN.pdf" }

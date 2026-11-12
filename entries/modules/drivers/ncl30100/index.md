@@ -1,48 +1,44 @@
 ## Overview
 
-The **NCL30100** (NCL30100SNT1G) is a 70V step-down (buck) constant-current LED driver IC manufactured by ON Semiconductor. Enclosed in a compact **TSOT-23 5-lead (SOT-23-5) package**, it is designed to drive strings of high-brightness LEDs directly from unregulated **6.0V to 70.0V DC** power supplies.
+The **NCL30100** is a peak-current, quasi-fixed-off-time LED driver **controller**. It drives an external N-channel MOSFET in a continuous-conduction-mode buck converter. The current-sense network sets the switch peak current, and an external capacitor sets the off time. The controller can also be used in non-isolated buck-boost designs.
 
-Operating on a peak current-mode control scheme with constant off-time, the NCL30100 requires minimal external components (an inductor, Schottky diode, sense resistor, and input capacitor) while delivering **up to 95% efficiency**. Its dedicated `PWM` input enables wide-range PWM dimming from low frequencies up to 5 kHz.
+The IC itself operates from **6.35 V to 18 V at VCC**. A higher LED input voltage requires an external bias circuit that keeps VCC within its rating; the input must not be connected directly to VCC above 18 V.
 
 ## Quick reference
 
 | | |
 |---|---|
-| **Input Supply Voltage (`VIN`)** | 6.0 V to 70.0 V DC |
-| **Maximum Switch Voltage** | $70.0\text{ V}$ DC |
-| **Control Architecture** | Peak Current-Mode / Constant Off-Time |
-| **Efficiency** | Up to $95\%$ typical |
-| **Dimming** | Dedicated PWM Dimming Pin (`PWM`, up to 5 kHz) |
-| **Package** | TSOT-23 5-lead (SOT-23-5) |
+| **Device** | NCL30100SNT1G |
+| **Package** | Six-lead TSOP-6 |
+| **VCC operating range** | 6.35–18 V |
+| **Control** | Peak current with quasi-fixed off time |
+| **Switching frequency** | Up to 700 kHz control-loop design range |
+| **Power switch** | External N-channel MOSFET driven by `DRV` |
+| **Timing** | External capacitor on `CT` |
 
-## Pinout (TSOT-23-5 Package)
+## Pinout (TSOP-6, top view)
 
 ```
-             ┌───┴───┐
-        SW  1│ 1   5 │ VIN (+6V to +70V)
-       GND  2│       │
-       PWM  3│NCL30100│4 CS (Current Sense Input)
-             └───────┘
+       ┌───────────┐
+  CS ──│ 1       6 │── DRV
+ GND ──│ 2       5 │── VCC
+  CT ──│ 3       4 │── IVC
+       └───────────┘
 ```
 
-| Pin | Name | Type | Description |
-|---|---|---|---|
-| 1 | `SW` | Output | Internal MOSFET Switch Drain (Connect to Schottky Diode & Inductor) |
-| 2 | `GND` | Power | Ground Reference (0 V) |
-| 3 | `PWM` | Input | Logic PWM Dimming Input (High = Enable output switch; Low = Shutdown output) |
-| 4 | `CS` | Input | High-Side Peak Current Sense Input |
-| 5 | `VIN` | Power | Power Supply Input (+6.0V to +70.0V DC) |
+| Pin | Name | Function |
+|---|---|---|
+| 1 | `CS` | Current-sense input; an external resistor network sets the MOSFET peak-current threshold |
+| 2 | `GND` | Controller ground |
+| 3 | `CT` | Timing-capacitor connection that sets the switch off time |
+| 4 | `IVC` | Input-voltage feedforward compensation input; injected current adjusts off time and peak current |
+| 5 | `VCC` | Controller supply, limited to 18 V |
+| 6 | `DRV` | Gate-drive output for the external N-channel MOSFET |
 
-## High Voltage Caution
+## Design notes
 
-> [!CAUTION]
-> High Input Voltage Hazard!
-> The NCL30100 operates at input voltages up to **$70.0\text{V}$ DC**. Ensure that external Schottky diodes, inductors, and filter capacitors are rated for $\ge 100\text{V}$ breakdown.
+- Keep `VCC` within its 6.35–18 V operating range. The manufacturer's higher-voltage example uses external bias components to limit the IC supply.
+- The `DRV` pin is a gate-drive output. The NCL30100 does not contain the power MOSFET or expose a switch-drain pin.
+- Select the `CT` capacitor and current-sense network for the intended off time and peak current using the manufacturer's design equations.
 
-## Common mistakes
-
-- **Leaving `PWM` (Pin 3) ungrounded or floating:** `PWM` is a logic input. Connect `PWM` directly to `VIN` (via pull-up resistor) or a 3.3V/5V microcontroller pin for continuous non-dimmed lighting.
-
-## Notes
-
-- **NCL30100 vs AL8807:** NCL30100 supports high input voltages up to 70V DC (vs 30V on AL8807).
+[Source: onsemi NCL30100 datasheet](https://www.onsemi.com/download/data-sheet/pdf/ncl30100-d.pdf)

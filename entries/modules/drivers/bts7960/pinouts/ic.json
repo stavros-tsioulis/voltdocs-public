@@ -5,51 +5,58 @@
     {
       "id": "1",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Device ground and low-side current return."
     },
     {
       "id": "2",
       "name": "IN",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin IN"
+      "type": "digital",
+      "direction": "input",
+      "description": "Logic input selects high-side or low-side switch."
     },
     {
       "id": "3",
       "name": "INH",
       "type": "digital",
       "direction": "input",
-      "description": "Pin INH"
+      "description": "Inhibit input; low puts the half-bridge in sleep mode."
     },
     {
       "id": "4",
       "name": "OUT",
       "type": "power",
       "direction": "power-out",
-      "description": "Pin OUT"
+      "description": "Half-bridge power output; connected internally to the metal tab."
     },
     {
       "id": "5",
       "name": "SR",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin SR"
+      "description": "Slew-rate adjustment; connect a resistor to ground."
     },
     {
       "id": "6",
       "name": "IS",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin IS"
+      "type": "analog",
+      "direction": "output",
+      "description": "Current-sense and diagnostic output."
     },
     {
       "id": "7",
       "name": "VS",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VS"
+      "description": "Power supply input for the half-bridge."
+    },
+    {
+      "id": "8",
+      "name": "OUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Metal tab electrically connected to OUT (pin 4)."
     }
   ],
   "layout": {
@@ -63,6 +70,9 @@
         "5",
         "6",
         "7"
+      ],
+      "top": [
+        "8"
       ]
     }
   }

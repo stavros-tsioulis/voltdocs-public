@@ -1,0 +1,32 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "a",
+      "name": "PAD A",
+      "type": "other",
+      "direction": "passive",
+      "description": "First nonpolarized solder terminal; connect to one side of the protected series path."
+    },
+    {
+      "id": "b",
+      "name": "PAD B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Second nonpolarized solder terminal; connects the PTC to the other side of the protected series path."
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "a"
+      ],
+      "right": [
+        "b"
+      ]
+    },
+    "label": "Nonpolarized two-pad PTC protector"
+  }
+}

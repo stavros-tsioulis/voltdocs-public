@@ -4,73 +4,80 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "VAUX",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Auxiliary control-stage supply; bypass to GND with a 0.1 µF ceramic capacitor."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "VOUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Regulated converter output; connect the output capacitor here."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
+      "name": "L",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "description": "Inductor switch node; connect the inductor between VIN and L."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "PGND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Power-stage ground; connect to the input/output capacitor return and thermal pad."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "0.3–5.5 V input supply after startup; bypass close to PGND."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "EN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "direction": "input",
+      "description": "Enable input; high enables and low disables the converter. Do not leave floating."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "UVLO",
+      "type": "analog",
+      "direction": "input",
+      "description": "Undervoltage-lockout comparator input; connect to VAUX when external UVLO is not used."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "PS",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "direction": "input",
+      "description": "Power-save control; low enables Power Save and high disables it. Do not leave floating."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Control and logic ground reference."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "FB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Adjustable TPS61200 feedback input; connect to VOUT for fixed-output TPS61201/02 variants."
+    },
+    {
+      "id": "EP",
+      "name": "PGND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Exposed thermal pad; solder to PCB ground and connect to PGND."
     }
   ],
   "layout": {
@@ -78,21 +85,17 @@
     "sides": {
       "left": [
         "1",
-        "2"
-      ],
-      "bottom": [
+        "2",
         "3",
-        "4"
+        "4",
+        "5"
       ],
       "right": [
-        "5",
-        "6"
-      ],
-      "top": [
-        "7",
-        "8",
+        "10",
         "9",
-        "10"
+        "8",
+        "7",
+        "6"
       ]
     }
   }

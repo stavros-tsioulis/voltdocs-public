@@ -4,24 +4,24 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "THROW 1",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "First fixed throw; connects to common terminal 2 in one maintained lever position."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "COMMON",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "Moving common contact, connected to terminal 1 or 3 according to lever position."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "THROW 3",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "direction": "passive",
+      "description": "Second fixed throw; connects to common terminal 2 in the opposite maintained lever position."
     }
   ],
   "layout": {
@@ -34,6 +34,7 @@
       "right": [
         "3"
       ]
-    }
+    },
+    "label": "NKK terminal identifiers; confirm lever orientation against terminal-view drawing"
   }
 }

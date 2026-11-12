@@ -1,13 +1,29 @@
 id: passives.fuses.gma-3a
 revision: "1.0.0"
-title: "GMA-3A"
+title: "Eaton GMA-3-R — 3 A Fast-Acting Glass Fuse"
 category: passives/fuses
-status: draft
-summary: "Fast-acting 5x20mm glass fuse, one of the most common sizes sold on Amazon/Lowes; represents S500/219 series and Littelfuse metric equivalents (021706.3MXP, 0239003.MXP, 0217.250MXP)."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Eaton Bussmann GMA-3-R 5 × 20 mm glass cartridge fuse, rated 3 A and 250 V AC with fast-acting behavior and 100 A interrupting capacity at 250 V AC."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Eaton Bussmann
+  part_number: GMA-3-R
+  device_type: fast-acting glass cartridge fuse
+  rated_current_a: 3
+  rated_voltage_vac: 250
+  interrupt_rating_a_at_250vac: 100
+  package: 5 x 20 mm cartridge
+highlights:
+  - rated_current_a
+  - rated_voltage_vac
+  - interrupt_rating_a_at_250vac
+  - package
 body: index.md
 pinouts:
   - id: ic
+    title: Nonpolarized cartridge end caps
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-gma-time-delay-glass-tube-fuses-data-sheet.pdf" }

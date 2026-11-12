@@ -4,31 +4,31 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "VBUS",
+      "type": "power",
+      "direction": "output",
+      "description": "Nominal 5 V USB bus-power contact; current depends on the host, device, and USB power mode."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "D−",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 2"
+      "description": "Negative conductor of the USB 2.0 differential data pair."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "D+",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 3"
+      "description": "Positive conductor of the USB 2.0 differential data pair."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "USB bus-power and signal return."
     }
   ],
   "layout": {
@@ -42,6 +42,7 @@
         "4",
         "3"
       ]
-    }
+    },
+    "label": "USB 2.0 contact functions; check selected receptacle drawing for PCB footprint"
   }
 }

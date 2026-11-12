@@ -4,101 +4,101 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "EN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "direction": "input",
+      "description": "Active-high enable; an internal 300 kΩ pull-down disables the driver if left open."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Gate-driver supply, 10–20 V operating range; decouple to VSS with more than 2.2 µF."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Second supply pin; connect directly to pin 2."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "HB",
+      "type": "power",
+      "direction": "power-in",
+      "description": "High-side floating supply; connect a bootstrap capacitor between HB and HS and a diode from VDD."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "HO",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "direction": "output",
+      "description": "High-side gate-drive output; connect to the high-side MOSFET or IGBT gate."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "HS",
+      "type": "power",
+      "direction": "power-in",
+      "description": "High-side floating return and half-bridge switch node; connect to the high-side source or emitter."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "HI",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "direction": "input",
+      "description": "High-side logic input in independent mode; PWM input in single-input mode. Internal pull-down."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "LI",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "direction": "input",
+      "description": "Low-side logic input in independent mode; ignored in single-input mode. Internal pull-down."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Logic and low-side gate-driver return; connect to power ground."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "LO",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "direction": "output",
+      "description": "Low-side gate-drive output; connect to the low-side MOSFET or IGBT gate."
     },
     {
       "id": "13",
-      "name": "Pin 13",
+      "name": "ST",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "direction": "input",
+      "description": "Mode select: low for independent HI/LI control, high for single-PWM control. Internal pull-down."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     }
   ],
   "layout": {
@@ -122,6 +122,7 @@
         "9",
         "8"
       ]
-    }
+    },
+    "label": "MIC4608 SOIC-14"
   }
 }

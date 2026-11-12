@@ -1,13 +1,30 @@
 id: passives.fuses.fuse-holder-5x20mm
 revision: "1.0.0"
-title: "Fuse holder 5x20mm panel-mount"
+title: "Schurter FIN 0031.1351 — 5 × 20 mm Panel Fuse Holder"
 category: passives/fuses
-status: draft
-summary: "Extremely common panel-mount fuse holder pairing with 5x20mm glass fuses in hobbyist enclosures."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Schurter FIN 0031.1351 front-panel fuse holder for 5 × 20 mm cartridges, rated 10 A and 250 V AC with solder terminals and an IP67 front-and-back seal."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Schurter
+  part_number: 0031.1351
+  device_type: panel-mount fuse holder
+  compatible_fuse_size: 5 x 20 mm
+  rated_current_a: 10
+  rated_voltage_vac: 250
+  protection_rating: IP67
+  termination: solder tabs
+highlights:
+  - compatible_fuse_size
+  - rated_current_a
+  - rated_voltage_vac
+  - protection_rating
 body: index.md
 pinouts:
   - id: ic
+    title: Holder solder terminals
     path: pinouts/ic.json
+assets:
+  - id: product_page
+    kind: reference
+    location: { type: external, url: "https://www.schurter.com/de/part/0031.1351" }

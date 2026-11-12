@@ -1,81 +1,51 @@
 ## Overview
 
-The **CH32V003** (CH32V003F4P6) is an ultra-low-cost 32-bit RISC-V microcontroller manufactured by WCH (Nanjing Qinheng Microelectronics). Available in **TSSOP-20, QFN-20, SOP-16, and SOP-8** packages, it caused a sensation across the global maker community by providing a full 32-bit RISC-V core for less than **$\$0.15** in single-unit hobbyist quantities.
+The **CH32V003** is a WCH 32-bit RISC-V microcontroller with 16 KB Flash, 2 KB SRAM, a 10-bit ADC, timers, USART, I²C, SPI, and single-wire `SWIO` programming/debug. It runs at up to 48 MHz from a 2.7–5.5 V supply. The number of accessible GPIO and peripheral signals depends on the package.
 
-Built around WCH's custom **QingKe 32-bit RISC-V2A core (RV32EC)** running at up to **$48\text{ MHz}$**, the CH32V003 features **$16\text{ KB}$ Flash**, **$2\text{ KB}$ SRAM**, an **8-channel 10-bit $1.0\ \mu\text{s}$ ADC**, a 16-bit advanced motor-control timer with complementary PWM and dead-time, standard serial buses (USART, SPI, I2C), and a proprietary **Single-Wire Serial Debug Interface (1-Wire SDI / SWIO)**. Supported by the popular open-source bare-metal **`ch32v003fun`** framework and the official Arduino core, it has become the standard microcontroller for low-cost mass production and minimalist DIY builds.
+The pin tables below follow the [WCH-authored CH32V003 datasheet](https://www.makerwitawat.com/wp-content/uploads/2023/05/CH32V003DS0.pdf). The machine-readable `ic` pinout is for **CH32V003J4M6 SOP-8**; a separate `tssop20` pinout covers **CH32V003F4P6**.
 
-## Quick reference
+## CH32V003J4M6 SOP-8 pinout
 
-| | |
-|---|---|
-| **CPU Core** | QingKe 32-bit RISC-V2A (RV32EC Architecture) |
-| **Package Options** | TSSOP-20 (CH32V003F4P6) / QFN-20 / SOP-16 / SOP-8 (CH32V003J4M6) |
-| **Max Clock Frequency** | $48\text{ MHz}$ (Internal factory RC with on-chip PLL) |
-| **Flash Memory** | $16\text{ KB}$ non-volatile program storage |
-| **SRAM** | $2\text{ KB}$ high-speed SRAM |
-| **Supply Voltage Range** | $2.7\text{ V}$ to $5.5\text{ V}$ DC (Direct 3.3V and 5.0V compatible) |
-| **GPIO Count** | 18 GPIOs (TSSOP-20) / 6 GPIOs (SOP-8) |
-| **Analog Peripherals** | 8-channel 10-bit ADC ($1.0\ \mu\text{s}$ conversion) + Analog Op-Amp/Comparator |
-| **Advanced Timer** | 1x 16-bit Motor Control Timer (TIM1) with complementary PWM |
-| **Serial Bus** | 1x USART, 1x SPI (18 Mbps), 1x I2C (400kHz Fast Mode) |
-| **Programming / Debug** | 1-Wire Single-Wire Serial Debug Interface (SWIO on Pin `PD1`) via WCH-LinkE |
+| Pin | Signal | Useful functions |
+|---|---|---|
+| 1 | `PD6 / PA1` | Shared package lead: PD6 can be USART RX or ADC6; PA1 can be ADC1 or oscillator input. Select the function through the device configuration. |
+| 2 | `VSS` | Ground. |
+| 3 | `PA2` | GPIO, ADC0, oscillator output, or timer output. |
+| 4 | `VDD` | Positive supply. |
+| 5 | `PC1` | GPIO, I²C SDA, or SPI NSS. |
+| 6 | `PC2` | GPIO, I²C SCL, USART RTS, or timer break input. |
+| 7 | `PC4` | GPIO, ADC2, timer output, or clock output. |
+| 8 | `PD4 / PD5 / PD1` | Shared package lead with selectable functions including SPI clock, USART TX, ADC5/7, and `PD1/SWIO`. Keep it accessible for programming. |
 
-## Pinout (TSSOP-20 Package - CH32V003F4P6)
+SOP-8 has six external I/O leads, even though pins 1 and 8 expose multiple internal port functions. The aliases on a shared lead are **not independent physical pins**. Check the datasheet's alternate-function and remapping tables before assigning peripherals.
 
-```
-                       ┌───┴───┐
-      (TIM1_CH1)  PD2 1│ 1   20│ PD1 (SWIO / Debug)
-     (TIM1_CH2)  PD3 2│       │19 PD0 (TIM1_CH1N)
-     (TIM1_CH4)  PD4 3│       │18 PC7 (USART1_TX)
-         (OSC1)  PD5 4│CH32V003│17 PC6 (USART1_RX)
-         (OSC2)  PD6 5│  F4P6  │16 PC5 (SPI1_SCK)
-        (Active) NRST 6│ TSSOP │15 PC4 (I2C1_SDA)
-           (0V)  VSS  7│  -20  │14 PC3 (I2C1_SCL)
-        (+3.3V)  VDD  8│       │13 PC2 (ADC_IN2)
-        (ADC0)   PA1  9│       │12 PC1 (ADC_IN1)
-        (ADC1)   PA2 10│       │11 PC0 (ADC_IN0)
-                       └───────┘
-```
+## CH32V003F4P6 TSSOP-20 pinout
 
-| Pin | Name | Type | Key Multiplexed Functions |
-|---|---|---|---|
-| 1, 2, 3 | `PD2`, `PD3`, `PD4`| GPIO / Digital | `TIM1_CH1`, `TIM1_CH2`, `TIM1_CH4` / `USART1_RX` |
-| 4, 5 | `PD5`, `PD6` | GPIO / Clock | External Crystal Input/Output (`OSC1`, `OSC2`) |
-| 6 | `NRST` | Reset / GPIO | Active-LOW Reset / GPIO `PD7` |
-| 7 | `VSS` | Power | Common Ground reference ($0\text{ V}$) |
-| 8 | `VDD` | Power | Supply Voltage ($+2.7\text{ V}$ to $+5.5\text{ V}$ DC) |
-| 9, 10 | `PA1`, `PA2` | GPIO / Analog | `ADC_IN0`, `ADC_IN1` / `OSC32_IN`, `OSC32_OUT` |
-| 11, 12, 13 | `PC0`, `PC1`, `PC2`| GPIO / Analog | `ADC_IN6`, `ADC_IN7`, `ADC_IN8` |
-| 14, 15 | `PC3`, `PC4` | GPIO / Digital | `I2C1_SCL`, `I2C1_SDA` / `TIM1_CH3` |
-| 16 | `PC5` | GPIO / Digital | `SPI1_SCK` / `TIM2_CH1` |
-| 17, 18 | `PC6`, `PC7` | GPIO / Digital | `USART1_RX`, `USART1_TX` / `SPI1_MISO`, `SPI1_MOSI` |
-| 19 | `PD0` | GPIO / Digital | `TIM1_CH1N` (Complementary PWM output) |
-| 20 | `PD1 / SWIO` | GPIO / Debug | **Single-Wire Debug I/O (SWIO)** / Programming interface |
+| Pin | Signal | Main functions |
+|---|---|---|
+| 1 | `PD4` | GPIO, ADC7, USART clock, timer input. |
+| 2 | `PD5` | GPIO, USART TX, ADC5. |
+| 3 | `PD6` | GPIO, USART RX, ADC6. |
+| 4 | `PD7` | GPIO or active-low reset. |
+| 5 | `PA1` | GPIO, ADC1, oscillator input. |
+| 6 | `PA2` | GPIO, ADC0, oscillator output. |
+| 7 | `VSS` | Ground. |
+| 8 | `PD0` | GPIO, timer complementary output. |
+| 9 | `VDD` | Positive supply. |
+| 10 | `PC0` | GPIO, timer output. |
+| 11 | `PC1` | GPIO, I²C SDA, SPI NSS. |
+| 12 | `PC2` | GPIO, I²C SCL, USART RTS. |
+| 13 | `PC3` | GPIO, timer output. |
+| 14 | `PC4` | GPIO, ADC2, clock output. |
+| 15 | `PC5` | GPIO, SPI SCK. |
+| 16 | `PC6` | GPIO, SPI MOSI. |
+| 17 | `PC7` | GPIO, SPI MISO. |
+| 18 | `PD1` | GPIO and single-wire `SWIO` programming/debug. |
+| 19 | `PD2` | GPIO, ADC3, timer output. |
+| 20 | `PD3` | GPIO, ADC4, timer output. |
 
-## Minimal Circuit & WCH-LinkE Flashing Hookup
+## Power and programming
 
-```
-                     +3.3V or +5.0V Regulated DC
-                                 │
-                          [Pin 8: VDD]
-                                 │
-                          [ 100nF Ceramic Bypass ]
-                                 │
-                          [Pin 7: VSS] ─── Common GND
-                                 │
-  WCH-LinkE Programmer           │
-  ┌──────────────────┐           │
-  │ 3.3V / 5V ───────┼───────────┘
-  │ SWIO ────────────┼──────────────────────────► [Pin 20: PD1 / SWIO]
-  │ GND ─────────────┼──────────────────────────► [Pin 7: VSS / GND]
-  └──────────────────┘
-```
+Place a ceramic decoupling capacitor close to `VDD` and `VSS`. Connect a WCH-compatible programmer to ground, the target supply reference, and `SWIO`. On TSSOP-20, `SWIO` is pin 18; on SOP-8, it shares pin 8 with other functions. Avoid hard-wiring that lead to circuitry that prevents the programmer from driving it.
 
-## Common mistakes
-
-- **Using standard ARM SWD programmers:** The CH32V003 uses WCH's proprietary **1-wire SDI protocol**, not ARM 2-wire SWD. An official **WCH-LinkE** programmer (or an ESP32/RP2040 running an open-source 1-wire programmer firmware like `minichlink`) is required to flash the chip.
-- **Pulling PD1/SWIO to ground or high-capacitance loads:** Pin 20 is the sole debug interface pin. If connected to heavy capacitive loads or strong pull-downs, the programmer will fail to establish a link.
-
-## Notes
-
-- **Software Ecosystem:** Supported by the open-source **`ch32v003fun`** bare-metal development environment (extremely small binaries), MounRiver Studio, and the official Arduino core.
+The 20-pin package exposes dedicated SPI pins. The eight-pin package does not expose those same SPI data pins, so check package availability before planning a peripheral connection.

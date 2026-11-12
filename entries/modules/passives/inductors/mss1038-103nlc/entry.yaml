@@ -1,0 +1,31 @@
+id: passives.inductors.mss1038-103nlc
+revision: "1.0.0"
+title: "Coilcraft MSS1038-103NLC — 10 µH Inductor"
+category: passives/inductors
+status: published
+summary: "Coilcraft MSS1038 shielded surface-mount power inductor, 10 µH ±30%, 35 mΩ maximum DCR, 3.0 A saturation current at 10% inductance drop, and 4.1 A RMS current for 40 °C rise."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Coilcraft
+  part_number: MSS1038-103NLC
+  device_type: shielded surface-mount power inductor
+  inductance_uh: 10
+  inductance_tolerance_percent: 30
+  dc_resistance_mohm_max: 35
+  saturation_current_a_10_percent_drop: 3.0
+  rms_current_a_40c_rise: 4.1
+  package: MSS1038 10.2 x 10.0 x 3.8 mm
+highlights:
+  - inductance_uh
+  - dc_resistance_mohm_max
+  - saturation_current_a_10_percent_drop
+  - rms_current_a_40c_rise
+body: index.md
+pinouts:
+  - id: ic
+    title: Single-winding terminals
+    path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.coilcraft.com/getmedia/3e03a7b4-3b1d-4f31-b1f3-e7c621695ac0/mss1038.pdf" }

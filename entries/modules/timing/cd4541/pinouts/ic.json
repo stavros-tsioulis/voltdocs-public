@@ -5,100 +5,100 @@
     {
       "id": "1",
       "name": "RTC",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin RTC"
+      "type": "other",
+      "direction": "passive",
+      "description": "Timing resistor connection for the internal RC oscillator."
     },
     {
       "id": "2",
       "name": "CTC",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin CTC"
+      "type": "other",
+      "direction": "passive",
+      "description": "Timing capacitor connection for the internal RC oscillator."
     },
     {
       "id": "3",
       "name": "RS",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin RS"
+      "type": "other",
+      "direction": "passive",
+      "description": "Oscillator resistor connection; an external clock can also be applied here."
     },
     {
       "id": "4",
-      "name": "AR",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin AR"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection."
     },
     {
       "id": "5",
-      "name": "AUTO_RST",
+      "name": "AUTO RESET",
       "type": "digital",
       "direction": "input",
-      "description": "Pin AUTO_RST"
+      "description": "Automatic power-on reset control; low enables reset at power-up."
     },
     {
       "id": "6",
-      "name": "MR",
+      "name": "MASTER RESET",
       "type": "digital",
       "direction": "input",
-      "description": "Pin MR"
+      "description": "Active-high master reset input; restarts the timer."
     },
     {
       "id": "7",
       "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground and negative supply reference."
     },
     {
       "id": "8",
-      "name": "Q",
+      "name": "OUTPUT",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q"
+      "description": "Timer output from the selected counter stage; polarity is set by Q/Q SELECT."
     },
     {
       "id": "9",
-      "name": "MODE",
+      "name": "Q/Q SELECT",
       "type": "digital",
       "direction": "input",
-      "description": "Pin MODE"
+      "description": "Selects the timer output polarity, Q or its complement."
     },
     {
       "id": "10",
-      "name": "A",
-      "type": "other",
-      "direction": "passive",
-      "description": "Pin A"
+      "name": "MODE",
+      "type": "digital",
+      "direction": "input",
+      "description": "High selects continuous frequency-divider operation; low selects one-shot timing."
     },
     {
       "id": "11",
-      "name": "B",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin B"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection."
     },
     {
       "id": "12",
-      "name": "A_B_SEL",
+      "name": "A",
       "type": "digital",
       "direction": "input",
-      "description": "Pin A_B_SEL"
+      "description": "Counter-stage select input A; used with B to select the division ratio."
     },
     {
       "id": "13",
-      "name": "A_B_OUT",
-      "type": "power",
-      "direction": "power-out",
-      "description": "Pin A_B_OUT"
+      "name": "B",
+      "type": "digital",
+      "direction": "input",
+      "description": "Counter-stage select input B; used with A to select the division ratio."
     },
     {
       "id": "14",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive supply voltage."
     }
   ],
   "layout": {

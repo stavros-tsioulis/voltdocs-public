@@ -5,44 +5,65 @@
     {
       "id": "1",
       "name": "BS",
-      "type": "analog",
-      "direction": "input",
-      "description": "Pin BS"
+      "type": "power",
+      "direction": "power-in",
+      "description": "Bootstrap supply for the high-side gate driver; connect 0.1 µF to LX."
     },
     {
       "id": "2",
-      "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "name": "LX",
+      "type": "other",
+      "direction": "output",
+      "description": "Switching node; connect to the output inductor."
     },
     {
       "id": "3",
-      "name": "FB",
-      "type": "analog",
-      "direction": "input",
-      "description": "Pin FB"
-    },
-    {
-      "id": "4",
       "name": "EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin EN"
+      "description": "Enable control input."
+    },
+    {
+      "id": "4",
+      "name": "SS",
+      "type": "analog",
+      "direction": "input",
+      "description": "Soft-start programming input; connect a capacitor to ground."
     },
     {
       "id": "5",
-      "name": "IN",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin IN"
+      "name": "FB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Output-voltage feedback input; nominal regulation at 0.6 V."
     },
     {
       "id": "6",
-      "name": "LX",
+      "name": "VCC",
       "type": "power",
       "direction": "power-out",
-      "description": "Pin LX"
+      "description": "Internal 3.3 V regulator output; bypass with 1 µF to ground."
+    },
+    {
+      "id": "7",
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Power-stage input supply; connect with pin 8 and bypass locally."
+    },
+    {
+      "id": "8",
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Power-stage input supply; connect with pin 7 and bypass locally."
+    },
+    {
+      "id": "EP",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Exposed thermal pad and electrical ground; solder to ground copper."
     }
   ],
   "layout": {
@@ -51,12 +72,17 @@
       "left": [
         "1",
         "2",
-        "3"
+        "3",
+        "4"
       ],
       "right": [
+        "8",
+        "7",
         "6",
-        "5",
-        "4"
+        "5"
+      ],
+      "bottom": [
+        "EP"
       ]
     }
   }

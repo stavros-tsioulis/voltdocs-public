@@ -4,115 +4,115 @@
   "pins": [
     {
       "id": "1",
-      "name": "CLK",
+      "name": "DS2",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin CLK"
+      "direction": "output",
+      "description": "Active-low tens digit-select output."
     },
     {
       "id": "2",
-      "name": "CLK_INH",
+      "name": "DS1",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin CLK_INH"
+      "direction": "output",
+      "description": "Active-low units digit-select output."
     },
     {
       "id": "3",
-      "name": "C1",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin C1"
+      "name": "C1B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Scan-oscillator capacitor terminal; connect a capacitor to C1A."
     },
     {
       "id": "4",
-      "name": "C2",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin C2"
+      "name": "C1A",
+      "type": "other",
+      "direction": "input",
+      "description": "Scan-oscillator capacitor terminal or external scan-clock input."
     },
     {
       "id": "5",
-      "name": "DEI",
+      "name": "Q3",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin DEI"
+      "direction": "output",
+      "description": "Multiplexed BCD output bit 3."
     },
     {
       "id": "6",
-      "name": "DEO",
+      "name": "Q2",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin DEO"
+      "direction": "output",
+      "description": "Multiplexed BCD output bit 2."
     },
     {
       "id": "7",
-      "name": "MR",
+      "name": "Q1",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin MR"
+      "direction": "output",
+      "description": "Multiplexed BCD output bit 1."
     },
     {
       "id": "8",
       "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference for the counter."
     },
     {
       "id": "9",
       "name": "Q0",
       "type": "digital",
       "direction": "output",
-      "description": "Pin Q0"
+      "description": "Multiplexed BCD output bit 0."
     },
     {
       "id": "10",
-      "name": "Q1",
+      "name": "LE",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin Q1"
+      "direction": "input",
+      "description": "Latch enable; high stores the displayed value."
     },
     {
       "id": "11",
-      "name": "Q2",
+      "name": "DIS",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin Q2"
+      "direction": "input",
+      "description": "Clock disable; high prevents counting without clearing the count."
     },
     {
       "id": "12",
-      "name": "Q3",
+      "name": "CLOCK",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin Q3"
+      "direction": "input",
+      "description": "Count-clock input; falling edge advances the counters."
     },
     {
       "id": "13",
-      "name": "MR_OUT",
-      "type": "power",
-      "direction": "power-out",
-      "description": "Pin MR_OUT"
+      "name": "MR",
+      "type": "digital",
+      "direction": "input",
+      "description": "Active-high master reset for counters and scan circuit."
     },
     {
       "id": "14",
-      "name": "O_F",
+      "name": "O.F.",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin O_F"
+      "direction": "output",
+      "description": "Overflow pulse output; one pulse per 1,000 counts."
     },
     {
       "id": "15",
-      "name": "NC",
-      "type": "nc",
-      "direction": "passive",
-      "description": "Pin NC"
+      "name": "DS3",
+      "type": "digital",
+      "direction": "output",
+      "description": "Active-low hundreds digit-select output."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive supply input."
     }
   ],
   "layout": {

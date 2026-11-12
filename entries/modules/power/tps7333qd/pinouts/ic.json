@@ -4,59 +4,59 @@
   "pins": [
     {
       "id": "1",
-      "name": "OUT",
-      "type": "power",
-      "direction": "power-out",
-      "description": "Pin OUT"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Regulator ground reference."
     },
     {
       "id": "2",
-      "name": "SENSE",
+      "name": "EN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SENSE"
+      "description": "Active-low regulator enable; low runs the regulator, high enters sleep mode."
     },
     {
       "id": "3",
-      "name": "RESET",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin RESET"
+      "name": "IN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Unregulated supply input; connect together with pin 4."
     },
     {
       "id": "4",
-      "name": "GND",
+      "name": "IN",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Second unregulated supply input; connect together with pin 3."
     },
     {
       "id": "5",
-      "name": "EN'",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin EN'"
+      "name": "OUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Regulated 3.3 V output; connect together with pin 6."
     },
     {
       "id": "6",
-      "name": "IN",
+      "name": "OUT",
       "type": "power",
-      "direction": "power-in",
-      "description": "Pin IN"
+      "direction": "power-out",
+      "description": "Second regulated 3.3 V output; connect together with pin 5."
     },
     {
       "id": "7",
-      "name": "IN",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin IN"
+      "name": "SENSE",
+      "type": "analog",
+      "direction": "input",
+      "description": "Output-voltage sense input; connect to OUT near the device or at a carefully routed remote load."
     },
     {
       "id": "8",
-      "name": "NC",
-      "type": "nc",
-      "direction": "passive",
-      "description": "Pin NC"
+      "name": "RESET",
+      "type": "digital",
+      "direction": "output",
+      "description": "Active-low open-drain reset output; use a pull-up resistor. Releases after the output recovers and the delay expires."
     }
   ],
   "layout": {

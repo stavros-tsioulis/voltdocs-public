@@ -3,29 +3,30 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "Pin 1",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "id": "PLUS",
+      "name": "BAT+",
+      "type": "power",
+      "direction": "passive",
+      "description": "Positive battery or DC-bus conductor; match the housing + polarity mark."
     },
     {
-      "id": "2",
-      "name": "Pin 2",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "id": "MINUS",
+      "name": "BAT−",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Negative battery or DC-bus return; match the housing − polarity mark."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "PLUS"
       ],
       "right": [
-        "2"
+        "MINUS"
       ]
-    }
+    },
+    "label": "Functional contacts; check molded polarity marks on the selected housing"
   }
 }

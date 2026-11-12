@@ -3,53 +3,54 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "Pin 1",
+      "id": "A",
+      "name": "A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "Encoder phase A contact; alternates connection to common during rotation."
     },
     {
-      "id": "2",
-      "name": "Pin 2",
+      "id": "C",
+      "name": "C",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "Encoder common for both quadrature contacts."
     },
     {
-      "id": "3",
-      "name": "Pin 3",
+      "id": "B",
+      "name": "B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "direction": "passive",
+      "description": "Encoder phase B contact; offset from phase A for direction detection."
     },
     {
-      "id": "4",
-      "name": "Pin 4",
+      "id": "S1",
+      "name": "SW1",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "direction": "passive",
+      "description": "One terminal of the momentary push switch."
     },
     {
-      "id": "5",
-      "name": "Pin 5",
+      "id": "S2",
+      "name": "SW2",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 5"
+      "direction": "passive",
+      "description": "Other terminal of the momentary push switch; closes to SW1 when shaft is pressed."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1",
-        "2"
+        "A",
+        "C",
+        "B"
       ],
       "right": [
-        "5",
-        "4",
-        "3"
+        "S2",
+        "S1"
       ]
-    }
+    },
+    "label": "Encoder A–C–B and separate SW1–SW2; physical placement follows Bourns terminal view"
   }
 }

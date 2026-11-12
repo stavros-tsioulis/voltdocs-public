@@ -4,66 +4,66 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "DCD",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "input",
+      "description": "Carrier-detect status input at a conventional RS-232 DTE port."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "RXD",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "input",
+      "description": "Receive-data input at a conventional RS-232 DTE port."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "TXD",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "direction": "output",
+      "description": "Transmit-data output at a conventional RS-232 DTE port."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "DTR",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "direction": "output",
+      "description": "Data-terminal-ready control output at a conventional RS-232 DTE port."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 5"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "RS-232 signal return; the connector shell is a separate connection."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "DSR",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 6"
+      "direction": "input",
+      "description": "Data-set-ready status input at a conventional RS-232 DTE port."
     },
     {
       "id": "7",
-      "name": "Pin 7",
+      "name": "RTS",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 7"
+      "direction": "output",
+      "description": "Request-to-send flow-control output at a conventional RS-232 DTE port."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "CTS",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 8"
+      "direction": "input",
+      "description": "Clear-to-send flow-control input at a conventional RS-232 DTE port."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "RI",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 9"
+      "direction": "input",
+      "description": "Ring-indicator status input at a conventional RS-232 DTE port."
     }
   ],
   "layout": {
@@ -73,15 +73,16 @@
         "1",
         "2",
         "3",
-        "4"
+        "4",
+        "5"
       ],
       "right": [
         "9",
         "8",
         "7",
-        "6",
-        "5"
+        "6"
       ]
-    }
+    },
+    "label": "RS-232 DTE contact functions; check mating-face orientation"
   }
 }

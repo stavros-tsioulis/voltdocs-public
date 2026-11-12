@@ -6,127 +6,127 @@
       "id": "1",
       "name": "RA2",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA2"
+      "direction": "bidirectional",
+      "description": "Port A bit 2, configurable digital input or output."
     },
     {
       "id": "2",
       "name": "RA3",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA3"
+      "direction": "bidirectional",
+      "description": "Port A bit 3, configurable digital input or output."
     },
     {
       "id": "3",
       "name": "RA4",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA4"
+      "direction": "bidirectional",
+      "description": "Port A bit 4 and Timer0 external clock input T0CKI; open-drain output needs an external pull-up for high."
     },
     {
       "id": "4",
       "name": "MCLR'",
       "type": "digital",
       "direction": "input",
-      "description": "Pin MCLR'"
+      "description": "Active-low MCLR reset input and VPP programming-voltage input."
     },
     {
       "id": "5",
       "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference and supply return."
     },
     {
       "id": "6",
       "name": "RB0",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB0"
+      "direction": "bidirectional",
+      "description": "Port B bit 0, configurable GPIO and external interrupt INT input."
     },
     {
       "id": "7",
       "name": "RB1",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB1"
+      "direction": "bidirectional",
+      "description": "Port B bit 1, configurable digital input or output."
     },
     {
       "id": "8",
       "name": "RB2",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB2"
+      "direction": "bidirectional",
+      "description": "Port B bit 2, configurable digital input or output."
     },
     {
       "id": "9",
       "name": "RB3",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB3"
+      "direction": "bidirectional",
+      "description": "Port B bit 3, configurable digital input or output."
     },
     {
       "id": "10",
       "name": "RB4",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB4"
+      "direction": "bidirectional",
+      "description": "Port B bit 4, GPIO with interrupt-on-change capability."
     },
     {
       "id": "11",
       "name": "RB5",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB5"
+      "direction": "bidirectional",
+      "description": "Port B bit 5, GPIO with interrupt-on-change capability."
     },
     {
       "id": "12",
       "name": "RB6",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB6"
+      "direction": "bidirectional",
+      "description": "Port B bit 6, GPIO with interrupt-on-change and ICSP serial clock functions."
     },
     {
       "id": "13",
       "name": "RB7",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RB7"
+      "direction": "bidirectional",
+      "description": "Port B bit 7, GPIO with interrupt-on-change and ICSP serial data functions."
     },
     {
       "id": "14",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive operating supply; decouple to VSS."
     },
     {
       "id": "15",
       "name": "OSC2",
       "type": "clock",
-      "direction": "bidirectional",
-      "description": "Pin OSC2"
+      "direction": "output",
+      "description": "Oscillator output OSC2; also clock output CLKOUT in applicable oscillator modes."
     },
     {
       "id": "16",
       "name": "OSC1",
       "type": "clock",
-      "direction": "bidirectional",
-      "description": "Pin OSC1"
+      "direction": "input",
+      "description": "Oscillator input OSC1 or external clock input CLKIN."
     },
     {
       "id": "17",
       "name": "RA0",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA0"
+      "direction": "bidirectional",
+      "description": "Port A bit 0, configurable digital input or output."
     },
     {
       "id": "18",
       "name": "RA1",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RA1"
+      "direction": "bidirectional",
+      "description": "Port A bit 1, configurable digital input or output."
     }
   ],
   "layout": {

@@ -4,59 +4,101 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "AC IN~",
+      "type": "power",
+      "direction": "power-in",
+      "description": "First 200–260 V AC mains input terminal."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "PC",
+      "type": "analog",
+      "direction": "input",
+      "description": "Peak LED-pulse current adjustment; resistor to V− in the application circuit."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "OUT+",
+      "type": "power",
+      "direction": "output",
+      "description": "Positive LED-string output; connect to the LED anode end."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "DA",
+      "type": "analog",
+      "direction": "input",
+      "description": "Duty adjustment; resistor to OUT− sets average LED current."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "OUT−",
+      "type": "power",
+      "direction": "output",
+      "description": "Negative LED-string output; connect to the LED cathode end."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "HV",
+      "type": "power",
+      "direction": "passive",
+      "description": "High-voltage pin; keep inaccessible and follow the manufacturer layout."
+    },
+    {
+      "id": "9",
+      "name": "HV",
+      "type": "power",
+      "direction": "passive",
+      "description": "High-voltage pin; keep inaccessible and follow the manufacturer layout."
+    },
+    {
+      "id": "10",
+      "name": "HV",
+      "type": "power",
+      "direction": "passive",
+      "description": "High-voltage pin; keep inaccessible and follow the manufacturer layout."
+    },
+    {
+      "id": "11",
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
+    },
+    {
+      "id": "12",
+      "name": "V−",
+      "type": "power",
+      "direction": "passive",
+      "description": "Internal low reference node used by the PC adjustment network; not earth ground."
+    },
+    {
+      "id": "13",
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
+    },
+    {
+      "id": "14",
+      "name": "AC IN~",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Second 200–260 V AC mains input terminal."
     }
   ],
   "layout": {
@@ -66,14 +108,21 @@
         "1",
         "2",
         "3",
-        "4"
+        "4",
+        "5",
+        "6",
+        "7"
       ],
       "right": [
-        "8",
-        "7",
-        "6",
-        "5"
+        "14",
+        "13",
+        "12",
+        "11",
+        "10",
+        "9",
+        "8"
       ]
-    }
+    },
+    "label": "MBI6001N2N DIP-14"
   }
 }

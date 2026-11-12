@@ -23,16 +23,16 @@ Operating from **$2.7\text{V}$ to $5.5\text{V}$ DC** (ATmega8A) at clock speeds 
 
 ```
                             ┌───┴───┐
-       (Active-Low) RESET 1│ 1   28│ PC5 (ADC5 / SCL / PCINT13)
-             (RXD) PD0 2│       │27 PC4 (ADC4 / SDA / PCINT12)
-             (TXD) PD1 3│       │26 PC3 (ADC3 / PCINT11)
-            (INT0) PD2 4│       │25 PC2 (ADC2 / PCINT10)
-            (INT1) PD3 5│ATmega8│24 PC1 (ADC1 / PCINT9)
-              (T0) PD4 6│ DIP-28│23 PC0 (ADC0 / PCINT8)
+       (Active-Low) RESET 1│ 1   28│ PC5 (ADC5 / SCL)
+             (RXD) PD0 2│       │27 PC4 (ADC4 / SDA)
+             (TXD) PD1 3│       │26 PC3 (ADC3)
+            (INT0) PD2 4│       │25 PC2 (ADC2)
+            (INT1) PD3 5│ATmega8│24 PC1 (ADC1)
+         (XCK/T0) PD4 6│ DIP-28│23 PC0 (ADC0)
                    VCC 7│       │22 GND (AGND)
                    GND 8│       │21 AREF
-                 XTAL1 9│       │20 AVCC
-                XTAL2 10│       │19 PB5 (SCK)
+     (XTAL1/TOSC1) PB6 9│       │20 AVCC
+     (XTAL2/TOSC2) PB7 10│      │19 PB5 (SCK)
               (T1) PD5 11│       │18 PB4 (MISO)
             (AIN0) PD6 12│       │17 PB3 (MOSI / OC2)
             (AIN1) PD7 13│       │16 PB2 (SS / OC1B)

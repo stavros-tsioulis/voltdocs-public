@@ -1,13 +1,29 @@
 id: optoelectronics.leds.vlhw4100
 revision: "1.0.0"
-title: "VLHW4100"
+title: "Vishay VLHW4100 — 3 mm White LED"
 category: optoelectronics/leds
-status: draft
-summary: "Standard 5mm white LED commonly used for general illumination in DIY electronics projects, representative of white 5mm LEDs across brands."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Vishay clear-lens 3 mm white indicator LED with 7150 mcd typical intensity at 20 mA and a 45° full viewing angle. Requires a series current limit."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Vishay Semiconductors
+  part_number: VLHW4100
+  led_color: white
+  lens: clear untinted
+  package: 3 mm through-hole
+  typical_luminous_intensity_mcd: 7150
+  maximum_dc_forward_current_ma: 25
+  typical_viewing_angle_deg: 45
+highlights:
+  - led_color
+  - package
+  - typical_luminous_intensity_mcd
 body: index.md
 pinouts:
   - id: ic
+    title: Anode and cathode
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.hkjdwchip.com/image/files/vishaysemiconductoroptodivision-vlhw4100-datasheets-3937.pdf" }

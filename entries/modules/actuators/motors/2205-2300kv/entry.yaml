@@ -1,13 +1,28 @@
 id: actuators.motors.2205-2300kv
 revision: "1.0.0"
-title: "2205 2300KV"
+title: "2205 2300 KV — Brushless Outrunner"
 category: actuators/motors
-status: draft
-summary: "Standard size/KV combination used across most 5-inch FPV racing quadcopter builds."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Three-phase 2205 brushless outrunner class with a 2300 rpm/V speed constant; EMAX RS2205 is a documented 3S–4S example."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: "Multiple; EMAX example"
+  representative_part: EMAX RS2205 2300KV
+  device_type: three-phase brushless outrunner
+  stator_diameter_mm: 22
+  stator_height_mm: 5
+  speed_constant_rpm_per_v: 2300
+  phase_leads: 3
+highlights:
+  - stator_diameter_mm
+  - stator_height_mm
+  - speed_constant_rpm_per_v
 body: index.md
 pinouts:
   - id: ic
+    title: Three motor phases
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_example
+    kind: datasheet
+    location: { type: external, url: "https://shop.emaxmodel.com/products/emax-rs2205-racespec-motor-cooling-series" }

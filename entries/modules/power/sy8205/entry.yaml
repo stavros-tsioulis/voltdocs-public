@@ -10,7 +10,7 @@ updatedAt: "2026-09-04"
 fields:
   manufacturer: Silergy
   ic_part_numbers: [SY8205, SY8205FCC, SY8205DNC]
-  package: SO8E (SOP-8 with Exposed Pad) / DFN3x4-12 / Step-Down Breakout Module
+  package: SO8E (8 pins plus exposed pad) / DFN4x3-12
   regulator_type: Synchronous Step-Down (Buck) DC-DC Converter
   input_voltage_v_min: 4.5
   input_voltage_v_max: 30.0
@@ -25,7 +25,7 @@ fields:
   efficiency_pct: 92 - 95
   operating_temp_min_c: -40
   operating_temp_max_c: 85
-  interfaces: [DC Input, DC Output, Enable Control, Power Good, Soft-Start]
+  interfaces: [DC Input, DC Output, Enable Control, Soft-Start, Power Good on DFN Version]
 highlights:
   - regulator_type
   - input_voltage_v_min
@@ -50,7 +50,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.silergy.com" }
+    location: { type: external, url: "https://www.roboter-bausatz.de/media/pdf/cf/9c/13/SY8205-Datenblatt.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.silergy.com" }

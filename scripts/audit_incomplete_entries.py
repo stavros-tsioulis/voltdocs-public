@@ -21,11 +21,14 @@ def pinout_gaps(path: Path) -> set[str]:
     except (OSError, json.JSONDecodeError):
         return {"unreadable pinout"}
     pins = data.get("pins")
-    sides = data.get("layout", {}).get("sides")
+    layout = data.get("layout", {})
+    sides = layout.get("sides")
     if not isinstance(pins, list) or not pins or not isinstance(sides, dict):
         return {"invalid pinout structure"}
     gaps = set()
     if any("id" not in pin for pin in pins):
+        gaps.add("invalid pinout structure")
+    if layout.get("package") not in {"ic", "module"}:
         gaps.add("invalid pinout structure")
     if any(re.fullmatch(r"Pin\s*\d+", str(pin.get("name", ""))) and re.fullmatch(r"Generic Pin\s*\d+|Terminal\s*\d+|Pin\s*\d+", str(pin.get("description", ""))) for pin in pins):
         gaps.add("generic pin labels")

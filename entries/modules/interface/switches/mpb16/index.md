@@ -1,53 +1,24 @@
 ## Overview
 
-Common 16mm metal panel-mount pushbutton widely used for hobbyist power/reset buttons; represents PB86-B1, NKK 41S1D1-BGE.
+The **Dailywell MPB16** family consists of metal 16 mm panel-mount pushbuttons. Variants differ in illumination, LED color and voltage, actuator shape, terminal style, and switch action. A bare “MPB16” label therefore cannot identify a universal pinout: the switch contacts and any LED contacts must be read from the complete order code.
 
 ## Quick reference
 
-| | |
+| Feature | Family description |
 |---|---|
-| **Type** | |
-| **Coil / drive voltage** | |
-| **Contact / load rating** | |
-| **Actuation** | |
+| Panel opening | 16 mm class |
+| Housing | Metal, anti-vandal style |
+| Illumination | Optional; separate LED circuit on illuminated versions |
+| Ingress protection | IP67 in the cited series data |
+| Contact rating | 2 A at 36 V DC for the cited family specification |
 
-## Terminals & contacts
+## Wiring and selection
 
-| Terminal | Function |
-|---|---|
-| | |
+Select the exact switch type—momentary or maintained, and normally-open or changeover as required—then identify the switch terminals in that model's drawing. LED terminals, when present, are electrically separate and polarized. Dailywell's series sheet requires LED current limiting when an unresisted LED option is used; verify whether a voltage-rated resistor is already incorporated in the ordered variant.
 
-## Electrical specifications
+Observe the selected part's panel thickness, sealing hardware, terminal layout, and contact rating. Do not treat the LED voltage as the switch-contact rating or wire the LED in series with a load by assumption.
 
-| Parameter | Value | Unit | Notes |
-|---|---|---|---|
-| Coil voltage | | V | |
-| Coil current / resistance | | | |
-| Contact rating | | A @ V | |
+## Sources
 
-## Mechanical specifications
-
-| Parameter | Value | Unit |
-|---|---|---|
-| Dimensions | | mm |
-| Mounting | | |
-| Actuation force / travel | | |
-
-## Drive requirements
-
-> [!WARNING]
-
-## Wiring
-
-```
-```
-
-## Lifetime & ratings
-
-## Common mistakes
-
-- 
-
-## Notes
-
-- 
+- [Dailywell MPB16 series product page](https://www.dailywell.com.tw/en/product/16mm_Metal_Switch-MPB16_Series.html), 16 mm variants and construction.
+- [Dailywell MPB16 series datasheet](https://www.mouser.com/datasheet/2/979/Dailywell_01102020_MPB16_Series-1708755.pdf), contacts, LED options, and ratings.

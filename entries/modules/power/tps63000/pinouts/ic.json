@@ -4,73 +4,80 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "VOUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Regulated buck-boost output; connect the output capacitor close to this pin and PGND."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
+      "name": "L2",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "description": "Second switch node; connect one end of the inductor here."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "PGND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Power-stage ground and return for the input and output capacitors."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
+      "name": "L1",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "description": "First switch node; connect the other end of the inductor here."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "1.8–5.5 V supply for the power stage."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "EN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "direction": "input",
+      "description": "Enable input; high enables the converter and low disables it."
     },
     {
       "id": "7",
-      "name": "Pin 7",
+      "name": "PS/SYNC",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "direction": "input",
+      "description": "Low enables Power Save, high disables it, or apply a clock for synchronization."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "VINA",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Supply input for the internal control stage; decouple and filter as shown in the datasheet."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Control and logic ground reference."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "FB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Feedback divider input on adjustable TPS63000; connect to VOUT on fixed-output variants."
+    },
+    {
+      "id": "EP",
+      "name": "PGND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Exposed thermal pad; electrically connected to PGND."
     }
   ],
   "layout": {

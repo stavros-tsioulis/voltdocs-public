@@ -1,53 +1,25 @@
 ## Overview
 
-The classic Arduino/breadboard jumper-wire connector family every prototyper's bin needs to make custom-length jumpers; sold as KF2510, branded equivalent by Harwin (M20 series).
+A **Dupont-style 2.54 mm crimp connector** is a loose family of female contacts and insulating housings used with 0.64 mm square pin headers and jumper leads. The housing holds individual crimped contacts and can have one or more cavities. It is a passive interconnect, so the signal on each cavity is assigned by the circuit, not by the housing.
 
 ## Quick reference
 
-| | |
+| Feature | Selection point |
 |---|---|
-| **Type** | |
-| **Coil / drive voltage** | |
-| **Contact / load rating** | |
-| **Actuation** | |
+| Pitch | 2.54 mm between adjacent cavities |
+| Mating post | Check the contact's compatible square-post size |
+| Wire | Use the contact's stated wire-gauge and insulation-diameter range |
+| Retention | Contact lance should lock into its housing cavity |
+| Polarity | Unshrouded housings may be inserted incorrectly without external keying |
 
-## Terminals & contacts
+## Assembly and wiring
 
-| Terminal | Function |
-|---|---|
-| | |
+Choose a compatible housing, contact, and crimp tool from one manufacturer's system. A proper crimp has separate conductor and insulation support. Insert the contact until its retention feature locks, then gently pull the wire to check seating. Record the circuit's cavity order before assembling the cable.
 
-## Electrical specifications
+Do not copy a current rating from a different 2.54 mm contact merely because it fits the same header pitch. For example, Harwin's M20 range includes both single- and double-row housings and specifies ratings per exact part. Check contact plating, wire gauge, and mating cycles for the chosen set.
 
-| Parameter | Value | Unit | Notes |
-|---|---|---|---|
-| Coil voltage | | V | |
-| Coil current / resistance | | | |
-| Contact rating | | A @ V | |
+## Sources
 
-## Mechanical specifications
-
-| Parameter | Value | Unit |
-|---|---|---|
-| Dimensions | | mm |
-| Mounting | | |
-| Actuation force / travel | | |
-
-## Drive requirements
-
-> [!WARNING]
-
-## Wiring
-
-```
-```
-
-## Lifetime & ratings
-
-## Common mistakes
-
-- 
-
-## Notes
-
-- 
+- [Harwin M20 connector family specification](https://cdn.harwin.com/pdfs/C001XX_M20_Series_Connectors.pdf), contact and housing construction.
+- [Harwin M20-1060200 housing](https://www.harwin.com/products/M20-1060200), example two-position housing and compatible contacts.
+- [Harwin M20 crimp-tool instructions](https://cdn.harwin.com/pdfs/IS-15.pdf), contact crimping and wire-range checks.

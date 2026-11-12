@@ -1,13 +1,24 @@
 id: actuators.motors.vibration-motor-coin
 revision: "1.0.0"
-title: "Vibration Motor (coin/pancake type)"
+title: "Coin Vibration Motor — Brushed ERM Type"
 category: actuators/motors
-status: draft
-summary: "Ubiquitous flat coin vibration motor used in haptic feedback hobby projects and wearables."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Flat two-lead eccentric rotating mass motor family for haptic alerts; Precision Microdrives 310-118.001 is a documented 10 mm, 3 V example."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: "Multiple; Precision Microdrives example"
+  device_type: "brushed eccentric rotating mass vibration motor"
+  representative_part: "Precision Microdrives 310-118.001"
+  motor_terminals: 2
+highlights:
+  - device_type
+  - representative_part
 body: index.md
 pinouts:
   - id: ic
+    title: Basic motor terminals
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_example
+    kind: datasheet
+    location: { type: external, url: "https://www.precisionmicrodrives.com/product/310-118-001-10mm-vibration-motor-2mm-type" }

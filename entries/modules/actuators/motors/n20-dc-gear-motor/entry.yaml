@@ -1,13 +1,24 @@
 id: actuators.motors.n20-dc-gear-motor
 revision: "1.0.0"
-title: "N20 DC Gear Motor"
+title: "N20-Style Micro Metal Gearmotor"
 category: actuators/motors
-status: draft
-summary: "Popular tiny brushed gear motor used in compact robots/camera gimbals; represents encoder variants, GA12-N20, and premium 50:1 variants."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Compact brushed DC gearmotor form factor with a roughly 10 × 12 mm gearbox; gear ratio, winding, shaft, and optional encoder determine the final wiring and ratings."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: "Multiple; Pololu example"
+  device_type: "brushed DC micro gearmotor"
+  representative_part: "Pololu Micro Metal Gearmotor family"
+  motor_terminals: 2
+highlights:
+  - device_type
+  - representative_part
 body: index.md
 pinouts:
   - id: ic
+    title: Basic motor terminals
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_example
+    kind: datasheet
+    location: { type: external, url: "https://www.pololu.com/category/60/micro-metal-gearmotors" }

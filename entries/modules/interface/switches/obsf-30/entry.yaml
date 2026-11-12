@@ -1,13 +1,26 @@
 id: interface.switches.obsf-30
 revision: "1.0.0"
-title: "OBSF-30"
+title: "Sanwa OBSF-30 Snap-In Arcade Button"
 category: interface/switches
-status: draft
-summary: "Standard 30mm Japanese arcade action button, ubiquitous in fightstick/arcade-cabinet builds; represents OBSF-24, Seimitsu PS-14-K, LB-30."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "30 mm snap-in arcade pushbutton assembly using an SW-68 momentary switch contact pair for game-control inputs."
+updatedAt: "2026-11-10"
+fields:
+  button_diameter_mm: 30
+  mounting: snap-in panel
+  switch_unit: SW-68
+  contact_action: momentary normally open
+  signal_assignment: non-polarized pair
+highlights:
+  - button_diameter_mm
+  - switch_unit
+  - contact_action
 body: index.md
 pinouts:
   - id: ic
+    title: SW-68 contact pair
     path: pinouts/ic.json
+assets:
+  - id: sanwa_product
+    kind: reference
+    location: { type: external, url: "https://sanwa-d.co.jp/product/button/obsf-30.html" }

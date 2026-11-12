@@ -18,7 +18,7 @@
     }
   ],
   "layout": {
-    "package": "two connection points",
+    "package": "ic",
     "sides": {
       "left": [
         "1"
@@ -26,6 +26,7 @@
       "right": [
         "2"
       ]
-    }
+    },
+    "label": "two connection points"
   }
 }

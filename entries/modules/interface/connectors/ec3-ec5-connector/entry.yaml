@@ -1,13 +1,27 @@
 id: interface.connectors.ec3-ec5-connector
 revision: "1.0.0"
-title: "EC3 / EC5 connector"
+title: "EC3 / EC5 Two-Pole RC Power Connectors"
 category: interface/connectors
-status: draft
-summary: "Popular genderless bullet connectors used for RC ESC-to-battery power connections."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Keyed two-pole RC battery connectors using separate positive and negative bullet contacts; EC3 and EC5 differ in physical size and must match their mating halves."
+updatedAt: "2026-11-10"
+fields:
+  connector_type: two-pole RC battery connector
+  contact_count: 2
+  variants: EC3 and EC5
+  battery_half: female contacts in battery housing
+  polarity: housing-marked + and −
+  contact_rating: part-dependent
+highlights:
+  - variants
+  - contact_count
+  - polarity
 body: index.md
 pinouts:
   - id: ic
+    title: Positive and negative power contacts
     path: pinouts/ic.json
+assets:
+  - id: eflite_assembly
+    kind: reference
+    location: { type: external, url: "https://assets.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw7a038c80/Manuals/E-fliteECConnectorInstructions.pdf" }

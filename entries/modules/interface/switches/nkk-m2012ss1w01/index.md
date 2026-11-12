@@ -1,53 +1,21 @@
 ## Overview
 
-Higher-end mini toggle switch used in prosumer audio/electronics projects; represents E-Switch 100SP1T1B4M2QEH/EG2358, C&K 7101, NKK G12AH.
+The **NKK M2012SS1W01** is a bushing-mounted miniature toggle with a maintained **SPDT ON–ON** contact. The center terminal, **2**, is common. In one lever position it connects to terminal **1**; in the other it connects to **3**. There is no center OFF detent in the M2012 circuit.
 
 ## Quick reference
 
-| | |
-|---|---|
-| **Type** | |
-| **Coil / drive voltage** | |
-| **Contact / load rating** | |
-| **Actuation** | |
+| Terminal | Role |
+|---:|---|
+| 1 | First throw |
+| 2 | Common |
+| 3 | Second throw |
 
-## Terminals & contacts
+## Installation and wiring
 
-| Terminal | Function |
-|---|---|
-| | |
+Connect the source or sensed input to common 2, then the two selectable paths to 1 and 3. Confirm which lever direction selects each throw using the NKK terminal-view drawing; the external lever may appear reversed from the rear solder-lug view. The terminal numbers are drawing identifiers and may not be printed on the part.
 
-## Electrical specifications
+Mount through a correctly sized panel hole with the specified bushing hardware, allowing clearance for the solder lugs and lever travel. Select wire and protective circuitry for the exact load and the datasheet's DC or AC rating; an inductive load needs appropriate suppression.
 
-| Parameter | Value | Unit | Notes |
-|---|---|---|---|
-| Coil voltage | | V | |
-| Coil current / resistance | | | |
-| Contact rating | | A @ V | |
+## Sources
 
-## Mechanical specifications
-
-| Parameter | Value | Unit |
-|---|---|---|
-| Dimensions | | mm |
-| Mounting | | |
-| Actuation force / travel | | |
-
-## Drive requirements
-
-> [!WARNING]
-
-## Wiring
-
-```
-```
-
-## Lifetime & ratings
-
-## Common mistakes
-
-- 
-
-## Notes
-
-- 
+- [NKK Series M bushing-mount toggle catalog](https://www.nkkswitches.com/pdf/MtogglesBushing.pdf), M2012SS1W01 dimensions, contact form, and terminal views.

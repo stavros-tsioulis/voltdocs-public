@@ -4,44 +4,77 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "CONTACT A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "First side of the normally open reed contact; internally common with pin 14."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "COIL A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "First end of the 5 V coil; internally common with pin 13."
     },
     {
-      "id": "3",
-      "name": "Pin 3",
+      "id": "6",
+      "name": "COIL B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "direction": "passive",
+      "description": "Second end of the 5 V coil; internally common with pin 9."
     },
     {
-      "id": "4",
-      "name": "Pin 4",
+      "id": "7",
+      "name": "CONTACT B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "direction": "passive",
+      "description": "Second side of the normally open reed contact; internally common with pin 8."
+    },
+    {
+      "id": "8",
+      "name": "CONTACT B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Duplicate physical contact pin, internally common with pin 7."
+    },
+    {
+      "id": "9",
+      "name": "COIL B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Duplicate physical coil pin, internally common with pin 6."
+    },
+    {
+      "id": "13",
+      "name": "COIL A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Duplicate physical coil pin, internally common with pin 2."
+    },
+    {
+      "id": "14",
+      "name": "CONTACT A",
+      "type": "other",
+      "direction": "passive",
+      "description": "Duplicate physical contact pin, internally common with pin 1."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1",
-        "2"
+        "14",
+        "13",
+        "2",
+        "1"
       ],
       "right": [
-        "4",
-        "3"
+        "8",
+        "9",
+        "6",
+        "7"
       ]
-    }
+    },
+    "label": "Pinout 12, top view; duplicated nodes"
   }
 }

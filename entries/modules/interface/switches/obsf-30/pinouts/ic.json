@@ -3,29 +3,30 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "Pin 1",
+      "id": "A",
+      "name": "SW A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "First SW-68 contact; open at rest and connected to SW B when the button is pressed."
     },
     {
-      "id": "2",
-      "name": "Pin 2",
+      "id": "B",
+      "name": "SW B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "Second SW-68 contact; electrically interchangeable with SW A."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "A"
       ],
       "right": [
-        "2"
+        "B"
       ]
-    }
+    },
+    "label": "SW-68 momentary contact pair; check button drawing for terminal orientation"
   }
 }

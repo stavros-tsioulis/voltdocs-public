@@ -1,63 +1,60 @@
 ## Overview
 
-The **HV9911** (HV9911NG-G) is an advanced universal high-voltage switch-mode LED driver controller IC manufactured by Microchip Technology (originally Supertex). Packaged in a **16-lead SOIC** or **24-lead QFN**, it features an internal high-voltage linear regulator capable of operating directly from **9.0V to 250.0V DC** power rails.
-
-Unlike open-loop current regulators, the HV9911 implements **closed-loop peak current-mode control** combined with an internal **1.0A peak MOSFET gate driver (`GATE`)**. It supports multiple switching converter topologies—including **Buck**, **Boost**, **SEPIC**, and **Buck-Boost**—making it ideal for high-power industrial LED luminaires, automotive LED headlights, and offline AC-DC LED drivers.
+The **HV9911** controls a single-switch LED converter in buck, boost, buck-boost, or SEPIC topology. Its internal high-voltage regulator accepts 9–250 V at `VIN` and produces approximately 7.75 V at `VDD`. A peak-current control loop and transconductance error amplifier regulate LED current through external MOSFET, inductor, diode, sense resistor, and compensation components. The output-current reference is set at `IREF`; `PWMD` supplies on/off PWM dimming.
 
 ## Quick reference
 
-| | |
+| Parameter | Value |
 |---|---|
-| **Input Supply Voltage (`VIN`)** | 9.0 V to 250.0 V DC (Internal high-voltage bias regulator) |
-| **MOSFET Gate Drive (`GATE`)** | $1.0\text{ A}$ peak source/sink current gate driver |
-| **Topologies Supported** | Buck, Boost, SEPIC, Buck-Boost |
-| **Control Scheme** | Closed-Loop Peak Current-Mode Control |
-| **Dimming Capabilities** | True DC Analog Dimming (`LD` pin) & High-Contrast PWM Dimming (`PWM_D` pin) |
-| **Protection Features** | Closed-loop Over-Voltage Protection (OVP), Output Short-Circuit Protection |
-| **Package** | 16-lead SOIC / 24-lead QFN |
+| Package | 16-lead SOIC (HV9911NG-G) |
+| Regulator input range | 9–250 V, subject to regulator power dissipation |
+| Gate driver | 0.2 A source / 0.4 A sink |
+| Internal `VDD` | 7.75 V typical |
+| Reference | 1.25 V typical at `REF` |
+| Control modes | Constant frequency or constant off-time |
+| Operating ambient temperature | −40 to +85 °C |
 
-## Pinout (SOIC-16 Package)
+## Pinout (SOIC-16, top view)
 
+```text
+           ┌───────────────┐
+      VIN  │ 1          16 │ FDBK
+      VDD  │ 2          15 │ IREF
+     GATE  │ 3          14 │ COMP
+      GND  │ 4          13 │ PWMD
+       CS  │ 5          12 │ OVP
+       SC  │ 6          11 │ FAULT
+       RT  │ 7          10 │ REF
+     SYNC  │ 8           9 │ CLIM
+           └───────────────┘
 ```
-             ┌───┴───┐
-        VDD 1│ 1   16│ VIN (+9V to +250V)
-       GATE 2│       │15 NC
-        GND 3│ HV9911│14 OVP (Over-Voltage Sense)
-         CS 4│       │13 FDBK (Closed-Loop Feedback)
-       COMP 5│       │12 PWMD (PWM Dimming Input)
-         LD 6│       │11 REF (Internal Reference)
-        RT 7│       │10 SYNC
-       VDD 8│       │9  AVDD
-             └───────┘
-```
 
-| Pin | Name | Type | Description |
-|---|---|---|---|
-| 1, 8 | `VDD` | Power | Internal $7.7\text{V}$ Gate Drive Regulator Output |
-| 2 | `GATE` | Output | External N-Channel MOSFET Gate Drive Output ($1.0\text{A}$ peak) |
-| 3 | `GND` | Power | Power Ground Reference |
-| 4 | `CS` | Input | Peak Current Sense Input |
-| 5 | `COMP` | Output | Error Amplifier Compensation Node |
-| 6 | `LD` | Input | Linear Analog Dimming Input ($0.2\text{V} \dots 1.5\text{V}$) |
-| 7 | `RT` | Input | Switching Frequency Programming Resistor Pin |
-| 10 | `SYNC` | Input | External Clock Synchronization Input |
-| 11 | `REF` | Output | Internal $1.25\text{V}$ Precision Reference Voltage Output |
-| 12 | `PWMD` | Input | PWM Dimming Logic Input (High = Enable output switch; Low = Disable) |
-| 13 | `FDBK` | Input | Output Current Closed-Loop Feedback Input |
-| 14 | `OVP` | Input | Over-Voltage Protection Input |
-| 16 | `VIN` | Power | High-Voltage Input Supply (+9.0V to +250.0V DC) |
+| Pin | Name | Function |
+|---|---|---|
+| 1 | `VIN` | High-voltage regulator input. |
+| 2 | `VDD` | Regulated internal supply; bypass to ground. |
+| 3 | `GATE` | External MOSFET gate output. |
+| 4 | `GND` | Input and control return. |
+| 5 | `CS` | MOSFET peak-current sense. |
+| 6 | `SC` | Slope-compensation set pin. |
+| 7 | `RT` | Frequency or off-time set pin. |
+| 8 | `SYNC` | Oscillator synchronization input/output. |
+| 9 | `CLIM` | Programmable input-current-limit threshold. |
+| 10 | `REF` | 1.25 V reference output. |
+| 11 | `FAULT` | Pulls low on output fault. |
+| 12 | `OVP` | Output-overvoltage sense; 1.25 V threshold. |
+| 13 | `PWMD` | High enables switching; low or floating disables it. |
+| 14 | `COMP` | Closed-loop compensation node. |
+| 15 | `IREF` | Output-current reference / analog dimming input. |
+| 16 | `FDBK` | Output-current feedback input. |
 
-## High-Voltage Safety Warning
+## Design notes
 
-> [!CAUTION]
-> High Voltage Hazard!
-> The HV9911 operates directly from high-voltage DC rails up to **$250\text{V}$ DC**. Dangerous shock hazards exist across external N-FET drains, inductors, and LED string terminals. Exercise extreme caution during breadboarding and PCB debugging.
+- Bypass `VDD` to `GND` with at least 0.1 µF of low-ESR capacitance and `REF` with 10 nF to 0.22 µF, placed close to the pins. The internal regulator's dissipation increases with `VIN` and gate-drive current; the 250 V input rating is not automatically usable with every MOSFET and switching frequency.
+- Set `RT` with a resistor to ground for constant-frequency operation or to `GATE` for constant off-time operation. Use `SC` for slope compensation where the chosen converter mode requires it.
+- `IREF` sets the LED-current target and `FDBK` measures the external sense resistor. `CLIM` sets a separate MOSFET current limit. The external compensation and sense networks must be designed for the selected power stage.
+- A high level on `PWMD` permits switching; low or floating turns it off. The datasheet describes PWM dimming up to a few kilohertz. `OVP` and `FAULT` support fault handling, but external circuitry may be required to disconnect the LED load in some topologies.
 
-## Common mistakes
+This controller can be connected to hazardous high-voltage supplies. Use the datasheet's creepage, clearance, thermal, and power-stage guidance for the intended input range.
 
-- **Leaving `PWMD` (Pin 12) un-connected:** `PWMD` logic input enables/disables the external MOSFET gate driver. Pull `PWMD` HIGH to `REF` (Pin 11) for continuous non-dimmed operation.
-- **Inadequate decoupling on `VDD` (Pins 1 & 8):** The internal $7.7\text{V}$ LDO powers the 1A gate driver. Decouple `VDD` pins with a low-ESR $1.0\ \mu\text{F} \dots 4.7\ \mu\text{F}$ ceramic capacitor directly to `GND`.
-
-## Notes
-
-- **HV9911 vs HV9910B:** HV9910B uses open-loop current control; HV9911 uses closed-loop current control with a 1A gate driver, delivering superior LED current regulation accuracy over varying supply voltages.
+Source: [Microchip HV9911 datasheet](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005580A.pdf).

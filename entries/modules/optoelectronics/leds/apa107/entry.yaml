@@ -1,13 +1,28 @@
 id: optoelectronics.leds.apa107
 revision: "1.0.0"
-title: "APA107"
+title: "Newstar APA107 (5050) — Clocked RGB LED"
 category: optoelectronics/leds
-status: draft
-summary: "APA102 sibling chip referenced in addressable LED matrix/panel comparison guides."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Six-pad 5 V addressable RGB LED with separate clock and data inputs and outputs, 8-bit RGB channels, and a 5-bit global brightness setting."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Newstar LED
+  part_number: APA107
+  led_colors: RGB
+  package: 5050-class, six-pad surface mount
+  nominal_supply_v: 5
+  channel_grayscale_bits: 8
+  global_brightness_bits: 5
+highlights:
+  - package
+  - nominal_supply_v
+  - channel_grayscale_bits
 body: index.md
 pinouts:
   - id: ic
+    title: Six-pad clock and data connections
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://datasheet4u.com/pdf/1273359/APA107.pdf" }

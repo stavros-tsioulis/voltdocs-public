@@ -1,13 +1,23 @@
 id: interface.connectors.samtec-ftsh-shf-series
 revision: "1.0.0"
-title: "Samtec FTSH / SHF series (1.27mm)"
+title: "Samtec FTSH / SHF 1.27 mm Headers"
 category: interface/connectors
-status: draft
-summary: "Common low-profile header used for compact board-to-board and debug connections in maker electronics."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Samtec 1.27 mm double-row header families: FTSH micro headers and SHF shrouded IDC headers, with mating and pin count set by the ordered configuration."
+updatedAt: "2026-11-10"
+fields:
+  pitch_mm: 1.27
+  row_count: 2
+  series: FTSH and SHF
+  mating: series-and-option-dependent
+  signal_assignment: application-dependent
+highlights:
+  - pitch_mm
+  - row_count
+  - series
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: manufacturer_reference
+    kind: reference
+    location: { type: external, url: "https://suddendocs.samtec.com/catalog_english/shf.pdf" }

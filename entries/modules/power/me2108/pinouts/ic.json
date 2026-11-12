@@ -4,24 +4,24 @@
   "pins": [
     {
       "id": "1",
-      "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference for the converter and internal switch."
     },
     {
       "id": "2",
-      "name": "VOUT",
-      "type": "power",
-      "direction": "power-out",
-      "description": "Pin VOUT"
+      "name": "LX",
+      "type": "other",
+      "direction": "output",
+      "description": "Internal switching-transistor node; connect to the boost inductor and Schottky diode."
     },
     {
       "id": "3",
-      "name": "LX",
+      "name": "VOUT",
       "type": "power",
-      "direction": "power-out",
-      "description": "Pin LX"
+      "direction": "power-in",
+      "description": "Regulated-output voltage monitor and internal IC supply; connect to the diode cathode and output capacitor."
     }
   ],
   "layout": {

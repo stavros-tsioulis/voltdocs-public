@@ -3,29 +3,30 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "A",
+      "id": "anode",
+      "name": "A · ANODE",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "direction": "passive",
+      "description": "Positive-side lead; connect through a current-limiting resistor."
     },
     {
-      "id": "2",
-      "name": "K",
+      "id": "cathode",
+      "name": "K · CATHODE",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "direction": "passive",
+      "description": "Negative-side lead; identify with the package cathode marking."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "anode"
       ],
       "right": [
-        "2"
+        "cathode"
       ]
-    }
+    },
+    "label": "Electrical polarity; consult package drawing for physical orientation"
   }
 }

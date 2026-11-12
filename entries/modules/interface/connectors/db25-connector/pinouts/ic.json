@@ -4,178 +4,178 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "−STROBE",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "output",
+      "description": "Active-low host strobe in SPP/ECP mode; EPP uses this contact as −WRITE."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "DATA0",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 2"
+      "description": "Parallel data bit 0; output or bidirectional behavior depends on the selected port mode."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "DATA1",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 3"
+      "description": "Parallel data bit 1; output or bidirectional behavior depends on the selected port mode."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "DATA2",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 4"
+      "description": "Parallel data bit 2; output or bidirectional behavior depends on the selected port mode."
     },
     {
       "id": "5",
-      "name": "Pin 5",
+      "name": "DATA3",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 5"
+      "description": "Parallel data bit 3; output or bidirectional behavior depends on the selected port mode."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "DATA4",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 6"
+      "description": "Parallel data bit 4; output or bidirectional behavior depends on the selected port mode."
     },
     {
       "id": "7",
-      "name": "Pin 7",
+      "name": "DATA5",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 7"
+      "description": "Parallel data bit 5; output or bidirectional behavior depends on the selected port mode."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "DATA6",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 8"
+      "description": "Parallel data bit 6; output or bidirectional behavior depends on the selected port mode."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "DATA7",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 9"
+      "description": "Parallel data bit 7; output or bidirectional behavior depends on the selected port mode."
     },
     {
       "id": "10",
-      "name": "Pin 10",
+      "name": "−ACK",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 10"
+      "direction": "input",
+      "description": "Active-low peripheral acknowledge status."
     },
     {
       "id": "11",
-      "name": "Pin 11",
+      "name": "BUSY",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 11"
+      "direction": "input",
+      "description": "Peripheral busy status."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "PE",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 12"
+      "direction": "input",
+      "description": "Paper-end or equivalent peripheral status."
     },
     {
       "id": "13",
-      "name": "Pin 13",
+      "name": "SLCT",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 13"
+      "direction": "input",
+      "description": "Peripheral select status."
     },
     {
       "id": "14",
-      "name": "Pin 14",
+      "name": "−AUTO FD",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 14"
+      "direction": "output",
+      "description": "Active-low automatic-feed control output in SPP/ECP mode."
     },
     {
       "id": "15",
-      "name": "Pin 15",
+      "name": "−ERROR",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 15"
+      "direction": "input",
+      "description": "Active-low peripheral error status."
     },
     {
       "id": "16",
-      "name": "Pin 16",
+      "name": "−INIT",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 16"
+      "direction": "output",
+      "description": "Active-low peripheral initialize control."
     },
     {
       "id": "17",
-      "name": "Pin 17",
+      "name": "−SLCT IN",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 17"
+      "direction": "output",
+      "description": "Active-low select-input control output."
     },
     {
       "id": "18",
-      "name": "Pin 18",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 18"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Signal-ground return contact 18 on a conventional PC parallel port."
     },
     {
       "id": "19",
-      "name": "Pin 19",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 19"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Signal-ground return contact 19 on a conventional PC parallel port."
     },
     {
       "id": "20",
-      "name": "Pin 20",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 20"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Signal-ground return contact 20 on a conventional PC parallel port."
     },
     {
       "id": "21",
-      "name": "Pin 21",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 21"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Signal-ground return contact 21 on a conventional PC parallel port."
     },
     {
       "id": "22",
-      "name": "Pin 22",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 22"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Signal-ground return contact 22 on a conventional PC parallel port."
     },
     {
       "id": "23",
-      "name": "Pin 23",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 23"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Signal-ground return contact 23 on a conventional PC parallel port."
     },
     {
       "id": "24",
-      "name": "Pin 24",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 24"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Signal-ground return contact 24 on a conventional PC parallel port."
     },
     {
       "id": "25",
-      "name": "Pin 25",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 25"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Signal-ground return contact 25 on a conventional PC parallel port."
     }
   ],
   "layout": {
@@ -193,7 +193,8 @@
         "9",
         "10",
         "11",
-        "12"
+        "12",
+        "13"
       ],
       "right": [
         "25",
@@ -207,9 +208,9 @@
         "17",
         "16",
         "15",
-        "14",
-        "13"
+        "14"
       ]
-    }
+    },
+    "label": "PC parallel-port contact functions; check mating-face orientation"
   }
 }

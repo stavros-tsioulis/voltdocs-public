@@ -1,13 +1,28 @@
 id: interface.connectors.usb-type-c-receptacle
 revision: "1.0.0"
-title: "USB Type-C receptacle"
+title: "USB Type-C Receptacle"
 category: interface/connectors
-status: draft
-summary: "Modern reversible connector now standard on most current hobby dev boards (Raspberry Pi 4/5, ESP32-S3 boards, Pico)."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Reversible 24-contact USB Type-C receptacle with CC orientation detection, USB 2.0 data, SuperSpeed pairs, sideband contacts, VBUS, and ground."
+updatedAt: "2026-11-10"
+fields:
+  standard: USB Type-C
+  connector_type: receptacle
+  interface_contact_count: 24
+  contact_rows: A and B
+  usb2_data_contacts: 4
+  configuration_channel_contacts: 2
+  mounting: manufacturer-dependent
+highlights:
+  - interface_contact_count
+  - usb2_data_contacts
+  - configuration_channel_contacts
 body: index.md
 pinouts:
   - id: ic
+    title: Full-featured 24-contact receptacle interface
     path: pinouts/ic.json
+assets:
+  - id: usb_type_c_specification
+    kind: datasheet
+    location: { type: external, url: "https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019.pdf" }

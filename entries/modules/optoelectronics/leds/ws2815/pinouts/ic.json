@@ -4,60 +4,61 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 1"
+      "name": "1 · NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave unconnected."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 2"
+      "name": "2 · VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Positive 12 V nominal pixel supply."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "3 · DO",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 3"
+      "direction": "output",
+      "description": "Serial color-data output to the next pixel."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "4 · DIN1",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 4"
+      "direction": "input",
+      "description": "Primary low-voltage serial color-data input."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 5"
+      "name": "5 · GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Common signal and supply ground."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "6 · DIN2",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin 6"
+      "direction": "input",
+      "description": "Secondary low-voltage data input for backup path."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1",
-        "2",
-        "3"
+        "4",
+        "5",
+        "6"
       ],
       "right": [
-        "6",
-        "5",
-        "4"
+        "3",
+        "2",
+        "1"
       ]
-    }
+    },
+    "label": "WS2815B-V1 top-view pad numbers; verify corner mark"
   }
 }

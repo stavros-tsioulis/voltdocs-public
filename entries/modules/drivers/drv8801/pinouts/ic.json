@@ -4,115 +4,115 @@
   "pins": [
     {
       "id": "1",
-      "name": "CP2",
+      "name": "PHASE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin CP2"
+      "description": "Direction logic input; selects bridge polarity when ENABLE is high."
     },
     {
       "id": "2",
-      "name": "CP1",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin CP1"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Device ground."
     },
     {
       "id": "3",
-      "name": "VCP",
+      "name": "nSLEEP",
       "type": "digital",
       "direction": "input",
-      "description": "Pin VCP"
+      "description": "Active-low sleep control; high enables normal operation."
     },
     {
       "id": "4",
-      "name": "VBB",
+      "name": "ENABLE",
       "type": "digital",
       "direction": "input",
-      "description": "Pin VBB"
+      "description": "H-bridge enable and PWM control input."
     },
     {
       "id": "5",
-      "name": "OUT1",
+      "name": "MODE2",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin OUT1"
+      "direction": "input",
+      "description": "Selects high-side or low-side recirculation during slow decay."
     },
     {
       "id": "6",
-      "name": "SENSE",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin SENSE"
+      "name": "OUT+",
+      "type": "power",
+      "direction": "power-out",
+      "description": "First H-bridge motor output."
     },
     {
       "id": "7",
-      "name": "OUT2",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin OUT2"
+      "name": "SENSE",
+      "type": "analog",
+      "direction": "bidirectional",
+      "description": "Bridge current return; connect the sense resistor to ground."
     },
     {
       "id": "8",
-      "name": "GND",
+      "name": "VBB",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Motor supply input; bypass locally to ground."
     },
     {
       "id": "9",
-      "name": "VREF",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin VREF"
+      "name": "OUT−",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Second H-bridge motor output."
     },
     {
       "id": "10",
-      "name": "VPROPI",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin VPROPI"
+      "name": "CP1",
+      "type": "other",
+      "direction": "passive",
+      "description": "Charge-pump switching node; connect a 0.1 µF capacitor to CP2."
     },
     {
       "id": "11",
-      "name": "SLEEP'",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin SLEEP'"
+      "name": "CP2",
+      "type": "other",
+      "direction": "passive",
+      "description": "Charge-pump switching node; connect a 0.1 µF capacitor to CP1."
     },
     {
       "id": "12",
-      "name": "FAULT'",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin FAULT'"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Device ground."
     },
     {
       "id": "13",
-      "name": "DIR",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin DIR"
+      "name": "VCP",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Charge-pump reservoir connection; capacitor to VBB."
     },
     {
       "id": "14",
-      "name": "PWM",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin PWM"
+      "name": "VPROPI",
+      "type": "analog",
+      "direction": "output",
+      "description": "Analog output proportional to the positive SENSE voltage."
     },
     {
       "id": "15",
-      "name": "BRAKE'",
+      "name": "nFAULT",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin BRAKE'"
+      "direction": "output",
+      "description": "Active-low open-drain fault indication; needs external pull-up."
     },
     {
       "id": "16",
       "name": "MODE1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin MODE1"
+      "description": "Selects fast or slow current decay."
     }
   ],
   "layout": {

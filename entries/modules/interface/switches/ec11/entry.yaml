@@ -1,13 +1,23 @@
 id: interface.switches.ec11
 revision: "1.0.0"
-title: "EC11"
+title: "11 mm EC11-Style Incremental Rotary Encoders"
 category: interface/switches
-status: draft
-summary: "Default cheap rotary encoder module used in nearly every Arduino/ESP32 volume-knob or menu-navigation project; represents SEN0235, KY-040, genuine Alps EC11E15204A3."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "11 mm two-phase contacting rotary encoders with A/B quadrature outputs; detent count, shaft, and optional push switch vary by exact model."
+updatedAt: "2026-11-10"
+fields:
+  example_manufacturer: Alps Alpine
+  example_series: EC11E
+  output: incremental A/B quadrature
+  push_switch: optional by variant
+  rating: 10 mA at 5 V DC for cited Alps variants
+highlights:
+  - example_manufacturer
+  - example_series
+  - output
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: source
+    kind: reference
+    location: { type: external, url: "https://tech.alpsalpine.com/assets/catalog/product-catalog-ec-all.en.pdf" }

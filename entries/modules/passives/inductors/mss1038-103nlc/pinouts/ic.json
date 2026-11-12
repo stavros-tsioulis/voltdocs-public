@@ -1,0 +1,32 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "WINDING A",
+      "type": "other",
+      "direction": "passive",
+      "description": "First solder contact of the single nonpolarized winding; place in series with the power path."
+    },
+    {
+      "id": "2",
+      "name": "WINDING B",
+      "type": "other",
+      "direction": "passive",
+      "description": "Second solder contact; completes the inductor path."
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1"
+      ],
+      "right": [
+        "2"
+      ]
+    },
+    "label": "Single shielded winding"
+  }
+}

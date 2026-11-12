@@ -7,98 +7,98 @@
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive 1.8–5.5 V supply; decouple close to GND."
     },
     {
       "id": "2",
       "name": "PB0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB0"
+      "description": "PB0 GPIO; XTAL1 crystal input, external clock input CLKI, or PCINT8."
     },
     {
       "id": "3",
       "name": "PB1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB1"
+      "description": "PB1 GPIO; XTAL2 crystal output or PCINT9."
     },
     {
       "id": "4",
       "name": "PB3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB3"
+      "description": "PB3 reset/debugWIRE pin by default; PCINT11 or GPIO only when reset is disabled by fuse."
     },
     {
       "id": "5",
       "name": "PB2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB2"
+      "description": "PB2 GPIO; external interrupt INT0, Timer0 OC0A output, clock output, or PCINT10."
     },
     {
       "id": "6",
       "name": "PA7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA7"
+      "description": "PA7 GPIO; ADC7 input, Timer0 OC0B output, Timer1 input capture, or PCINT7."
     },
     {
       "id": "7",
       "name": "PA6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA6"
+      "description": "PA6 GPIO; ADC6, USI DI/SDA, SPI MOSI, Timer1 OC1A, or PCINT6."
     },
     {
       "id": "8",
       "name": "PA5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA5"
+      "description": "PA5 GPIO; ADC5, USI DO, SPI MISO, Timer1 OC1B, or PCINT5."
     },
     {
       "id": "9",
       "name": "PA4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA4"
+      "description": "PA4 GPIO; ADC4, USI clock USCK/SCL, Timer1 external clock T1, or PCINT4."
     },
     {
       "id": "10",
       "name": "PA3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA3"
+      "description": "PA3 GPIO; ADC3 input, Timer0 external clock T0, or PCINT3."
     },
     {
       "id": "11",
       "name": "PA2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA2"
+      "description": "PA2 GPIO; ADC2, analog comparator AIN1, or PCINT2."
     },
     {
       "id": "12",
       "name": "PA1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA1"
+      "description": "PA1 GPIO; ADC1, analog comparator AIN0, or PCINT1."
     },
     {
       "id": "13",
       "name": "PA0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PA0"
+      "description": "PA0 GPIO; ADC0, external analog reference AREF, or PCINT0."
     },
     {
       "id": "14",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference and supply return."
     }
   ],
   "layout": {

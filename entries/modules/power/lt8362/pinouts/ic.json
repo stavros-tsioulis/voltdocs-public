@@ -4,115 +4,80 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "EN/UVLO",
+      "type": "analog",
+      "direction": "input",
+      "description": "Enable and undervoltage-lockout input; below about 1.6 V stops switching."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "2.8–60 V input supply; bypass locally to the exposed ground pad."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "INTVCC",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal 3.2 V regulator output; bypass with 1 µF to ground and do not use for external loads."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "BIAS",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Optional secondary supply for the internal regulator; tie to ground when unused."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "VC",
+      "type": "analog",
+      "direction": "output",
+      "description": "Error-amplifier output; connect the external loop-compensation network."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "FBX",
+      "type": "analog",
+      "direction": "input",
+      "description": "Feedback sense for positive or negative output regulation."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "RT",
+      "type": "analog",
+      "direction": "input",
+      "description": "Resistor to ground programs the switching frequency."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "SS",
+      "type": "analog",
+      "direction": "input",
+      "description": "Capacitor to ground sets the soft-start ramp."
     },
     {
       "id": "9",
-      "name": "Pin 9",
+      "name": "SYNC/MODE",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "direction": "input",
+      "description": "Selects Burst, pulse-skipping, spread spectrum, or external-clock synchronization."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "SW",
+      "type": "power",
+      "direction": "output",
+      "description": "Internal power-switch output; keep the switch-node copper area compact."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
-    },
-    {
-      "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
-    },
-    {
-      "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
-    },
-    {
-      "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
-    },
-    {
-      "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
-    },
-    {
-      "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Exposed power and signal ground pad; solder to continuous ground copper."
     }
   ],
   "layout": {
@@ -123,21 +88,16 @@
         "2",
         "3",
         "4",
-        "5",
-        "6",
-        "7",
-        "8"
+        "5"
       ],
       "right": [
-        "16",
-        "15",
-        "14",
-        "13",
-        "12",
-        "11",
         "10",
-        "9"
+        "9",
+        "8",
+        "7",
+        "6"
       ]
-    }
+    },
+    "label": "LT8362 DFN-10"
   }
 }

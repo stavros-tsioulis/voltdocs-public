@@ -383,7 +383,7 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `ADP1613ARMZ` | Boost Switching Regulator, Low-power | Analog Devices | Tier 3 | Small boost converter designs for sensor/LED supplies, niche. | imported | pending |
 | `XL6001` | Boost/Buck LED Driver | XLSEMI | Tier 3 | General-purpose DC-DC LED driver in inexpensive hobbyist modules, niche. | imported | pending |
 | `AL8807` | Buck Constant-Current LED Driver | Diodes Incorporated | Tier 3 | Low-cost buck driver for DIY high-power LED flashlight/spotlight circuits, niche. | imported | pending |
-| `CN7511` | Buck Constant-Current LED Driver | Consonance Electronic | Tier 3 | 1.5A dimmable driver with PWM-enable for high-power LED builds, niche. | imported | pending |
+| `CN5711` | Linear Constant-Current LED Driver | Consonance Electronics | Tier 3 | Verified 2.8–6 V, 1.5 A linear driver; corrected the unsupported CN7511 listing. | imported | pending |
 | `HV9911` | Buck Constant-Current LED Driver | Microchip (Supertex) | Tier 3 | Popular high-power LED driver controller for DIY LED lighting, niche. | imported | pending |
 | `MBI6651` | Buck Constant-Current LED Driver | Macroblock | Tier 3 | Simple 1A step-down constant-current driver for DIY high-power LED lamps, niche. | imported | pending |
 | `NCL30100` | Buck Constant-Current LED Driver | ON Semiconductor | Tier 3 | Compact high-current LED driver for flashlight/lamp builds, niche. | imported | pending |
@@ -637,9 +637,9 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `L-53GD` | 3mm THT LED - Green | Kingbright | Tier 2 | Common 3mm green diffused LED from Kingbright's widely used L-53 series, favored for breadboard prototyping. | imported | complete |
 | `L-7113QBC-D` | 5mm THT LED - Blue | Kingbright | Tier 2 | Blue 5mm THT LED, part of Kingbright's standard L-7113 series used widely for indicator/hobby applications. | imported | complete |
 | `TSAL6200` | 5mm THT LED - Infrared 940nm | Vishay | Tier 2 | One of the most widely used 5mm IR emitter LEDs in hobbyist remote-control and IR sensor projects; absorbs generic '940nm IR LED' listings as the same concrete part. | imported | complete |
-| `VLHW4100` | 5mm THT LED - White | Vishay | Tier 2 | Standard 5mm white LED commonly used for general illumination in DIY electronics projects, representative of white 5mm LEDs across brands. | imported | complete |
+| `VLHW4100` | 3mm THT LED - White | Vishay | Tier 2 | Clear-lens 3 mm white indicator LED; the Vishay datasheet specifies a 45° full viewing angle and 7150 mcd typical intensity at 20 mA. | imported | complete |
 | `L-7113SYC-E` | 5mm THT LED - Yellow | Kingbright | Tier 2 | Yellow 5mm THT LED from the widely used Kingbright L-7113 family found in most component assortments. | imported | complete |
-| `L-59EGW` | 5mm THT RGB LED (common cathode) | Kingbright | Tier 2 | Classic 4-pin 5mm common-cathode RGB LED used extensively in beginner Arduino/microcontroller color-mixing tutorials; absorbs generic '5mm-RGB-common-cathode' listing as the same part. | imported | complete |
+| `L-59EGW` | 5mm THT red/green LED (common cathode) | Kingbright | Tier 2 | Three-lead bicolor red/green indicator with separate anodes and one common cathode; it is not an RGB LED. | imported | complete |
  | `SK6812` | Addressable RGB LED (5050 SMD) | Opsco/SK | Tier 2 | Drop-in WS2812B-compatible addressable LED with improved PWM frequency, extremely common in hobbyist strips/matrices. | imported | pending |
  | `APA102C` | Addressable RGB LED (5050 SPI) | APA Corp | Tier 2 | SPI-controlled addressable LED (Adafruit DotStar) offering higher refresh rate and independent brightness control, a hobbyist favorite alternative to WS2812B. | imported | pending |
 | `WS2813` | Addressable RGB LED (dual signal line) | Worldsemi | Tier 2 | WS2812B variant with backup data line so a single dead pixel doesn't break the chain, popular for larger installations. | imported | complete |
@@ -674,14 +674,14 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `1N5231B` | Zener regulator diode (500mW) | generic/multi (onsemi) | Tier 2 | 5.1V small zener, common through-hole alternative to BZX55C5V1 in the 1N52xx series, cited multiple times. | imported | complete |
 | `BZX55C3V3` | Zener regulator diode (DO-35, 0.5W) | generic/multi (Nexperia, Vishay) | Tier 2 | 3.3V zener, entry point of the widely used BZX55C series common in European-sourced hobby kits. | imported | complete |
 | `BZX55C5V1` | Zener regulator diode (DO-35, 0.5W) | generic/multi | Tier 2 | 5.1V BZX55C zener, common general-purpose reference voltage. | imported | complete |
-| `L-53SRC-J3` | 3mm THT LED - Super Bright Red | Kingbright | Tier 3 | Popular 3mm super-bright red LED used for compact indicator applications in DIY projects. | imported | complete |
+| `L-53SRC-J4` | 5mm THT LED - Super Bright Red | Kingbright | Tier 3 | Verified water-clear 5 mm red LED with a 20° viewing angle; replaces the unverified L-53SRC-J3 draft. | imported | complete |
 | `L-53YD` | 3mm THT LED - Yellow | Kingbright | Tier 3 | Common 3mm yellow diffused LED from the same ubiquitous Kingbright L-53 line. | imported | complete |
-| `C503B-RAN-CY0C0791` | 5mm THT LED - High-brightness Red | Cree | Tier 3 | Cree 5mm high-brightness red LED frequently referenced in Arduino/maker LED assortment guides where more brightness than a standard indicator LED is needed. | imported | complete |
+| `C503B-RAN-CA0B0AA1` | 5mm THT LED - High-brightness Red | Cree LED | Tier 3 | Verified red 15° no-standoff bulk order code with 12,000–23,500 mcd intensity bin range at 20 mA; replaces unlisted C503B-RAN-CY0C0791. | imported | complete |
 | `WS2815` | Addressable RGB LED (12V, dual data line) | Worldsemi | Tier 3 | 12V addressable LED variant favored for reduced voltage-drop on long strips. | imported | complete |
  | `WS2812` | Addressable RGB LED (5050 SMD, earlier gen) | Worldsemi | Tier 3 | Predecessor to WS2812B, still referenced in older hobbyist projects and strip products. | imported | pending |
  | `SK9822` | Addressable RGB LED (APA102-compatible, SPI) | Opsco/SK | Tier 3 | Lower-cost drop-in clone of APA102 widely used in budget hobbyist LED strips. | imported | pending |
-| `APA107` | Addressable RGB LED (SPI) | APA Corp | Tier 3 | APA102 sibling chip referenced in addressable LED matrix/panel comparison guides. | imported | complete |
-| `HD107S` | Addressable RGB LED (high refresh SPI) | Huada/Opsco | Tier 3 | High-speed APA102-family addressable LED used for POV displays needing high refresh rates. | imported | complete |
+| `APA107` | Addressable RGB LED (clocked serial) | Newstar LED | Tier 3 | Six-pad 5 V RGB pixel with separate clock and data in/out and APA102-compatible control. | imported | complete |
+| `HD107S` | Addressable RGB LED (clocked serial) | Newstar LED | Tier 3 | Six-pad 5 V RGB pixel with separate clock and data in/out and a specified PWM rate above 26 kHz. | imported | complete |
  | `SK6812MINI` | Addressable RGB LED (miniature package) | Opsco/SK | Tier 3 | Compact SK6812 package variant used in high-density LED matrix hobbyist builds. | imported | pending |
  | `SK6812RGBW` | Addressable RGBW LED | Opsco/SK | Tier 3 | RGBW variant of SK6812 adding a dedicated white die, popular for lighting needing true white output. | imported | pending |
 | `100pF ceramic` | Ceramic capacitor | generic | Tier 3 | Common snubber/filter/coupling value stocked in standard capacitor kits. | imported | complete |
@@ -733,7 +733,7 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `T50-2` | Iron powder toroid core | Micrometals | Tier 3 | Very common core in QRP low-pass filter and matching-network homebrew builds for HF. | imported | complete |
 | `T68-2` | Iron powder toroid core | Micrometals | Tier 3 | Common size for homebrew HF low-pass filter and tank-circuit inductors. | imported | complete |
 | `IHLP2020BZER100M01` | Low-profile shielded power inductor (10µH) | Vishay | Tier 3 | IHLP series widely used in hobbyist/prosumer SMPS designs for low EMI and high saturation current. | imported | complete |
-| `RLB0812-473KL` | Radial-leaded power inductor (47µH) | Bourns | Tier 3 | Common through-hole choice for breadboard buck-converter prototyping. | imported | complete |
+| `RLB0812-473KL` | Radial-leaded inductor (47mH) | Bourns | Tier 3 | Low-current choke: 47mH, 162Ω maximum DCR, 16mA rated current. | imported | complete |
 | `MBR0520L` | SMD Schottky rectifier | generic/multi (onsemi, Diodes Inc) | Tier 3 | 0.5A/20V SOD-123 Schottky, common on small SMD boards for reverse-polarity/output protection. | imported | complete |
 | `MBR0530` | SMD Schottky rectifier | generic/multi (onsemi, Diodes Inc) | Tier 3 | 30V/0.5A SMD Schottky recommended specifically for low-power reverse-polarity protection on ESP32 boards. | imported | complete |
 | `SS34` | SMD Schottky rectifier | generic/multi | Tier 3 | 3A/40V SMA Schottky widely used on hobby buck/boost converter boards. | imported | complete |
@@ -751,7 +751,7 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `1N5821` | Schottky rectifier | generic/multi | Tier 3 | 30V/3A Schottky in the 1N582x family. | imported | complete |
 | `SB140` | Schottky rectifier | generic/multi | Tier 3 | 1A/40V axial Schottky, common through-hole alternative to 1N5819. | imported | complete |
 | `CDRH127-100` | Shielded SMD power inductor (10µH) | Sumida | Tier 3 | Widely used in DIY DC-DC converter kits for its low cost and decent saturation current. | imported | complete |
-| `MSS1038-103ML` | Shielded SMD power inductor (10µH) | Coilcraft | Tier 3 | Widely used shielded ferrite-drum inductor for buck/boost DC-DC hobbyist and prototype boards. | imported | complete |
+| `MSS1038-103NLC` (corrected from `MSS1038-103ML`) | Shielded SMD power inductor (10µH) | Coilcraft | Tier 3 | Current Coilcraft 10 µH MSS1038 catalog variant, verified against the manufacturer datasheet. | imported | complete |
 | `744771147` | Shielded SMD power inductor (WE-PD, 470µH) | Würth Elektronik | Tier 3 | Widely referenced in Würth's popular REDEXPERT/app-note buck converter reference designs used by hobbyists. | imported | complete |
 | `DR127-100` | Shielded drum-core power inductor (10µH) | Eaton (Coiltronics) | Tier 3 | Popular choice in open-source buck/boost reference designs for good saturation current and low cost. | imported | complete |
 | `BAT41` | Small-signal Schottky | generic/multi (STMicro) | Tier 3 | General-purpose small axial/SMD Schottky for low-drop rectification. | imported | complete |
@@ -759,7 +759,7 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `BAT85` | Small-signal Schottky | generic/multi (STMicro, Vishay) | Tier 3 | Popular low-Vf (<0.5V) small Schottky used in RF detectors and pedal reverse-polarity protection. | imported | complete |
 | `1N5711` | Small-signal Schottky (RF) | generic/multi (Vishay) | Tier 3 | Classic RF/microwave detector Schottky diode, popular in ham-radio hobby projects. | imported | complete |
 | `1SS106` | Small-signal switching diode (SMD) | Toshiba | Tier 3 | Small SOD-323 SMD switching diode used as a compact 1N4148 substitute. | imported | complete |
-| `2643000101 (FB-43-101)` | Snap-on ferrite EMI bead | Fair-Rite | Tier 3 | One of the most commonly cited EMI suppression beads for cable/wire noise suppression in hobby electronics. | imported | complete |
+| `2643000101 (FB-43-101)` | Pass-through ferrite EMI bead | Fair-Rite | Tier 3 | Unwired 43-material shield bead with a 1.3mm nominal aperture for an installed conductor. | imported | complete |
 | `1.5KE18A` | TVS diode (1500W) | Littelfuse/Vishay | Tier 3 | 18V 1500W TVS for robust automotive/12V surge protection. | imported | complete |
 | `1.5KE6.8A` | TVS diode (1500W, DO-201) | Littelfuse/Vishay | Tier 3 | 6.8V high-power through-hole TVS used where more surge energy absorption is needed than P6KE provides. | imported | complete |
 | `SMAJ12A` | TVS diode (400W, SMA) | Littelfuse/Bourns/Diodes Inc | Tier 3 | 12V standoff SMAJ TVS for 12V power-rail surge protection. | imported | complete |
@@ -816,14 +816,14 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `MG90S` | Micro servo | TowerPro | Tier 1 | Metal-gear upgrade of the SG90 with the same footprint, widely used in RC and robotic arms; represents Smart Prototyping MG90S. | imported | complete |
 | `SG90` | Micro servo | TowerPro | Tier 1 | The most common 9g micro servo in hobbyist/Arduino kits; represents unbranded clones, Yahboom 9G Servo, VTS-08A, SG92R. | imported | complete |
 | `D2F-01L` | Microswitch/limit switch | Omron | Tier 1 | Classic lever microswitch ubiquitous as 3D-printer endstops and DIY CNC limit switches; represents KW11-3Z, V-156-1C25. | imported | complete |
-| `17HS4401` | NEMA17 bipolar stepper | generic NEMA17/StepperOnline-style | Tier 1 | Very common compact NEMA17 stepper used in 3D printers, CNC, and robotics; represents 17HS8401, 17HS3401S, 17HS6401S, 17HS24-0644S, 42BYGH, 42HS40, 42HS48. | imported | complete |
+| `17HS4401` | NEMA17 bipolar stepper | MotionKing | Tier 1 | Specific four-wire 40mm, 1.7A-per-phase winding; other NEMA17 models have different ratings. | imported | complete |
 | `KF350 / KF396 terminal block` | PCB screw terminal block | generic (DECHUANG/Kefa etc.) | Tier 1 | Extremely common low-cost pluggable screw terminal used on hobby power-supply and motor-driver boards. | imported | complete |
 | `KY-006` | Passive piezo buzzer module | generic (KY-series sensor module) | Tier 1 | Ubiquitous 3-pin passive buzzer breakout in nearly every Arduino/Raspberry Pi sensor kit; represents HW-508 and MLT-8530 rebrands. | imported | complete |
 | `JR/Futaba servo connector (3-pin)` | RC servo connector | generic | Tier 1 | Standard 3-pin connector used on virtually all hobby RC servos and many robotics projects; includes pre-made extension leads. | imported | complete |
 | `KCD1-101` | Rocker switch | generic | Tier 1 | Basic 2-pin ON-OFF rocker switch, extremely common for enclosure power switches; represents KCD1-102, KCD1-203-2P2T, KCD3-101, KCD4-201, R13-112. | imported | complete |
 | `EC11` | Rotary encoder | generic (Bourns/Alps equivalents) | Tier 1 | Default cheap rotary encoder module used in nearly every Arduino/ESP32 volume-knob or menu-navigation project; represents SEN0235, KY-040, genuine Alps EC11E15204A3. | imported | complete |
  | `MG996R` | Standard servo | TowerPro | Tier 1 | High-torque (~11kg-cm) metal-gear servo extremely popular for robot arms and RC car steering; represents MG995 and the MG996R continuous-rotation variant. | imported | pending |
-| `TT Motor (DC gearbox, 1:48)` | TT gear motor | generic/Adafruit | Tier 1 | Classic yellow 'TT motor' used almost universally in low-cost 2WD/4WD robot car chassis kits; represents the TT gearbox variant and FIT0185. | imported | complete |
+| `TT Motor (DC gearbox, 1:48)` | TT gear motor | generic/Adafruit | Tier 1 | Two-terminal 1:48 plastic gearmotor; Adafruit 3777 is a documented 3–6V example. FIT0185 is a different 12V metal gearmotor. | imported | complete |
 | `USBLC6-2SC6` | TVS diode array (USB ESD protection) | STMicroelectronics | Tier 1 | Extremely popular low-capacitance ESD array specifically for USB D+/D- lines, ubiquitous in hobbyist boards. | imported | complete |
 | `B3F-1000` | Tactile switch | Omron | Tier 1 | 6x6mm through-hole tactile switch, the canonical reference design used across countless hobbyist PCBs; represents dozens of cross-brand equivalents (PTS645, KSC221GLFS, EVQ-P7A01P, TL1105, SKRPACE010, 1825910-6, Adafruit 367, SparkFun COM-97700, KY-004, etc.). | imported | complete |
 | `MTS-102` | Toggle switch | generic | Tier 1 | Ubiquitous 3-pin SPDT ON-ON mini toggle switch, default choice for hobbyist power/mode switching; represents MTS-101, MTS-103, MTS-202, MTS-203, SMTS-102. | imported | complete |
@@ -864,9 +864,9 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `NEMA 23 stepper (23HS series)` | NEMA23 bipolar stepper | generic/StepperOnline-style | Tier 2 | Larger-frame stepper used when NEMA17 lacks torque, common in DIY CNC routers. | imported | complete |
 | `RJ45 8P8C modular jack` | Network connector | generic | Tier 2 | Standard Ethernet connector found on many single-board computers/networked hobby projects; also reused off-label for cheap 8-conductor cabling. | imported | complete |
 | `MOC3021` | Opto-triac driver | various (Fairchild/ON Semi) | Tier 2 | Ubiquitous opto-triac at the core of countless DIY SSR/dimmer circuits. | imported | complete |
-| `A2212/13T 1000KV` | Outrunner brushless motor | generic (A2212 series) | Tier 2 | Extremely common low-cost brushless outrunner motor for hobby quadcopters/RC planes; represents other A2212 KV variants and Suppo 2212/13. | imported | complete |
+| `A2212/13T 1000KV` | Outrunner brushless motor | Suppo | Tier 2 | Suppo A2212/13 is a 1000KV winding with 2–3-cell guidance and 12A current capacity for 60s; other windings differ. | imported | complete |
 | `KF128 series` | PCB screw terminal block, 2.5mm | generic | Tier 2 | Small-pitch screw terminal block frequently used on Arduino shields/sensor breakouts; also covers generic fine-pitch pluggable terminal demand. | imported | complete |
-| `MF-SM160` | PTC resettable fuse (SMD) | Bourns | Tier 2 | SMD Multifuse PTC common in higher-current DC protection; represents MF-SM030, MF-SM260. | imported | complete |
+| `MF-SM150` (corrected from `MF-SM160`) | PTC resettable fuse (SMD) | Bourns | Tier 2 | Verified against the Bourns MF-SM datasheet; the imported MF-SM160 designation is not listed. | imported | complete |
 | `MF-USMF050-2` | PTC resettable fuse (USB) | Bourns | Tier 2 | PTC purpose-built for USB port overcurrent protection. | imported | complete |
 | `MF-R050` | PTC resettable fuse (radial leaded) | Bourns | Tier 2 | Popular radial-leaded Multifuse used in hobbyist through-hole protection circuits; represents MF-R010, MF-R090. | imported | complete |
 | `Phoenix Contact MKDS 1.5 series` | Pluggable PCB terminal block, 5.08mm | Phoenix Contact | Tier 2 | Popular pluggable terminal block series widely used in maker power-supply/motor-control projects; represents PT 1,5/2-5,0-H. | imported | complete |
@@ -894,8 +894,8 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `KPEG242-5V` | Active piezo indicator | Kingstate Electronics | Tier 3 | Active piezo indicator from a major OEM buzzer supplier used in countless consumer/hobby designs; represents KPEG-272, KPEG-500, KPEG-353, KPEG-350. | imported | complete |
 | `MEGA/MIDI/Maxi blade fuse` | Automotive high-current blade fuse | Littelfuse/Bussmann | Tier 3 | High-current bolt-down blade fuse standard for main battery/alternator protection in car-audio and automotive installs. | imported | complete |
 | `Mini blade fuse 15A (APM/ATM)` | Automotive mini blade fuse | Littelfuse/Bussmann | Tier 3 | Compact mini blade fuse used in modern vehicle fuse boxes and 12V hobby builds. | imported | complete |
-| `RS-380SH` | Brushed DC motor | Mabuchi | Tier 3 | Higher-power brushed motor used in RC boats and hobby drills/robots; represents RF-500TB. | imported | complete |
-| `2205 2300KV` | Brushless FPV motor | generic | Tier 3 | Standard size/KV combination used across most 5-inch FPV racing quadcopter builds. | imported | complete |
+| `RS-380SH` | Brushed DC motor | Mabuchi | Tier 3 | RS-380SH-4535 is a documented 3–6V winding with 24A stall current at 6V; RF-500TB is a separate family. | imported | complete |
+| `2205 2300KV` | Brushless FPV motor class | generic (EMAX example) | Tier 3 | Three-phase 2205 stator class with 2300rpm/V speed constant; EMAX RS2205 is a documented example. | imported | complete |
 | `4mm bullet connector (banana-style)` | Bullet power connector | generic | Tier 3 | Simple genderless bullet connector commonly used for motor phase wires on brushless motors and ESCs; represents 3.5mm/5mm gold bullet variants. | imported | complete |
 | `EC3 / EC5 connector` | Bullet-style power connector | generic (Castle Creations style) | Tier 3 | Popular genderless bullet connectors used for RC ESC-to-battery power connections. | imported | complete |
 | `JST PA (2/3-pin)` | Connector | JST | Tier 3 | Used on some cooling fans and small appliance wiring encountered in maker teardown/reuse projects. | imported | complete |
@@ -924,7 +924,7 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `SPT08` | Micro speaker | Kingstate Electronics | Tier 3 | Representative tiny surface-mount micro speaker used in wearable/badge projects; represents CMS-13030X07L390R, AS01508MR-R, CDS-25164-L100, WM-034, HXT-2001. | imported | complete |
 | `KLK Series` | Midget fast-acting fuse | Bussmann/Eaton | Tier 3 | Common branch-circuit/equipment fuse used in industrial control panels; represents FNQ, KLDR, FRN-R, and JJN/JJS Class T fuse families. | imported | complete |
 | `NEMA 14 stepper (14HS series)` | NEMA14 bipolar stepper | generic | Tier 3 | Smaller-frame stepper used in compact 3D-printer extruders and small CNC axes. | imported | complete |
-| `Grayhill 61A22-01-1-02N` | Optical rotary encoder | Grayhill | Tier 3 | Premium optical rotary encoder occasionally used in higher-end synth/DIY audio hobby projects. | imported | complete |
+| `Grayhill 61A16-060` | Absolute optical rotary encoder | Grayhill | Tier 3 | Manufacturer-listed 16-position absolute optical encoder with a four-bit output and 5 V supply. | imported | complete |
 | `CPC1017N` | OptoMOS solid-state relay | IXYS/Clare | Tier 3 | OptoMOS SSR IC popular for silent DC switching; represents CPC1590. | imported | complete |
 | `COM-07950` | PC-mount buzzer | SparkFun Electronics | Tier 3 | SparkFun's own PC-mount magnetic buzzer, used directly in the SparkFun Inventor's Kit buzzer experiment. | imported | complete |
 | `Degson DG terminal blocks` | PCB screw terminal block | Degson | Tier 3 | Budget-friendly screw-terminal series commonly sourced as an alternative to Phoenix Contact parts. | imported | complete |
@@ -935,7 +935,7 @@ Candidate parts for future import into `entries/`, ranked by how often they turn
 | `TLP3542` | Photorelay | Toshiba | Tier 3 | Photorelay IC used for MOSFET-based solid-state relay switching; represents TLP172A. | imported | complete |
 | `Binding posts (panel-mount, 4mm)` | Power terminal | generic | Tier 3 | Panel-mount terminals for enclosure power input/output paired with banana plugs. | imported | complete |
 | `Tamiya connector` | RC battery power connector | Tamiya | Tier 3 | Classic large 2-pin connector still found on many RC car battery packs and chargers. | imported | complete |
-| `DIP05-1A72-12L` | Reed relay | Standex-Meder | Tier 3 | Very common DIP-package reed relay for fast, low-power signal switching; represents reed-relay niche (HE721A0500, PRMA1A05, MK16-1A66-12). | imported | complete |
+| `DIP05-1A72-12L` | Reed relay | Standex-Meder | Tier 3 | Specific 5V, 500Ω, normally open reed relay with pinout 12 and eight physical pins; other relay models have different footprints. | imported | complete |
 | `Automotive mini relay socket/harness (5-pin)` | Relay socket | generic | Tier 3 | Matching pigtail socket for the mini automotive relay, needed to wire it without soldering directly to the relay pins. | imported | complete |
 | `TQ2-5V` | Signal relay | Panasonic | Tier 3 | Compact logic-level signal relay; represents the small-signal-relay niche also cited as TX2-5V, NEC EB2-5NU, HFD27/005-S, HFD4/005-S. | imported | complete |
 | `CWD2425` | Solid-state relay | Crydom | Tier 3 | Industrial-grade SSR frequently recommended as a reliable brand-name upgrade over Fotek clones; represents Crydom D-series (D2425). | imported | complete |

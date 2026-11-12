@@ -4,24 +4,24 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground end contact; common return for servo power and control pulses."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "name": "V+",
+      "type": "power",
+      "direction": "input",
+      "description": "Center contact for the servo supply; voltage and peak current depend on the servo model."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "SIGNAL",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "direction": "input",
+      "description": "Control-pulse input at the end opposite ground; signal voltage requirements depend on the servo."
     }
   ],
   "layout": {
@@ -34,6 +34,7 @@
       "right": [
         "3"
       ]
-    }
+    },
+    "label": "Functional order GND\u2013V+\u2013SIGNAL; numbering is illustrative, not an industry pin-number standard"
   }
 }

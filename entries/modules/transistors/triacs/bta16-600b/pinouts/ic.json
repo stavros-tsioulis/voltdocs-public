@@ -25,13 +25,14 @@
     }
   ],
   "layout": {
-    "package": "TO-220AB insulated",
+    "package": "ic",
     "sides": {
       "left": [
         "1",
         "2",
         "3"
       ]
-    }
+    },
+    "label": "TO-220AB insulated"
   }
 }

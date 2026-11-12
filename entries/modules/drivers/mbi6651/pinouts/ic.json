@@ -4,45 +4,45 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "SW",
+      "type": "power",
+      "direction": "output",
+      "description": "Internal switch output; connect to the inductor and catch-diode node."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Ground terminal and return for control and switching current."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "DIM",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "direction": "input",
+      "description": "PWM dimming input; low disables the switch. An internal pull-up enables operation if left open."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "SEN",
+      "type": "analog",
+      "direction": "input",
+      "description": "Output-current sense input; the sense resistor sets LED current with a nominal 100 mV threshold."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "6–36 V supply input; bypass close to ground."
     }
   ],
   "layout": {
@@ -58,6 +58,7 @@
         "5",
         "4"
       ]
-    }
+    },
+    "label": "MBI6651 SOT-23-6"
   }
 }

@@ -1,0 +1,29 @@
+id: optoelectronics.leds.l-53src-j4
+revision: "1.0.0"
+title: "Kingbright L-53SRC-J4 — 5 mm Super-Bright Red LED"
+category: optoelectronics/leds
+status: published
+summary: "Water-clear 5 mm red indicator LED with 20° viewing angle. Typical forward voltage is 2.1 V and luminous intensity is 5000 mcd at 20 mA."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Kingbright
+  part_number: L-53SRC-J4
+  led_color: red
+  lens: water clear
+  package: T-1 3/4 (5 mm) through-hole
+  typical_dominant_wavelength_nm: 640
+  maximum_dc_forward_current_ma: 30
+  typical_viewing_angle_deg: 20
+highlights:
+  - led_color
+  - package
+  - maximum_dc_forward_current_ma
+body: index.md
+pinouts:
+  - id: ic
+    title: Anode and cathode
+    path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://static.rapidonline.com/pdf/55-9213_v1.pdf" }

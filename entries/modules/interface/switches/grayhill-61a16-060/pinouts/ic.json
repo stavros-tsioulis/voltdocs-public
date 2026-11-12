@@ -1,0 +1,72 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground return for the optical encoder electronics."
+    },
+    {
+      "id": "2",
+      "name": "B4",
+      "type": "other",
+      "direction": "output",
+      "description": "Most significant code bit for the 16-position, four-bit output."
+    },
+    {
+      "id": "3",
+      "name": "B3",
+      "type": "other",
+      "direction": "output",
+      "description": "Code bit 3 of the 16-position absolute output."
+    },
+    {
+      "id": "4",
+      "name": "B2",
+      "type": "other",
+      "direction": "output",
+      "description": "Code bit 2 of the 16-position absolute output."
+    },
+    {
+      "id": "5",
+      "name": "B1",
+      "type": "other",
+      "direction": "output",
+      "description": "Least significant code bit used by the 16-position output."
+    },
+    {
+      "id": "6",
+      "name": "B0",
+      "type": "other",
+      "direction": "output",
+      "description": "Bit 0 position in the series wiring diagram; not used by the 16-position four-bit code table."
+    },
+    {
+      "id": "7",
+      "name": "+5V",
+      "type": "power",
+      "direction": "input",
+      "description": "5 V DC supply input for the optical encoder."
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "right": [
+        "7",
+        "6",
+        "5"
+      ]
+    },
+    "label": "Grayhill 61A series seven-position cable interface; verify mating connector numbering"
+  }
+}

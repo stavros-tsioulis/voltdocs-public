@@ -1,13 +1,31 @@
 id: passives.inductors.dr127-100
 revision: "1.0.0"
-title: "DR127-100"
+title: "Eaton DR127-100-R — 10 µH Shielded Inductor"
 category: passives/inductors
-status: draft
-summary: "Popular choice in open-source buck/boost reference designs for good saturation current and low cost."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Eaton DR127-100-R shielded drum-core surface-mount inductor rated 10 µH, with 6.04 A RMS current for about 40 °C rise, 11.2 A peak saturation current, and 17.2 mΩ typical DCR."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Eaton
+  part_number: DR127-100-R
+  device_type: shielded drum-core power inductor
+  inductance_uh: 10
+  inductance_tolerance_percent: 20
+  rms_current_a_40c_rise: 6.04
+  peak_saturation_current_a: 11.2
+  dc_resistance_mohm_typ: 17.2
+  package: DR127 surface mount
+highlights:
+  - inductance_uh
+  - rms_current_a_40c_rise
+  - peak_saturation_current_a
+  - dc_resistance_mohm_typ
 body: index.md
 pinouts:
   - id: ic
+    title: Single-winding terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-dr-high-power-density-high-efficiency-shielded-drum-core-power-inductors-data-sheet.pdf" }

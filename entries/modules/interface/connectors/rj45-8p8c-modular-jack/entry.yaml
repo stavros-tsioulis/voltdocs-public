@@ -1,13 +1,26 @@
 id: interface.connectors.rj45-8p8c-modular-jack
 revision: "1.0.0"
-title: "RJ45 8P8C modular jack"
+title: "8P8C Modular Jack (RJ45 Form Factor)"
 category: interface/connectors
-status: draft
-summary: "Standard Ethernet connector found on many single-board computers/networked hobby projects; also reused off-label for cheap 8-conductor cabling."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Eight-position, eight-contact modular jack commonly used for twisted-pair Ethernet; contact numbers are fixed but pair assignments follow the chosen cabling scheme."
+updatedAt: "2026-11-10"
+fields:
+  connector_type: 8P8C modular jack
+  positions: 8
+  loaded_contacts: 8
+  example_cable_wiring: T568B
+  footprint: manufacturer-dependent
+highlights:
+  - connector_type
+  - loaded_contacts
+  - example_cable_wiring
 body: index.md
 pinouts:
   - id: ic
+    title: Contact numbers and T568B cable pairs
     path: pinouts/ic.json
+assets:
+  - id: te_rj45_jacks
+    kind: reference
+    location: { type: external, url: "https://www.te.com/en/products/connectors/modular-jacks-plugs/rj45-connectors.html" }

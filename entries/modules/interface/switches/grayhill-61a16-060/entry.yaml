@@ -1,0 +1,27 @@
+id: interface.switches.grayhill-61a16-060
+revision: "1.0.0"
+title: "Grayhill 61A16-060 Absolute Optical Encoder"
+category: interface/switches
+status: published
+summary: "16-position optical rotary encoder with four-bit absolute code output, 5 V DC supply, and cable termination."
+updatedAt: "2026-11-10"
+fields:
+  series: Grayhill 61A
+  position_count: 16
+  output: four-bit absolute position code
+  supply_v_nominal: 5
+  supply_current_ma_max: 85
+  termination: six-inch cable with Molex connector
+highlights:
+  - position_count
+  - output
+  - supply_v_nominal
+body: index.md
+pinouts:
+  - id: ic
+    title: Seven-position cable interface
+    path: pinouts/ic.json
+assets:
+  - id: grayhill_datasheet
+    kind: datasheet
+    location: { type: external, url: "https://grayhill.com/wp-content/uploads/media/61a-datasheet.pdf" }

@@ -17,24 +17,23 @@ Powered from single-cell Li-ion batteries or regulated 5V power rails (**$2.8\te
 | **Dimming Modes** | Direct PWM Dimming or DC Voltage Analog Dimming via `SHDN` |
 | **Package** | TSOT-23 6-lead (SOT-23-6) |
 
-## Pinout (TSOT-23-6 Package)
+## Pinout (5-pin TSOT-23 package)
 
 ```
-             ┌───┴───┐
-        SW  1│ 1   6 │ GND
-       GND  2│       │ 5 SHDN
-        FB  3│CAT4238│ 4 VIN
-             └───────┘
+          ┌───────────┐
+     SW ──│ 1       5 │── VIN
+    GND ──│ 2       4 │── SHDN
+     FB ──│ 3         │
+          └───────────┘
 ```
 
-| Pin | Name | Type | Description |
-|---|---|---|---|
-| 1 | `SW` | Output | Internal Power MOSFET Drain Connection (Connect to Inductor & Schottky Diode) |
-| 2 | `GND` | Power | Ground Reference (0 V) |
-| 3 | `FB` | Input | Feedback Current Sense Input ($300\text{ mV}$ reference to GND) |
-| 4 | `VIN` | Power | Power Supply Input (+2.8V to +5.5V DC) |
-| 5 | `SHDN` | Input | Shutdown / PWM Dimming Control (High = Enable; Low = Shutdown $< 1\mu\text{A}$) |
-| 6 | `GND` | Power | Ground Reference (0 V) |
+| Pin | Name | Description |
+|---|---|---|
+| 1 | `SW` | Internal power-switch drain; connect to the inductor and rectifier diode |
+| 2 | `GND` | Ground reference |
+| 3 | `FB` | LED current feedback input; connect to the last LED cathode and current-setting resistor |
+| 4 | `SHDN` | Active-low shutdown input; high enables the driver and PWM can dim the LEDs |
+| 5 | `VIN` | Input supply; bypass to ground close to the pin |
 
 ## LED Current Programming Formula
 

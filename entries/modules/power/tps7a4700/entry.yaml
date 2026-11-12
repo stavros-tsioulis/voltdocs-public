@@ -5,7 +5,7 @@ category: power/regulator
 tags: [tps7a4700, tps7a4700rgwt, ldo, regulator, linear, ultra-low-noise, any-out, audio, rf, "1a", "36v", qfn-20, texas-instruments]
 status: published
 summary: >-
-  Texas Instruments TPS7A4700 36V 1A positive LDO linear regulator in 20-pin VQFN delivering ultra-low 4.17µVrms noise and 82dB PSRR with resistor-free ANY-OUT pin-programmable output from 1.4V to 20.5V.
+  Texas Instruments 1A low-noise LDO with a 3V–35V recommended input range and resistor-free ANY-OUT programming from 1.4V to 20.5V in 100mV steps.
 updatedAt: "2026-09-05"
 fields:
   manufacturer: Texas Instruments
@@ -15,7 +15,7 @@ fields:
   output_voltage_v_min: 1.4
   output_voltage_v_max: 20.5
   input_voltage_v_min: 3.0
-  input_voltage_v_max: 36.0
+  input_voltage_v_max: 35.0
   dropout_voltage_v: 0.307
   output_current_a_max: 1.0
   noise_uv_rms: 4.17

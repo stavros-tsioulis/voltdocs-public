@@ -1,13 +1,24 @@
 id: actuators.motors.tt-motor
 revision: "1.0.0"
-title: "TT Motor (DC gearbox, 1:48)"
+title: "TT Motor — 1:48 Plastic Gearbox"
 category: actuators/motors
-status: draft
-summary: "Classic yellow 'TT motor' used almost universally in low-cost 2WD/4WD robot car chassis kits; represents the TT gearbox variant and FIT0185."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Two-terminal 1:48 TT-style brushed DC gearmotor for small robot wheels; Adafruit product 3777 is a 3–6 V example with 1.5 A measured stall current at 6 V."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: "Multiple; Adafruit example"
+  device_type: "brushed DC plastic gearmotor"
+  representative_part: "Adafruit product 3777"
+  motor_terminals: 2
+highlights:
+  - device_type
+  - representative_part
 body: index.md
 pinouts:
   - id: ic
+    title: Basic motor terminals
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_example
+    kind: datasheet
+    location: { type: external, url: "https://www.adafruit.com/product/3777" }

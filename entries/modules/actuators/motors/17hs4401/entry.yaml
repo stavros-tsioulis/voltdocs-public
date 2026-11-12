@@ -1,13 +1,31 @@
 id: actuators.motors.17hs4401
 revision: "1.0.0"
-title: "17HS4401"
+title: "MotionKing 17HS4401 — NEMA 17 Stepper"
 category: actuators/motors
-status: draft
-summary: "Very common compact NEMA17 stepper used in 3D printers, CNC, and robotics; represents 17HS8401, 17HS3401S, 17HS6401S, 17HS24-0644S, 42BYGH, 42HS40, 42HS48."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Four-wire, 1.8° NEMA 17 bipolar stepper; MotionKing 17HS4401 is rated 1.7 A per phase with 40 N·cm minimum holding torque and a 40 mm body."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: MotionKing
+  part_number: 17HS4401
+  current_part_number: 17H2A4417
+  device_type: four-wire bipolar hybrid stepper motor
+  full_step_angle_deg: 1.8
+  rated_phase_current_a: 1.7
+  phase_resistance_ohm: 1.5
+  phase_inductance_mh: 2.8
+  holding_torque_ncm_min: 40
+  body_length_mm: 40
+highlights:
+  - full_step_angle_deg
+  - rated_phase_current_a
+  - holding_torque_ncm_min
 body: index.md
 pinouts:
   - id: ic
+    title: Logical bipolar phase connections
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_data
+    kind: datasheet
+    location: { type: external, url: "https://www.motionking.com/Products/Hybrid_Stepper_Motors/2-phase/17H2A_Stepper_Motor_42mm_1.8degree.htm" }

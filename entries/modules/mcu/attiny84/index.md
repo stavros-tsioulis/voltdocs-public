@@ -30,7 +30,7 @@ Operating from **$1.8\text{V}$ to $5.5\text{V}$ DC** at up to **$20\text{ MHz}$*
    (Active-Low/dW) PB3 4│  84   │11 PA2 (ADC2/AIN1/PCINT2)
     (PCINT10/INT0) PB2 5│DIP-14 │10 PA3 (ADC3/T0/PCINT3)
 (ADC7/OC0B/ICP1) PA7 6│       │9  PA4 (ADC4/USCK/SCL/SCK)
-(ADC6/OC0A/DI)   PA6 7│       │8  PA5 (ADC5/DO/MISO/OC1B)
+(ADC6/OC1A/DI)   PA6 7│       │8  PA5 (ADC5/DO/MISO/OC1B)
                             └───────┘
 ```
 
@@ -42,7 +42,7 @@ Operating from **$1.8\text{V}$ to $5.5\text{V}$ DC** at up to **$20\text{ MHz}$*
 | 4 | `PB3` | GPIO / Reset | Active-LOW Reset / `dW` (debugWIRE) / `PCINT11` |
 | 5 | `PB2` | GPIO / Digital | External Interrupt `INT0` / `OC0A` / `PCINT10` |
 | 6 | `PA7` | GPIO / Analog | `ADC7` / `OC0B` (PWM) / Timer1 `ICP1` / `PCINT7` |
-| 7 | `PA6` | GPIO / SPI | `MOSI` (ISP) / `ADC6` / `OC0A` / USI Data Input `DI` / `SDA` |
+| 7 | `PA6` | GPIO / SPI | `MOSI` (ISP) / `ADC6` / `OC1A` / USI Data Input `DI` / `SDA` |
 | 8 | `PA5` | GPIO / SPI | `MISO` (ISP) / `ADC5` / `OC1B` (PWM) / USI Data Output `DO` |
 | 9 | `PA4` | GPIO / SPI | `SCK` (ISP) / `ADC4` / USI Clock `USCK` / `SCL` |
 | 10, 11, 12 | `PA3`-`PA1` | GPIO / Analog | `ADC3`-`ADC1` / Analog Comparator `AIN0`/`AIN1` |
@@ -71,7 +71,7 @@ Operating from **$1.8\text{V}$ to $5.5\text{V}$ DC** at up to **$20\text{ MHz}$*
 | Parameter | ATtiny85 | ATtiny84 | ATmega328P |
 |---|---|---|---|
 | **Package** | 8-pin DIP | **14-pin DIP** | 28-pin DIP |
-| **Usable GPIOs** | 5 GPIOs | **12 GPIOs** | 23 GPIOs |
+| **Usable GPIOs** | 5 GPIOs | **11 by default** (12 if RESET is disabled by fuse) | 23 GPIOs |
 | **Flash Memory** | $8\text{ KB}$ | **$8\text{ KB}$** | $32\text{ KB}$ |
 | **ADC Channels** | 4 channels | **8 channels** | 6 channels (DIP) |
 | **16-bit Timers**| 0 (two 8-bit) | **1x 16-bit Timer1** | 1x 16-bit Timer1 |
@@ -80,6 +80,7 @@ Operating from **$1.8\text{V}$ to $5.5\text{V}$ DC** at up to **$20\text{ MHz}$*
 
 - **SPI pin mapping confusion:** On the ATtiny85, SPI pins are on PB0/PB1/PB2. On the ATtiny84, SPI pins (`MOSI`, `MISO`, `SCK`) are located on **PA6, PA5, PA4**. Double-check wiring when porting designs from ATtiny85 to ATtiny84.
 - **Floating RESET pin:** In electrically noisy motor or relay driver environments, pull Pin 4 (`RESET`) up to `VCC` using an external **$10\text{ k}\Omega$ resistor**.
+- **Clock and supply mismatch:** The 20 MHz speed grade requires at least 4.5 V. At 1.8 V, the specified maximum is 4 MHz.
 
 ## Notes
 

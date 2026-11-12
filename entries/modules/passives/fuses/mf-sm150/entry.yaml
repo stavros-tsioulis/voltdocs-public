@@ -1,0 +1,29 @@
+id: passives.fuses.mf-sm150
+revision: "1.0.0"
+title: "Bourns MF-SM150 Resettable PTC"
+category: passives/fuses
+status: published
+summary: "Bourns MF-SM150 surface-mount polymer PTC protector with 1.5 A hold current, 3 A trip current at 23 °C, and a 15 V maximum voltage."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Bourns
+  part_number: MF-SM150
+  device_type: resettable polymer PTC protector
+  hold_current_a_at_23c: 1.5
+  trip_current_a_at_23c: 3.0
+  maximum_voltage_v: 15
+  maximum_fault_current_a: 100
+  package: surface mount
+highlights:
+  - hold_current_a_at_23c
+  - trip_current_a_at_23c
+  - maximum_voltage_v
+body: index.md
+pinouts:
+  - id: ic
+    title: Nonpolarized surface-mount terminals
+    path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.bourns.com/docs/product-datasheets/mf-sm.pdf" }

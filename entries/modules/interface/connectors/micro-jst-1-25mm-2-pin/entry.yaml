@@ -1,13 +1,23 @@
 id: interface.connectors.micro-jst-1-25mm-2-pin
 revision: "1.0.0"
-title: "Micro JST 1.25mm 2-pin"
+title: "JST GH 1.25 mm Two-Position Connector"
 category: interface/connectors
-status: draft
-summary: "The tiny 2-pin connector on small single-cell LiPo pouch cells used in micro-drones and wearable electronics, frequently needing pigtail replacements."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Two-position JST GH wire-to-board connector with 1.25 mm pitch and positive latch; contact polarity and mating parts depend on the product wiring."
+updatedAt: "2026-11-10"
+fields:
+  series: JST GH
+  pitch_mm: 1.25
+  positions: 2
+  housing: GHR-02V-S
+  signal_assignment: application-dependent
+highlights:
+  - series
+  - pitch_mm
+  - positions
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: manufacturer_reference
+    kind: reference
+    location: { type: external, url: "https://www.jst-mfg.com/product/index.php?lang=2&series=105" }

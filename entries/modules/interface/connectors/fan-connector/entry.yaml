@@ -1,13 +1,26 @@
 id: interface.connectors.fan-connector
 revision: "1.0.0"
-title: "PC/3D-printer fan connector (3/4-pin, JST-PH style)"
+title: "PC 3/4-Pin Fan Connector and Printer Fan Leads"
 category: interface/connectors
-status: draft
-summary: "Matches computer/3D-printer cooling-fan headers for rewiring or extending fan cables."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "PC fan headers commonly use ground, supply, tachometer, and optional PWM control; 3D-printer fan plugs may use other housings and wiring."
+updatedAt: "2026-11-10"
+fields:
+  pc_contact_count: 3 or 4
+  pc_pin_1: ground
+  pc_pin_2: fan supply
+  pc_pin_3: tachometer
+  pc_pin_4: PWM on four-wire models
+highlights:
+  - pc_contact_count
+  - pc_pin_1
+  - pc_pin_2
 body: index.md
 pinouts:
   - id: ic
+    title: PC four-pin PWM fan assignment
     path: pinouts/ic.json
+assets:
+  - id: source
+    kind: reference
+    location: { type: external, url: "https://cdn.noctua.at/preview/media/Noctua_PWM_specifications_white_paper.pdf" }

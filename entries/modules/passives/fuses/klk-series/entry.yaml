@@ -1,13 +1,31 @@
 id: passives.fuses.klk-series
 revision: "1.0.0"
-title: "KLK Series"
+title: "Littelfuse KLK Series Fast-Acting Midget Fuses"
 category: passives/fuses
-status: draft
-summary: "Common branch-circuit/equipment fuse used in industrial control panels; represents FNQ, KLDR, FRN-R, and JJN/JJS Class T fuse families."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Littelfuse KLK 10 × 38 mm fast-acting supplemental fuses, available from 0.1 to 30 A, rated 600 V AC / 500 V DC with 100 kA AC and 50 kA DC interrupting ratings."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Littelfuse
+  series: KLK
+  device_type: fast-acting supplemental cartridge fuse
+  current_range_a: 0.1 to 30
+  rated_voltage_vac: 600
+  rated_voltage_vdc: 500
+  interrupt_rating_ka_ac: 100
+  interrupt_rating_ka_dc: 50
+  package: 10 x 38 mm midget cartridge
+highlights:
+  - current_range_a
+  - rated_voltage_vac
+  - rated_voltage_vdc
+  - package
 body: index.md
 pinouts:
   - id: ic
+    title: Nonpolarized cartridge end caps
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.littelfuse.com/assetdocs/klk-datasheet?assetguid=ec9c4281-dc25-4fd2-b13d-d6f8301af021" }

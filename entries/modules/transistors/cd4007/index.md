@@ -17,65 +17,43 @@ Operating across an ultra-wide supply voltage range of **$3.0\text{V}$ to $18.0\
 | **Output Drive Current** | $\sim 1.0\text{ mA} \dots 10\text{ mA}$ (dependent on $V_{DD}$) |
 | **Propagation Delay ($t_{pd}$)** | $20\text{ ns}$ typ at $10\text{V}$ / $35\text{ ns}$ typ at $5\text{V}$ |
 
-## Internal Transistor Schematic & Pinout (DIP-14)
+## Internal transistor connections and pinout (DIP-14)
+
+The package exposes three complementary P-channel/N-channel pairs. The pairs are labelled Q1, Q2, and Q3 in the TI terminal diagram. Gates within each pair share one pin. The P-channel substrates connect to `VDD` (pin 14), and the N-channel substrates connect to `VSS` (pin 7).
 
 ```
-                            ┌───┴───┐
-       (PMOS 1 Drain)   D1 1│ 1   14│ VDD (Positive Supply & PMOS Substrate)
-      (PMOS 1 Source)   S1 2│       │13 D3 (PMOS 3 Drain)
-       (Common Gate)  G1/2 3│ CD4007│12 D3 (NMOS 3 Drain)
-       (NMOS 1 Drain)   D1 4│   UB  │11 S3 (NMOS 3 Source)
-      (NMOS 1 Source)   S1 5│ DIP-14│10 G3 (Common Gate 3)
-      (Inverter Gate)  G_INV 6│     │9  (Center-notch bottom)
-           (Ground)    VSS 7│       │8  OUT_INV (Inverter Common Drain)
-                            └───────┘
+          ┌───────────────┐
+ Q2 P D ──│ 1          14 │── VDD / Q1 P D
+ Q2 P S ──│ 2          13 │── Q1 P S
+ Q2 G   ──│ 3          12 │── Q3 N D / Q3 P S
+ Q2 N S ──│ 4          11 │── Q3 P D
+ Q2 N D ──│ 5          10 │── Q3 G
+ Q1 G   ──│ 6           9 │── Q3 N S
+ VSS    ──│ 7           8 │── Q1 N D
+          └───────────────┘
 ```
 
-### Transistor Connections Table
-
-| Pin | Name | Internal Transistor Terminal |
+| Pin | Terminal | Connection |
 |---|---|---|
-| 1 | `D1_P` | Transistor 1 (PMOS) Drain |
-| 2 | `S1_P` | Transistor 1 (PMOS) Source |
-| 3 | `G1` | Transistor 1 Gate (Common to PMOS 1 and NMOS 1) |
-| 4 | `D1_N` | Transistor 1 (NMOS) Drain |
-| 5 | `S1_N` | Transistor 1 (NMOS) Source |
-| 6 | `IN_INV`| Inverter Input (Gate of PMOS 2 and NMOS 2) |
-| 7 | `VSS` | Negative Supply Reference / NMOS Substrate (Connect to system GND) |
-| 8 | `OUT_INV`| Inverter Output (Common Drain of PMOS 2 and NMOS 2) |
-| 10 | `G3` | Transistor 3 Gate (Common to PMOS 3 and NMOS 3) |
-| 11 | `S3_N` | Transistor 3 (NMOS) Source |
-| 12 | `D3_N` | Transistor 3 (NMOS) Drain |
-| 13 | `D3_P` | Transistor 3 (PMOS) Drain |
-| 14 | `VDD` | Positive Supply / PMOS Substrate (Connect to most positive rail) |
-
-*(Note: Transistor 2 PMOS Source is internally hardwired to Pin 14 $V_{DD}$, and NMOS Source is hardwired to Pin 7 $V_{SS}$; Transistor 3 PMOS Source is internally hardwired to Pin 14 $V_{DD}$).*
-
-## Common Circuit Configurations
-
-### 1. High-Gain Linear Inverting Analog Amplifier
-By adding negative feedback across the unbuffered inverter pair, the CD4007 acts as a high-speed linear amplifier:
-```
-           ┌──────────[ Feedback: 1MΩ Resistor ]──────────┐
-           │                                              │
-  Input ───┴───[ 100kΩ ]───► [Pin 6: IN_INV]              │
-                              CD4007UB                    ├────► Output
-                             [Pin 8: OUT_INV] ────────────┘
-```
-
-### 2. High-Frequency Crystal Oscillator
-```
-  [Pin 6: IN_INV] ───┬───[ Crystal: 32.768kHz - 10MHz ]───┬───► [Pin 8: OUT_INV]
-                     │                                    │
-               [ 22pF Cap ]                          [ 22pF Cap ]
-                     │                                    │
-                    GND                                  GND
-```
+| 1 | `Q2 P D` | Drain of Q2 P-channel MOSFET |
+| 2 | `Q2 P S` | Source of Q2 P-channel MOSFET |
+| 3 | `Q2 G` | Common gate of Q2 P-channel and N-channel MOSFETs |
+| 4 | `Q2 N S` | Source of Q2 N-channel MOSFET |
+| 5 | `Q2 N D` | Drain of Q2 N-channel MOSFET |
+| 6 | `Q1 G` | Common gate of Q1 P-channel and N-channel MOSFETs |
+| 7 | `VSS` | Negative supply and N-channel substrate; also Q1 N-channel source |
+| 8 | `Q1 N D` | Drain of Q1 N-channel MOSFET |
+| 9 | `Q3 N S` | Source of Q3 N-channel MOSFET |
+| 10 | `Q3 G` | Common gate of Q3 P-channel and N-channel MOSFETs |
+| 11 | `Q3 P D` | Drain of Q3 P-channel MOSFET |
+| 12 | `Q3 N D / Q3 P S` | Shared Q3 N-channel drain and P-channel source terminal |
+| 13 | `Q1 P S` | Source of Q1 P-channel MOSFET |
+| 14 | `VDD` | Positive supply and P-channel substrate; also Q1 P-channel drain |
 
 ## Common mistakes
 
 - **Leaving Pin 14 ($V_{DD}$) or Pin 7 ($V_{SS}$) disconnected:** Pin 14 and Pin 7 serve as the bulk substrate bias connections for all internal PMOS and NMOS wells. If they are not connected to the absolute highest and lowest DC voltages in the circuit, substrate parasitic PN diodes will forward bias and cause chip latchup.
-- **Unused gate pins left floating:** As high-impedance CMOS inputs ($10^{12}\ \Omega$), floating gates pick up static charge and cause excessive shoot-through current dissipation between $V_{DD}$ and $V_{SS}$. Tie unused gate pins (Pins 3, 6, 10) to $V_{SS}$ (Ground) or $V_{DD}$.
+- **Unused gate pins left floating:** As high-impedance CMOS inputs ($10^{12}\ \Omega$), floating gates pick up static charge and cause excessive shoot-through current dissipation between $V_{DD}$ and $V_{SS}$. Tie unused gate pins (pins 3, 6, 10) to $V_{SS}$ (Ground) or $V_{DD}$.
 
 ## Notes
 

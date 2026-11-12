@@ -1,13 +1,29 @@
 id: actuators.motors.nema-23-stepper
 revision: "1.0.0"
-title: "NEMA 23 stepper (23HS series)"
+title: "NEMA 23 Stepper — 23HS Bipolar Family"
 category: actuators/motors
-status: draft
-summary: "Larger-frame stepper used when NEMA17 lacks torque, common in DIY CNC routers."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "57 × 57 mm stepper frame family; StepperOnline 23HS30-3004S is a four-wire 1.8° example rated 3 A per phase and 1.89 N·m holding torque."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: "Multiple; StepperOnline example"
+  representative_part: 23HS30-3004S
+  device_type: bipolar hybrid stepper motor family
+  frame_width_mm: 57
+  frame_height_mm: 57
+  example_phase_current_a: 3
+  example_holding_torque_nm: 1.89
+  example_full_step_angle_deg: 1.8
+highlights:
+  - frame_width_mm
+  - example_phase_current_a
+  - example_holding_torque_nm
 body: index.md
 pinouts:
   - id: ic
+    title: Logical bipolar phase connections
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_example
+    kind: datasheet
+    location: { type: external, url: "https://www.omc-stepperonline.com/nema-23-bipolar-1-8deg-1-9nm-269oz-in-3a-3-36v-57x57x76mm-4-wires-23hs30-3004s" }

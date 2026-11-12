@@ -1,0 +1,123 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "EN/UVLO",
+      "type": "analog",
+      "direction": "input",
+      "description": "Enable and undervoltage-lockout input; below about 1.6 V stops switching."
+    },
+    {
+      "id": "3",
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "2.8–60 V input supply; bypass locally to the exposed ground pad."
+    },
+    {
+      "id": "5",
+      "name": "INTVCC",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Internal 3.2 V regulator output; bypass with 1 µF to ground and do not use for external loads."
+    },
+    {
+      "id": "6",
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
+    },
+    {
+      "id": "7",
+      "name": "BIAS",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Optional secondary supply for the internal regulator; tie to ground when unused."
+    },
+    {
+      "id": "8",
+      "name": "VC",
+      "type": "analog",
+      "direction": "output",
+      "description": "Error-amplifier output; connect the external loop-compensation network."
+    },
+    {
+      "id": "9",
+      "name": "FBX",
+      "type": "analog",
+      "direction": "input",
+      "description": "Feedback sense for positive or negative output regulation."
+    },
+    {
+      "id": "10",
+      "name": "RT",
+      "type": "analog",
+      "direction": "input",
+      "description": "Resistor to ground programs the switching frequency."
+    },
+    {
+      "id": "11",
+      "name": "SS",
+      "type": "analog",
+      "direction": "input",
+      "description": "Capacitor to ground sets the soft-start ramp."
+    },
+    {
+      "id": "12",
+      "name": "SYNC/MODE",
+      "type": "digital",
+      "direction": "input",
+      "description": "Selects Burst, pulse-skipping, spread spectrum, or external-clock synchronization."
+    },
+    {
+      "id": "14",
+      "name": "SW2",
+      "type": "power",
+      "direction": "output",
+      "description": "Second internal power-switch output; join with SW1."
+    },
+    {
+      "id": "16",
+      "name": "SW1",
+      "type": "power",
+      "direction": "output",
+      "description": "First internal power-switch output; join with SW2."
+    },
+    {
+      "id": "17",
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Exposed power and signal ground pad; solder to continuous ground copper."
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        null,
+        "3",
+        null,
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "right": [
+        "16",
+        null,
+        "14",
+        null,
+        "12",
+        "11",
+        "10",
+        "9"
+      ]
+    },
+    "label": "LT8362 MSOP-16(12)"
+  }
+}

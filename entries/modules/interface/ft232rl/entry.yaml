@@ -9,14 +9,15 @@ summary: >-
 updatedAt: "2026-08-09"
 fields:
   manufacturer: FTDI (Future Technology Devices International)
-  ic_part_numbers: [FT232RL, FT232RL-REEL, FT232RQ]
-  package: 28-pin SSOP / 32-pin QFN
-  supply_voltage_min_v: 3.3
+  ic_part_numbers: [FT232RL, FT232RL-REEL]
+  package: 28-pin SSOP
+  supply_voltage_min_v: 4.0
   supply_voltage_max_v: 5.25
   integrated_ldo_output_v: 3.3
   usb_version: USB 2.0 Full-Speed (12 Mbps)
   max_baud_rate_bps: 3000000
-  tx_rx_buffer_bytes: 256
+  rx_buffer_bytes: 128
+  tx_buffer_bytes: 256
   internal_eeprom_bytes: 128
   clock_source: Integrated Internal FTDIChip-Synthesis Clock (No external crystal required)
   operating_temp_min_c: -40
@@ -37,7 +38,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://ftdichip.com/wp-content/uploads/2020/08/DS_FT232R.pdf" }
+    location: { type: external, url: "https://ftdichip.cn/Support/Documents/DataSheets/ICs/DS_FT232R.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://ftdichip.com/products/ft232rl/" }

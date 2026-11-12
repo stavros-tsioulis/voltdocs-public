@@ -5,7 +5,7 @@ category: drivers/mosfet
 tags: [ucc27714, ucc27714d, ucc27714dr, gate-driver, mosfet-driver, igbt, high-side, low-side, 600v, 4a, high-speed, texas-instruments, soic-14]
 status: published
 summary: >-
-  Texas Instruments 600V high-speed high-side and low-side gate driver IC delivering 4.0A source and 4.0A sink peak current with industry-leading 90ns propagation delay and robust negative voltage handling (-8V) for server power and solar inverters.
+  Texas Instruments 600 V high-side and low-side gate driver with independent inputs, 4 A peak source/sink current, 90 ns nominal propagation delay, and a 14-pin SOIC package.
 updatedAt: "2026-08-14"
 fields:
   manufacturer: Texas Instruments
@@ -14,12 +14,12 @@ fields:
   driver_type: High and Low Side Half-Bridge Gate Driver IC
   high_side_floating_voltage_max_v: 600.0
   gate_supply_voltage_min_v: 10.0
-  gate_supply_voltage_max_v: 20.0
+  gate_supply_voltage_max_v: 17.0
   peak_source_current_a: 4.0
   peak_sink_current_a: 4.0
   turn_on_delay_ns: 90
   turn_off_delay_ns: 90
-  delay_matching_ns: 5
+  delay_matching_max_ns: 20
   operating_temp_min_c: -40
   operating_temp_max_c: 125
   interfaces: [High-Side Input (HI), Low-Side Input (LI), Enable (EN), High-Side Gate Drive (HO), Low-Side Gate Drive (LO), Bootstrap Supply (HB, HS), Logic Ground (VSS), Power Ground (COM)]

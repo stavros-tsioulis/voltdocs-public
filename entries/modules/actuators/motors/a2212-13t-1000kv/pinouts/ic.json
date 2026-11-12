@@ -4,24 +4,24 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "PHASE A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "First motor winding lead; connect to an ESC phase output."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "PHASE B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "Second motor winding lead; connect to another ESC phase output."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "PHASE C",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "direction": "passive",
+      "description": "Third motor winding lead; connect to the remaining ESC phase output."
     }
   ],
   "layout": {
@@ -34,6 +34,7 @@
       "right": [
         "3"
       ]
-    }
+    },
+    "label": "Three ESC motor phases; lead order is interchangeable"
   }
 }

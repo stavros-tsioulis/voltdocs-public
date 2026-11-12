@@ -1,13 +1,30 @@
 id: actuators.motors.rs-380sh
 revision: "1.0.0"
-title: "RS-380SH"
+title: "Mabuchi RS-380SH-4535 — Brushed DC Motor"
 category: actuators/motors
-status: draft
-summary: "Higher-power brushed motor used in RC boats and hobby drills/robots; represents RF-500TB."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Mabuchi RS-380SH-4535 brushed DC motor: 3–6 V operating range, 18,000 rpm no-load speed at 6 V, and 24 A stall current at 6 V."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Mabuchi
+  part_number: RS-380SH-4535
+  device_type: brushed DC motor
+  operating_voltage_v_min: 3
+  operating_voltage_v_max: 6
+  nominal_voltage_v: 6
+  no_load_speed_rpm_at_6v: 18000
+  no_load_current_a_at_6v: 0.8
+  stall_current_a_at_6v: 24
+highlights:
+  - nominal_voltage_v
+  - no_load_speed_rpm_at_6v
+  - stall_current_a_at_6v
 body: index.md
 pinouts:
   - id: ic
+    title: Motor terminals
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_data
+    kind: datasheet
+    location: { type: external, url: "https://product.mabuchi-motor.com/detail.html?id=100" }

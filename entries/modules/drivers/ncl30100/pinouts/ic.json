@@ -4,45 +4,45 @@
   "pins": [
     {
       "id": "1",
-      "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "name": "CS",
+      "type": "analog",
+      "direction": "input",
+      "description": "Current-sense input; external resistor network sets the external MOSFET peak-current threshold."
     },
     {
       "id": "2",
-      "name": "CS",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin CS"
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Controller ground and reference for the sense and timing networks."
     },
     {
       "id": "3",
-      "name": "OUT",
-      "type": "power",
-      "direction": "power-out",
-      "description": "Pin OUT"
+      "name": "CT",
+      "type": "other",
+      "direction": "passive",
+      "description": "External timing-capacitor terminal; sets the switch off time."
     },
     {
       "id": "4",
-      "name": "VDD",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VDD"
+      "name": "IVC",
+      "type": "analog",
+      "direction": "input",
+      "description": "Input-voltage compensation input; injected current adjusts off time and peak-current control."
     },
     {
       "id": "5",
-      "name": "FB",
-      "type": "analog",
-      "direction": "input",
-      "description": "Pin FB"
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Controller supply input; operate from 6.35 V to 18 V."
     },
     {
       "id": "6",
-      "name": "RT",
+      "name": "DRV",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin RT"
+      "direction": "output",
+      "description": "Gate-drive output for the external N-channel power MOSFET."
     }
   ],
   "layout": {

@@ -1,53 +1,22 @@
 ## Overview
 
-Classic large 2-pin connector still found on many RC car battery packs and chargers.
+A **Tamiya-style connector** is a keyed two-pole plug used on many RC battery packs and electronic speed controllers. Full-size and mini versions differ mechanically. The two contacts carry battery positive and negative, but this family entry does not assign left/right polarity from a drawing view: cable, plug, and socket views can be mirrored and replacement leads may be wired differently.
 
 ## Quick reference
 
-| | |
+| Check | Why |
 |---|---|
-| **Type** | |
-| **Coil / drive voltage** | |
-| **Contact / load rating** | |
-| **Actuation** | |
+| Full-size or mini housing | They are not directly interchangeable |
+| Mating half and latch | Ensures the housings seat securely |
+| Battery + and − | Prevents reverse-polarity damage |
+| Wire, contact and temperature rating | Sets practical current capability |
 
-## Terminals & contacts
+## Wiring and selection
 
-| Terminal | Function |
-|---|---|
-| | |
+Read the battery and controller labels, then measure polarity at the actual mating contacts before connecting a replacement lead. Select a mating connector with the same housing geometry and contact style. Securely crimp or solder according to that connector's instructions and insulate each contact before assembling the second lead.
 
-## Electrical specifications
+A Tamiya-branded battery connection does not imply a universal current rating. Check the complete battery, cable, and controller specification. Tamiya's speed-controller manual explicitly calls for correct battery polarity and disconnection after use.
 
-| Parameter | Value | Unit | Notes |
-|---|---|---|---|
-| Coil voltage | | V | |
-| Coil current / resistance | | | |
-| Contact rating | | A @ V | |
+## Sources
 
-## Mechanical specifications
-
-| Parameter | Value | Unit |
-|---|---|---|
-| Dimensions | | mm |
-| Mounting | | |
-| Actuation force / travel | | |
-
-## Drive requirements
-
-> [!WARNING]
-
-## Wiring
-
-```
-```
-
-## Lifetime & ratings
-
-## Common mistakes
-
-- 
-
-## Notes
-
-- 
+- [Tamiya speed-controller instruction manual](https://www.tamiyausa.com/media/files/45070ml-1206-1b53.pdf), battery-connector use and polarity checks.

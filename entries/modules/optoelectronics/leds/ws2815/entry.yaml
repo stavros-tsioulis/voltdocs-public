@@ -1,13 +1,29 @@
 id: optoelectronics.leds.ws2815
 revision: "1.0.0"
-title: "WS2815"
+title: "Worldsemi WS2815B-V1 — 12 V Dual-Input RGB LED"
 category: optoelectronics/leds
-status: draft
-summary: "12V addressable LED variant favored for reduced voltage-drop on long strips."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Six-pad 12 V addressable RGB pixel with two data inputs and one data output. The WS2815B-V1 variant uses 24-bit GRB data and has a 9.5–13.5 V supply rating."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Worldsemi
+  part_number: WS2815B-V1
+  led_colors: RGB
+  package: 5050-class, six-pad surface mount
+  nominal_supply_v: 12
+  supply_range_v: 9.5 to 13.5
+  data_rate_kbps: 800
+  color_order: GRB
+highlights:
+  - package
+  - nominal_supply_v
+  - color_order
 body: index.md
 pinouts:
   - id: ic
+    title: WS2815B-V1 six-pad pinout
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.world-semi.com/web/userfiles/productfile/WS2815B_V1_V2.2_EN.pdf" }

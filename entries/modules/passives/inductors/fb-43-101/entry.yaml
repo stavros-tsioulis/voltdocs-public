@@ -1,13 +1,24 @@
 id: passives.inductors.fb-43-101
 revision: "1.0.0"
-title: "2643000101 (FB-43-101)"
+title: "Fair-Rite 2643000101 — 43-Material EMI Bead"
 category: passives/inductors
-status: draft
-summary: "One of the most commonly cited EMI suppression beads for cable/wire noise suppression in hobby electronics."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Unwired 43-material shield bead for passing a conductor through its 1.3 mm nominal aperture; Fair-Rite lists 40–47 Ω typical single-turn impedance at 100 MHz across two product-page tables."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Fair-Rite
+  part_number: "2643000101"
+  core_type: 43-material EMI suppression bead
+  outer_diameter_mm_nominal: 3.5
+  aperture_diameter_mm_nominal: 1.3
+  length_mm_nominal: 3.25
+  single_turn_impedance_ohm_typ_at_100mhz_range: "40–47"
+highlights:
+  - outer_diameter_mm_nominal
+  - aperture_diameter_mm_nominal
+  - single_turn_impedance_ohm_typ_at_100mhz_range
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: manufacturer_data
+    kind: datasheet
+    location: { type: external, url: "https://fair-rite.com/product/emi-suppression-beads-2643000101/" }

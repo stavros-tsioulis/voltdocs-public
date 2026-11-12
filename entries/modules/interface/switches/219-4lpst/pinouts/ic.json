@@ -3,77 +3,78 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "Pin 1",
+      "id": "S1A",
+      "name": "SW1-A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "Section 1 contact A; connects to the other section 1 contact when slider 1 is ON."
     },
     {
-      "id": "2",
-      "name": "Pin 2",
+      "id": "S1B",
+      "name": "SW1-B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "Section 1 contact B; connects to the other section 1 contact when slider 1 is ON."
     },
     {
-      "id": "3",
-      "name": "Pin 3",
+      "id": "S2A",
+      "name": "SW2-A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "direction": "passive",
+      "description": "Section 2 contact A; connects to the other section 2 contact when slider 2 is ON."
     },
     {
-      "id": "4",
-      "name": "Pin 4",
+      "id": "S2B",
+      "name": "SW2-B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "direction": "passive",
+      "description": "Section 2 contact B; connects to the other section 2 contact when slider 2 is ON."
     },
     {
-      "id": "5",
-      "name": "Pin 5",
+      "id": "S3A",
+      "name": "SW3-A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 5"
+      "direction": "passive",
+      "description": "Section 3 contact A; connects to the other section 3 contact when slider 3 is ON."
     },
     {
-      "id": "6",
-      "name": "Pin 6",
+      "id": "S3B",
+      "name": "SW3-B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 6"
+      "direction": "passive",
+      "description": "Section 3 contact B; connects to the other section 3 contact when slider 3 is ON."
     },
     {
-      "id": "7",
-      "name": "Pin 7",
+      "id": "S4A",
+      "name": "SW4-A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 7"
+      "direction": "passive",
+      "description": "Section 4 contact A; connects to the other section 4 contact when slider 4 is ON."
     },
     {
-      "id": "8",
-      "name": "Pin 8",
+      "id": "S4B",
+      "name": "SW4-B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 8"
+      "direction": "passive",
+      "description": "Section 4 contact B; connects to the other section 4 contact when slider 4 is ON."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1",
-        "2",
-        "3",
-        "4"
+        "S1A",
+        "S1B",
+        "S2A",
+        "S2B"
       ],
       "right": [
-        "8",
-        "7",
-        "6",
-        "5"
+        "S4B",
+        "S4A",
+        "S3B",
+        "S3A"
       ]
-    }
+    },
+    "label": "Functional pairs S1A–S1B through S4A–S4B; consult CTS footprint for pad order"
   }
 }

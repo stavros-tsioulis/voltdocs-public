@@ -1,13 +1,31 @@
 id: passives.inductors.ihlp2020bzer100m01
 revision: "1.0.0"
-title: "IHLP2020BZER100M01"
+title: "Vishay IHLP2020BZER100M01 — 10 µH Inductor"
 category: passives/inductors
-status: draft
-summary: "IHLP series widely used in hobbyist/prosumer SMPS designs for low EMI and high saturation current."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Vishay Dale shielded 2020 power inductor: 10 µH ±20%, 2.3 A typical heat-rating current, 4.0 A typical saturation current for 20% inductance drop, and 199 mΩ maximum DCR."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Vishay Dale
+  part_number: IHLP2020BZER100M01
+  device_type: shielded surface-mount power inductor
+  inductance_uh: 10
+  inductance_tolerance_percent: 20
+  heat_rating_current_a_typ: 2.3
+  saturation_current_a_20_percent_drop_typ: 4.0
+  dc_resistance_mohm_max: 199
+  package: 2020 5.18 x 5.18 x 2.0 mm
+highlights:
+  - inductance_uh
+  - heat_rating_current_a_typ
+  - saturation_current_a_20_percent_drop_typ
+  - dc_resistance_mohm_max
 body: index.md
 pinouts:
   - id: ic
+    title: Single-winding terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.vishay.com/docs/34253/ihlp-2020bz-01.pdf" }

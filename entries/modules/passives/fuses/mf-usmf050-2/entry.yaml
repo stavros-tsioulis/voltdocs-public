@@ -1,13 +1,30 @@
 id: passives.fuses.mf-usmf050-2
 revision: "1.0.0"
-title: "MF-USMF050-2"
+title: "Bourns MF-USMF050-2 Resettable PTC"
 category: passives/fuses
-status: draft
-summary: "PTC purpose-built for USB port overcurrent protection."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Bourns MF-USMF050-2 1210 surface-mount polymer PTC protector with 0.5 A hold current, 1.0 A trip current, and 13.2 V maximum voltage."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Bourns
+  part_number: MF-USMF050-2
+  device_type: resettable polymer PTC protector
+  hold_current_a_at_23c: 0.5
+  trip_current_a_at_23c: 1.0
+  maximum_voltage_v: 13.2
+  maximum_fault_current_a: 40
+  package: 1210 surface mount
+highlights:
+  - hold_current_a_at_23c
+  - trip_current_a_at_23c
+  - maximum_voltage_v
+  - package
 body: index.md
 pinouts:
   - id: ic
+    title: Nonpolarized surface-mount terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.bourns.com/docs/product-datasheets/mf-usmf.pdf" }

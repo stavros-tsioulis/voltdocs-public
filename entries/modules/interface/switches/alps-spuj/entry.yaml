@@ -1,13 +1,24 @@
 id: interface.switches.alps-spuj
 revision: "1.0.0"
-title: "Alps SPUJ"
+title: "Alps Alpine SPUJ Push-Switch Series"
 category: interface/switches
-status: draft
-summary: "Detented rotary encoder line referenced as a step up from basic EC11 in audio DIY projects."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Horizontal PCB push switches offered in two- and four-circuit, latching or momentary variants; contact map depends on the complete SPUJ part number."
+updatedAt: "2026-11-10"
+fields:
+  series: SPUJ
+  mounting: horizontal PCB
+  circuits: 2 or 4 by variant
+  action: latching or momentary by variant
+  travel_mm: 2
+  full_travel_mm: 3
+highlights:
+  - series
+  - circuits
+  - action
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: alps_series
+    kind: datasheet
+    location: { type: external, url: "https://tech.alpsalpine.com/e/products/category/switches/sub/03/series/spuj/" }

@@ -1,13 +1,29 @@
 id: passives.fuses.mega-midi-maxi-blade-fuse
 revision: "1.0.0"
-title: "MEGA/MIDI/Maxi blade fuse"
+title: "Littelfuse MEGA, MIDI, and MAXI Automotive Fuses"
 category: passives/fuses
-status: draft
-summary: "High-current bolt-down blade fuse standard for main battery/alternator protection in car-audio and automotive installs."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Comparison of three separate Littelfuse automotive fuse families: bolt-down MEGA and MIDI, and plug-in MAXI blade fuses. Each has its own current range and holder."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Littelfuse
+  device_type: automotive overcurrent fuses
+  families: MEGA 298; MIDI 498; MAXI 299
+  rated_voltage_vdc_standard: 32
+  mounting: MEGA and MIDI bolt-down; MAXI plug-in blade
+highlights:
+  - families
+  - rated_voltage_vdc_standard
+  - mounting
 body: index.md
 pinouts:
   - id: ic
+    title: Two-terminal conceptual view
     path: pinouts/ic.json
+assets:
+  - id: selection_brochure
+    kind: reference
+    location: { type: external, url: "https://www.littelfuse.com/assetdocs/mining-application-brochure?assetguid=6180be2f-9d34-4bf0-a878-c4d69b8d8c59" }
+  - id: maxi_datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.littelfuse.com/assetdocs/littelfuse-datasheet-299-maxi32v?assetguid=68b8bbe8-3e51-4c7b-bbda-3c71667f75f3" }

@@ -1,13 +1,30 @@
 id: passives.inductors.mpz1608s101a
 revision: "1.0.0"
-title: "MPZ1608S101A"
+title: "TDK MPZ1608S101ATAH0 — 100 Ω Ferrite Bead"
 category: passives/inductors
-status: draft
-summary: "Widely used compact ferrite bead for filtering digital noise on power rails."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "TDK MPZ1608S101A-family 0603 power-line ferrite bead, specified as 100 Ω ±25% at 100 MHz, 3 A rated current, and 0.030 Ω maximum DC resistance."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: TDK
+  part_number: MPZ1608S101ATAH0
+  device_type: chip ferrite bead for power lines
+  impedance_ohm_at_100mhz: 100
+  impedance_tolerance_percent: 25
+  rated_current_a: 3.0
+  dc_resistance_ohm_max: 0.030
+  package: 0603 1608 metric
+highlights:
+  - impedance_ohm_at_100mhz
+  - rated_current_a
+  - dc_resistance_ohm_max
+  - package
 body: index.md
 pinouts:
   - id: ic
+    title: Nonpolarized ferrite bead
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://product.tdk.com/en/system/files?file=dam%2Fdoc%2Fproduct%2Femc%2Femc%2Fbeads%2Fcatalog%2Fbeads_commercial_power_mpz1608_en.pdf" }

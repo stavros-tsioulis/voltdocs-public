@@ -5,7 +5,7 @@ category: power/boost
 tags: [tps61200, tps61200drct, ti, boost, buck-boost, down-mode, synchronous, energy-harvesting, vson-10]
 status: published
 summary: >-
-  Texas Instruments synchronous boost converter operating down to 0.3V input (0.5V startup) with Down-Mode for regulating outputs above or below input voltage.
+  Texas Instruments synchronous boost converter operating down to 0.3V input after startup, with down-conversion mode when input reaches the output voltage.
 updatedAt: "2026-08-12"
 fields:
   manufacturer: Texas Instruments
@@ -17,8 +17,7 @@ fields:
   output_voltage_v_min: 1.8
   output_voltage_v_max: 5.5
   output_current_a_max: 0.6
-  switching_frequency_khz: 1500
-  efficiency_pct: 85 - 90
+  switching_frequency_khz_typ: 1500
   operating_temp_min_c: -40
   operating_temp_max_c: 85
   interfaces: [DC Input, DC Output, Switch Node SW, VAUX, EN, UVLO]
@@ -29,8 +28,7 @@ highlights:
   - output_voltage_v_min
   - output_voltage_v_max
   - output_current_a_max
-  - switching_frequency_khz
-  - efficiency_pct
+  - switching_frequency_khz_typ
   - interfaces
 pinouts:
   - id: ic

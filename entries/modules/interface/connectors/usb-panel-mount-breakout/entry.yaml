@@ -1,13 +1,23 @@
 id: interface.connectors.usb-panel-mount-breakout
 revision: "1.0.0"
-title: "USB-A/B/C panel-mount breakout connector"
+title: "USB Panel-Mount Breakout Connectors"
 category: interface/connectors
-status: draft
-summary: "Panel-mount USB extensions let an enclosure expose a port without drilling precisely around a board's onboard connector."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Panel-mounted USB Type-A, Type-B, or Type-C connector assemblies that expose selected signals through cable leads or a small board; the breakout pinout is product-specific."
+updatedAt: "2026-11-10"
+fields:
+  assembly_type: panel-mount USB extension or breakout
+  connector_options: Type-A, Type-B, or Type-C
+  exposed_signals: product-dependent
+  mounting: panel cutout and fasteners by part
+  pinout: manufacturer-specific
+highlights:
+  - assembly_type
+  - connector_options
+  - exposed_signals
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: source
+    kind: reference
+    location: { type: external, url: "https://www.adafruit.com/product/6153" }

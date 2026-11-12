@@ -1,13 +1,31 @@
 id: passives.inductors.cdrh127-100
 revision: "1.0.0"
-title: "CDRH127-100"
+title: "Sumida CDRH127NP-100MC — 10 µH Inductor"
 category: passives/inductors
-status: draft
-summary: "Widely used in DIY DC-DC converter kits for its low cost and decent saturation current."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Shielded 10 µH ±20% SMD power inductor with 21.6 mΩ maximum DC resistance, 7.6 A specified saturation current, and 6.3 A temperature-rise current."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Sumida
+  part_number: CDRH127NP-100MC
+  device_type: shielded surface-mount power inductor
+  inductance_uh: 10
+  inductance_tolerance_percent: 20
+  dc_resistance_mohm_max: 21.6
+  saturation_current_a_25_percent_drop: 7.6
+  temperature_rise_current_a_40c_rise: 6.3
+  package: CDRH127 12.3 x 12.3 x 8.0 mm max
+highlights:
+  - inductance_uh
+  - dc_resistance_mohm_max
+  - saturation_current_a_25_percent_drop
+  - temperature_rise_current_a_40c_rise
 body: index.md
 pinouts:
   - id: ic
+    title: Single-winding terminals
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://products.sumida.com/products/pdf/CDRH127%20(en).pdf" }

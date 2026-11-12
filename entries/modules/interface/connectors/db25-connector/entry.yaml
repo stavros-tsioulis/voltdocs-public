@@ -1,13 +1,24 @@
 id: interface.connectors.db25-connector
 revision: "1.0.0"
-title: "DB25 connector"
+title: "DB-25 — PC Parallel Port Connector"
 category: interface/connectors
-status: draft
-summary: "Parallel-port breakout connector still used on hobby CNC controller boards."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "25-contact D-sub connector shown with the conventional PC parallel-port SPP/ECP assignment; EPP and CNC breakouts can use the contacts differently."
+updatedAt: "2026-11-10"
+fields:
+  connector_family: D-sub
+  contact_count: 25
+  documented_interface: PC parallel port SPP/ECP
+  shell_connection: separate from signal ground
+highlights:
+  - contact_count
+  - documented_interface
 body: index.md
 pinouts:
   - id: ic
+    title: Conventional PC parallel-port signals
     path: pinouts/ic.json
+assets:
+  - id: interface_reference
+    kind: datasheet
+    location: { type: external, url: "https://www.ibm.com/support/pages/parallel-port-netfinity-7100" }

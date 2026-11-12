@@ -7,98 +7,98 @@
       "name": "LO",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LO"
+      "description": "Low-side gate-drive output, referenced to COM."
     },
     {
       "id": "2",
       "name": "COM",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin COM"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Low-side driver return and ground reference for VCC and LO."
     },
     {
       "id": "3",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Low-side gate-driver supply voltage, referenced to COM."
     },
     {
       "id": "4",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection; provides spacing in the high-voltage package."
     },
     {
       "id": "5",
-      "name": "NC",
-      "type": "nc",
+      "name": "VS",
+      "type": "other",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "High-side floating-supply return; connect to the half-bridge switch node."
     },
     {
       "id": "6",
-      "name": "VS",
+      "name": "VB",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VS"
+      "description": "High-side floating supply; bootstrap capacitor connects between VB and VS."
     },
     {
       "id": "7",
-      "name": "VB",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin VB"
-    },
-    {
-      "id": "8",
       "name": "HO",
       "type": "digital",
       "direction": "output",
-      "description": "Pin HO"
+      "description": "High-side gate-drive output, referenced to VS."
     },
     {
-      "id": "9",
+      "id": "8",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No connection; provides spacing in the high-voltage package."
+    },
+    {
+      "id": "9",
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Logic supply voltage, referenced to VSS."
     },
     {
       "id": "10",
       "name": "HIN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin HIN"
+      "description": "High-side logic input; in phase with HO."
     },
     {
       "id": "11",
       "name": "SD",
       "type": "digital",
       "direction": "input",
-      "description": "Pin SD"
+      "description": "Shutdown logic input; high disables both gate-drive outputs."
     },
     {
       "id": "12",
       "name": "LIN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin LIN"
+      "description": "Low-side logic input; in phase with LO."
     },
     {
       "id": "13",
-      "name": "VDD",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VDD"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Logic ground reference for VDD and control inputs."
     },
     {
       "id": "14",
-      "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No connection; provides spacing in the high-voltage package."
     }
   ],
   "layout": {

@@ -1,82 +1,27 @@
 ## Overview
 
-The **TPS63000** (packaged in 10-pin VSON **TPS63000DRCR**) is a high-efficiency synchronous buck-boost DC-DC converter manufactured by Texas Instruments. Designed for products powered by a single Li-Ion/Li-Po cell, 2-to-3 cell alkaline/NiMH batteries, or USB ports, it regulates output voltage from input supplies ranging from **$1.8\text{ V}$ to $5.5\text{ V}$**.
+The **TPS63000** is a Texas Instruments adjustable-output synchronous buck-boost converter for 1.8–5.5 V inputs. A single inductor lets it regulate while input voltage moves above or below the output setting. The adjustable output range is 1.2–5.5 V, and the switching frequency is nominally 1.5 MHz. The related TPS63001 and TPS63002 are fixed-output versions.
 
-Utilizing a single $2.2\ \mu\text{H} \dots 4.7\ \mu\text{H}$ inductor, the TPS63000 delivers up to **$1200\text{ mA}$ continuous output current** in buck mode and **$800\text{ mA}$** in boost mode at $3.3\text{ V}$ output with conversion efficiency up to **$96\%$**.
+Output current depends on input and output conditions. TI specifies **up to 1.2 A at 3.3 V** in step-down operation with 3.6–5.5 V input, and **up to 800 mA at 3.3 V** in boost operation when input exceeds 2.4 V. See the [TI TPS6300x datasheet](https://www.ti.com/lit/ds/symlink/tps63000.pdf) for current and efficiency curves.
 
-## Quick reference
+## Pinout (VSON-10, top view)
 
-| | |
-|---|---|
-| **Regulator Type** | Synchronous Single-Inductor Buck-Boost Converter |
-| **Package** | VSON-10 (DRC / $3\times3\text{ mm}$ Exposed Thermal Pad) |
-| **Input Voltage Range ($V_{IN}$)** | $1.8\text{ V}$ to $5.5\text{ V}$ DC |
-| **Output Voltage Range ($V_{OUT}$)** | $1.2\text{ V}$ to $5.5\text{ V}$ DC (Adjustable) / Fixed 3.3V, 5.0V |
-| **Continuous Output Current ($I_{OUT}$)** | $1200\text{ mA}$ (Buck mode) / $800\text{ mA}$ (Boost mode at 3.3V) |
-| **Switching Frequency** | $1.5\text{ MHz}$ fixed internal clock |
-| **Conversion Efficiency** | Up to $96\%$ |
-| **Features** | Power Save mode ($30\ \mu\text{A}$ $I_Q$), over-temperature & over-current protection |
-
-## Pinout (VSON-10 Package)
-
-```
-        ┌─────────────┐
-   VINA ─│ 1        10 │─ VOUT
-    GND ─│ 2         9 │─ FB
-     L1 ─│ 3    EP   8 │─ PS
-    VIN ─│ 4         7 │─ EN
-     L2 ─│ 5         6 │─ PGND
-        └─────────────┘
-```
-
-| Pin | Name | Description |
+| Pin | Signal | Function |
 |---|---|---|
-| 1 | `VINA` | Supply input for internal control logic circuitry |
-| 2 | `GND` | Control logic ground reference |
-| 3 | `L1` | Inductor connection 1 (Switch node for input MOSFETs) |
-| 4 | `VIN` | Power stage input supply (+1.8V to +5.5V DC) |
-| 5 | `L2` | Inductor connection 2 (Switch node for output MOSFETs) |
-| 6 | `PGND` | Power stage ground reference (connected to thermal pad underneath) |
-| 7 | `EN` | Enable control pin (>1.2V = Enabled, <0.4V = Disabled) |
-| 8 | `PS` / `SYNC` | Power Save mode control pin (GND = Power Save enable, VINA = forced PWM) |
-| 9 | `FB` | Voltage feedback sense input pin ($500\text{mV}$ reference) |
-| 10 | `VOUT` | Regulated DC output voltage pin |
+| 1 | `VOUT` | Regulated output; connect output capacitor. |
+| 2 | `L2` | Second inductor switch node. |
+| 3 | `PGND` | Power-stage ground and capacitor return. |
+| 4 | `L1` | First inductor switch node. |
+| 5 | `VIN` | Supply for the power stage. |
+| 6 | `EN` | High enables; low disables. |
+| 7 | `PS/SYNC` | Low enables Power Save, high disables it, or apply a synchronization clock. |
+| 8 | `VINA` | Supply for the control stage. |
+| 9 | `GND` | Control and logic ground. |
+| 10 | `FB` | Adjustable-output feedback input; tie to `VOUT` on fixed-output versions. |
+| Exposed pad | `PGND` | Thermal pad electrically connected to power ground. |
 
-## Specifications
+## Basic connection
 
-| Parameter | Symbol | Min | Typ | Max | Unit | Conditions |
-|---|---|---|---|---|---|---|
-| Input Voltage Range | $V_{IN}$ | 1.8 | 3.7 | 5.5 | V | Operational input range |
-| Feedback Reference Voltage | $V_{FB}$ | 495 | 500 | 505 | mV | $T_A = 25^\circ\text{C}$ |
-| Buck Output Current | $I_{OUT\_BUCK}$ | 1200 | — | — | mA | $V_{IN} = 3.6\text{V} \dots 5.5\text{V}, V_{OUT} = 3.3\text{V}$ |
-| Boost Output Current | $I_{OUT\_BOOST}$ | 800 | — | — | mA | $V_{IN} = 2.4\text{V}, V_{OUT} = 3.3\text{V}$ |
-| Switch Current Limit | $I_{CL}$ | 1700 | 2000 | 2400 | mA | Peak inductor current limit |
-| Switching Frequency | $f_{SW}$ | 1.25 | 1.50 | 1.75 | MHz | Internal oscillator |
-| Quiescent Current | $I_Q$ | — | 30 | 50 | $\mu\text{A}$ | Power Save mode active |
+Connect the inductor directly between `L1` and `L2`. Place input and output capacitors close to `VIN`, `VOUT`, and `PGND`; connect `VINA` to the input through the filter shown in TI's typical application circuit. The datasheet example uses a 2.2 µH inductor, a 100 Ω filter resistor, and a 0.1 µF control-supply capacitor.
 
-## Typical Application Circuit (Single Li-Ion Cell to 3.3V Output)
-
-```
-       +V_IN (1.8V - 5.5V Li-Ion / USB Input)
-          │
-       [Pin 4: VIN] ── [Pin 3: L1] ─── [ 2.2µH Inductor ] ─── [Pin 5: L2] ─── TPS63000 ─── [Pin 10: VOUT] ─── +3.3V Output
-          │                                                                                     │
-       [Pin 6: PGND]                                                                         [ R1 ]
-          │                                                                                     │
-         GND ───────────────────────────────────────────────────────────────────────────────────┴─── [Pin 9: FB]
-                                                                                                │
-                                                                                              [ R2 ]
-                                                                                                │
-                                                                                               GND
-```
-
-$$ V_{OUT} = 500\text{mV} \times \left( 1 + \frac{R_1}{R_2} \right) $$
-
-## Common mistakes
-
-- **Separating VINA from VIN without filtering:** Pin 1 (`VINA`) supplies control logic. Connecting `VINA` to noisy high-current `VIN` without an RC filter ($10\ \Omega$ and $1\ \mu\text{F}$) can introduce jitter into the feedback loop.
-- **Inadequate Inductor Saturation Rating:** Use an inductor rated for at least $2.0\text{ A}$ continuous saturation current ($I_{SAT}$) to avoid core saturation during maximum load step transients.
-
-## Notes
-
-- **Li-Ion Discharge Advantage:** Provides steady 3.3V power even as a Li-Ion battery drops from 4.2V fully charged down to 2.8V discharged, eliminating the dead zone of standard LDOs or buck-only switchers.
+For the adjustable TPS63000, connect a resistor divider from `VOUT` to ground with its midpoint at `FB`. Its nominal feedback reference is 0.5 V, giving `VOUT ≈ 0.5 V × (1 + Rtop/Rbottom)`. Check inductor saturation current, capacitor ratings, and PCB layout against the chosen input and load range. Keep both switch-node copper areas compact and route feedback away from them.

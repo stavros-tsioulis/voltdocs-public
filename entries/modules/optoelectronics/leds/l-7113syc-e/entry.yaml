@@ -1,13 +1,29 @@
 id: optoelectronics.leds.l-7113syc-e
 revision: "1.0.0"
-title: "L-7113SYC-E"
+title: "Kingbright L-7113SYC-E — 5 mm Yellow LED"
 category: optoelectronics/leds
-status: draft
-summary: "Yellow 5mm THT LED from the widely used Kingbright L-7113 family found in most component assortments."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Water-clear 5 mm super-bright yellow indicator LED. Kingbright's part-specific 2002 datasheet specifies 2.0 V typical forward voltage and 1600 mcd typical intensity at 20 mA."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Kingbright
+  part_number: L-7113SYC-E
+  led_color: yellow
+  lens: water clear
+  package: T-1 3/4 (5 mm) through-hole
+  typical_dominant_wavelength_nm: 595
+  maximum_dc_forward_current_ma: 30
+  typical_viewing_angle_deg: 20
+highlights:
+  - led_color
+  - package
+  - maximum_dc_forward_current_ma
 body: index.md
 pinouts:
   - id: ic
+    title: Anode and cathode
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://datasheet.datasheetarchive.com/originals/library/Datasheets-UD8/DSARS0026113.pdf" }

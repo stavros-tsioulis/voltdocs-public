@@ -1,56 +1,22 @@
 ## Overview
 
-The **XL6001** (XL6001E1) is a 60V, 4A step-up (boost) and buck-boost constant-current LED driver IC manufactured by XLSEMI. Packaged in a **TO-263-5L (DDPAK)** or **SOP-8L** enclosure, it is widely featured on low-cost high-power LED driver breakout boards sold across global hobbyist markets.
+The **XL6001E1** is an XLSEMI constant-current boost LED driver in an **SOP-8L** package. It operates from 3.6–24 V input, uses a nominal 400 kHz oscillator, and regulates the LED-current sense voltage at about 0.22 V. XLSEMI lists a typical **2 A switch-current limit**; the available LED current depends on input voltage, LED-string voltage, and external components.
 
-Operating across an input voltage range of **5.0V to 32.0V DC**, the XL6001 integrates a **4.0A N-channel power MOSFET** rated for **60V output**, a 220 kHz fixed-frequency oscillator, and a low **220 mV feedback reference voltage ($V_{FB}$)** to minimize sense resistor power dissipation, achieving system efficiency up to $93\%$.
+The [XLSEMI datasheet](https://www.xlsemi.com/datasheet/XL6001-EN.pdf) shows a 12 V input circuit for four to eight series 1 W LEDs, plus a SEPIC example and a PWM dimming circuit. Its 32 V `SW` rating is an **absolute maximum**, so switching spikes and the selected output voltage must stay within the design limits.
 
-## Quick reference
+## Pinout (SOP-8L, top view)
 
-| | |
-|---|---|
-| **Input Supply Voltage (`VIN`)** | 5.0 V to 32.0 V DC |
-| **Output Switch Voltage (`SW`)**| Up to $60.0\text{ V}$ DC (Internal MOSFET breakdown 60V) |
-| **Internal Switch Current** | $4.0\text{ A}$ continuous switch limit |
-| **Feedback Voltage (`VFB`)** | $220\text{ mV}$ low-loss reference |
-| **Switching Frequency** | $220\text{ kHz}$ fixed frequency |
-| **Efficiency** | Up to $93\%$ typical |
-| **Protection** | Thermal shutdown, Over-Current Protection (OCP), Output Over-Voltage Protection |
-| **Package** | TO-263-5L (DDPAK) / SOP-8L |
+| Pin | Signal | Function |
+|---|---|---|
+| 1 | `EN` | High enables, low disables; floating defaults high. |
+| 2 | `VIN` | 3.6–24 V input supply; bypass to ground. |
+| 3 | `FB` | LED-current feedback; nominal 0.22 V threshold. |
+| 4 | `NC` | No internal connection. |
+| 5, 6 | `SW` | Parallel power-switch output pins; join at the switch node. |
+| 7, 8 | `GND` | Parallel ground pins; connect both to the ground return. |
 
-## Pinout (TO-263-5L Package)
+## Basic boost connection
 
-Looking at the **front face** of the 5-lead TO-263 package with leads pointing down:
+Connect the inductor from `VIN` to the joined `SW` pins, and a catch diode from `SW` to the LED/output rail, as in XLSEMI's application circuit. Place input and output capacitors close to the current loop. The sense resistor returns from the LED string to ground, with its upper node connected to `FB`; nominally `ILED ≈ 0.22 V / RS`. A 0.63 Ω resistor, for example, sets roughly 350 mA.
 
-```
-        ┌─────────────┐
-        │   O   [TAB] │  (Metal Mounting Tab = SW Output)
-        ├─────────────┤
-        │   XL6001    │  (Front Package Face)
-        └─┬─┬─┬─┬─┬───┘
-          1 2 3 4 5
-```
-
-| Pin | Name | Type | Description |
-|---|---|---|---|
-| 1 | `GND` | Power | Ground Reference (0 V) |
-| 2 | `EN` | Input | Enable Input (High = Normal Operation; Low = Shutdown) |
-| 3 | `SW` | Output | Internal N-Channel Power MOSFET Drain (Connected internally to Metal Tab!) |
-| 4 | `FB` | Input | Constant Current Feedback Input ($220\text{ mV}$ reference to GND) |
-| 5 | `VIN` | Power | Positive Supply Input (+5.0V to +32V DC) |
-
-## Constant LED Current Formula
-
-The constant LED current ($I_{LED}$) is set by resistor $R_{CS}$ connected in series with the LED string to GND:
-
-$$ I_{LED} = \frac{V_{FB}}{R_{CS}} = \frac{220\text{ mV}}{R_{CS}} = \frac{0.22\text{V}}{R_{CS}} $$
-
-$$\text{For } I_{LED} = 1.0\text{ A} \implies R_{CS} = \frac{0.22\text{V}}{1.0\text{A}} = 0.22\ \Omega\ \ (2\text{W}).$$
-
-## Common mistakes
-
-- **Leaving `SW` tab uninsulated:** The TO-263 metal tab is connected directly to **`SW` (Pin 3)**. Mounting the tab directly onto a grounded metal heatsink creates a dead short circuit across the internal 60V switch.
-- **Operating without an overvoltage protection Zener:** In boost LED drivers, if the LED string is disconnected while powered, $V_{OUT}$ climbs rapidly. Connect a Zener diode ($V_Z \le 55\text{V}$) from $V_{OUT}$ to `FB` for open-load clamping.
-
-## Notes
-
-- **XL6001 vs PT4115:** XL6001 is a 60V 4A boost/buck-boost driver; PT4115 is a 30V 1.2A buck driver for stepping down higher voltages.
+XLSEMI reports **92% efficiency** for 12 V input driving six 1 W LEDs at 0.3 A. It provides the component values and layout guidance for the supported circuits. Do not use the 2 A switch limit as a guaranteed LED-output current or treat the 32 V absolute switch rating as a recommended output setting.

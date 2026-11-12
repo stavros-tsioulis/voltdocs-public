@@ -1,56 +1,27 @@
 ## Overview
 
-The **RT8125** (RT8125A / RT8125B) is a single-phase synchronous step-down (buck) PWM controller IC manufactured by Richtek Technology. Enclosed in a tiny **WDFN-10L ($3 \times 3\text{ mm}$)** or **SOP-8** package, it drives external high-side and low-side N-channel power MOSFETs to convert $5\text{V}$ or $12\text{V}$ DC power rails down to low-voltage high-current outputs ($0.8\text{V} \dots 3.3\text{V}$).
+The **RT8125E** is a Richtek synchronous buck controller for external high-side and low-side N-channel MOSFETs. Its controller supply (`VCC`) operates from 4.5–13.2 V; the separate power-stage input can be 1.5–24 V. The specified output operating range is 0.3–3.3 V, with a nominal 300 kHz switching frequency. It comes in a 3 × 3 mm WDFN-10L package with an exposed ground pad.
 
-Operating over a supply range of **4.5V to 13.2V DC**, the RT8125 features a fixed **300 kHz** switching frequency, precision **$0.8\text{V}$ internal reference voltage**, adaptive shoot-through protection, loss-less over-current protection ($R_{DS(ON)}$ sensing), and thermal shutdown.
+The [RT8125E datasheet](https://www.richtek.com/assets/product_file/RT8125E/DS8125E-00.pdf) gives the package diagram, functional pin descriptions, and a reference circuit. The pin numbers below are for **RT8125E** specifically; other RT8125 suffixes require their own datasheets.
 
-## Quick reference
+## Pinout (top view)
 
-| | |
-|---|---|
-| **Input Supply Voltage (`VCC` / `PVCC`)** | 4.5 V to 13.2 V DC |
-| **Output Voltage Range** | Adjustable down to $0.8\text{ V}$ DC |
-| **Reference Voltage (`VFB`)** | $0.8\text{ V}$ ($\pm 1.5\%$ accuracy) |
-| **Gate Drivers** | Integrated High-Side (`UGATE`) and Low-Side (`LGATE`) N-FET Gate Drivers |
-| **Switching Frequency** | $300\text{ kHz}$ fixed frequency |
-| **Protection** | Over-Voltage Protection (OVP), Under-Voltage Protection (UVP), Over-Current Protection (OCP via low-side $R_{DS(ON)}$) |
-| **Package** | WDFN-10L ($3 \times 3\text{ mm}$) / SOP-8 |
+| Pin | Signal | Function |
+|---|---|---|
+| 1 | `BOOT` | Bootstrap supply for the high-side gate driver; connect a capacitor to `PHASE`. |
+| 2 | `UGATE` | High-side N-MOSFET gate drive. |
+| 3 | `PHASE` | Switching node, high-side driver return, and current-sense input. |
+| 4 | `LGATE/OCSET` | Low-side N-MOSFET gate drive and current-limit programming. |
+| 5 | `VCC` | 4.5–13.2 V controller supply; bypass close to ground. |
+| 6 | `FB` | Output-voltage feedback from a resistor divider. |
+| 7 | `EN` | Enable control input. |
+| 8 | `PGOOD` | Open-drain power-good indicator; add a pull-up. |
+| 9 | `REFIN` | Reference input for the regulation point. |
+| 10 | `REFOUT` | Approximately 0.8 V reference output. |
+| Exposed pad | `GND` | Ground and thermal connection; solder to a ground plane. |
 
-## Pinout (WDFN-10L Package)
+## Connecting a buck stage
 
-```
-                       ┌─────────────┐
-                [BOOT] 1│ 1        10│ [UGATE] (High-Side Gate Out)
-                [VCC]  2│            │9  [PHASE] (Phase Node Input)
-                 [FB]  3│   RT8125   │8  [PVCC] (Power Supply)
-                 [COMP]4│   WDFN-10  │7  [LGATE] (Low-Side Gate Out)
-                 [EN]  5│            │6  [GND]
-                       └─────────────┘
-```
+Connect `UGATE` to the high-side MOSFET gate and `LGATE/OCSET` to the low-side gate. `PHASE` joins the high-side source, low-side drain, and inductor input. Place a bootstrap capacitor between `BOOT` and `PHASE`; the datasheet reference circuit uses 0.1 µF. Decouple `VCC` to the exposed ground pad near the device. Route the output divider to `FB` away from the switch node and gate-drive traces.
 
-| Pin | Name | Type | Description |
-|---|---|---|---|
-| 1 | `BOOT` | Power | High-Side Gate Driver Bootstrap Voltage Supply Input (Connect diode & cap to PHASE) |
-| 2 | `VCC` | Power | Controller Supply Voltage Input (+4.5V to +13.2V DC) |
-| 3 | `FB` | Input | Feedback Sense Input ($0.8\text{V}$ reference to GND) |
-| 4 | `COMP` | Output | Error Amplifier Compensation Node |
-| 5 | `EN` | Input | Chip Enable Pin (High = Enable; Low = Shutdown) |
-| 6 | `GND` | Power | Ground Reference (0 V) |
-| 7 | `LGATE` | Output | Synchronous Low-Side MOSFET Gate Drive Output |
-| 8 | `PVCC` | Power | MOSFET Gate Driver Supply Voltage Input |
-| 9 | `PHASE` | Power | High-Side Driver Return & Current Sense Phase Node |
-| 10 | `UGATE` | Output | High-Side MOSFET Gate Drive Output |
-
-## Output Voltage Formula
-
-$$ V_{OUT} = 0.8\text{V} \times \left(1 + \frac{R_1}{R_2}\right) $$
-
-Where $R_1$ is connected between $V_{OUT}$ and `FB`, and $R_2$ is connected between `FB` and `GND`.
-
-## Common mistakes
-
-- **Omitting the bootstrap diode & capacitor (`BOOT` to `PHASE`):** The high-side N-channel MOSFET requires a gate voltage higher than $V_{IN}$ to turn on. Connect a fast Schottky diode from `VCC` to `BOOT` and a $0.1\ \mu\text{F}$ ceramic capacitor between `BOOT` and `PHASE`.
-
-## Notes
-
-- **RT8125A vs RT8125B:** RT8125A includes internal soft-start and OCP latched shutdown; RT8125B features hiccup mode over-current protection.
+`LGATE/OCSET` also senses a resistor to ground to program the over-current threshold. `REFIN` can be adjusted relative to `REFOUT` to change the reference; follow the datasheet's reference and current-limit design guidance for the chosen MOSFETs and output voltage. `PGOOD` is open drain and needs a pull-up to a suitable logic rail.

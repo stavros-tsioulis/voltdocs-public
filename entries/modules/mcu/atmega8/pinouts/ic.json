@@ -6,197 +6,197 @@
       "id": "1",
       "name": "PC6",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin PC6"
+      "direction": "input",
+      "description": "PC6 active-low RESET input by default; GPIO only if reset is disabled by fuse."
     },
     {
       "id": "2",
       "name": "PD0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD0"
+      "description": "PD0 GPIO or USART receive RXD."
     },
     {
       "id": "3",
       "name": "PD1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD1"
+      "description": "PD1 GPIO or USART transmit TXD."
     },
     {
       "id": "4",
       "name": "PD2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD2"
+      "description": "PD2 GPIO or external interrupt INT0."
     },
     {
       "id": "5",
       "name": "PD3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD3"
+      "description": "PD3 GPIO or external interrupt INT1."
     },
     {
       "id": "6",
       "name": "PD4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD4"
+      "description": "PD4 GPIO, synchronous USART clock XCK, or Timer0 external clock T0."
     },
     {
       "id": "7",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "Positive digital supply; decouple locally to GND."
     },
     {
       "id": "8",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Digital ground reference and supply return."
     },
     {
       "id": "9",
       "name": "PB6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB6"
+      "description": "PB6 GPIO, crystal input XTAL1, or Timer2 oscillator input TOSC1."
     },
     {
       "id": "10",
       "name": "PB7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB7"
+      "description": "PB7 GPIO, crystal output XTAL2, or Timer2 oscillator output TOSC2."
     },
     {
       "id": "11",
       "name": "PD5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD5"
+      "description": "PD5 GPIO or Timer1 external clock T1."
     },
     {
       "id": "12",
       "name": "PD6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD6"
+      "description": "PD6 GPIO or analog comparator positive input AIN0."
     },
     {
       "id": "13",
       "name": "PD7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PD7"
+      "description": "PD7 GPIO or analog comparator negative input AIN1."
     },
     {
       "id": "14",
       "name": "PB0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB0"
+      "description": "PB0 GPIO or Timer1 input capture ICP1."
     },
     {
       "id": "15",
       "name": "PB1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB1"
+      "description": "PB1 GPIO or Timer1 compare output OC1A."
     },
     {
       "id": "16",
       "name": "PB2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB2"
+      "description": "PB2 GPIO, SPI slave select SS, or Timer1 compare output OC1B."
     },
     {
       "id": "17",
       "name": "PB3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB3"
+      "description": "PB3 GPIO, SPI MOSI, or Timer2 compare output OC2."
     },
     {
       "id": "18",
       "name": "PB4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB4"
+      "description": "PB4 GPIO or SPI MISO."
     },
     {
       "id": "19",
       "name": "PB5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PB5"
+      "description": "PB5 GPIO or SPI serial clock SCK."
     },
     {
       "id": "20",
       "name": "AVCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin AVCC"
+      "description": "Analog supply AVCC; power the ADC and Port C even when ADC is unused."
     },
     {
       "id": "21",
       "name": "AREF",
       "type": "analog",
       "direction": "input",
-      "description": "Pin AREF"
+      "description": "External ADC reference input AREF; decouple as specified for the selected reference."
     },
     {
       "id": "22",
       "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground for the analog supply and ADC."
     },
     {
       "id": "23",
       "name": "PC0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC0"
+      "description": "PC0 GPIO or ADC channel 0 input."
     },
     {
       "id": "24",
       "name": "PC1",
-      "type": "analog",
+      "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC1"
+      "description": "PC1 GPIO or ADC channel 1 input."
     },
     {
       "id": "25",
       "name": "PC2",
-      "type": "analog",
+      "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC2"
+      "description": "PC2 GPIO or ADC channel 2 input."
     },
     {
       "id": "26",
       "name": "PC3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC3"
+      "description": "PC3 GPIO or ADC channel 3 input."
     },
     {
       "id": "27",
       "name": "PC4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC4"
+      "description": "PC4 GPIO, ADC channel 4 input, or TWI SDA."
     },
     {
       "id": "28",
       "name": "PC5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin PC5"
+      "description": "PC5 GPIO, ADC channel 5 input, or TWI SCL."
     }
   ],
   "layout": {

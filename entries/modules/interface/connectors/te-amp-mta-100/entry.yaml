@@ -1,13 +1,23 @@
 id: interface.connectors.te-amp-mta-100
 revision: "1.0.0"
-title: "TE/AMP MTA-100 (640456 series)"
+title: "TE Connectivity MTA-100 / 640456 Headers"
 category: interface/connectors
-status: draft
-summary: "Widely used insulation-displacement 0.1in connector for ribbon cable and wire-to-board connections in hobby electronics."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "2.54 mm MTA-100 wire-to-board connector system; the 640456 family is a polarized PCB header and its matching IDC cable connector is selected separately."
+updatedAt: "2026-11-10"
+fields:
+  pitch_mm: 2.54
+  header_series: 640456
+  header_mounting: vertical through-hole
+  mating_system: MTA-100 IDC receptacle
+  contact_count: part-number-dependent
+highlights:
+  - pitch_mm
+  - header_series
+  - header_mounting
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: manufacturer_reference
+    kind: reference
+    location: { type: external, url: "https://www.te.com/en/product-640456-2.html" }

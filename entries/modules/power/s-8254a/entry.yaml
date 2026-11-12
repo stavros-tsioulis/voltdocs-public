@@ -9,19 +9,19 @@ summary: >-
 updatedAt: "2026-08-12"
 fields:
   manufacturer: ABLIC (Seiko Instruments)
-  ic_part_numbers: [S-8254A, S-8254AA, S-8254AAGFT, S-8254AAJFT]
+  ic_part_numbers: [S-8254A, S-8254AAAFT, S-8254AAGFT, S-8254AAJFT]
   package: 16-Pin TSSOP
   ic_type: Lithium-Ion Battery Protection Controller (3S/4S)
   supply_voltage_v_min: 2.0
   supply_voltage_v_max: 24.0
   cell_count: 3 or 4 Series Cells
-  overcharge_voltage_v: 4.0 - 4.4
+  overcharge_voltage_v: 3.90 - 4.45
   overdischarge_voltage_v: 2.0 - 3.0
   operating_current_ua_max: 30.0
   power_down_current_ua_max: 0.1
   operating_temp_min_c: -40
   operating_temp_max_c: 85
-  interfaces: [Cell Monitor Pins VC1-VC4, Charge Gate COP, Discharge Gate DOP, Voltage Sense VMP]
+  interfaces: [Cell Monitor Pins VC1-VC4, Charge Gate COP, Discharge Gate DOP, Overcurrent Sense VINI and VMP, Cell Select SEL]
 highlights:
   - ic_type
   - cell_count

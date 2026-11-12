@@ -4,31 +4,31 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "A1",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "One end of phase A; identify the paired winding on the actual motor."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "A2",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "Other end of phase A; connect A1 and A2 to one bipolar driver phase."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "B1",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 3"
+      "direction": "passive",
+      "description": "One end of the separate phase B winding."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "B2",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "direction": "passive",
+      "description": "Other end of phase B; connect B1 and B2 to the second driver phase."
     }
   ],
   "layout": {
@@ -42,6 +42,7 @@
         "4",
         "3"
       ]
-    }
+    },
+    "label": "Logical phase pairs; verify lead colors for the selected motor"
   }
 }

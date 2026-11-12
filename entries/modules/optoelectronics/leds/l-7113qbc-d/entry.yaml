@@ -1,13 +1,29 @@
 id: optoelectronics.leds.l-7113qbc-d
 revision: "1.0.0"
-title: "L-7113QBC-D"
+title: "Kingbright L-7113QBC-D — 5 mm Blue LED"
 category: optoelectronics/leds
-status: draft
-summary: "Blue 5mm THT LED, part of Kingbright's standard L-7113 series used widely for indicator/hobby applications."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Water-clear, narrow-beam 5 mm blue indicator LED; typical forward voltage is 3.3 V at 20 mA. External current limiting is required."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Kingbright
+  part_number: L-7113QBC-D
+  led_color: blue
+  lens: water clear
+  package: T-1 3/4 (5 mm) through-hole
+  typical_dominant_wavelength_nm: 465
+  maximum_dc_forward_current_ma: 30
+  typical_viewing_angle_deg: 20
+highlights:
+  - led_color
+  - package
+  - maximum_dc_forward_current_ma
 body: index.md
 pinouts:
   - id: ic
+    title: Anode and cathode
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.kingbright.com/attachments/file/psearch/000/00/00/L-7113QBC-D%28Ver.28B%29.pdf" }

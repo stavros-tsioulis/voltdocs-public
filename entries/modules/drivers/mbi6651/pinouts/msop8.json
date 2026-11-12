@@ -1,0 +1,87 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "6–36 V supply input; bypass close to ground."
+    },
+    {
+      "id": "2",
+      "name": "SEN",
+      "type": "analog",
+      "direction": "input",
+      "description": "Output-current sense input; the sense resistor sets LED current with a nominal 100 mV threshold."
+    },
+    {
+      "id": "3",
+      "name": "DIM",
+      "type": "digital",
+      "direction": "input",
+      "description": "PWM dimming input; low disables the switch. An internal pull-up enables operation if left open."
+    },
+    {
+      "id": "4",
+      "name": "SW",
+      "type": "power",
+      "direction": "output",
+      "description": "Internal switch output; connect to the inductor and catch-diode node."
+    },
+    {
+      "id": "5",
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Ground terminal and return for control and switching current."
+    },
+    {
+      "id": "6",
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Ground terminal and return for control and switching current."
+    },
+    {
+      "id": "7",
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
+    },
+    {
+      "id": "8",
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
+    },
+    {
+      "id": "PAD",
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Thermal pad connected to ground; solder to ground copper for heat dissipation."
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "right": [
+        "8",
+        "7",
+        "6",
+        "5"
+      ]
+    },
+    "label": "MBI6651 MSOP-8"
+  }
+}

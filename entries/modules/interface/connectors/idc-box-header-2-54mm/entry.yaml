@@ -1,13 +1,24 @@
 id: interface.connectors.idc-box-header-2-54mm
 revision: "1.0.0"
-title: "IDC box header 2.54mm (shrouded)"
+title: "2.54 mm Shrouded IDC Box Header"
 category: interface/connectors
-status: draft
-summary: "Shrouded, polarized box header commonly used for ribbon-cable connections (JTAG/ISP programming headers), paired with matching IDC ribbon connectors."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Polarized, double-row 2.54 mm header for mating IDC ribbon-cable sockets; contact count and electrical assignments depend on the chosen part and interface."
+updatedAt: "2026-11-10"
+fields:
+  connector_type: shrouded IDC box header
+  pitch_mm: 2.54
+  row_count: 2
+  common_mounting: through-hole, right-angle, or surface-mount
+  example_contact_counts: 10 to 72
+  signal_assignment: application-dependent
+highlights:
+  - pitch_mm
+  - row_count
+  - signal_assignment
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: samtec_tst_series
+    kind: datasheet
+    location: { type: external, url: "https://www.samtec.com/products/tst" }

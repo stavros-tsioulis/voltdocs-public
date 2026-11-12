@@ -35,7 +35,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "http://www.microne.com.cn/UploadFiles/pdf/ME2108_V14_EN.pdf" }
+    location: { type: external, url: "https://xonstorage.z8.web.core.windows.net/pdf/microone_me2108a33pg_apr22_xonlink.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "http://www.microne.com.cn/product.html" }

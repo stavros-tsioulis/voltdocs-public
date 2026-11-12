@@ -47,7 +47,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.feeling-tech.com" }
+    location: { type: external, url: "https://pdf.voron.ua/files/pdf/Feel-Tech/fp6291v066.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.feeling-tech.com" }

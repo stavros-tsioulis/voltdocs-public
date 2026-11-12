@@ -17,52 +17,54 @@ Each H-bridge output delivers up to **$2.0\text{ A}$ peak** ($1.0\text{ A}$ cont
 | **Current Control** | Internal PWM current regulation set by `VREF` and `AISEN`/`BISEN` |
 | **Protection Features** | Overcurrent Protection (OCP), Short-Circuit, Undervoltage (UVLO), Thermal Shutdown |
 
-## Pinout (HTSSOP-16 Package)
+## Pinout (HTSSOP-16 package)
 
 ```
-        ┌──────────────┐
-  AISEN ─│ 1         16 │─ AIN1
-  AOUT1 ─│ 2         15 │─ AIN2
-     VM ─│ 3   EP    14 │─ GND
-  AOUT2 ─│ 4         13 │─ VREF
-  BOUT2 ─│ 5         12 │─ ~nSLEEP~
-   VINT ─│ 6         11 │─ ~nFAULT~
-  BOUT1 ─│ 7         10 │─ BIN2
-  BISEN ─│ 8          9 │─ BIN1
-        └──────────────┘
+          ┌──────────────┐
+ nSLEEP ──│ 1         16 │── AIN1
+  AOUT1 ──│ 2         15 │── AIN2
+  AISEN ──│ 3    EP   14 │── VINT
+  AOUT2 ──│ 4         13 │── GND
+  BOUT2 ──│ 5         12 │── VM
+  BISEN ──│ 6         11 │── VREF
+  BOUT1 ──│ 7         10 │── BIN2
+ nFAULT ──│ 8          9 │── BIN1
+          └──────────────┘
 ```
 
 | Pin | Name | Description |
 |---|---|---|
-| 1 | `AISEN` | Bridge A current sense pin (Connect resistor to GND or tie to GND if unused) |
-| 2 | `AOUT1` | Bridge A motor output 1 |
-| 3 | `VM` | Motor supply voltage (+4.0V to +18.0V DC) |
-| 4 | `AOUT2` | Bridge A motor output 2 |
-| 5 | `BOUT2` | Bridge B motor output 2 |
-| 6 | `VINT` | Internal regulator bypass output (Connect 2.2µF ceramic cap to GND) |
-| 7 | `BOUT1` | Bridge B motor output 1 |
-| 8 | `BISEN` | Bridge B current sense pin (Connect resistor to GND or tie to GND if unused) |
-| 9 | `BIN1` | Bridge B logic PWM input 1 |
-| 10 | `BIN2` | Bridge B logic PWM input 2 |
-| 11 | `~nFAULT~` | Active-LOW open-drain fault indicator output |
-| 12 | `~nSLEEP~` | Sleep mode input (Active-LOW: LOW = Sleep/Low-power, HIGH = Enabled) |
-| 13 | `VREF` | Analog voltage reference input for current regulation threshold |
-| 14 | `GND` | Ground reference (Solder central Thermal Pad to PCB GND) |
-| 15 | `AIN2` | Bridge A logic PWM input 2 |
-| 16 | `AIN1` | Bridge A logic PWM input 1 |
+| 1 | `nSLEEP` | Active-low sleep input; high enables operation |
+| 2 | `AOUT1` | Bridge A output 1 |
+| 3 | `AISEN` | Bridge A sense node; connect through a sense resistor to ground, or directly to ground if current regulation is unused |
+| 4 | `AOUT2` | Bridge A output 2 |
+| 5 | `BOUT2` | Bridge B output 2 |
+| 6 | `BISEN` | Bridge B sense node; connect through a sense resistor to ground, or directly to ground if current regulation is unused |
+| 7 | `BOUT1` | Bridge B output 1 |
+| 8 | `nFAULT` | Active-low, open-drain fault output; add an external pull-up |
+| 9 | `BIN1` | Bridge B control input 1 |
+| 10 | `BIN2` | Bridge B control input 2 |
+| 11 | `VREF` | Full-scale current reference input |
+| 12 | `VM` | Motor supply input; bypass to ground |
+| 13 | `GND` | Device ground; connect the exposed pad to ground too |
+| 14 | `VINT` | Internal regulator output; bypass with a 2.2 µF capacitor to ground |
+| 15 | `AIN2` | Bridge A tri-level control input 2 |
+| 16 | `AIN1` | Bridge A tri-level control input 1 |
 
 ## Bridge Control Logic Truth Table (Each Bridge)
 
 | `xIN1` | `xIN2` | `xOUT1` | `xOUT2` | Function / Operating Mode |
 |---|---|---|---|---|
-| Low (`0`) | Low (`0`) | High-Z | High-Z | **Coast** (Outputs disabled) |
+| Low (`0`) | Low (`0`) | High-Z | High-Z | **Coast** (outputs high impedance; fast decay) |
 | Low (`0`) | High (`1`) | Low | High | **Reverse** |
 | High (`1`) | Low (`0`) | High | Low | **Forward** |
 | High (`1`) | High (`1`) | Low | Low | **Brake** (Slow decay) |
 
+For bridge A, `AIN1` and `AIN2` also accept a high-impedance input state. In normal (non-parallel) mode, leaving either input high impedance retains the previous output state; the truth table above covers driven low and high inputs.
+
 ## Internal Current Regulation Formula
 
-The internal current regulation trip point ($I_{TRIP}$) for each bridge is set by the reference voltage on Pin 13 (`VREF`) and the sense resistor ($R_{SENSE}$) connected to `xISEN`:
+The internal current regulation trip point ($I_{TRIP}$) for each bridge is set by the reference voltage on Pin 11 (`VREF`) and the sense resistor ($R_{SENSE}$) connected to `xISEN`:
 
 $$ I_{TRIP} = \frac{V_{REF}}{6.6 \times R_{SENSE}} $$
 

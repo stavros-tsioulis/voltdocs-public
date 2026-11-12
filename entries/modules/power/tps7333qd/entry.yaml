@@ -5,7 +5,7 @@ category: power/ldo
 tags: [tps7333, tps7333qd, tps7333q, ldo, regulator, linear, 3.3v, reset, supervisor, micropower, soic-8, texas-instruments, power]
 status: published
 summary: >-
-  Texas Instruments 500mA micropower fixed +3.3V low-dropout (LDO) linear regulator featuring an integrated 200ms delayed power-on reset supervisor and active-high enable in an 8-pin SOIC package.
+  Texas Instruments 500mA micropower fixed +3.3V low-dropout (LDO) linear regulator featuring an integrated 200ms delayed power-on reset supervisor and active-low enable in an 8-pin SOIC package.
 updatedAt: "2026-08-23"
 fields:
   manufacturer: Texas Instruments
@@ -22,7 +22,7 @@ fields:
   reset_delay_ms: 200
   operating_temp_min_c: -40
   operating_temp_max_c: 125
-  interfaces: [DC Input (IN), Ground (GND), Active-High Enable (EN), Active-Low Reset (~RESET~), Sense (SENSE), Regulated Output (OUT)]
+  interfaces: [DC Input (IN), Ground (GND), Active-Low Enable (EN), Active-Low Reset (~RESET~), Sense (SENSE), Regulated Output (OUT)]
 highlights:
   - regulator_type
   - output_voltage_v
@@ -43,7 +43,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.ti.com/lit/ds/symlink/tps7333.pdf" }
+    location: { type: external, url: "https://www.ti.com/lit/ds/symlink/tps73.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.ti.com/product/TPS7333" }

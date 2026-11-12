@@ -4,31 +4,38 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "name": "VBUS",
+      "type": "power",
+      "direction": "input",
+      "description": "Nominal 5 V bus-power contact; allowable current depends on the USB power mode and source."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "D−",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 2"
+      "description": "Negative conductor of the USB 2.0 differential data pair."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "D+",
       "type": "other",
       "direction": "bidirectional",
-      "description": "Terminal 3"
+      "description": "Positive conductor of the USB 2.0 differential data pair."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "ID",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 4"
+      "direction": "input",
+      "description": "Identification contact; normally left open for ordinary Type-B device use."
+    },
+    {
+      "id": "5",
+      "name": "GND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "USB bus-power and signal return."
     }
   ],
   "layout": {
@@ -36,12 +43,14 @@
     "sides": {
       "left": [
         "1",
-        "2"
+        "2",
+        "3"
       ],
       "right": [
-        "4",
-        "3"
+        "5",
+        "4"
       ]
-    }
+    },
+    "label": "Contact functions; use the part drawing for PCB pad orientation"
   }
 }

@@ -4,143 +4,143 @@
   "pins": [
     {
       "id": "1",
-      "name": "VCC",
+      "name": "DVCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "1.8–3.6 V device supply; bypass locally to DVSS."
     },
     {
       "id": "2",
       "name": "P1.0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.0"
+      "description": "GPIO; ADC A0, comparator CA0, ACLK or Timer0 clock input."
     },
     {
       "id": "3",
       "name": "P1.1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.1"
+      "description": "GPIO; USCI_A0 UART receive, SPI SOMI, Timer0_A0.0, ADC A1, comparator CA1."
     },
     {
       "id": "4",
       "name": "P1.2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.2"
+      "description": "GPIO; USCI_A0 UART transmit, SPI SIMO, Timer0_A0.1, ADC A2, comparator CA2."
     },
     {
       "id": "5",
       "name": "P1.3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.3"
+      "description": "GPIO; ADC A3, comparator CA3/CAOUT, ADC clock or negative reference input."
     },
     {
       "id": "6",
       "name": "P1.4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.4"
+      "description": "GPIO; SMCLK, USCI_B0 SPI STE, USCI_A0 clock, ADC A4 or positive reference input."
     },
     {
       "id": "7",
       "name": "P1.5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.5"
+      "description": "GPIO; USCI_B0 SPI clock, USCI_A0 STE, Timer0_A0.0, ADC A5."
     },
     {
       "id": "8",
       "name": "P2.0",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P2.0"
+      "description": "GPIO; Timer1_A1.0 capture/compare output or input."
     },
     {
       "id": "9",
       "name": "P2.1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P2.1"
+      "description": "GPIO; Timer1_A1.1 capture/compare output or input."
     },
     {
       "id": "10",
       "name": "P2.2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P2.2"
+      "description": "GPIO; Timer1_A1.1 capture/compare output or input."
     },
     {
       "id": "11",
       "name": "P2.3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P2.3"
+      "description": "GPIO; Timer1_A1.0 capture/compare output or input."
     },
     {
       "id": "12",
       "name": "P2.4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P2.4"
+      "description": "GPIO; Timer1_A1.2 capture/compare output or input."
     },
     {
       "id": "13",
       "name": "P2.5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P2.5"
+      "description": "GPIO; Timer1_A1.2 capture/compare output or input."
     },
     {
       "id": "14",
       "name": "P1.6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.6"
+      "description": "GPIO; USCI_B0 I²C SCL or SPI SOMI, Timer0_A0.1, ADC A6, comparator CA6."
     },
     {
       "id": "15",
       "name": "P1.7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.7"
+      "description": "GPIO; USCI_B0 I²C SDA or SPI SIMO, ADC A7, comparator CA7/CAOUT."
     },
     {
       "id": "16",
-      "name": "RST",
+      "name": "RST/NMI/SBWTDIO",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin RST"
+      "description": "Active-low reset or NMI input; Spy-Bi-Wire data during programming and debug."
     },
     {
       "id": "17",
-      "name": "TEST",
+      "name": "TEST/SBWTCK",
       "type": "digital",
       "direction": "input",
-      "description": "Pin TEST"
+      "description": "Test-mode and Spy-Bi-Wire clock input during programming and debug."
     },
     {
       "id": "18",
-      "name": "XOUT",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin XOUT"
+      "name": "XOUT/P2.7",
+      "type": "clock",
+      "direction": "bidirectional",
+      "description": "32.768 kHz crystal output when selected; otherwise P2.7 GPIO."
     },
     {
       "id": "19",
-      "name": "XIN",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin XIN"
+      "name": "XIN/P2.6",
+      "type": "clock",
+      "direction": "bidirectional",
+      "description": "32.768 kHz crystal input when selected; otherwise P2.6 GPIO or Timer0_A0.1."
     },
     {
       "id": "20",
-      "name": "GND",
-      "type": "power",
+      "name": "DVSS",
+      "type": "ground",
       "direction": "power-in",
-      "description": "Pin GND"
+      "description": "Ground reference for device supply and I/O."
     }
   ],
   "layout": {
@@ -170,6 +170,7 @@
         "12",
         "11"
       ]
-    }
+    },
+    "label": "MSP430G2553 PDIP-20 / TSSOP-20"
   }
 }

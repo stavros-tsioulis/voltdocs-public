@@ -5,7 +5,7 @@ category: drivers/motor
 tags: [bts7960, bts7960b, novalithic, motor-driver, h-bridge, half-bridge, high-current, 43a, dc-motor, ibt-2, infineon, to-263]
 status: published
 summary: >-
-  Infineon 43A peak monolithic half-bridge motor driver IC (NovalithIC™) combining a p-channel high-side MOSFET, n-channel low-side MOSFET, and integrated driver with current sense feedback for high-power DC motor control.
+  Infineon protected half-bridge motor driver IC (NovalithIC™) combining a p-channel high-side MOSFET, n-channel low-side MOSFET, and current-sense output. The 43A figure is a typical current-limit threshold.
 updatedAt: "2026-08-14"
 fields:
   manufacturer: Infineon Technologies
@@ -15,8 +15,6 @@ fields:
   motor_type: High-Power Brushed DC Motor / Actuator / Inverter
   supply_voltage_min_v: 6.0
   supply_voltage_max_v: 27.0
-  peak_output_current_a: 43.0
-  continuous_output_current_a: 15.0
   rds_on_ohm: 0.016
   pwm_frequency_max_khz: 25.0
   operating_temp_min_c: -40
@@ -27,8 +25,6 @@ highlights:
   - motor_type
   - supply_voltage_min_v
   - supply_voltage_max_v
-  - peak_output_current_a
-  - continuous_output_current_a
   - rds_on_ohm
   - interfaces
 pinouts:
@@ -38,7 +34,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.infineon.com/dgdl/Infineon-BTS7960B-DS-v01_00-EN.pdf?fileId=db3a30431ed1d7b2011f074d0e6531eb" }
+    location: { type: external, url: "https://www.infineon.com/assets/row/public/documents/10/57/infineon-bts7960-ds-en.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.infineon.com/cms/en/product/power/smart-power-switches/integrated-bridges-novalithic/bts7960b/" }

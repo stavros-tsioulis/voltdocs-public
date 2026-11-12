@@ -4,38 +4,45 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Ground reference and return for the input and output capacitors."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "FB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Feedback input; connect to the output voltage divider. The regulator controls this pin to approximately 0.8 V."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "SW",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Switch node; connect to the inductor and the cathode of the catch diode."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "EN",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "direction": "input",
+      "description": "Enable input; drive high for normal operation or low for shutdown."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "5–32 V supply input; place an input bypass capacitor close to VIN and GND."
+    },
+    {
+      "id": "TAB",
+      "name": "SW",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Exposed metal tab is electrically connected to SW, not ground."
     }
   ],
   "layout": {

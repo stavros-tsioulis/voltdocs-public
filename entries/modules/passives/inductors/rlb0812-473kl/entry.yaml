@@ -1,13 +1,31 @@
 id: passives.inductors.rlb0812-473kl
 revision: "1.0.0"
-title: "RLB0812-473KL"
+title: "Bourns RLB0812-473KL — 47 mH Radial Inductor"
 category: passives/inductors
-status: draft
-summary: "Common through-hole choice for breadboard buck-converter prototyping."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "47 mH ±10% radial-lead inductor for low-current filtering, with 162 Ω maximum DC resistance, 16 mA rated DC current, and 0.10 MHz minimum self-resonant frequency."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Bourns
+  part_number: RLB0812-473KL
+  device_type: radial-lead ferrite-core inductor
+  inductance_uh: 47000
+  inductance_tolerance_percent: 10
+  dc_resistance_ohm_max: 162
+  rated_dc_current_ma_max: 16
+  self_resonant_frequency_mhz_min: 0.10
+  package: RLB0812 radial, 6.7 mm diameter x 10.0 mm height nominal
+highlights:
+  - inductance_uh
+  - rated_dc_current_ma_max
+  - dc_resistance_ohm_max
+  - self_resonant_frequency_mhz_min
 body: index.md
 pinouts:
   - id: ic
+    title: Single-winding leads
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.bourns.com/docs/product-datasheets/rlb.pdf" }

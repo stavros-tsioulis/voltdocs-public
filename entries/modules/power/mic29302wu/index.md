@@ -17,7 +17,7 @@ Using Micrel's proprietary Super βeta PNP process, the MIC29302 delivers high o
 | **Operating Input Voltage ($V_{IN}$)** | $2.0\text{ V}$ to $26.0\text{ V}$ (Withstands $+60\text{V}$ transients) |
 | **Control Features** | Logic-Level `ENABLE` Pin (Active-HIGH, $< 1\ \mu\text{A}$ in shutdown) |
 
-## Pinout (TO-263-5 / TO-220-5 Package)
+## Pinout (TO-263-5 package)
 
 Looking at the package from the front with pins pointing down:
 

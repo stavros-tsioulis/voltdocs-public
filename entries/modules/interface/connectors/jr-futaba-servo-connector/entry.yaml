@@ -1,13 +1,27 @@
 id: interface.connectors.jr-futaba-servo-connector
 revision: "1.0.0"
-title: "JR/Futaba servo connector (3-pin)"
+title: "JR/Futaba Three-Conductor RC Servo Connector"
 category: interface/connectors
-status: draft
-summary: "Standard 3-pin connector used on virtually all hobby RC servos and many robotics projects; includes pre-made extension leads."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Three-position 2.54 mm RC servo connection with ground and signal at the ends and servo supply in the center; verify polarity and voltage by servo."
+updatedAt: "2026-11-10"
+fields:
+  connector_positions: 3
+  nominal_pitch_mm: 2.54
+  contact_order: GND–V+–SIGNAL
+  supply_contact_position: center
+  supply_voltage: servo-dependent
+  polarization: JR and Futaba housings differ
+highlights:
+  - connector_positions
+  - nominal_pitch_mm
+  - contact_order
 body: index.md
 pinouts:
   - id: ic
+    title: Functional order, with illustrative numbering
     path: pinouts/ic.json
+assets:
+  - id: pololu_servo_interface
+    kind: reference
+    location: { type: external, url: "https://www.pololu.com/blog/16/electrical-characteristics-of-servos-and-introduction-to-the-servo-control-interface" }

@@ -7,112 +7,112 @@
       "name": "CLK",
       "type": "clock",
       "direction": "input",
-      "description": "Pin CLK"
+      "description": "Clock input; advances the decade count on a rising edge when clock inhibit is low."
     },
     {
       "id": "2",
       "name": "CLK_INH",
-      "type": "clock",
+      "type": "digital",
       "direction": "input",
-      "description": "Pin CLK_INH"
+      "description": "Clock inhibit; high prevents counting."
     },
     {
       "id": "3",
       "name": "DEI",
       "type": "digital",
       "direction": "input",
-      "description": "Pin DEI"
+      "description": "Display-enable input; high allows the seven-segment outputs to display the count."
     },
     {
       "id": "4",
       "name": "DEO",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin DEO"
+      "direction": "output",
+      "description": "Display-enable output for chaining display blanking to another counter."
     },
     {
       "id": "5",
       "name": "CO",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin CO"
+      "direction": "output",
+      "description": "Carry-out output for cascading counters; completes one cycle for each ten input clocks."
     },
     {
       "id": "6",
       "name": "f",
       "type": "digital",
       "direction": "output",
-      "description": "Pin f"
+      "description": "Seven-segment output f."
     },
     {
       "id": "7",
       "name": "g",
       "type": "digital",
       "direction": "output",
-      "description": "Pin g"
+      "description": "Seven-segment output g."
     },
     {
       "id": "8",
       "name": "VSS",
       "type": "ground",
       "direction": "passive",
-      "description": "Pin VSS"
+      "description": "Ground and negative supply reference."
     },
     {
       "id": "9",
       "name": "d",
       "type": "digital",
       "direction": "output",
-      "description": "Pin d"
+      "description": "Seven-segment output d."
     },
     {
       "id": "10",
       "name": "a",
       "type": "digital",
       "direction": "output",
-      "description": "Pin a"
+      "description": "Seven-segment output a."
     },
     {
       "id": "11",
       "name": "e",
       "type": "digital",
       "direction": "output",
-      "description": "Pin e"
+      "description": "Seven-segment output e."
     },
     {
       "id": "12",
       "name": "b",
       "type": "digital",
       "direction": "output",
-      "description": "Pin b"
+      "description": "Seven-segment output b."
     },
     {
       "id": "13",
       "name": "c",
       "type": "digital",
       "direction": "output",
-      "description": "Pin c"
+      "description": "Seven-segment output c."
     },
     {
       "id": "14",
       "name": "UNC",
-      "type": "nc",
-      "direction": "passive",
-      "description": "Pin UNC"
+      "type": "digital",
+      "direction": "output",
+      "description": "Ungated segment-c output; remains available when display outputs are blanked."
     },
     {
       "id": "15",
       "name": "RST",
       "type": "digital",
       "direction": "input",
-      "description": "Pin RST"
+      "description": "Active-high reset; clears the decade count to zero."
     },
     {
       "id": "16",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Positive supply voltage."
     }
   ],
   "layout": {

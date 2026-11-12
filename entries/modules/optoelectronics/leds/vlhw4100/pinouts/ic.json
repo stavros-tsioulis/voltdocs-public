@@ -3,29 +3,30 @@
   "version": 1,
   "pins": [
     {
-      "id": "1",
-      "name": "A",
+      "id": "anode",
+      "name": "A · ANODE",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "direction": "passive",
+      "description": "Positive-side lead (long lead in the Vishay package drawing); connect through a current limit."
     },
     {
-      "id": "2",
-      "name": "K",
+      "id": "cathode",
+      "name": "C · CATHODE",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "direction": "passive",
+      "description": "Negative-side lead (short lead in the Vishay package drawing)."
     }
   ],
   "layout": {
     "package": "ic",
     "sides": {
       "left": [
-        "1"
+        "anode"
       ],
       "right": [
-        "2"
+        "cathode"
       ]
-    }
+    },
+    "label": "VLHW4100 electrical polarity; refer to 3 mm package drawing"
   }
 }

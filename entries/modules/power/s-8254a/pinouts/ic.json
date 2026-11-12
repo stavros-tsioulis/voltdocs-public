@@ -4,115 +4,115 @@
   "pins": [
     {
       "id": "1",
-      "name": "VC1",
-      "type": "analog",
-      "direction": "bidirectional",
-      "description": "Pin VC1"
+      "name": "COP",
+      "type": "digital",
+      "direction": "output",
+      "description": "Open-drain output for the external charge-control FET gate."
     },
     {
       "id": "2",
-      "name": "VC2",
+      "name": "VMP",
       "type": "analog",
-      "direction": "bidirectional",
-      "description": "Pin VC2"
+      "direction": "input",
+      "description": "Voltage monitor relative to VC1 for third-level overcurrent detection."
     },
     {
       "id": "3",
-      "name": "VC3",
+      "name": "DOP",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin VC3"
+      "direction": "output",
+      "description": "CMOS output for the external discharge-control FET gate."
     },
     {
       "id": "4",
-      "name": "VC4",
-      "type": "digital",
+      "name": "VINI",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin VC4"
+      "description": "Voltage monitor relative to VSS for first- and second-level overcurrent detection."
     },
     {
       "id": "5",
-      "name": "VC5",
-      "type": "digital",
+      "name": "CDT",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin VC5"
+      "description": "External capacitor sets overdischarge and first-level overcurrent delays."
     },
     {
       "id": "6",
-      "name": "VDD",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VDD"
+      "name": "CCT",
+      "type": "analog",
+      "direction": "input",
+      "description": "External capacitor sets the overcharge-detection delay."
     },
     {
       "id": "7",
-      "name": "COP",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin COP"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Negative supply and bottom of cell 4."
     },
     {
       "id": "8",
-      "name": "DOP",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin DOP"
-    },
-    {
-      "id": "9",
-      "name": "VMP",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin VMP"
-    },
-    {
-      "id": "10",
-      "name": "INI",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin INI"
-    },
-    {
-      "id": "11",
-      "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
-    },
-    {
-      "id": "12",
-      "name": "VINI",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin VINI"
-    },
-    {
-      "id": "13",
-      "name": "CDT",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin CDT"
-    },
-    {
-      "id": "14",
-      "name": "CCT",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin CCT"
-    },
-    {
-      "id": "15",
-      "name": "SEL",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin SEL"
-    },
-    {
-      "id": "16",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection."
+    },
+    {
+      "id": "9",
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection."
+    },
+    {
+      "id": "10",
+      "name": "SEL",
+      "type": "digital",
+      "direction": "input",
+      "description": "Cell-count select: low for three cells, high for four cells."
+    },
+    {
+      "id": "11",
+      "name": "CTL",
+      "type": "digital",
+      "direction": "input",
+      "description": "Control override for COP and DOP outputs; low permits normal protection."
+    },
+    {
+      "id": "12",
+      "name": "VC4",
+      "type": "analog",
+      "direction": "input",
+      "description": "Cell-tap monitor at the junction of cells 3 and 4."
+    },
+    {
+      "id": "13",
+      "name": "VC3",
+      "type": "analog",
+      "direction": "input",
+      "description": "Cell-tap monitor at the junction of cells 2 and 3."
+    },
+    {
+      "id": "14",
+      "name": "VC2",
+      "type": "analog",
+      "direction": "input",
+      "description": "Cell-tap monitor at the junction of cells 1 and 2."
+    },
+    {
+      "id": "15",
+      "name": "VC1",
+      "type": "analog",
+      "direction": "input",
+      "description": "Cell-tap monitor at the positive end of cell 1."
+    },
+    {
+      "id": "16",
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Positive supply, connected to the positive end of cell 1."
     }
   ],
   "layout": {

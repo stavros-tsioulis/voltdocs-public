@@ -1,13 +1,23 @@
 id: interface.connectors.kf128-series
 revision: "1.0.0"
-title: "KF128 series"
+title: "KF128 5.08 mm PCB Screw Terminal Block"
 category: interface/connectors
-status: draft
-summary: "Small-pitch screw terminal block frequently used on Arduino shields/sensor breakouts; also covers generic fine-pitch pluggable terminal demand."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "KF128 family PCB screw terminals, with the documented 5.08 mm variant accepting 2–24 poles; ratings and footprint must follow the exact manufacturer part."
+updatedAt: "2026-11-10"
+fields:
+  example_part: KEFA KF128-5.08
+  pitch_mm: 5.08
+  pole_count: 2–24 by part
+  termination: screw-clamp wire to through-hole PCB
+  signal_assignment: application-dependent
+highlights:
+  - example_part
+  - pitch_mm
+  - pole_count
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: manufacturer_data
+    kind: datasheet
+    location: { type: external, url: "https://www.cnkefa.com/products/6469.html" }

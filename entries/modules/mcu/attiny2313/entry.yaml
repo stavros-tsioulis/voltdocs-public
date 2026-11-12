@@ -44,7 +44,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny2313A-ATtiny4313-Data-Sheet-DS40002167A.pdf" }
+    location: { type: external, url: "https://ww1.microchip.com/downloads/en/DeviceDoc/doc8246.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.microchip.com/en-us/product/ATtiny2313A" }

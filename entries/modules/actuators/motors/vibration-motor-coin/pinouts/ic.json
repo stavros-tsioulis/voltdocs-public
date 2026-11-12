@@ -4,17 +4,17 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "MOTOR A",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 1"
+      "direction": "passive",
+      "description": "First lead of the two-wire brushed vibration motor; follow the selected part's polarity marking."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "MOTOR B",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Terminal 2"
+      "direction": "passive",
+      "description": "Second lead of the two-wire brushed vibration motor; follow the selected part's polarity marking."
     }
   ],
   "layout": {
@@ -26,6 +26,7 @@
       "right": [
         "2"
       ]
-    }
+    },
+    "label": "Two-terminal motor"
   }
 }

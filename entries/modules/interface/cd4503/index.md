@@ -22,23 +22,23 @@ The six buffers are divided into two groups: four buffers controlled by Disable 
         ┌──────────────┐
   DIS A ─│ 1         16 │─ VDD
      A1 ─│ 2         15 │─ DIS B
-     Y1 ─│ 3         14 │─ Y6
-     A2 ─│ 4         13 │─ A6
-     Y2 ─│ 5         12 │─ Y5
-     A3 ─│ 6         11 │─ A5
-     Y3 ─│ 7         10 │─ Y4
-    VSS ─│ 8          9 │─ A4
+     Y1 ─│ 3         14 │─ A6
+     A2 ─│ 4         13 │─ Y6
+     Y2 ─│ 5         12 │─ A5
+     A3 ─│ 6         11 │─ Y5
+     Y3 ─│ 7         10 │─ A4
+    VSS ─│ 8          9 │─ Y4
         └──────────────┘
 ```
 
 | Pin | Name | Description |
 |---|---|---|
 | 1 | `DIS A` | Disable input for Buffers 1–4 (High = High-Z Output, Low = Enabled) |
-| 2, 4, 6, 9 | `A1`–`A4` | Data inputs for Buffers 1–4 |
-| 3, 5, 7, 10 | `Y1`–`Y4` | 3-state data outputs for Buffers 1–4 |
+| 2, 4, 6, 10 | `A1`–`A4` | Data inputs for Buffers 1–4 |
+| 3, 5, 7, 9 | `Y1`–`Y4` | 3-state data outputs for Buffers 1–4 |
 | 8 | `VSS` | Ground reference (0 V) |
-| 11, 13 | `A5`–`A6` | Data inputs for Buffers 5–6 |
-| 12, 14 | `Y5`–`Y6` | 3-state data outputs for Buffers 5–6 |
+| 12, 14 | `A5`–`A6` | Data inputs for Buffers 5–6 |
+| 11, 13 | `Y5`–`Y6` | 3-state data outputs for Buffers 5–6 |
 | 15 | `DIS B` | Disable input for Buffers 5–6 (High = High-Z Output, Low = Enabled) |
 | 16 | `VDD` | Positive power supply input (+3V to +18V DC) |
 

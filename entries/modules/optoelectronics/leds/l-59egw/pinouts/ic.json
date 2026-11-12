@@ -4,17 +4,24 @@
   "pins": [
     {
       "id": "1",
-      "name": "A",
+      "name": "1 · RED ANODE",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Anode"
+      "direction": "passive",
+      "description": "Red LED positive-side lead; use a separate series resistor."
     },
     {
       "id": "2",
-      "name": "K",
+      "name": "2 · COMMON CATHODE",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Shared negative-side lead for both colors."
+    },
+    {
+      "id": "3",
+      "name": "3 · GREEN ANODE",
       "type": "other",
-      "direction": "bidirectional",
-      "description": "Cathode"
+      "direction": "passive",
+      "description": "Green LED positive-side lead; use a separate series resistor."
     }
   ],
   "layout": {
@@ -24,8 +31,10 @@
         "1"
       ],
       "right": [
-        "2"
+        "2",
+        "3"
       ]
-    }
+    },
+    "label": "Lead numbers from Kingbright package drawing"
   }
 }

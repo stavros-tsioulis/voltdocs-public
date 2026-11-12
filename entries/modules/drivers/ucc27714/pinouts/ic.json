@@ -4,101 +4,101 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
+      "name": "HI",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "direction": "input",
+      "description": "High-side logic input; drives HO in phase. Internal pull-down holds HO low when floating."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "LI",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "direction": "input",
+      "description": "Low-side logic input; drives LO in phase. Internal pull-down holds LO low when floating."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Logic ground reference for HI, LI, and EN."
     },
     {
       "id": "4",
-      "name": "Pin 4",
+      "name": "EN/NC",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "direction": "input",
+      "description": "Active-low disable input on enable-equipped devices: low disables both outputs; high or floating enables them."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "COM",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Low-side gate-driver power return; connect to the low-side source/emitter."
     },
     {
       "id": "6",
-      "name": "Pin 6",
+      "name": "LO",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "direction": "output",
+      "description": "Low-side gate-drive output referenced to COM."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "10–17 V recommended bias supply for logic and low-side driver; bypass locally to VSS and COM as applicable."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     },
     {
       "id": "11",
-      "name": "Pin 11",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "name": "HS",
+      "type": "power",
+      "direction": "power-in",
+      "description": "High-side floating return; connect to the half-bridge switch node and high-side source/emitter."
     },
     {
       "id": "12",
-      "name": "Pin 12",
+      "name": "HO",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "direction": "output",
+      "description": "High-side gate-drive output referenced to HS."
     },
     {
       "id": "13",
-      "name": "Pin 13",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "name": "HB",
+      "type": "power",
+      "direction": "power-in",
+      "description": "High-side floating bootstrap supply; bypass to HS with a suitable capacitor."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
     }
   ],
   "layout": {
@@ -122,6 +122,7 @@
         "9",
         "8"
       ]
-    }
+    },
+    "label": "UCC27714 SOIC-14"
   }
 }

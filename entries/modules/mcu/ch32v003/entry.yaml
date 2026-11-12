@@ -5,7 +5,7 @@ category: mcu/riscv
 tags: [ch32v003, ch32v003f4p6, riscv, risc-v, wch, 32-bit, rv32ec, 48mhz, tssop-20, sop-8, ultra-low-cost, ch32v003fun]
 status: published
 summary: >-
-  WCH ultra-low-cost (sub-$0.15) 32-bit RISC-V microcontroller running at 48MHz with 16KB Flash, 2KB SRAM, 10-bit ADC, motor-control timer, and 1-wire debug (SWIO) in a 20-pin TSSOP package.
+  WCH 32-bit RISC-V microcontroller running at up to 48MHz with 16KB Flash, 2KB SRAM, 10-bit ADC, motor-control timer, and single-wire SWIO debug; available in TSSOP-20 and SOP-8 packages.
 updatedAt: "2026-08-25"
 fields:
   manufacturer: WCH (Nanjing Qinheng Microelectronics)
@@ -40,11 +40,13 @@ references:
 pinouts:
   - id: ic
     path: pinouts/ic.json
+  - id: tssop20
+    path: pinouts/tssop20.json
 body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.wch-ic.com/downloads/CH32V003DS0_PDF.html" }
+    location: { type: external, url: "https://www.makerwitawat.com/wp-content/uploads/2023/05/CH32V003DS0.pdf" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.wch-ic.com/products/CH32V003.html" }

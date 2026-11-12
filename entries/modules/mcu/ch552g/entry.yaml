@@ -5,12 +5,12 @@ category: mcu/wch
 tags: [ch552g, ch552, "8051", wch, usb, native-usb, hid, macro-pad, capacitive-touch, low-cost, sop-16, arduino]
 status: published
 summary: >-
-  WCH ultra-low-cost enhanced 8-bit E8051-core microcontroller running at 24MHz with integrated USB 2.0 Full-Speed device/host controller, 16KB Flash, capacitive touch keys, and native USB bootloader in an SOP-16 package.
+  WCH 8-bit E8051 microcontroller in a 16-pin SOP with 16 KB program memory, a USB 2.0 full/low-speed device controller, ADC inputs, touch sensing, and two UARTs.
 updatedAt: "2026-08-25"
 fields:
   manufacturer: WCH (Nanjing Qinheng Microelectronics)
-  ic_part_numbers: [CH552G, CH552T, CH552E, CH551G, CH554G]
-  package: SOP-16 (CH552G) / TSSOP-20 (CH552T) / MSOP-10 (CH552E)
+  ic_part_numbers: [CH552G]
+  package: SOP-16
   core: Enhanced E8051 (1T Single-Clock Cycle)
   max_clock_speed_mhz: 24
   flash_memory_kb: 16
@@ -18,11 +18,11 @@ fields:
   data_flash_bytes: 128
   operating_voltage_min_v: 2.8
   operating_voltage_max_v: 5.0
-  gpio_count: 14
+  gpio_count: 12
   adc_channels: 4
-  touch_key_channels: 6
+  touch_key_channels: 5
   timers: 3
-  interfaces: [USB 2.0 Full-Speed (Device/Host), 2x UART, 1x SPI]
+  interfaces: [USB 2.0 Full-/Low-Speed Device, 2x UART, 1x SPI]
   operating_temp_min_c: -40
   operating_temp_max_c: 85
 highlights:
@@ -46,7 +46,7 @@ body: index.md
 assets:
   - id: datasheet
     kind: datasheet
-    location: { type: external, url: "https://www.wch-ic.com/downloads/CH552DS1_PDF.html" }
+    location: { type: external, url: "https://cdn-learn.adafruit.com/assets/assets/000/129/847/original/CH552DS1.PDF?1715004485=" }
   - id: product-page
     kind: reference
     location: { type: external, url: "https://www.wch-ic.com/products/CH552.html" }

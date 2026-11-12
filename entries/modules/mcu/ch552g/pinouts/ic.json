@@ -7,112 +7,112 @@
       "name": "P3.2",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P3.2"
+      "description": "GPIO with INT0, UART1 TXD1_, USB VBUS1 sense, and ADC AIN3 alternate functions."
     },
     {
       "id": "2",
       "name": "P1.4",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.4"
+      "description": "GPIO with SPI SCS, ADC AIN1, touch TIN2, Timer2, and USB-C UCC1 functions."
     },
     {
       "id": "3",
       "name": "P1.5",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.5"
+      "description": "GPIO with SPI MOSI, PWM1, ADC AIN2, touch TIN3, and USB-C UCC2 functions."
     },
     {
       "id": "4",
       "name": "P1.6",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.6"
+      "description": "GPIO with SPI MISO, UART1 RXD1, and touch TIN4 functions."
     },
     {
       "id": "5",
       "name": "P1.7",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P1.7"
+      "description": "GPIO with SPI SCK, UART1 TXD1, and touch TIN5 functions."
     },
     {
       "id": "6",
       "name": "RST",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin RST"
+      "direction": "input",
+      "description": "Active-high external reset input with internal pull-down; also supports alternate Timer2 functions."
     },
     {
       "id": "7",
-      "name": "RXD1",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin RXD1"
-    },
-    {
-      "id": "8",
-      "name": "TXD1",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin TXD1"
-    },
-    {
-      "id": "9",
-      "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
-    },
-    {
-      "id": "10",
-      "name": "D+",
-      "type": "bus",
-      "direction": "bidirectional",
-      "description": "Pin D+"
-    },
-    {
-      "id": "11",
-      "name": "D-",
-      "type": "bus",
-      "direction": "bidirectional",
-      "description": "Pin D-"
-    },
-    {
-      "id": "12",
-      "name": "V33",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin V33"
-    },
-    {
-      "id": "13",
-      "name": "VCC",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VCC"
-    },
-    {
-      "id": "14",
-      "name": "P3.0",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Pin P3.0"
-    },
-    {
-      "id": "15",
       "name": "P3.1",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P3.1"
+      "description": "GPIO with UART0 TXD and inverted PWM2_ alternate functions."
     },
     {
-      "id": "16",
+      "id": "8",
+      "name": "P3.0",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with UART0 RXD and inverted PWM1_ alternate functions."
+    },
+    {
+      "id": "9",
+      "name": "P1.1",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with ADC AIN0, touch TIN1, USB VBUS2 sense, and Timer2 functions."
+    },
+    {
+      "id": "10",
       "name": "P3.3",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Pin P3.3"
+      "description": "GPIO with external interrupt INT1 alternate function."
+    },
+    {
+      "id": "11",
+      "name": "P3.4",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with PWM2, UART1 RXD1_, and Timer0 T0 alternate functions."
+    },
+    {
+      "id": "12",
+      "name": "P3.6/UDP",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "USB D+ device data pin; connect to connector D+ without a series resistor."
+    },
+    {
+      "id": "13",
+      "name": "P3.7/UDM",
+      "type": "bus",
+      "direction": "bidirectional",
+      "description": "USB D− device data pin; connect to connector D− without a series resistor."
+    },
+    {
+      "id": "14",
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Ground reference for core and USB interface."
+    },
+    {
+      "id": "15",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Main 2.8–5 V supply input; decouple to ground with at least 100 nF."
+    },
+    {
+      "id": "16",
+      "name": "V33",
+      "type": "power",
+      "direction": "bidirectional",
+      "description": "USB 3.3 V rail: bypass to ground at 5 V VCC; tie to VCC when VCC is below 3.6 V."
     }
   ],
   "layout": {
@@ -138,6 +138,7 @@
         "10",
         "9"
       ]
-    }
+    },
+    "label": "CH552G SOP-16"
   }
 }

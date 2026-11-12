@@ -1,13 +1,30 @@
 id: actuators.motors.a2212-13t-1000kv
 revision: "1.0.0"
-title: "A2212/13T 1000KV"
+title: "Suppo A2212/13 — 1000 KV Brushless Outrunner"
 category: actuators/motors
-status: draft
-summary: "Extremely common low-cost brushless outrunner motor for hobby quadcopters/RC planes; represents other A2212 KV variants and Suppo 2212/13."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Suppo A2212/13 three-phase brushless outrunner, 1000 rpm/V, 2–3-cell Li-poly input class, and 12 A current capacity for 60 s."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Suppo
+  part_number: A2212/13
+  device_type: three-phase brushless outrunner
+  speed_constant_rpm_per_v: 1000
+  lipo_cells_min: 2
+  lipo_cells_max: 3
+  current_capacity_a_60s: 12
+  internal_resistance_mohm: 90
+  phase_leads: 3
+highlights:
+  - speed_constant_rpm_per_v
+  - lipo_cells_max
+  - current_capacity_a_60s
 body: index.md
 pinouts:
   - id: ic
+    title: Three motor phases
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_data
+    kind: datasheet
+    location: { type: external, url: "https://www.suppomodel.com/motor/A2212.html" }

@@ -43,28 +43,9 @@ The FP6291 is packaged in a standard 6-lead SOT-23-6:
 
 ## The technical core
 
-### Boost converter circuit architecture
+### Boost converter connections
 
-The FP6291 operates as an asynchronous boost converter requiring an external power inductor ($L_1$), a fast recovery Schottky barrier diode ($D_1$), and low-ESR ceramic input/output capacitors:
-
-```
-        L1 (3.3uH - 4.7uH)          D1 (SS34)
-  VIN ------CCCC-----------------+---->|----------------+------> VOUT (e.g. 5V or 9V)
-                 |               |                      |
-                 |             +-+-+                    |
-                 |          1  |   | 6                  |
-                 +-------------|LX |OC |----+           === C_OUT (22uF)
-                               |   |   |    |           |
-                 +-------------|VCC|FB |----+--[ R1 ]---+
-                 |          5  |   | 3 |                |
-  VIN -----------+             |   |   |               [R2]
-                 |          4  |   | 2 |                |
-  EN  -----------+-------------|EN |GND|----+-----------+------> GND
-                               +---+---+    |           |
-                                            |          [R_OC]
-                                            |           |
-  GND --------------------------------------+-----------+
-```
+Connect an inductor from the input supply to `LX` and a Schottky diode from `LX` to the output. Connect `VCC` to the input supply with a local bypass capacitor. The output divider feeds `FB`, while `OC` is used only for the current-limit resistor. Keep the high-current switching loop short and route the feedback trace away from `LX`.
 
 ### Output voltage programming
 
@@ -81,16 +62,9 @@ $$ R_1 = R_2 \times \left(\frac{V_{OUT}}{0.60\text{ V}} - 1\right) $$
 - **For $9.0\text{ V}$ Output:** With $R_2 = 10\text{ k}\Omega \implies R_1 = 10\text{ k}\Omega \times (9.0 / 0.6 - 1) = 140\text{ k}\Omega$.
 - **For $12.0\text{ V}$ Output:** With $R_2 = 10\text{ k}\Omega \implies R_1 = 10\text{ k}\Omega \times (12.0 / 0.6 - 1) = 190\text{ k}\Omega$.
 
-### Over-current protection calibration ($R_{OC}$)
+### Over-current protection
 
-The maximum peak inductor current limit $I_{OCP}$ is adjustable from $0.5\text{ A}$ to $2.5\text{ A}$ via resistor $R_{OC}$ placed between pin 6 (`OC`) and `GND`:
-
-$$ I_{OCP} \approx \frac{K_{OC}}{R_{OC}} $$
-
-Typical values for $R_{OC}$:
-- $R_{OC} = 24\text{ k}\Omega \implies I_{OCP} \approx 2.5\text{ A}$ (maximum rated limit)
-- $R_{OC} = 36\text{ k}\Omega \implies I_{OCP} \approx 1.8\text{ A}$
-- $R_{OC} = 56\text{ k}\Omega \implies I_{OCP} \approx 1.0\text{ A}$
+`OC` adjusts the switch peak-current limit. A resistor to ground selects the threshold; the datasheet also permits leaving `OC` floating. Use the manufacturer's current-limit curve when choosing a resistor, since this is a switch-current threshold rather than a guaranteed output-current rating.
 
 ### Electrical specifications
 

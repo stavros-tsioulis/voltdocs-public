@@ -1,0 +1,175 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "PD4",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with ADC7, USART clock, or timer function."
+    },
+    {
+      "id": "2",
+      "name": "PD5",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with USART TX or ADC5 function."
+    },
+    {
+      "id": "3",
+      "name": "PD6",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with USART RX or ADC6 function."
+    },
+    {
+      "id": "4",
+      "name": "PD7",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with active-low reset or timer function."
+    },
+    {
+      "id": "5",
+      "name": "PA1",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with ADC1 or oscillator input function."
+    },
+    {
+      "id": "6",
+      "name": "PA2",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with ADC0 or oscillator output function."
+    },
+    {
+      "id": "7",
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Ground reference and supply return."
+    },
+    {
+      "id": "8",
+      "name": "PD0",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with timer complementary-output function."
+    },
+    {
+      "id": "9",
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Positive 2.7–5.5 V supply."
+    },
+    {
+      "id": "10",
+      "name": "PC0",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with timer output function."
+    },
+    {
+      "id": "11",
+      "name": "PC1",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with I2C SDA or SPI NSS function."
+    },
+    {
+      "id": "12",
+      "name": "PC2",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with I2C SCL or USART RTS function."
+    },
+    {
+      "id": "13",
+      "name": "PC3",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with timer output function."
+    },
+    {
+      "id": "14",
+      "name": "PC4",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with ADC2 or clock output function."
+    },
+    {
+      "id": "15",
+      "name": "PC5",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with SPI SCK function."
+    },
+    {
+      "id": "16",
+      "name": "PC6",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with SPI MOSI function."
+    },
+    {
+      "id": "17",
+      "name": "PC7",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with SPI MISO function."
+    },
+    {
+      "id": "18",
+      "name": "PD1",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with single-wire SWIO programming and debug function."
+    },
+    {
+      "id": "19",
+      "name": "PD2",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with ADC3 or timer output function."
+    },
+    {
+      "id": "20",
+      "name": "PD3",
+      "type": "digital",
+      "direction": "bidirectional",
+      "description": "GPIO with ADC4 or timer output function."
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "right": [
+        "20",
+        "19",
+        "18",
+        "17",
+        "16",
+        "15",
+        "14",
+        "13",
+        "12",
+        "11"
+      ]
+    }
+  }
+}

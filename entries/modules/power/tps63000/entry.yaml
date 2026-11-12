@@ -5,7 +5,7 @@ category: power/buck-boost
 tags: [tps63000, tps63000drcr, ti, buck-boost, step-up-step-down, single-inductor, li-ion, vson-10]
 status: published
 summary: >-
-  Texas Instruments 1.8V-5.5V input single-inductor buck-boost converter delivering up to 1200mA at 96% efficiency for Li-Ion battery powered designs.
+  Texas Instruments 1.8V–5.5V input single-inductor buck-boost converter. TI specifies up to 1200mA at 3.3V in step-down mode and up to 96% efficiency.
 updatedAt: "2026-08-12"
 fields:
   manufacturer: Texas Instruments
@@ -18,7 +18,7 @@ fields:
   output_voltage_v_max: 5.5
   output_current_a_max: 1.2
   switching_frequency_khz: 1500
-  efficiency_pct: 90 - 96
+  efficiency_pct_max: 96
   operating_temp_min_c: -40
   operating_temp_max_c: 85
   interfaces: [DC Input, DC Output, Dual Switch Nodes L1 & L2]
@@ -30,7 +30,7 @@ highlights:
   - output_voltage_v_max
   - output_current_a_max
   - switching_frequency_khz
-  - efficiency_pct
+  - efficiency_pct_max
   - interfaces
 pinouts:
   - id: ic

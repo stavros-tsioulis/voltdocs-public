@@ -1,0 +1,32 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "anode",
+      "name": "A · ANODE",
+      "type": "other",
+      "direction": "passive",
+      "description": "Positive-side long lead in the C503B-RAN mechanical drawing; connect through a current limit."
+    },
+    {
+      "id": "cathode",
+      "name": "K · CATHODE",
+      "type": "other",
+      "direction": "passive",
+      "description": "Negative-side short lead in the C503B-RAN mechanical drawing."
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "anode"
+      ],
+      "right": [
+        "cathode"
+      ]
+    },
+    "label": "C503B-RAN electrical polarity; see mechanical drawing"
+  }
+}

@@ -5,58 +5,79 @@
     {
       "id": "1",
       "name": "BOOT",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin BOOT"
+      "type": "power",
+      "direction": "power-in",
+      "description": "Bootstrap supply for the high-side gate driver; connect a capacitor between BOOT and PHASE."
     },
     {
       "id": "2",
       "name": "UGATE",
       "type": "digital",
       "direction": "output",
-      "description": "Pin UGATE"
+      "description": "Gate-drive output for the external high-side N-channel MOSFET."
     },
     {
       "id": "3",
-      "name": "GND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin GND"
+      "name": "PHASE",
+      "type": "analog",
+      "direction": "input",
+      "description": "Switch-node sense and high-side driver return; connect to the high-side source and low-side drain."
     },
     {
       "id": "4",
-      "name": "LGATE",
+      "name": "LGATE/OCSET",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LGATE"
+      "description": "Low-side MOSFET gate drive; a resistor to ground also programs the current-limit threshold."
     },
     {
       "id": "5",
       "name": "VCC",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VCC"
+      "description": "4.5–13.2 V controller and gate-driver supply; bypass to ground near the IC."
     },
     {
       "id": "6",
       "name": "FB",
       "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Output feedback input from the resistor divider between VOUT and ground."
     },
     {
       "id": "7",
-      "name": "COMP",
-      "type": "analog",
+      "name": "EN",
+      "type": "digital",
       "direction": "input",
-      "description": "Pin COMP"
+      "description": "Enable input; a low level shuts down the controller."
     },
     {
       "id": "8",
-      "name": "PHASE",
+      "name": "PGOOD",
       "type": "digital",
+      "direction": "output",
+      "description": "Open-drain power-good output; requires an external pull-up."
+    },
+    {
+      "id": "9",
+      "name": "REFIN",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin PHASE"
+      "description": "Reference input for the feedback regulation point; may be driven or tied to REFOUT as shown in the datasheet."
+    },
+    {
+      "id": "10",
+      "name": "REFOUT",
+      "type": "analog",
+      "direction": "output",
+      "description": "Approximately 0.8 V reference output for REFIN and external adjustment circuitry."
+    },
+    {
+      "id": "EP",
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Exposed ground pad; solder to a ground plane for electrical return and heat dissipation."
     }
   ],
   "layout": {
@@ -66,13 +87,15 @@
         "1",
         "2",
         "3",
-        "4"
+        "4",
+        "5"
       ],
       "right": [
+        "10",
+        "9",
         "8",
         "7",
-        "6",
-        "5"
+        "6"
       ]
     }
   }

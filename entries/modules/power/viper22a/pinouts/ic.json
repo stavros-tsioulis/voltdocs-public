@@ -5,58 +5,58 @@
     {
       "id": "1",
       "name": "SOURCE",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin SOURCE"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Integrated MOSFET source and primary-side controller ground."
     },
     {
       "id": "2",
       "name": "SOURCE",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin SOURCE"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Second MOSFET source and primary-side ground connection."
     },
     {
       "id": "3",
       "name": "FB",
-      "type": "digital",
+      "type": "analog",
       "direction": "input",
-      "description": "Pin FB"
+      "description": "Feedback input controlling peak drain current; useful control range is about 0–1 V."
     },
     {
       "id": "4",
       "name": "VDD",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin VDD"
+      "description": "Controller supply; internal high-voltage start-up source charges the external VDD capacitor."
     },
     {
       "id": "5",
       "name": "DRAIN",
       "type": "power",
-      "direction": "power-out",
-      "description": "Pin DRAIN"
+      "direction": "power-in",
+      "description": "Integrated high-voltage MOSFET drain and start-up current-source connection."
     },
     {
       "id": "6",
       "name": "DRAIN",
       "type": "power",
-      "direction": "power-out",
-      "description": "Pin DRAIN"
+      "direction": "power-in",
+      "description": "Second integrated MOSFET drain connection."
     },
     {
       "id": "7",
       "name": "DRAIN",
       "type": "power",
-      "direction": "power-out",
-      "description": "Pin DRAIN"
+      "direction": "power-in",
+      "description": "Third integrated MOSFET drain connection."
     },
     {
       "id": "8",
       "name": "DRAIN",
       "type": "power",
-      "direction": "power-out",
-      "description": "Pin DRAIN"
+      "direction": "power-in",
+      "description": "Fourth integrated MOSFET drain connection."
     }
   ],
   "layout": {

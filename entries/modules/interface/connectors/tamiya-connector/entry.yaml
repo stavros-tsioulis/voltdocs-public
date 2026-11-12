@@ -1,13 +1,23 @@
 id: interface.connectors.tamiya-connector
 revision: "1.0.0"
-title: "Tamiya connector"
+title: "Tamiya-Style Two-Pole RC Battery Connector"
 category: interface/connectors
-status: draft
-summary: "Classic large 2-pin connector still found on many RC car battery packs and chargers."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Keyed two-conductor RC battery connector used in Tamiya-style packs and speed controllers; check full-size versus mini housing and actual polarity before mating."
+updatedAt: "2026-11-10"
+fields:
+  connector_type: two-pole RC battery connector
+  contacts: 2
+  variants: full-size and mini
+  polarity: verify on actual cable
+  current_rating: part-dependent
+highlights:
+  - connector_type
+  - contacts
+  - variants
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: source
+    kind: reference
+    location: { type: external, url: "https://www.tamiyausa.com/media/files/45070ml-1206-1b53.pdf" }

@@ -1,0 +1,87 @@
+{
+  "$schema": "https://voltdocs.dev/schemas/pinout-1.json",
+  "version": 1,
+  "pins": [
+    {
+      "id": "1",
+      "name": "ISET",
+      "type": "analog",
+      "direction": "input",
+      "description": "LED-current setting pin; connect a resistor to GND. ILED [A] ≈ 1800 / RISET [Ω]."
+    },
+    {
+      "id": "2",
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Supply return and current-set resistor ground."
+    },
+    {
+      "id": "3",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "First 2.8–6 V supply pin; connect together with pin 4."
+    },
+    {
+      "id": "4",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Second 2.8–6 V supply pin; connect together with pin 3."
+    },
+    {
+      "id": "5",
+      "name": "LED",
+      "type": "power",
+      "direction": "output",
+      "description": "First regulated LED-anode current output; connect together with pin 6."
+    },
+    {
+      "id": "6",
+      "name": "LED",
+      "type": "power",
+      "direction": "output",
+      "description": "Second regulated LED-anode current output; connect together with pin 5."
+    },
+    {
+      "id": "7",
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave open."
+    },
+    {
+      "id": "8",
+      "name": "CE",
+      "type": "digital",
+      "direction": "input",
+      "description": "Chip enable and PWM dimming input; high enables, low shuts down. PWM frequency below 2 kHz."
+    },
+    {
+      "id": "EP",
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Exposed thermal pad; solder to PCB ground copper for current and heat dissipation."
+    }
+  ],
+  "layout": {
+    "package": "ic",
+    "sides": {
+      "left": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "right": [
+        "8",
+        "7",
+        "6",
+        "5"
+      ]
+    },
+    "label": "CN5711 eSOP-8"
+  }
+}

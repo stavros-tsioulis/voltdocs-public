@@ -5,142 +5,142 @@
     {
       "id": "1",
       "name": "AGND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin AGND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "Low-current analog ground reference."
     },
     {
       "id": "2",
-      "name": "IN1",
+      "name": "FS",
       "type": "digital",
-      "direction": "input",
-      "description": "Pin IN1"
+      "direction": "output",
+      "description": "Active-low open-drain fault status output; connect a pull-up resistor to 5 V."
     },
     {
       "id": "3",
-      "name": "IN2",
+      "name": "IN1",
       "type": "digital",
       "direction": "input",
-      "description": "Pin IN2"
+      "description": "Logic input controlling H-bridge output OUT1."
     },
     {
       "id": "4",
-      "name": "D1",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin D1"
+      "name": "V+",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Positive motor and bridge supply connection."
     },
     {
       "id": "5",
-      "name": "NC",
-      "type": "nc",
-      "direction": "passive",
-      "description": "Pin NC"
+      "name": "V+",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Second positive motor and bridge supply connection."
     },
     {
       "id": "6",
-      "name": "NC",
-      "type": "nc",
-      "direction": "passive",
-      "description": "Pin NC"
+      "name": "OUT1",
+      "type": "other",
+      "direction": "output",
+      "description": "H-bridge output 1; connect together with pin 7."
     },
     {
       "id": "7",
-      "name": "EN",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin EN"
+      "name": "OUT1",
+      "type": "other",
+      "direction": "output",
+      "description": "Second OUT1 power pin; connect together with pin 6."
     },
     {
       "id": "8",
-      "name": "FS'",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin FS'"
+      "name": "DNC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Manufacturing test pin; leave open or connect to ground as the datasheet permits."
     },
     {
       "id": "9",
-      "name": "NC",
-      "type": "nc",
+      "name": "PGND",
+      "type": "ground",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "High-current power ground connection."
     },
     {
       "id": "10",
-      "name": "AGND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin AGND"
+      "name": "PGND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "High-current power ground connection."
     },
     {
       "id": "11",
       "name": "PGND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin PGND"
+      "type": "ground",
+      "direction": "passive",
+      "description": "High-current power ground connection."
     },
     {
       "id": "12",
-      "name": "OUT1",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin OUT1"
+      "name": "PGND",
+      "type": "ground",
+      "direction": "passive",
+      "description": "High-current power ground connection."
     },
     {
       "id": "13",
-      "name": "V+",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin V+"
+      "name": "D2",
+      "type": "digital",
+      "direction": "input",
+      "description": "Active-low disable input; low puts both outputs in high impedance."
     },
     {
       "id": "14",
       "name": "OUT2",
-      "type": "digital",
+      "type": "other",
       "direction": "output",
-      "description": "Pin OUT2"
+      "description": "H-bridge output 2; connect together with pin 15."
     },
     {
       "id": "15",
-      "name": "PGND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin PGND"
+      "name": "OUT2",
+      "type": "other",
+      "direction": "output",
+      "description": "Second OUT2 power pin; connect together with pin 14."
     },
     {
       "id": "16",
-      "name": "PGND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin PGND"
-    },
-    {
-      "id": "17",
-      "name": "OUT2",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin OUT2"
-    },
-    {
-      "id": "18",
       "name": "V+",
       "type": "power",
       "direction": "power-in",
-      "description": "Pin V+"
+      "description": "Third positive motor and bridge supply connection."
+    },
+    {
+      "id": "17",
+      "name": "CCP",
+      "type": "other",
+      "direction": "passive",
+      "description": "Charge-pump filter-capacitor connection; capacitor goes to PGND."
+    },
+    {
+      "id": "18",
+      "name": "D1",
+      "type": "digital",
+      "direction": "input",
+      "description": "Active-high disable input; high puts both outputs in high impedance."
     },
     {
       "id": "19",
-      "name": "OUT1",
+      "name": "IN2",
       "type": "digital",
-      "direction": "output",
-      "description": "Pin OUT1"
+      "direction": "input",
+      "description": "Logic input controlling H-bridge output OUT2."
     },
     {
       "id": "20",
-      "name": "PGND",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin PGND"
+      "name": "DNC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "Manufacturing test pin; leave open or connect to ground as the datasheet permits."
     }
   ],
   "layout": {

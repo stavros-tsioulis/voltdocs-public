@@ -4,115 +4,115 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Input to the internal high-voltage regulator; use within the 9–250 V range subject to regulator dissipation."
     },
     {
       "id": "2",
-      "name": "Pin 2",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "name": "VDD",
+      "type": "power",
+      "direction": "output",
+      "description": "Internally regulated supply, about 7.75 V typical; bypass to GND with at least 0.1 µF low-ESR capacitance."
     },
     {
       "id": "3",
-      "name": "Pin 3",
+      "name": "GATE",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "direction": "output",
+      "description": "External N-channel MOSFET gate drive; rated 0.2 A source and 0.4 A sink."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Return for the input and control circuits."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "CS",
+      "type": "analog",
+      "direction": "input",
+      "description": "External MOSFET drain-current sense input with leading-edge blanking."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "SC",
+      "type": "analog",
+      "direction": "input",
+      "description": "Slope-compensation programming node; resistor to GND in constant-frequency designs."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "RT",
+      "type": "analog",
+      "direction": "input",
+      "description": "Frequency or off-time set pin; resistor to GND for constant frequency or to GATE for constant off-time."
     },
     {
       "id": "8",
-      "name": "Pin 8",
+      "name": "SYNC",
       "type": "digital",
       "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "description": "Oscillator synchronization input/output for multiple controllers or an external clock."
     },
     {
       "id": "9",
-      "name": "Pin 9",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 9"
+      "name": "CLIM",
+      "type": "analog",
+      "direction": "input",
+      "description": "Programmable input-current-limit threshold, usually set by a divider from REF."
     },
     {
       "id": "10",
-      "name": "Pin 10",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 10"
+      "name": "REF",
+      "type": "power",
+      "direction": "output",
+      "description": "Precision 1.25 V reference output; bypass to GND with 10 nF to 0.22 µF."
     },
     {
       "id": "11",
-      "name": "Pin 11",
+      "name": "FAULT",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 11"
+      "direction": "output",
+      "description": "Fault output pulled low on output short circuit or overvoltage."
     },
     {
       "id": "12",
-      "name": "Pin 12",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 12"
+      "name": "OVP",
+      "type": "analog",
+      "direction": "input",
+      "description": "Output overvoltage sense; above 1.25 V disables GATE and pulls FAULT low."
     },
     {
       "id": "13",
-      "name": "Pin 13",
+      "name": "PWMD",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 13"
+      "direction": "input",
+      "description": "PWM dimming enable: high permits switching; low or floating disables switching."
     },
     {
       "id": "14",
-      "name": "Pin 14",
-      "type": "digital",
+      "name": "COMP",
+      "type": "analog",
       "direction": "bidirectional",
-      "description": "Generic Pin 14"
+      "description": "Current-control error-amplifier compensation node; connect network to GND."
     },
     {
       "id": "15",
-      "name": "Pin 15",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 15"
+      "name": "IREF",
+      "type": "analog",
+      "direction": "input",
+      "description": "Output-current reference input; set with a divider from REF or a controlled analog voltage."
     },
     {
       "id": "16",
-      "name": "Pin 16",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 16"
+      "name": "FDBK",
+      "type": "analog",
+      "direction": "input",
+      "description": "LED output-current feedback sense input from the external current-sense resistor."
     }
   ],
   "layout": {
@@ -138,6 +138,7 @@
         "10",
         "9"
       ]
-    }
+    },
+    "label": "HV9911 SOIC-16"
   }
 }

@@ -1,13 +1,29 @@
 id: actuators.motors.nema-14-stepper
 revision: "1.0.0"
-title: "NEMA 14 stepper (14HS series)"
+title: "NEMA 14 Stepper — 14HS Bipolar Family"
 category: actuators/motors
-status: draft
-summary: "Smaller-frame stepper used in compact 3D-printer extruders and small CNC axes."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "35 × 35 mm stepper frame family; StepperOnline 14HS17-0504S is a four-wire 1.8° example rated 0.5 A per phase and 23 N·cm holding torque."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: "Multiple; StepperOnline example"
+  representative_part: 14HS17-0504S
+  device_type: bipolar hybrid stepper motor family
+  frame_width_mm: 35
+  frame_height_mm: 35
+  example_phase_current_a: 0.5
+  example_holding_torque_ncm: 23
+  example_full_step_angle_deg: 1.8
+highlights:
+  - frame_width_mm
+  - example_phase_current_a
+  - example_holding_torque_ncm
 body: index.md
 pinouts:
   - id: ic
+    title: Logical bipolar phase connections
     path: pinouts/ic.json
+assets:
+  - id: manufacturer_example
+    kind: datasheet
+    location: { type: external, url: "https://www.omc-stepperonline.com/nema-14-bipolar-1-8deg-23ncm-32-6oz-in-0-5a-7-5v-35x35x42mm-4-wires-14hs17-0504s" }

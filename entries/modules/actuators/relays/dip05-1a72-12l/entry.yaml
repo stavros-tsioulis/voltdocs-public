@@ -1,13 +1,33 @@
 id: actuators.relays.dip05-1a72-12l
 revision: "1.0.0"
-title: "DIP05-1A72-12L"
+title: "Standex DIP05-1A72-12L — 5 V Reed Relay"
 category: actuators/relays
-status: draft
-summary: "Very common DIP-package reed relay for fast, low-power signal switching; represents reed-relay niche (HE721A0500, PRMA1A05, MK16-1A66-12)."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Standex low-profile DIP reed relay with a 5 V, 500 Ω coil and one normally open contact; switching limits are 10 W, 200 V, and 0.5 A."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Standex Electronics
+  part_number: DIP05-1A72-12L
+  device_type: SPST normally open reed relay
+  coil_voltage_v_nominal: 5
+  coil_resistance_ohm_typ: 500
+  coil_current_ma_nominal: 10
+  switching_power_w_max: 10
+  switching_voltage_v_max: 200
+  switching_current_a_max: 0.5
+  carry_current_a_max: 1.0
+  physical_pin_count: 8
+highlights:
+  - coil_voltage_v_nominal
+  - switching_power_w_max
+  - switching_current_a_max
+  - physical_pin_count
 body: index.md
 pinouts:
   - id: ic
+    title: Pinout 12, top view
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://standexdetect.com/wp-content/uploads/sites/2/2025/09/datasheet-reed-relay-series-dip.pdf" }

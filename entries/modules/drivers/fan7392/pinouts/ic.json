@@ -4,101 +4,101 @@
   "pins": [
     {
       "id": "1",
-      "name": "HIN",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin HIN"
-    },
-    {
-      "id": "2",
-      "name": "LIN",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin LIN"
-    },
-    {
-      "id": "3",
-      "name": "VSS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VSS"
-    },
-    {
-      "id": "4",
-      "name": "DT",
-      "type": "digital",
-      "direction": "input",
-      "description": "Pin DT"
-    },
-    {
-      "id": "5",
-      "name": "COM",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin COM"
-    },
-    {
-      "id": "6",
       "name": "LO",
       "type": "digital",
       "direction": "output",
-      "description": "Pin LO"
+      "description": "Low-side gate-drive output, referenced to COM."
+    },
+    {
+      "id": "2",
+      "name": "COM",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Low-side gate-driver return and reference for VCC and LO."
+    },
+    {
+      "id": "3",
+      "name": "VCC",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Low-side gate-driver supply voltage, referenced to COM."
+    },
+    {
+      "id": "4",
+      "name": "NC",
+      "type": "nc",
+      "direction": "passive",
+      "description": "No internal connection; leave unconnected."
+    },
+    {
+      "id": "5",
+      "name": "VS",
+      "type": "other",
+      "direction": "passive",
+      "description": "High-side floating-supply return; connect to the half-bridge switch node."
+    },
+    {
+      "id": "6",
+      "name": "VB",
+      "type": "power",
+      "direction": "power-in",
+      "description": "High-side floating supply; connect the bootstrap capacitor between VB and VS."
     },
     {
       "id": "7",
-      "name": "VDD",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VDD"
+      "name": "HO",
+      "type": "digital",
+      "direction": "output",
+      "description": "High-side gate-drive output, referenced to VS."
     },
     {
       "id": "8",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection; leave unconnected."
     },
     {
       "id": "9",
-      "name": "NC",
-      "type": "nc",
-      "direction": "passive",
-      "description": "Pin NC"
+      "name": "VDD",
+      "type": "power",
+      "direction": "power-in",
+      "description": "Logic supply voltage, referenced to VSS."
     },
     {
       "id": "10",
-      "name": "NC",
-      "type": "nc",
-      "direction": "passive",
-      "description": "Pin NC"
+      "name": "HIN",
+      "type": "digital",
+      "direction": "input",
+      "description": "High-side logic input; controls HO when the driver is enabled."
     },
     {
       "id": "11",
-      "name": "VS",
-      "type": "power",
-      "direction": "power-in",
-      "description": "Pin VS"
+      "name": "SD",
+      "type": "digital",
+      "direction": "input",
+      "description": "Shutdown logic input; high disables both gate outputs."
     },
     {
       "id": "12",
-      "name": "VB",
+      "name": "LIN",
       "type": "digital",
       "direction": "input",
-      "description": "Pin VB"
+      "description": "Low-side logic input; controls LO when the driver is enabled."
     },
     {
       "id": "13",
-      "name": "HO",
-      "type": "digital",
-      "direction": "output",
-      "description": "Pin HO"
+      "name": "VSS",
+      "type": "ground",
+      "direction": "passive",
+      "description": "Logic-supply ground reference."
     },
     {
       "id": "14",
       "name": "NC",
       "type": "nc",
       "direction": "passive",
-      "description": "Pin NC"
+      "description": "No internal connection; leave unconnected."
     }
   ],
   "layout": {

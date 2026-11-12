@@ -4,59 +4,73 @@
   "pins": [
     {
       "id": "1",
-      "name": "Pin 1",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 1"
+      "name": "RT",
+      "type": "analog",
+      "direction": "input",
+      "description": "Timing resistor input; a resistor to ground programs the oscillator from 300 kHz to 2 MHz."
     },
     {
       "id": "2",
-      "name": "Pin 2",
+      "name": "MODE/SYNC",
       "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 2"
+      "direction": "input",
+      "description": "High selects Burst Mode, low selects fixed-frequency operation, or apply a clock for synchronization."
     },
     {
       "id": "3",
-      "name": "Pin 3",
-      "type": "digital",
+      "name": "SW1",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 3"
+      "description": "First switch node; connect one end of the inductor here."
     },
     {
       "id": "4",
-      "name": "Pin 4",
-      "type": "digital",
+      "name": "SW2",
+      "type": "power",
       "direction": "bidirectional",
-      "description": "Generic Pin 4"
+      "description": "Second switch node; connect the other end of the inductor here."
     },
     {
       "id": "5",
-      "name": "Pin 5",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 5"
+      "name": "GND",
+      "type": "ground",
+      "direction": "power-in",
+      "description": "Signal and power ground reference."
     },
     {
       "id": "6",
-      "name": "Pin 6",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 6"
+      "name": "VOUT",
+      "type": "power",
+      "direction": "power-out",
+      "description": "Synchronous-rectifier output; connect the output filter capacitor to ground."
     },
     {
       "id": "7",
-      "name": "Pin 7",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 7"
+      "name": "VIN",
+      "type": "power",
+      "direction": "power-in",
+      "description": "2.5–5.5 V input supply; bypass close to VIN and GND."
     },
     {
       "id": "8",
-      "name": "Pin 8",
-      "type": "digital",
-      "direction": "bidirectional",
-      "description": "Generic Pin 8"
+      "name": "SHDN/SS",
+      "type": "analog",
+      "direction": "input",
+      "description": "Combined shutdown and soft-start control; grounding shuts down the converter."
+    },
+    {
+      "id": "9",
+      "name": "FB",
+      "type": "analog",
+      "direction": "input",
+      "description": "Output feedback divider input; regulates to a nominal 1.22 V."
+    },
+    {
+      "id": "10",
+      "name": "VC",
+      "type": "analog",
+      "direction": "output",
+      "description": "Error-amplifier output; connect the compensation network between VC and FB."
     }
   ],
   "layout": {
@@ -66,13 +80,15 @@
         "1",
         "2",
         "3",
-        "4"
+        "4",
+        "5"
       ],
       "right": [
+        "10",
+        "9",
         "8",
         "7",
-        "6",
-        "5"
+        "6"
       ]
     }
   }

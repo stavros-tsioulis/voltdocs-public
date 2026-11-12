@@ -1,13 +1,23 @@
 id: interface.connectors.kf350-kf396-terminal-block
 revision: "1.0.0"
-title: "KF350 / KF396 terminal block"
+title: "KF350 3.50 mm / KF396 3.96 mm Terminal Blocks"
 category: interface/connectors
-status: draft
-summary: "Extremely common low-cost pluggable screw terminal used on hobby power-supply and motor-driver boards."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Compact screw-clamp PCB terminal-block variants with distinct 3.50 mm and 3.96 mm pitches; pole count, ratings, and footprint follow the ordered part."
+updatedAt: "2026-11-10"
+fields:
+  family: KF350 and KF396
+  kf350_pitch_mm: 3.5
+  kf396_pitch_mm: 3.96
+  termination: screw-clamp wire to PCB
+  signal_assignment: application-dependent
+highlights:
+  - family
+  - kf350_pitch_mm
+  - kf396_pitch_mm
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+pinouts: []
+assets:
+  - id: manufacturer_data
+    kind: datasheet
+    location: { type: external, url: "https://www.kefaelectronic.com/products/Screw-Terminal-Block.html" }

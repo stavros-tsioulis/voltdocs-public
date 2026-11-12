@@ -1,0 +1,29 @@
+id: optoelectronics.leds.c503b-ran-ca0b0aa1
+revision: "1.0.0"
+title: "Cree LED C503B-RAN-CA0B0AA1 — 5 mm Red LED"
+category: optoelectronics/leds
+status: published
+summary: "Cree LED 5 mm red through-hole lamp with a 15° beam, no lead standoff, and 12,000–23,500 mcd order-code intensity range at 20 mA. Requires current limiting."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Cree LED
+  part_number: C503B-RAN-CA0B0AA1
+  led_color: red
+  package: 5 mm through-hole, no standoff
+  viewing_angle_deg: 15
+  luminous_intensity_min_mcd: 12000
+  luminous_intensity_max_mcd: 23500
+  typical_dominant_wavelength_nm: 624
+highlights:
+  - led_color
+  - package
+  - viewing_angle_deg
+body: index.md
+pinouts:
+  - id: ic
+    title: Anode and cathode
+    path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://assets.cree-led.com/a/ds/h/HB-C503B-RAS-RAN-AAS-AAN-RBS-RBN-ABS-ABN-RCS-RCN-ACS-ACN.pdf" }

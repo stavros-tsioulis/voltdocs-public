@@ -1,13 +1,25 @@
 id: passives.fuses.pico-fuse-251
 revision: "1.0.0"
-title: "Pico fuse 251 series"
+title: "Littelfuse 251 PICO II Very Fast-Acting Fuse"
 category: passives/fuses
-status: draft
-summary: "Very small axial pico fuse widely used inside consumer electronics and chargers; represents the Nano2 SMD fuse (0451.500MRL)."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Littelfuse 251-series axial-leaded PICO II very fast-acting fuses for secondary circuit protection, with current ratings from 0.062 to 15 A; voltage and interrupting ratings depend on the selected value."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Littelfuse
+  series: 251 PICO II
+  device_type: very fast-acting axial fuse
+  current_range_a: 0.062 to 15
+  package: subminiature axial leaded
+highlights:
+  - current_range_a
+  - package
 body: index.md
 pinouts:
   - id: ic
+    title: Nonpolarized axial leads
     path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://www.littelfuse.com/assetdocs/fuse-251-datasheet?assetguid=f47a0bb7-8ede-4679-9646-7114c3787688" }

@@ -1,13 +1,25 @@
 id: passives.inductors.t50-2
 revision: "1.0.0"
-title: "T50-2"
+title: "Micrometals T50-2 — Mix-2 Iron-Powder Toroid"
 category: passives/inductors
-status: draft
-summary: "Very common core in QRP low-pass filter and matching-network homebrew builds for HF."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Unwound Mix-2 iron-powder toroid with 12.70 mm nominal outside diameter and 4.9 nH/turn² nominal inductance factor; the finished winding sets inductance and ratings."
+updatedAt: "2026-11-10"
+fields:
+  manufacturer: Micrometals
+  part_number: "T50-2"
+  core_type: Mix-2 iron-powder toroid
+  outer_diameter_mm_nominal_bare: 12.70
+  inner_diameter_mm_nominal_bare: 7.70
+  height_mm_nominal_bare: 4.83
+  inductance_factor_nh_per_turn_squared_nominal: 4.9
+  inductance_factor_tolerance_percent: 5
+highlights:
+  - outer_diameter_mm_nominal_bare
+  - inner_diameter_mm_nominal_bare
+  - inductance_factor_nh_per_turn_squared_nominal
 body: index.md
-pinouts:
-  - id: ic
-    path: pinouts/ic.json
+assets:
+  - id: datasheet
+    kind: datasheet
+    location: { type: external, url: "https://datasheets.micrometals.com/T50-2-DataSheet.pdf" }

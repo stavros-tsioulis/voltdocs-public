@@ -16,29 +16,31 @@ Drawing an ultra-low quiescent current of just **$5.5\ \mu\text{A}$**, the ME210
 | **Efficiency** | Up to $85\%$ typical |
 | **Package** | SOT-23-3 / SOT-89-3 / TO-92 |
 
-## Pinout (SOT-23-3 Package)
+## Pinout (ME2108Axx SOT-23-3, top view)
 
 ```
-             ┌───┴───┐
-       VSS  1│ 1   3 │ LX (Inductor Switch Node)
-       OUT  2│       │
-             └───────┘
+        ┌───────────┐
+  VSS ──│ 1       3 │── VOUT
+   LX ──│ 2         │
+        └───────────┘
 ```
 
-| Pin | Name | Type | Description |
-|---|---|---|---|
-| 1 | `VSS` | Power | Ground Reference (0 V) |
-| 2 | `OUT` | Power / Sense | Fixed Voltage Output (3.3V DC) & Internal Feedback Sense Pin |
-| 3 | `LX` | Output | Internal N-MOSFET Drain Switch Node (Connect to Inductor & Schottky Diode) |
+| Pin | Name | Function |
+|---|---|---|
+| 1 | `VSS` | Ground reference |
+| 2 | `LX` | Internal switch node; connect to the inductor and Schottky diode |
+| 3 | `VOUT` | Output-voltage monitor and internal IC supply; connect to the regulated output |
+
+The **SOT-89-3** package has a different assignment: pin 1 is `VSS`, pin 2 is `VOUT`, and pin 3 is `LX`. Verify the package before wiring; the JSON pinout above is for SOT-23-3.
 
 ## Standard Single-Cell Battery Boost Circuit
 
 ```
-  Single AA Battery (+1.5V DC) ───[ Inductor 22µH to 47µH ]───┬─── [Pin 3: LX]
+  Single AA Battery (+1.5V DC) ───[ Inductor 22µH to 47µH ]───┬─── [Pin 2: LX]
                                                                │
                                                        [Schottky Diode 1N5819]
                                                                │
-  Regulated Output (+3.3V DC) ◄────────────────────────────────┼─── [Pin 2: OUT]
+  Regulated Output (+3.3V DC) ◄────────────────────────────────┼─── [Pin 3: VOUT]
                                                                │
                                                       [10µF Capacitor to VSS]
 ```
@@ -47,7 +49,3 @@ Drawing an ultra-low quiescent current of just **$5.5\ \mu\text{A}$**, the ME210
 
 - **Attempting to draw high currents ($> 150\text{mA}$) from a 0.9V input:** Single 1.5V AA batteries can supply up to $100\text{ mA} \dots 150\text{ mA}$ at 3.3V. Attempting to draw higher currents collapses the input battery voltage below the $0.9\text{V}$ cutoff.
 - **Using slow silicon diodes instead of Schottky:** The PFM switching frequency ($180\text{ kHz}$) requires a low-forward-voltage Schottky diode (such as **1N5819** or **SS14**).
-
-## Notes
-
-- **ME2108 vs HT7733:** ME2108A33 and HT7733A are pin-compatible 3.3V PFM boost regulators designed for single-cell battery applications.

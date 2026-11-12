@@ -1,13 +1,27 @@
 id: interface.connectors.usb-type-a-receptacle
 revision: "1.0.0"
-title: "USB Type-A receptacle"
+title: "USB 2.0 Standard-A Receptacle"
 category: interface/connectors
-status: draft
-summary: "Ubiquitous rectangular host-side USB connector found on computers, chargers, and hobby dev boards."
-updatedAt: "2026-10-05"
-fields: {}
-highlights: []
+status: published
+summary: "Four-contact USB 2.0 Standard-A host/downstream connector with VBUS, D−, D+, and GND; shell and footprint vary by part."
+updatedAt: "2026-11-10"
+fields:
+  standard: USB 2.0
+  connector_type: Standard-A receptacle
+  interface_contact_count: 4
+  typical_port_role: host/downstream
+  bus_power_v_nominal: 5
+  mounting: manufacturer-dependent
+highlights:
+  - connector_type
+  - interface_contact_count
+  - bus_power_v_nominal
 body: index.md
 pinouts:
   - id: ic
+    title: Four USB interface contacts
     path: pinouts/ic.json
+assets:
+  - id: usb_2_specification
+    kind: datasheet
+    location: { type: external, url: "https://www.usb.org/document-library/usb-20-specification" }
