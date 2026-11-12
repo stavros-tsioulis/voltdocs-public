@@ -40,7 +40,7 @@ assets:
     kind: image
     title: BMP280 breakout module
     mimeType: image/webp
-    location: { type: external, url: https://cdn-m.voltdocs.dev/voltdocs/BMP280.256.webp }
+    location: { type: external, url: https://cdn.voltdocs.dev/voltdocs/BMP280.256.webp }
   - id: datasheet
     kind: datasheet
     location: { type: external, url: "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp280-ds001.pdf" }

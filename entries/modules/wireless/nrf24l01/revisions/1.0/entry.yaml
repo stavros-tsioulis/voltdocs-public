@@ -32,7 +32,7 @@ assets:
     kind: image
     title: nRF24L01 breakout module
     mimeType: image/webp
-    location: { type: external, url: https://cdn-m.voltdocs.dev/voltdocs/nRF24L01.256.webp }
+    location: { type: external, url: https://cdn.voltdocs.dev/voltdocs/nRF24L01.256.webp }
   - id: datasheet
     kind: datasheet
     location: { type: external, url: "https://sparkfun.com/datasheets/Components/SMD/nRF24L01_rev1_1.pdf" }

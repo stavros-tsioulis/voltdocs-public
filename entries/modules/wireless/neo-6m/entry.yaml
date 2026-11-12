@@ -43,7 +43,7 @@ assets:
     kind: image
     title: NEO-6M GPS module with ceramic patch antenna
     mimeType: image/webp
-    location: { type: external, url: https://cdn-m.voltdocs.dev/voltdocs/NEO-6M.256.webp }
+    location: { type: external, url: https://cdn.voltdocs.dev/voltdocs/NEO-6M.256.webp }
   - id: datasheet
     kind: datasheet
     location: { type: external, url: "https://content.u-blox.com/sites/default/files/heads/NEO-6_DataSheet_%28GPS.G6-HW-09005%29.pdf" }

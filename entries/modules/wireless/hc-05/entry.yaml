@@ -40,7 +40,7 @@ assets:
     kind: image
     title: HC-05 breakout module
     mimeType: image/webp
-    location: { type: external, url: https://cdn-m.voltdocs.dev/voltdocs/HC-05.256.webp }
+    location: { type: external, url: https://cdn.voltdocs.dev/voltdocs/HC-05.256.webp }
   - id: datasheet
     kind: datasheet
     location: { type: external, url: "https://components101.com/sites/default/files/component_datasheet/HC-05%20Datasheet.pdf" }

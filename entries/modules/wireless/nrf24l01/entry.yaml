@@ -41,7 +41,7 @@ assets:
     kind: image
     title: nRF24L01 breakout module
     mimeType: image/webp
-    location: { type: external, url: https://cdn-m.voltdocs.dev/voltdocs/nRF24L01.256.webp }
+    location: { type: external, url: https://cdn.voltdocs.dev/voltdocs/nRF24L01.256.webp }
   - id: datasheet
     kind: datasheet
     location: { type: external, url: "https://infocenter.nordicsemi.com/pdf/nRF24L01P_PS_v1.0.pdf" }

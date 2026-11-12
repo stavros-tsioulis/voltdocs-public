@@ -42,7 +42,7 @@ assets:
     kind: image
     title: WS2812B breakout module
     mimeType: image/webp
-    location: { type: external, url: https://cdn-m.voltdocs.dev/voltdocs/WS2812B.256.webp }
+    location: { type: external, url: https://cdn.voltdocs.dev/voltdocs/WS2812B.256.webp }
   - id: datasheet
     kind: datasheet
     location: { type: external, url: "https://www.worldsemi.com/uploads/soft/20211210/WS2812B-V5_EN.pdf" }

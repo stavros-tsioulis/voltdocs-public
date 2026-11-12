@@ -39,7 +39,7 @@ assets:
     kind: image
     title: BH1750 breakout module
     mimeType: image/webp
-    location: { type: external, url: https://cdn-m.voltdocs.dev/voltdocs/BH1750FVI.256.webp }
+    location: { type: external, url: https://cdn.voltdocs.dev/voltdocs/BH1750FVI.256.webp }
   - id: datasheet
     kind: datasheet
     location: { type: external, url: "https://farnell.com/datasheets/3162624.pdf" }
