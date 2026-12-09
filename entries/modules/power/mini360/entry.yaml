@@ -1,0 +1,27 @@
+id: power.buck.mini360
+revision: "1.0"
+title: Mini360 — Adjustable DC-DC Buck Converter Module
+category: power/buck
+tags: [mini360, mini-360, mp2307dn, buck, step-down, regulator, power, module]
+status: published
+summary: >-
+  Compact adjustable step-down board with four power pads and a trim potentiometer.
+  Common versions use the MP2307DN synchronous buck regulator.
+updatedAt: "2026-12-09"
+fields:
+  regulator_type: Adjustable synchronous buck module
+  controller: MP2307DN on common versions
+  adjustment: Onboard trim potentiometer
+  interfaces: [DC input, DC output]
+highlights: [regulator_type, controller, adjustment]
+body: index.md
+references:
+  - targetId: power.buck.mp2307
+    relation: see-also
+assets:
+  - id: mp2307-controller-datasheet
+    kind: reference
+    title: MPS MP2307 controller datasheet
+    location:
+      type: external
+      url: "https://www.monolithicpower.com/en/documentview/productdocument/index/doc_url/L2RhdGFzaGVldC9NUDIzMDdfUjEuMS5wZGY="
