@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DRV8801 — 带电流检测的单有刷直流电机驱动器
+summary: >-
+  德州仪器单全桥有刷直流电机驱动 IC，8V 至 38V 下最高 2.8A 峰值（1.5A RMS），
+  具有 PHASE/ENABLE 和 MODE 控制、比例电流检测输出（VPROPI）、制动模式和低功耗睡眠状态。

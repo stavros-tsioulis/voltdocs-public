@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM337 — 三端可调负电压稳压器
+summary: >-
+  德州仪器 1.5A 三端可调负线性电压稳压器，提供 -1.25V 至 -37V DC 输出，
+  与 LM317 互补，用于双分裂电源。

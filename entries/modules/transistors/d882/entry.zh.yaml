@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: D882（2SD882）— 30V 3A 低饱和中功率 NPN BJT（TO-126）
+summary: >-
+  NEC / Toshiba / UTC 30V 3A 中功率 NPN BJT，TO-126 封装，具有极低的 0.3V
+  VCE(sat) 饱和电压，广泛用于亚洲音频放大器套件、功率逆变器和电机驱动。

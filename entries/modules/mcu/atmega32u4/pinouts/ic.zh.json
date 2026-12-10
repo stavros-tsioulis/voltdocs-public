@@ -1,0 +1,136 @@
+{
+  "pins": {
+    "1": {
+      "description": "GPIO 端口 PE6。外部中断 6 / 模拟比较器输入。"
+    },
+    "2": {
+      "description": "USB 焊盘稳压器输入电源。"
+    },
+    "3": {
+      "description": "USB 全速数据 D−；使用 22 Ω 串联电阻。"
+    },
+    "4": {
+      "description": "USB 全速数据 D+；使用 22 Ω 串联电阻。"
+    },
+    "5": {
+      "description": "USB 焊盘地。"
+    },
+    "6": {
+      "description": "USB 稳压器输出；将 1 µF 电容连接到地。"
+    },
+    "7": {
+      "description": "USB VBUS 监视输入。"
+    },
+    "8": {
+      "description": "GPIO 端口 PB0。SPI 从机选择。"
+    },
+    "9": {
+      "description": "GPIO 端口 PB1。SPI 时钟。"
+    },
+    "10": {
+      "description": "GPIO 端口 PB2。SPI MOSI。"
+    },
+    "11": {
+      "description": "GPIO 端口 PB3。SPI MISO。"
+    },
+    "12": {
+      "description": "GPIO 端口 PB7。外设备用功能见数据手册。"
+    },
+    "13": {
+      "description": "低电平有效硬件复位。"
+    },
+    "14": {
+      "description": "数字电源输入。"
+    },
+    "15": {
+      "description": "接地参考。"
+    },
+    "16": {
+      "description": "晶体振荡器输出。"
+    },
+    "17": {
+      "description": "晶体振荡器输入。"
+    },
+    "18": {
+      "description": "GPIO 端口 PD0。I2C/TWI SCL。"
+    },
+    "19": {
+      "description": "GPIO 端口 PD1。I2C/TWI SDA。"
+    },
+    "20": {
+      "description": "GPIO 端口 PD2。USART1 RXD。"
+    },
+    "21": {
+      "description": "GPIO 端口 PD3。USART1 TXD。"
+    },
+    "22": {
+      "description": "GPIO 端口 PD5。外设备用功能见数据手册。"
+    },
+    "23": {
+      "description": "接地参考。"
+    },
+    "24": {
+      "description": "模拟/ADC 电源；经适当滤波连接到 VCC。"
+    },
+    "25": {
+      "description": "GPIO 端口 PD4。ADC8 / 定时器输入。"
+    },
+    "26": {
+      "description": "GPIO 端口 PD6。ADC9 / 定时器输出。"
+    },
+    "27": {
+      "description": "GPIO 端口 PD7。ADC10 / 定时器输出。"
+    },
+    "28": {
+      "description": "GPIO 端口 PB4。ADC11。"
+    },
+    "29": {
+      "description": "GPIO 端口 PB5。ADC12。"
+    },
+    "30": {
+      "description": "GPIO 端口 PB6。ADC13。"
+    },
+    "31": {
+      "description": "GPIO 端口 PC6。外设备用功能见数据手册。"
+    },
+    "32": {
+      "description": "GPIO 端口 PC7。外设备用功能见数据手册。"
+    },
+    "33": {
+      "description": "GPIO 端口 PE2。硬件启动（HWB）输入。"
+    },
+    "34": {
+      "description": "数字电源输入。"
+    },
+    "35": {
+      "description": "接地参考。"
+    },
+    "36": {
+      "description": "GPIO 端口 PF7。外设备用功能见数据手册。"
+    },
+    "37": {
+      "description": "GPIO 端口 PF6。外设备用功能见数据手册。"
+    },
+    "38": {
+      "description": "GPIO 端口 PF5。外设备用功能见数据手册。"
+    },
+    "39": {
+      "description": "GPIO 端口 PF4。外设备用功能见数据手册。"
+    },
+    "40": {
+      "description": "GPIO 端口 PF1。外设备用功能见数据手册。"
+    },
+    "41": {
+      "description": "GPIO 端口 PF0。外设备用功能见数据手册。"
+    },
+    "42": {
+      "description": "ADC 外部基准输入。"
+    },
+    "43": {
+      "description": "接地参考。"
+    },
+    "44": {
+      "description": "模拟/ADC 电源；经适当滤波连接到 VCC。"
+    }
+  }
+}

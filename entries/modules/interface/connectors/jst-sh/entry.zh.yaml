@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: JST SH（1.0 mm）
+summary: 1.0 mm 间距压接线对板系列；四触点变体用于 Qwiic 和 STEMMA QT I2C 线束。
+assets:
+  - id: reference-1
+    title: JST SH 系列数据手册

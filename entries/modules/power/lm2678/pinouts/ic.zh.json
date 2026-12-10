@@ -1,0 +1,11 @@
+{
+  "pins": {
+    "1": { "description": "内部 DMOS 功率开关输出，连接肖特基二极管与电感" },
+    "2": { "description": "未稳压 DC 电源输入（+8.0V 至 +40V DC）" },
+    "3": { "description": "连接到 `SW` 的自举电容引脚（$0.01\\ \\mu\\text{F}$ / 10nF 陶瓷电容）" },
+    "4": { "description": "接地参考（连接到散热片/裸露焊盘）" },
+    "5": { "description": "内部无连接" },
+    "6": { "description": "反馈检测输入（ADJ 版本为 $1.21\\text{V}$ 基准电压）" },
+    "7": { "description": "关断控制输入引脚（低 = 导通，高 = 关断）" }
+  }
+}

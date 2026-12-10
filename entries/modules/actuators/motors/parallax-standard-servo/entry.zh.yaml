@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Parallax 标准舵机（900-00005）
+summary: Parallax 900-00005 标准位置舵机：当前数字修订版，4–6 V 电源，约 180° 行程和 50 Hz 脉冲控制。
+pinouts:
+  - id: ic
+    title: 舵机线缆连接

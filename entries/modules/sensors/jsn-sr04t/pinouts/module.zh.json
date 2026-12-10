@@ -1,0 +1,8 @@
+{
+  "pins": {
+    "1": { "description": "供电输入（+3.0 V 至 +5.5 V DC）" },
+    "2": { "description": "触发脉冲输入（模式 0）/ UART TX 输出（模式 1 和 2）" },
+    "3": { "description": "回波脉冲输出（模式 0）/ UART RX 输入（模式 2）" },
+    "4": { "description": "接地参考（0 V）" }
+  }
+}

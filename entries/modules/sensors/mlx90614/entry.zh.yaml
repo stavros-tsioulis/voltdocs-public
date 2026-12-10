@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MLX90614 — 非接触式红外温度传感器
+summary: >-
+  Melexis 非接触红外温度计 IC，集成热电堆探测器、低噪声放大器、17 位 ADC 和 DSP，
+  可通过 SMBus / I2C 精确测量环境温度与物体温度。

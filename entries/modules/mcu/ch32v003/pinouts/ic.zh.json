@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "共享 SOP-8 I/O 引线：PD6 支持 ADC6 或 USART RX；PA1 支持 ADC1 或振荡器输入。"
+    },
+    "2": {
+      "description": "接地参考和电源回流。"
+    },
+    "3": {
+      "description": "具有 ADC0、振荡器输出或定时器功能的 GPIO。"
+    },
+    "4": {
+      "description": "正 2.7–5.5 V 电源。"
+    },
+    "5": {
+      "description": "具有 I2C SDA 或 SPI NSS 功能的 GPIO。"
+    },
+    "6": {
+      "description": "具有 I2C SCL、USART RTS 或定时器刹车功能的 GPIO。"
+    },
+    "7": {
+      "description": "具有 ADC2、定时器输出或时钟输出的 GPIO。"
+    },
+    "8": {
+      "description": "共享 SOP-8 I/O 引线，具有 SPI 时钟、USART TX、ADC5/7 和 SWIO 调试功能。"
+    }
+  }
+}

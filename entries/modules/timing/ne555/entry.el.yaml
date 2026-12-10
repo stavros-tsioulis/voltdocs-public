@@ -1,0 +1,7 @@
+# Greek translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NE555 — Ολοκληρωμένο χρονιστή ακριβείας
+summary: >-
+  Ο καθιερωμένος χρονιστής ακριβείας της Texas Instruments για ακριβείς καθυστερήσεις
+  ή ταλαντώσεις σε μονοσταθή ή ασταθή λειτουργία, με έξοδο συμβατή με TTL που απορροφά
+  ή παρέχει έως 200 mA.

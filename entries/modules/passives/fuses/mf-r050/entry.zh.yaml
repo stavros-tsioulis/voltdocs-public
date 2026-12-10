@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Bourns MF-R050 — 0.5 A 径向 PPTC
+summary: Bourns 径向引线可复位聚合物 PTC，23 °C 时保持电流 0.50 A、跳闸电流 1.00 A，最大工作电压 60 V DC。
+pinouts:
+  - id: ic
+    title: 两个无极性径向引线

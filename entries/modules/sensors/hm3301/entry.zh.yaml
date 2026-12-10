@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HM3301 — 激光 PM2.5 / PM10 颗粒物传感器
+summary: >-
+  Seeed Studio Grove 激光散射颗粒物传感器，通过 I2C 接口（0x40）持续输出 PM1.0、
+  PM2.5 和 PM10 的实时质量浓度（µg/m³）。

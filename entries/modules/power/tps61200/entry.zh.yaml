@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TPS61200 — 带降压模式的低输入电压同步升压转换器
+summary: >-
+  德州仪器同步升压转换器，启动后可低至 0.3V 输入工作，输入达到输出电压时进入降压模式。

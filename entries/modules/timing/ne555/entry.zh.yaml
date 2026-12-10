@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NE555 — 精密定时器 IC
+summary: >-
+  德州仪器的行业标准精密定时器，可在单稳态或无稳态模式下产生精确延迟或振荡，
+  输出兼容 TTL，可吸收或提供高达 200 mA 的电流。

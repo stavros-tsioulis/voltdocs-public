@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX7221 — 串行接口 8 位 LED 显示驱动芯片，兼容 SPI 并降低 EMI
+summary: >-
+  Maxim Integrated / Analog Devices 紧凑型兼容 SPI/QSPI 的串行输入/输出共阴极显示驱动芯片，段驱动器带压摆率限制以降低 EMI，可将微控制器与最多 8 位 7 段 LED 显示或 8x8 点阵阵列连接。

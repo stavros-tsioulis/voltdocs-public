@@ -1,0 +1,10 @@
+{
+  "pins": {
+    "1": { "description": "地参考（0 V）。" },
+    "2": { "description": "供电输入（+4.5 V 至 +5.5 V DC，供给板载 3.3V 稳压器）。" },
+    "3": { "description": "主机输入从机输出 —— 从 SD 卡到 MCU 的 SPI 数据输出线。" },
+    "4": { "description": "主机输出从机输入 —— 从 MCU 到 SD 卡的 SPI 数据输入线。" },
+    "5": { "description": "串行时钟 —— 由 MCU 驱动的 SPI 时钟信号。" },
+    "6": { "description": "片选 —— 低电平有效的 SPI 从机选择信号。" }
+  }
+}

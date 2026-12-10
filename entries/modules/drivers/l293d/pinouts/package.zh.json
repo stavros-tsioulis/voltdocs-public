@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": { "description": "通道 1 和 2 使能输入（高电平有效）" },
+    "2": { "description": "驱动器 1 输入线" },
+    "3": { "description": "电机输出 1" },
+    "4": { "description": "地参考。" },
+    "5": { "description": "地参考。" },
+    "6": { "description": "电机输出 2" },
+    "7": { "description": "驱动器 2 输入线" },
+    "8": { "description": "电机电源电压输入（+4.5V 至 +36V DC）" },
+    "9": { "description": "通道 3 和 4 使能输入（高电平有效）" },
+    "10": { "description": "驱动器 3 输入线" },
+    "11": { "description": "电机输出 3" },
+    "12": { "description": "地参考。" },
+    "13": { "description": "地参考。" },
+    "14": { "description": "电机输出 4" },
+    "15": { "description": "驱动器 4 输入线" },
+    "16": { "description": "逻辑电源电压输入（+5.0V DC）" }
+  }
+}

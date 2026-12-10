@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LTC3780EG — 大功率同步四开关升降压控制器
+summary: >-
+  Analog Devices 的 LTC3780EG 是一款 SSOP-24 封装的同步四开关升降压控制器，支持 4–36 V 输入、0.8 V 至 30 V 以下的稳压输出，以及 200–400 kHz 可锁相的开关频率。输出电流取决于外部功率级。

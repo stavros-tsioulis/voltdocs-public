@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1N5819 — 40 V、1 A 肖特基整流二极管
+summary: >-
+  轴向肖特基整流器，在数据手册条件下额定 40 V 峰值重复反向电压
+  和 1 A 平均整流正向电流。

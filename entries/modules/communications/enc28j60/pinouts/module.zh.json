@@ -1,0 +1,14 @@
+{
+  "pins": {
+    "1": { "description": "模块电源输入（+3.3V 至 +5V DC）" },
+    "2": { "description": "接地参考（0V）" },
+    "3": { "description": "低电平有效 SPI 片选输入" },
+    "4": { "description": "SPI 串行时钟输入" },
+    "5": { "description": "SPI 串行数据输入（MOSI）" },
+    "6": { "description": "SPI 串行数据输出（MISO）" },
+    "7": { "description": "Wake-On-LAN 信号输出" },
+    "8": { "description": "低电平有效中断输出" },
+    "9": { "description": "低电平有效复位输入" },
+    "10": { "description": "可编程时钟输出引脚" }
+  }
+}

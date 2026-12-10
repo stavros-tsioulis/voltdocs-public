@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PESD5V0S1BA — 5 V 双向 ESD 二极管
+summary: >-
+  Nexperia SOD323 单信号线保护二极管，最大反向耐压 5 V，
+  8/20 µs 浪涌峰值电流 12 A。

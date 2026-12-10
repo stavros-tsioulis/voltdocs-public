@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DC 筒形插座 5.5×2.5 mm
+summary: 两导体 DC 同轴电源插座格式，外筒 5.5 mm，中心触点 2.5 mm；某些型号增加开关触点。
+assets:
+  - id: reference
+    title: 制造商应用参考

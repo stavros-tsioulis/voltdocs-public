@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC240 — 八路反相缓冲器 / 线驱动器（三态输出）
+summary: >-
+  高速 CMOS 八路反相缓冲器 / 线驱动器 IC，具有三态输出和双低电平有效输出使能（1OE、2OE），
+  20 引脚 DIP 封装，广泛用于存储器地址/数据线驱动和总线缓冲。

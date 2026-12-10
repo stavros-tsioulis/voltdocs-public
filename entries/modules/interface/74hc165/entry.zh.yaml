@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC165 — 8 位并行输入 / 串行输出移位寄存器
+summary: >-
+  高速 CMOS IC，包含 8 位并行加载移位寄存器，
+  仅用 3 根 SPI/GPIO 线即可将最多 8 个数字输入或按键读入微控制器。

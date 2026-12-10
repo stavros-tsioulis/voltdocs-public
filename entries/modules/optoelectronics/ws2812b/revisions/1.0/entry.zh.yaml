@@ -1,0 +1,9 @@
+# Chinese translation of revision 1.0. Translated independently of the
+# current revision: a revision without its own translation stays in English.
+title: WS2812B — 智能控制集成 LED 光源（v1.0）
+summary: >-
+  原始 WS2812B 硅片修订版。需要 50 µs 复位脉冲和每通道 20 mA 驱动电流；
+  不具备反接电源保护。
+assets:
+  - id: photo
+    title: WS2812B 转接模块

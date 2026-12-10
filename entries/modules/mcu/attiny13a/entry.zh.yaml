@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ATtiny13A — 具有 1KB Flash 的超低成本 8 位 AVR 微控制器（DIP-8）
+summary: >-
+  Microchip（Atmel）超紧凑 8 位 AVR RISC 微控制器，采用 8 引脚 DIP 封装，
+  具备 1KB Flash、64B SRAM、64B EEPROM、4 通道 10 位 ADC 与双 PWM 通道，
+  广泛用于手电筒驱动和极简闪烁电路。

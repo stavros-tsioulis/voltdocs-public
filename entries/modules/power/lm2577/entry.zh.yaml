@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM2577 — 3A 升压（Boost）电压稳压器
+summary: >-
+  德州仪器 3A SIMPLE SWITCHER 升压（boost）电压稳压器 IC，
+  集成 65V NPN 功率开关、52kHz 振荡器和 1.23V 反馈参考。

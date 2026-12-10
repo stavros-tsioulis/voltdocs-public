@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TDK MPZ1608S101ATAH0 — 100 Ω 铁氧体磁珠
+summary: TDK MPZ1608S101A 系列 0603 电源线铁氧体磁珠，规格为 100 MHz 时 100 Ω ±25%、额定电流 3 A、最大直流电阻 0.030 Ω。
+pinouts:
+  - id: ic
+    title: 无极性铁氧体磁珠

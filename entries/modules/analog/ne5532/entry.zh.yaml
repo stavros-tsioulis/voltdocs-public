@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NE5532 — 低噪声双运算放大器
+summary: >-
+  Texas Instruments 标志性双路高性能运算放大器，具有超低输入噪声电压（5 nV/√Hz）、
+  10 MHz 单位增益带宽和高输出驱动能力，用于专业音频前置放大器和调音台。

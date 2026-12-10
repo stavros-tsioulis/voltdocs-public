@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "电源输入（+3.3V 至 +5.0V DC）。"
+    },
+    "2": {
+      "description": "地参考（0V）。"
+    },
+    "3": {
+      "description": "稳压 3.3V 电源输出引脚。"
+    },
+    "4": {
+      "description": "SPI 主机输入从机输出引脚。"
+    },
+    "5": {
+      "description": "SPI 主机输出从机输入引脚。"
+    },
+    "6": {
+      "description": "低电平有效 SPI 片选引脚。"
+    },
+    "7": {
+      "description": "SPI 串行时钟输入。"
+    },
+    "8": {
+      "description": "低电平有效数据就绪中断输出。"
+    }
+  }
+}

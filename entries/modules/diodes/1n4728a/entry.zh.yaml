@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1N4728A — 3.3 V、1000 mW 齐纳二极管
+summary: >-
+  3.3 V 标称轴向齐纳二极管，76 mA 测试电流下 3.135–3.465 V，
+  规定热条件下 1000 mW。

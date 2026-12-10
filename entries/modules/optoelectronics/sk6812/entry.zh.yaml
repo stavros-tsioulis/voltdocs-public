@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SK6812 — 智能集成控制 RGB / RGBW LED 光源
+summary: >-
+  Opsco Optoelectronics 智能独立可寻址 5050 SMD LED，集成控制驱动器，
+  支持 24 位 RGB 或 32 位 RGBW 颜色通道、兼容 WS2812B 的 800 kbps 单线 NRZ
+  时序，并具备内置信号整形功能。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: FQP30N06L — 60V 32A 逻辑电平 N 沟道功率 MOSFET（TO-220）
+summary: >-
+  onsemi / Fairchild 60V 32A N 沟道逻辑电平 QFET 功率 MOSFET，TO-220 封装，
+  导通电阻低至 35mΩ，面向电机控制和功率开关中的 3.3V 与 5V 微控制器栅极直驱。

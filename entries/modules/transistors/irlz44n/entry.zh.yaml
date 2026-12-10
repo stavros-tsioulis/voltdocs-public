@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IRLZ44N — 逻辑电平 N 沟道功率 MOSFET（55V，47A）
+summary: >-
+  Infineon / IR 的 TO-220 逻辑电平 N 沟道功率 MOSFET，具有超低 VGS(th)（1.0V 至 2.0V），
+  可直接由 3.3V 和 5V 单片机 GPIO 引脚实现完整的 55V/47A 开关。

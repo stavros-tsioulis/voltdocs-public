@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IMX477 — 1230 万像素背照式 CMOS 图像传感器（Raspberry Pi HQ Camera）
+summary: >-
+  Sony 1/2.3" 1230 万像素背照式堆叠 CMOS 图像传感器，像素尺寸 1.55 µm，
+  具有 2 通道 MIPI CSI-2 接口，用于驱动配 C/CS 卡口镜头的 Raspberry Pi 高质量相机。

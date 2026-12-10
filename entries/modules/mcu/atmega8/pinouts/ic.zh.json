@@ -1,0 +1,88 @@
+{
+  "pins": {
+    "1": {
+      "description": "默认 PC6 低电平有效 RESET 输入；仅当熔丝禁用复位时作为 GPIO。"
+    },
+    "2": {
+      "description": "PD0 GPIO 或 USART 接收 RXD。"
+    },
+    "3": {
+      "description": "PD1 GPIO 或 USART 发送 TXD。"
+    },
+    "4": {
+      "description": "PD2 GPIO 或外部中断 INT0。"
+    },
+    "5": {
+      "description": "PD3 GPIO 或外部中断 INT1。"
+    },
+    "6": {
+      "description": "PD4 GPIO、同步 USART 时钟 XCK 或 Timer0 外部时钟 T0。"
+    },
+    "7": {
+      "description": "正数字电源；本地去耦到 GND。"
+    },
+    "8": {
+      "description": "数字接地参考和电源回流。"
+    },
+    "9": {
+      "description": "PB6 GPIO、晶体输入 XTAL1 或 Timer2 振荡器输入 TOSC1。"
+    },
+    "10": {
+      "description": "PB7 GPIO、晶体输出 XTAL2 或 Timer2 振荡器输出 TOSC2。"
+    },
+    "11": {
+      "description": "PD5 GPIO 或 Timer1 外部时钟 T1。"
+    },
+    "12": {
+      "description": "PD6 GPIO 或模拟比较器正输入 AIN0。"
+    },
+    "13": {
+      "description": "PD7 GPIO 或模拟比较器负输入 AIN1。"
+    },
+    "14": {
+      "description": "PB0 GPIO 或 Timer1 输入捕获 ICP1。"
+    },
+    "15": {
+      "description": "PB1 GPIO 或 Timer1 比较输出 OC1A。"
+    },
+    "16": {
+      "description": "PB2 GPIO、SPI 从机选择 SS 或 Timer1 比较输出 OC1B。"
+    },
+    "17": {
+      "description": "PB3 GPIO、SPI MOSI 或 Timer2 比较输出 OC2。"
+    },
+    "18": {
+      "description": "PB4 GPIO 或 SPI MISO。"
+    },
+    "19": {
+      "description": "PB5 GPIO 或 SPI 串行时钟 SCK。"
+    },
+    "20": {
+      "description": "模拟电源 AVCC；即使不使用 ADC，也为 ADC 和端口 C 供电。"
+    },
+    "21": {
+      "description": "外部 ADC 参考输入 AREF；按所选参考的规定去耦。"
+    },
+    "22": {
+      "description": "模拟电源和 ADC 的接地。"
+    },
+    "23": {
+      "description": "PC0 GPIO 或 ADC 通道 0 输入。"
+    },
+    "24": {
+      "description": "PC1 GPIO 或 ADC 通道 1 输入。"
+    },
+    "25": {
+      "description": "PC2 GPIO 或 ADC 通道 2 输入。"
+    },
+    "26": {
+      "description": "PC3 GPIO 或 ADC 通道 3 输入。"
+    },
+    "27": {
+      "description": "PC4 GPIO、ADC 通道 4 输入或 TWI SDA。"
+    },
+    "28": {
+      "description": "PC5 GPIO、ADC 通道 5 输入或 TWI SCL。"
+    }
+  }
+}

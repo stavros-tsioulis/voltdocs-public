@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "1": {
+      "description": "地参考。"
+    },
+    "2": {
+      "description": "电源电压（+3.3 V 至 +5.0 V DC）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "克隆板可能将 VCC/GND 反置；请核对丝印。"
+        }
+      ]
+    },
+    "3": {
+      "description": "I2C 串行时钟线。"
+    },
+    "4": {
+      "description": "I2C 串行数据线。"
+    }
+  }
+}

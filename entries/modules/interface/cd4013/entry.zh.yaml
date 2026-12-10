@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4013 — 带置位与复位的 CMOS 双 D 型触发器
+summary: >-
+  高压 CMOS 双 D 型触发器 IC，具有独立置位和复位输入、互补输出（Q 与 ~Q）
+  以及 3V 至 18V 电源范围。

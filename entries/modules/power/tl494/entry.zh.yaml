@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TL494 — 脉宽调制（PWM）控制电路
+summary: >-
+  Texas Instruments 经典的定频脉宽调制（PWM）控制器 IC，内含两个误差放大器、片上振荡器、死区时间控制比较器、脉冲分配触发器、5V 精密基准以及输出控制逻辑，适用于推挽或单端 SMPS 设计。

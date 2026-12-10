@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: VEML6070 — 数字紫外线（UV）光传感器
+summary: >-
+  Vishay 高灵敏度 CMOS 数字紫外光传感器，针对 UVA 辐射（320 至 400nm）调谐，
+  具有有源光电二极管阵列、16 位 ADC 和双 I2C 从机地址（0x38 与 0x39）。

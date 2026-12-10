@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: EC3 / EC5 两极 RC 电源连接器
+summary: 使用独立正负香蕉触点的带键位两极 RC 电池连接器；EC3 和 EC5 物理尺寸不同，必须与各自的配合半体匹配。
+pinouts:
+  - id: ic
+    title: 正负电源触点

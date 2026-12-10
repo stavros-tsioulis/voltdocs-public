@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MJ2955 — 互补硅功率 PNP 晶体管（TO-3）
+summary: >-
+  onsemi / STMicroelectronics 的 60V、15A、115W PNP 硅功率双极晶体管，采用气密 TO-3 金属
+  封装，是 2N3055 在推挽音频功率放大器和线性电源中的标志性互补搭档。

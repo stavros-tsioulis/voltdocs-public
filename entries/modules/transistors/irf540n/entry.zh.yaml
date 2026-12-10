@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IRF540N — N 沟道功率 HEXFET MOSFET
+summary: >-
+  Infineon（International Rectifier）100V、33A N 沟道功率 HEXFET MOSFET，TO-220AB 封装，
+  具有超低 44mΩ 导通电阻，用于大功率直流电机控制、电磁铁和功率开关。

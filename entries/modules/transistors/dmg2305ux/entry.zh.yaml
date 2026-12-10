@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DMG2305UX — -20V -4.2A 超低导通电阻 P 沟道 MOSFET（SOT-23）
+summary: >-
+  Diodes Incorporated 的 -20V -4.2A 超低导通电阻（41mΩ）P 沟道逻辑电平 MOSFET，采用
+  SOT-23 封装，具备低于 1.8V 的栅极驱动能力，适用于锂离子电池高边负载开关。

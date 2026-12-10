@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CP2102 — 单芯片 USB 转 UART 桥控制器
+summary: >-
+  Silicon Labs 高度集成 USB 2.0 全速转 UART 桥控制器 IC，具有集成振荡器、
+  内部 5V 转 3.3V LDO 和 12 Mbps USB PHY。

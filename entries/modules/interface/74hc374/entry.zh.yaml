@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC374 — 带三态输出的八路边沿触发 D 型触发器
+summary: >-
+  高速 CMOS 8 位边沿触发 D 型触发器 IC，具有正边沿时钟触发和低电平有效三态输出使能（~OE~），
+  用于总线式微型计算机数据寄存器。

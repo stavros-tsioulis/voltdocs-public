@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BMP280 — 数字气压与温度传感器
+summary: >-
+  Bosch Sensortec 高精度绝对气压与温度传感器，具有 I2C 和 SPI 接口，
+  面向移动设备与气象检测设计。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ULN2803A — 8 通道达林顿晶体管阵列
+summary: >-
+  高压大电流 8 通道 NPN 达林顿晶体管阵列 IC，每个输出 500mA，
+  内置续流钳位二极管，用于驱动继电器、电磁铁、步进电机和灯负载。

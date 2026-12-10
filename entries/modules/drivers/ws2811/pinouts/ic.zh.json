@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "红色 LED 通道的恒流 PWM 灌电流输出。"
+    },
+    "2": {
+      "description": "绿色 LED 通道的恒流 PWM 灌电流输出。"
+    },
+    "3": {
+      "description": "蓝色 LED 通道的恒流 PWM 灌电流输出。"
+    },
+    "4": {
+      "description": "逻辑和输出电流地。"
+    },
+    "5": {
+      "description": "再生串行数据输出，连接到下一个 WS2811 DIN。"
+    },
+    "6": {
+      "description": "来自控制器或前一个像素的单线串行数据输入。"
+    },
+    "7": {
+      "description": "Worldsemi V1.2 引脚图中无连接；保持开路。"
+    },
+    "8": {
+      "description": "逻辑电源输入；保持在文档规定的工作条件内。"
+    }
+  }
+}

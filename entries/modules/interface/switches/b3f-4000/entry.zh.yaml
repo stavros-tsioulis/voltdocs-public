@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: B3F-4000 — 12 × 12 mm 轻触开关
+summary: Omron 12 × 12 mm 通孔瞬时 SPST-NO 轻触开关，标称操作力 1.27 N。
+assets:
+  - id: datasheet
+    title: Omron B3F 轻触开关数据手册

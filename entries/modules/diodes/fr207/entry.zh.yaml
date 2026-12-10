@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: FR207 — 2 A、1000 V 快恢复硅整流器
+summary: >-
+  DO-15 轴向快恢复硅整流器，在数据手册热条件下额定重复峰值反向电压 1000 V、
+  平均正向电流 2 A。

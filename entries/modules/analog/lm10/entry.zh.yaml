@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM10 — 精密低压运放，内置 200mV 基准（DIP-8）
+summary: >-
+  National Semiconductor / Texas Instruments 精密低压运算放大器，集成 200mV 带隙基准，
+  可低至单节 1.1V 电池供电工作。

@@ -1,0 +1,11 @@
+{
+  "pins": {
+    "1": { "description": "模块电源输入（+3.3V 至 +5V DC）" },
+    "2": { "description": "地（0V）" },
+    "3": { "description": "I2C 串行时钟 / SPI 时钟" },
+    "4": { "description": "I2C 串行数据 / SPI 串行数据输入" },
+    "5": { "description": "SPI 串行数据输出 / I2C 地址选择（低 = 0x76，高 = 0x77）" },
+    "6": { "description": "SPI 片选（高电平 = I2C 模式，低电平 = SPI 模式）" },
+    "7": { "description": "可编程中断输出（FIFO 水位 / 数据就绪）" }
+  }
+}

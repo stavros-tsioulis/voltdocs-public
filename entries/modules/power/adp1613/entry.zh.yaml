@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ADP1613 — 升压 DC-DC 转换器（20V 输出，2A 开关）
+summary: >-
+  Analog Devices 高效率升压 DC-DC 转换器 IC，集成 2.0A 功率开关、
+  可选 650kHz/1.3MHz 频率，可从 2.5V-5.5V 输入产生最高 20V 输出。

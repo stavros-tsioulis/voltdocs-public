@@ -1,0 +1,9 @@
+{
+  "pins": {
+    "1": { "description": "标称 5 V 总线电源触点；允许电流取决于 USB 电源模式和电源。" },
+    "2": { "description": "USB 2.0 差分数据对的负导体。" },
+    "3": { "description": "USB 2.0 差分数据对的正导体。" },
+    "4": { "description": "识别触点；普通 Type-B 设备使用时通常保持开路。" },
+    "5": { "description": "USB 总线电源和信号回流。" }
+  }
+}

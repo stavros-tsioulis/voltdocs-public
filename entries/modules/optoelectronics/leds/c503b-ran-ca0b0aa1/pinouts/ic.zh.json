@@ -1,0 +1,6 @@
+{
+  "pins": {
+    "anode": { "description": "C503B-RAN 机械图纸中的正极侧长引线；通过限流连接。" },
+    "cathode": { "description": "C503B-RAN 机械图纸中的负极侧短引线。" }
+  }
+}

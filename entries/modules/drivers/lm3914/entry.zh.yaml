@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM3914 — 点/条显示驱动器（线性）
+summary: >-
+  Texas Instruments 单片集成电路，可检测模拟电压电平并以线性方式驱动 10 颗 LED 的点状或条状显示，内置可调参考和稳压 LED 电流。

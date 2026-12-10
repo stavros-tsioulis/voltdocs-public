@@ -1,0 +1,31 @@
+{
+  "pins": {
+    "VCC": {
+      "description": "电源电压输入（+3.3 V 至 +5.0 V DC）。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "仅带稳压器的扩展板可接受 5 V 输入。"
+        }
+      ]
+    },
+    "GND": {
+      "description": "地参考。"
+    },
+    "TXD": {
+      "description": "UART 发送数据线（3.3V TTL）。"
+    },
+    "RXD": {
+      "description": "UART 接收数据线（3.3V TTL）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "请勿用 5 V 逻辑驱动。"
+        }
+      ]
+    },
+    "PPS": {
+      "description": "时间脉冲输出。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CH32V003 — 低于 0.15 美元的 32 位 RISC-V 微控制器（48MHz，16KB Flash）
+summary: >-
+  WCH 32 位 RISC-V 微控制器，最高 48MHz，16KB Flash、2KB SRAM、10 位 ADC、电机控制定时器
+  和单线 SWIO 调试；提供 TSSOP-20 和 SOP-8 封装。

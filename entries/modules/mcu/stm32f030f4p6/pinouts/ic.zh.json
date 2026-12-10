@@ -1,0 +1,24 @@
+{
+  "pins": {
+    "1": { "description": "启动配置（为从 Flash 执行代码，通过 $10\\text{ k}\\Omega$ 下拉至 GND）" },
+    "2": { "description": "高速外部晶体输入或 GPIO" },
+    "3": { "description": "高速外部晶体输出或 GPIO" },
+    "4": { "description": "低电平有效的微控制器复位，带内部弱上拉" },
+    "5": { "description": "模拟电源轨（通过 $100\\text{ nF} + 1\\ \\mu\\text{F}$ 旁路连接到 VDD）" },
+    "6": { "description": "复用功能：`ADC_IN0` / `USART1_CTS` / `TIM2_CH1_ETR`" },
+    "7": { "description": "复用功能：`ADC_IN1` / `USART1_RTS` / `TIM2_CH2`" },
+    "8": { "description": "复用功能：`ADC_IN2` / `USART1_TX` / `TIM2_CH3`" },
+    "9": { "description": "复用功能：`ADC_IN3` / `USART1_RX` / `TIM2_CH4`" },
+    "10": { "description": "复用功能：`ADC_IN4` / `SPI1_NSS` / `TIM14_CH1`" },
+    "11": { "description": "复用功能：`ADC_IN5` / `SPI1_SCK` / `TIM2_CH1`" },
+    "12": { "description": "复用功能：`ADC_IN6` / `SPI1_MISO` / `TIM3_CH1` / `TIM1_BKIN`" },
+    "13": { "description": "复用功能：`ADC_IN7` / `SPI1_MOSI` / `TIM3_CH2` / `TIM1_CH1N`" },
+    "14": { "description": "复用功能：`TIM3_CH4` / `TIM1_CH3N` / `TIM14_CH1`" },
+    "15": { "description": "公共地参考（$0\\text{ V}$）" },
+    "16": { "description": "数字核心与 I/O 电源（$+2.4\\text{ V}$ 至 $+3.6\\text{ V}$）" },
+    "17": { "description": "复用功能：`USART1_TX` / `I2C1_SCL` / `TIM1_CH2`（耐 5V）" },
+    "18": { "description": "复用功能：`USART1_RX` / `I2C1_SDA` / `TIM1_CH3`（耐 5V）" },
+    "19": { "description": "`SWDIO`（串行线数据输入/输出）" },
+    "20": { "description": "`SWCLK`（串行线时钟）" }
+  }
+}

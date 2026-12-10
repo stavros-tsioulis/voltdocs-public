@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MyoWare 肌肉传感器 — 表面肌电（EMG）传感器
+summary: >-
+  Advancer Technologies / SparkFun 表面肌电（EMG）肌肉传感器，可测量肌肉收缩时经过滤波和
+  整流的电活动，输出原始 EMG 波形和模拟包络信号。

@@ -1,0 +1,25 @@
+{
+  "pins": {
+    "1": {
+      "description": "电源电压输入（+3.3 V 至 +5.0 V DC）。"
+    },
+    "2": {
+      "description": "地参考（0 V）。"
+    },
+    "3": {
+      "description": "I2C 串行时钟线。"
+    },
+    "4": {
+      "description": "I2C 串行数据线。"
+    },
+    "5": {
+      "description": "低电平有效中断输出。"
+    },
+    "6": {
+      "description": "红外 LED 阴极连接（5 引脚板上为内部连接）。"
+    },
+    "7": {
+      "description": "红光 LED 阴极连接（5 引脚板上为内部连接）。"
+    }
+  }
+}

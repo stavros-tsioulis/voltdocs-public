@@ -1,0 +1,275 @@
+# Display labels for Chinese readers (locale `zh`).
+#
+# `categories` maps a category path, or a single segment of one, to its label;
+# a path without its own label uses its last segment's. `fields` maps a field
+# key, or its base name without unit and min/max (`supply_voltage` for
+# `supply_voltage_min_v`), to its label. Anything left out keeps the site's
+# default (the prettified slug or key).
+categories:
+  "2.4ghz": 2.4 GHz
+  accelerometer: 加速度计
+  acoustic: 声学
+  actuators: 执行器
+  adc: ADC
+  amplifier: 放大器
+  analog: 模拟
+  arm: ARM
+  audio: 音频
+  avr: AVR
+  battery-management: 电池管理
+  biomedical: 生物医学
+  biometric: 生物识别
+  bjt: BJT
+  bluetooth: 蓝牙
+  boost: 升压（boost）
+  buck: 降压（buck）
+  buck-boost: 升降压
+  buffer: 缓冲器
+  bus: 总线
+  buzzers: 蜂鸣器
+  camera: 摄像头
+  capacitors: 电容器
+  cellular: 蜂窝通信
+  charger: 充电器
+  color: 颜色
+  communications: 通信
+  comparator: 比较器
+  compass: 指南针
+  connectors: 连接器
+  controller: 控制器
+  converter: 转换器
+  counter: 计数器
+  current: 电流
+  darlington: 达林顿
+  decoder: 解码器
+  diodes: 二极管
+  display: 显示
+  displays: 显示器
+  distance: 距离
+  drivers: 驱动器
+  e-paper: 电子纸
+  eeprom: EEPROM
+  environmental: 环境
+  esd: ESD 保护
+  esp8266: ESP8266
+  ethernet: 以太网
+  expansion: 扩展
+  flash: Flash
+  flex: 弯曲
+  flow: 流量
+  force: 力
+  fuses: 保险丝
+  gas: 气体
+  germanium: 锗
+  gesture: 手势
+  gpio: GPIO
+  gps: GPS
+  gyroscope: 陀螺仪
+  hall: 霍尔
+  hat: HAT
+  hats: HAT
+  humidity: 湿度
+  imu: IMU
+  inamp: 仪表放大器
+  inductors: 电感器
+  interface: 接口
+  ir: 红外
+  jfet: JFET
+  lcd: LCD
+  ldo: LDO
+  led: LED
+  led-matrix: LED 点阵
+  leds: LED
+  light: 光
+  logic: 逻辑
+  lora: LoRa
+  mcu: 微控制器
+  modules: 模块
+  moisture: 土壤湿度
+  mosfet: MOSFET
+  motion: 运动
+  motor: 电机
+  motors: 电机
+  msp430: MSP430
+  multivibrator: 多谐振荡器
+  mux: 多路复用器
+  nfc: NFC
+  oled: OLED
+  opamp: 运算放大器
+  optical: 光学
+  opto: 光电子
+  optocoupler: 光耦
+  optoelectronics: 光电子
+  oscillator: 振荡器
+  ota: OTA
+  passives: 无源元件
+  pic: PIC
+  position: 位置
+  power: 电源
+  pressure: 压力
+  processor: 处理器
+  proximity: 接近
+  pwm: PWM
+  rectifier: 整流器
+  rectifiers: 整流器
+  regulator: 稳压器
+  regulators: 稳压器
+  relays: 继电器
+  resistors: 电阻器
+  rf: RF
+  rfid-nfc: RFID / NFC
+  riscv: RISC-V
+  rtc: 实时时钟
+  schottky: 肖特基
+  sd: SD 卡
+  sensors: 传感器
+  serial: 串行
+  servo: 舵机
+  soil: 土壤
+  speakers: 扬声器
+  stepper: 步进电机
+  storage: 存储
+  switch: 开关
+  switches: 开关
+  switching: 开关
+  temperature: 温度
+  tft: TFT
+  thermal: 热学
+  timer: 定时器
+  timing: 定时
+  touch: 触摸
+  transistor: 晶体管
+  transistors: 晶体管
+  triacs: 可控硅
+  tvs: TVS
+  usb: USB
+  usb-uart: USB-UART
+  varistors: 压敏电阻
+  vibration: 振动
+  water: 水
+  wch: WCH
+  weight: 重量
+  wifi: Wi-Fi
+  wireless: 无线
+  zener: 齐纳
+fields:
+  manufacturer: 制造商
+  package: 封装
+  ic_part_numbers: 集成电路型号
+  part_number: 元件型号
+  interfaces: 接口
+  operating_temp: 工作温度
+  temperature_range: 温度范围
+  supply_voltage: 供电电压
+  supply_voltage_single: 供电电压（单电源）
+  supply_voltage_split: 供电电压（双电源）
+  module_supply_voltage: 模块供电电压
+  operating_voltage: 工作电压
+  operating_current: 工作电流
+  quiescent_current: 静态电流
+  standby_current: 待机电流
+  sleep_current: 休眠电流
+  shutdown_current: 关断电流
+  power_down_current: 掉电电流
+  i2c_address_default: 默认 I²C 地址
+  i2c_address_alternate: 备用 I²C 地址
+  diode_type: 二极管类型
+  transistor_type: 晶体管类型
+  regulator_type: 稳压器类型
+  capacitor_type: 电容器类型
+  driver_type: 驱动器类型
+  device_type: 器件类型
+  output_type: 输出类型
+  tvs_type: TVS 类型
+  connector_type: 连接器类型
+  logic_family: 逻辑系列
+  total_power_dissipation: 总功耗
+  max_power_dissipation: 最大功耗
+  propagation_delay: 传播延迟
+  input_voltage: 输入电压
+  input_voltage_v: 输入电压
+  output_voltage: 输出电压
+  output_voltage_accuracy: 输出电压精度
+  output_current: 输出电流
+  output_drive_current: 输出驱动电流
+  peak_output_current: 峰值输出电流
+  dropout_voltage: 压差（dropout）
+  reference_voltage: 参考电压
+  collector_emitter_voltage_vceo: 集电极-发射极电压（VCEO）
+  collector_base_voltage_vcbo: 集电极-基极电压（VCBO）
+  emitter_base_voltage_vebo: 发射极-基极电压（VEBO）
+  continuous_collector_current_ic: 连续集电极电流（IC）
+  pulsed_collector_current_ic: 脉冲集电极电流（IC）
+  collector_saturation_voltage_vce_sat: 集电极饱和电压（VCE(sat)）
+  dc_current_gain_hfe: 直流电流增益（hFE）
+  transition_frequency_ft: 过渡频率（fT）
+  drain_source_voltage_vdss: 漏源电压（VDSS）
+  continuous_drain_current_id: 连续漏极电流（ID）
+  pulsed_drain_current_id: 脉冲漏极电流（ID）
+  gate_threshold_voltage_vgs_th: 栅极阈值电压（VGS(th)）
+  rds_on_vgs_10v_mohm: RDS(on) @ 10 V
+  switching_frequency: 开关频率
+  efficiency: 效率
+  slew_rate_v: 压摆率
+  gain_bandwidth: 增益带宽积
+  gain_bandwidth_product: 增益带宽积
+  input_offset_voltage: 输入失调电压
+  input_bias_current: 输入偏置电流
+  opamp_channels: 运放通道数
+  channels: 通道数
+  adc_resolution: ADC 分辨率
+  adc_channels: ADC 通道数
+  resolution: 分辨率
+  core: 内核
+  gpio_count: GPIO 数量
+  max_clock_speed: 最大时钟速度
+  max_clock_frequency: 最大时钟频率
+  spi_clock: SPI 时钟
+  flash_memory: Flash 存储器
+  flash_memory_kb: Flash 存储器（KB）
+  sram_memory: SRAM 存储器
+  sram_memory_kb: SRAM 存储器（KB）
+  timers: 定时器
+  pwm_channels: PWM 通道数
+  gates_count: 门数
+  pinout_order: 引脚顺序
+  capacitance: 电容
+  resistance: 电阻
+  tolerance: 容差
+  power: 功率
+  four_band_color_code: 四色环码
+  polarized: 极性
+  pitch: 引脚间距
+  mounting: 安装方式
+  termination: 端接
+  connection: 连接
+  contact_form: 触点形式
+  nominal_zener_voltage: 标称齐纳电压
+  zener_test_current: 齐纳测试电流
+  min_zener_voltage_at_test_current: 测试电流下的最小齐纳电压
+  max_zener_voltage_at_test_current: 测试电流下的最大齐纳电压
+  max_zener_impedance_at_test_current: 测试电流下的最大齐纳阻抗
+  peak_repetitive_reverse_voltage_vrrm: 峰值重复反向电压（VRRM）
+  repetitive_peak_reverse_voltage: 重复峰值反向电压
+  average_rectified_forward_current: 平均整流正向电流
+  max_forward_voltage: 最大正向电压
+  forward_voltage_test_current: 正向电压测试电流
+  nonrepetitive_peak_surge_current: 非重复峰值浪涌电流
+  one_cycle_forward_surge_current: 单周期正向浪涌电流
+  peak_pulse_power: 峰值脉冲功率
+  minimum_breakdown_voltage: 最小击穿电压
+  maximum_breakdown_voltage: 最大击穿电压
+  breakdown_test_current: 击穿测试电流
+  maximum_reverse_standoff_voltage: 最大反向关断电压
+  maximum_clamping_voltage: 最大钳位电压
+  temperature_accuracy: 温度精度
+  humidity_range: 湿度范围
+  pressure_range: 压力范围
+  frequency: 频率
+  frequency_mhz: 频率
+  data_rate_kbps: 数据速率（kbps）
+  output_power_dbm: 输出功率（dBm）
+  rx_sensitivity_dbm: 接收灵敏度（dBm）
+  tx_current: 发射电流
+  rx_current: 接收电流
+  spi_max_mbit: 最大 SPI 速率

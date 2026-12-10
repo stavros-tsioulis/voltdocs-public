@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PT4115 — 30V 1.2A 降压恒流 LED 驱动器
+summary: >-
+  Power Trend Micro 30V 1.2A 降压恒流 LED 驱动 IC，集成 30V MOSFET、
+  100mV 高边检测和多功能 PWM/模拟调光。

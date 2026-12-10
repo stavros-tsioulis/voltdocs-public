@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SHT21 — 数字相对湿度与温度传感器
+summary: >-
+  Sensirion CMOSens 数字相对湿度与温度传感器，通过 I2C（0x40）提供 ±2% RH 湿度精度
+  和 ±0.3°C 温度精度，活动电流低至 150 µA。

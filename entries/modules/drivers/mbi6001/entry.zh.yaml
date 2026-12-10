@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MBI6001N2N — 无变压器 AC/DC 恒流 LED 驱动器
+summary: >-
+  Macroblock 无变压器 LED 串驱动器，用于 200–260 V AC 市电，提供约 16 mA 平均电流，
+  LED 串压降最高 140 V，采用 14 引脚 DIP 封装。

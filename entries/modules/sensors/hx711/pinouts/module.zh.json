@@ -1,0 +1,14 @@
+{
+  "pins": {
+    "1": { "description": "称重传感器激励正极。" },
+    "2": { "description": "称重传感器激励负极。" },
+    "3": { "description": "通道 A 差分输入负极。" },
+    "4": { "description": "通道 A 差分输入正极。" },
+    "5": { "description": "通道 B 差分输入负极。" },
+    "6": { "description": "通道 B 差分输入正极。" },
+    "7": { "description": "数字逻辑供电输入（2.6 V 至 5.5 V）。" },
+    "8": { "description": "接地参考。" },
+    "9": { "description": "串行转换数据输出。" },
+    "10": { "description": "串行时钟和掉电控制。" }
+  }
+}

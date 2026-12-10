@@ -1,0 +1,6 @@
+{
+  "pins": {
+    "anode": { "description": "正极侧引线；通过限流电阻连接。" },
+    "cathode": { "description": "负极侧引线；通过封装上的阴极标记识别。" }
+  }
+}

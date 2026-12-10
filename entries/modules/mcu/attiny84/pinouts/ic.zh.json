@@ -1,0 +1,18 @@
+{
+  "pins": {
+    "1": { "description": "1.8–5.5 V 正电源；在靠近 GND 处去耦。" },
+    "2": { "description": "PB0 GPIO；XTAL1 晶体输入、外部时钟输入 CLKI，或 PCINT8。" },
+    "3": { "description": "PB1 GPIO；XTAL2 晶体输出，或 PCINT9。" },
+    "4": { "description": "PB3 默认为复位/debugWIRE 引脚；仅在使用熔丝禁用复位后可作为 PCINT11 或 GPIO。" },
+    "5": { "description": "PB2 GPIO；外部中断 INT0、Timer0 OC0A 输出、时钟输出，或 PCINT10。" },
+    "6": { "description": "PA7 GPIO；ADC7 输入、Timer0 OC0B 输出、Timer1 输入捕获，或 PCINT7。" },
+    "7": { "description": "PA6 GPIO；ADC6、USI DI/SDA、SPI MOSI、Timer1 OC1A，或 PCINT6。" },
+    "8": { "description": "PA5 GPIO；ADC5、USI DO、SPI MISO、Timer1 OC1B，或 PCINT5。" },
+    "9": { "description": "PA4 GPIO；ADC4、USI 时钟 USCK/SCL、Timer1 外部时钟 T1，或 PCINT4。" },
+    "10": { "description": "PA3 GPIO；ADC3 输入、Timer0 外部时钟 T0，或 PCINT3。" },
+    "11": { "description": "PA2 GPIO；ADC2、模拟比较器 AIN1，或 PCINT2。" },
+    "12": { "description": "PA1 GPIO；ADC1、模拟比较器 AIN0，或 PCINT1。" },
+    "13": { "description": "PA0 GPIO；ADC0、外部模拟参考 AREF，或 PCINT0。" },
+    "14": { "description": "接地参考与电源回路。" }
+  }
+}

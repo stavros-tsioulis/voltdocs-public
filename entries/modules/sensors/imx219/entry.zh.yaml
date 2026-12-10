@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IMX219 — 800 万像素 CMOS 图像传感器（Raspberry Pi Camera v2）
+summary: >-
+  Sony 1/4" 808 万像素背照式堆叠 CMOS 图像传感器（IMX219PQ），具有 2 通道 MIPI CSI-2 接口，
+  用于驱动 Raspberry Pi Camera Module v2（3280x2464 静态照片、1080p30 视频）。

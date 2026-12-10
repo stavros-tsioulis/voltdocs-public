@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: N20 样式微型金属齿轮电机
+summary: 紧凑型有刷直流齿轮电机外形，齿轮箱约 10 × 12 mm；减速比、绕组、轴和可选编码器决定最终接线和额定值。
+pinouts:
+  - id: ic
+    title: 基本电机端子

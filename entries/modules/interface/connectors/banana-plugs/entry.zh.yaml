@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 香蕉插头/插座对（4 mm）
+summary: 配对的 4 mm 测试连接器，插入时将一根插头导体连接到一根插座导体。
+assets:
+  - id: reference
+    title: 制造商连接器参考

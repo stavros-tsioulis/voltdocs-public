@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TIP41C — 100V 6A 硅功率 NPN BJT（TO-220）
+summary: >-
+  STMicroelectronics / onsemi 100V 6A 65W 硅功率 NPN BJT，TO-220 封装，
+  是 TIP31C 的更高电流大哥，用于线性电源、音频功率放大器和电机开关。

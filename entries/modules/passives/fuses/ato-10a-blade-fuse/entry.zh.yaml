@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Littelfuse ATOF 10 A 片式保险丝
+summary: 红色 Littelfuse 287 系列 ATOF 标准片式保险丝，额定 10 A、32 V DC，32 V DC 时分断能力 1 kA。
+pinouts:
+  - id: ic
+    title: 无极性片式端子

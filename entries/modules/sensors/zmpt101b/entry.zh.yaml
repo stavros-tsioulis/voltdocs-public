@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ZMPT101B — 单相交流电压传感器模块
+summary: >-
+  电气隔离型有源单相交流电压传感器模块，采用 ZMPT101B 微型精密电压互感器和 LM358
+  运放调理电路，输出以 VCC/2 为中心的模拟正弦波，可测量最高 250V RMS。

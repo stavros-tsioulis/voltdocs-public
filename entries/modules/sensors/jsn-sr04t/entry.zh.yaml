@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: JSN-SR04T — 防水超声波测距传感器
+summary: >-
+  密封防水超声波换能器模块，可通过 HC-SR04 触发/回波或 UART 模式测量 20 cm 至 600 cm
+  （6 米）的距离，适用于户外、工业和液罐液位应用。

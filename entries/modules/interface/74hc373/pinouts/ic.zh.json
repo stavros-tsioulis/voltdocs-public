@@ -1,0 +1,24 @@
+{
+  "pins": {
+    "1": { "description": "低电平有效输出使能；高电平使输出呈高阻。" },
+    "2": { "description": "三态输出位 0。" },
+    "3": { "description": "数据输入位 0。" },
+    "4": { "description": "数据输入位 1。" },
+    "5": { "description": "三态输出位 1。" },
+    "6": { "description": "三态输出位 2。" },
+    "7": { "description": "数据输入位 2。" },
+    "8": { "description": "数据输入位 3。" },
+    "9": { "description": "三态输出位 3。" },
+    "10": { "description": "地参考（0 V）。" },
+    "11": { "description": "锁存使能；高电平将 D 传到 Q，低电平保持已存储的数据。" },
+    "12": { "description": "三态输出位 4。" },
+    "13": { "description": "数据输入位 4。" },
+    "14": { "description": "数据输入位 5。" },
+    "15": { "description": "三态输出位 5。" },
+    "16": { "description": "三态输出位 6。" },
+    "17": { "description": "数据输入位 6。" },
+    "18": { "description": "数据输入位 7。" },
+    "19": { "description": "三态输出位 7。" },
+    "20": { "description": "逻辑 IC 的正电源。" }
+  }
+}

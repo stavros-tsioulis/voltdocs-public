@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1N4750A — 27 V、1000 mW 齐纳二极管
+summary: >-
+  27 V 标称轴向齐纳二极管，9.5 mA 测试电流下 25.65–28.35 V，
+  规定热条件下 1000 mW。

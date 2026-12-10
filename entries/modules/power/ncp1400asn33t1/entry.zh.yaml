@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NCP1400ASN33T1 — 100mA 微功耗 PFM 升压 DC-DC 转换器（3.3V）
+summary: >-
+  onsemi 100mA 微功耗 PFM 升压 DC-DC 转换器，提供固定 +3.3V 输出，0.8V 启动电压，
+  19µA 静态电流，紧凑 5 引脚 TSOP 封装带关断模式。

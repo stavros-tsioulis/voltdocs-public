@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: APA102 — SPI 时钟驱动的可寻址 RGB LED（DotStar）
+summary: >-
+  带集成 CMOS 控制驱动器的独立可寻址 5050 RGB LED，采用两线 SPI（时钟与数据）
+  接口，消除了严格的 PWM 时序约束，刷新速率最高可达 20 MHz。

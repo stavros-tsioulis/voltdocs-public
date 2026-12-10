@@ -1,0 +1,19 @@
+{
+  "pins": {
+    "1": {
+      "description": "电源输入（+4.5V 至 +5.5V DC）"
+    },
+    "2": {
+      "description": "I2C 串行数据 / UART 接收输入"
+    },
+    "3": {
+      "description": "I2C 串行时钟 / UART 发送输出"
+    },
+    "4": {
+      "description": "接口选择（GND = I2C 模式，悬空/高电平 = UART 模式）"
+    },
+    "5": {
+      "description": "地参考（0V）"
+    }
+  }
+}

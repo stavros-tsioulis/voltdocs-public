@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "I2C 串行数据。"
+    },
+    "2": {
+      "description": "I2C 串行时钟。"
+    },
+    "3": {
+      "description": "开漏过温关断输出。"
+    },
+    "4": {
+      "description": "地参考（0V）。"
+    },
+    "5": {
+      "description": "I2C 地址选择位 2。"
+    },
+    "6": {
+      "description": "I2C 地址选择位 1。"
+    },
+    "7": {
+      "description": "I2C 地址选择位 0。"
+    },
+    "8": {
+      "description": "电源输入（+2.8V 至 +5.5V DC）。"
+    }
+  }
+}

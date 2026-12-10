@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: UC3843 — 电流模式 PWM 控制器（8.4V/7.6V UVLO）
+summary: >-
+  Texas Instruments 电流模式 PWM 控制器 IC，具有 8.4V 开通 / 7.6V 关断 UVLO 阈值、
+  1A 图腾柱栅极驱动器和 500kHz 最高频率，适用于低压开关电源。

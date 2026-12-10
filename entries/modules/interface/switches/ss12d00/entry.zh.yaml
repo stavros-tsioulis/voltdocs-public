@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SS12D00 三端滑动开关
+summary: 微型两位 SPDT 滑动开关，带一个公共端和两个掷；实际 PCB 封装和额定值取决于制造商版本。
+pinouts:
+  - id: ic
+    title: 电气触点

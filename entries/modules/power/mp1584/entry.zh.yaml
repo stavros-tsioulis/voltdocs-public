@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MP1584 — 3A 1.5MHz 28V 降压（Buck）转换器
+summary: >-
+  Monolithic Power Systems 3A 高频降压开关稳压器，工作频率最高 1.5MHz，
+  内置 100mΩ MOSFET，用于超紧凑 DC-DC 降压模块。

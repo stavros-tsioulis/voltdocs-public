@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CEM-1203(42) — 12 mm 磁性蜂鸣器换能器
+summary: Same Sky 外驱式磁性蜂鸣器换能器，额定 2,048 Hz 时 3.5 V0-p；需要开关波形和驱动器。
+pinouts:
+  - id: ic
+    title: 有极性标记的端子

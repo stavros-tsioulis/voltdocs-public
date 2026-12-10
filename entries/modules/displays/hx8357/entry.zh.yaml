@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HX8357 — 320x480 65K/262K 色 TFT LCD 控制器
+summary: >-
+  Himax Technologies 单芯片 320x480 分辨率 65K/262K 色 TFT LCD 控制器/驱动器，
+  常见于 3.5 英寸彩色 TFT 扩展板，通过 4 线 SPI 或 8080 并行总线驱动 HVGA 显示。

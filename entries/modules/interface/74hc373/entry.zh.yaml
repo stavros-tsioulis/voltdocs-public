@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC373 — 带三态输出的八路 D 型透明锁存器
+summary: >-
+  高速 CMOS 8 位 D 型透明锁存器 IC，具有高电平有效锁存使能（LE）和低电平有效三态输出使能（~OE~），
+  是微型计算机存储器地址解复用与 I/O 总线端口锁存的标准器件。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PAM8403 — 3W 无滤波器立体声 D 类音频放大器
+summary: >-
+  Diodes Incorporated 3W+3W 无滤波器双通道立体声 D 类音频功率放大器 IC，
+  在 5V 供电下可向 4 欧姆扬声器输出 3W，效率达 90%。

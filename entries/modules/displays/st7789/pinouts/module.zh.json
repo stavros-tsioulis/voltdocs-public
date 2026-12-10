@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "接地参考（0 V）。" },
+    "2": { "description": "电源输入（+3.3 V 至 +5.0 V DC）。" },
+    "3": { "description": "SPI 串行时钟输入。" },
+    "4": { "description": "SPI MOSI 数据输入线。" },
+    "5": { "description": "低电平有效硬件复位。" },
+    "6": { "description": "数据/命令选择线（LOW = 命令，HIGH = 数据）。" },
+    "7": { "description": "低电平有效 SPI 片选线。" },
+    "8": { "description": "背光使能 / PWM 亮度控制。" }
+  }
+}

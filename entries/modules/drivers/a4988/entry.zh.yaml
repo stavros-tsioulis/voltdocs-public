@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: A4988 — 带转换器的 DMOS 微步驱动器
+summary: >-
+  Allegro MicroSystems 完整微步电机驱动器，带内置转换器，
+  用于驱动最高 35 V、±2 A 的双极步进电机，支持整步、1/2、1/4、1/8 和 1/16 步模式。

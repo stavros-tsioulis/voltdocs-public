@@ -1,0 +1,14 @@
+{
+  "pins": {
+    "1": { "description": "电源输入：+3.3 V 至 +5.0 V DC 供电。" },
+    "2": { "description": "稳压后的 3.3 V 输出。" },
+    "3": { "description": "接地参考。" },
+    "4": { "description": "I2C 串行时钟线（输入），需要时钟延展支持。" },
+    "5": { "description": "I2C 串行数据线（双向，开漏）。" },
+    "6": { "description": "低电平有效的复位引脚。" },
+    "7": { "description": "I2C 地址选择。" },
+    "8": { "description": "可编程中断。" },
+    "9": { "description": "协议选择 0。" },
+    "10": { "description": "协议选择 1。" }
+  }
+}

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MCP6004 — 1MHz 低功耗轨到轨四运算放大器
+summary: >-
+  Microchip Technology 1.0MHz 低功耗四运算放大器，可在单 1.8V 至 6.0V 电源下实现完全的轨到轨输入与输出摆幅，
+  每通道静态电流 100µA，相位裕度 90°。

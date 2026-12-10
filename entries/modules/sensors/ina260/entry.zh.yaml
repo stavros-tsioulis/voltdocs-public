@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: INA260 — 集成分流电阻的精密电流和功率监测器
+summary: >-
+  Texas Instruments 数字电流、电压和功率监测器，集成 2 mΩ 精密分流电阻，
+  可通过 I2C 在 0V 至 36V 范围内连续测量 15A 电流。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BMI160 — 六轴超低功耗惯性测量单元
+summary: >-
+  Bosch Sensortec 的超低功耗 16 位六轴 IMU，集成了三轴加速度计（±2g 至 ±16g）与三轴陀螺仪
+  （±125 至 ±2000 dps），全速工作电流 950 µA，带硬件 FIFO 和计步器。

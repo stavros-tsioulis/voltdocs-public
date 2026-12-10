@@ -1,0 +1,6 @@
+{
+  "pins": {
+    "A": { "description": "第一个 SW-68 触点；静止时断开，按下按钮时连接到 SW B。" },
+    "B": { "description": "第二个 SW-68 触点；与 SW A 电气上可互换。" }
+  }
+}

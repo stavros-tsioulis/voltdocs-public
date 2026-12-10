@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SX1278 — 远距离（LoRa）收发器 IC（433 MHz）
+summary: >-
+  Semtech SX1278 超远距离（LoRa 扩频）收发器 IC，工作在 433 MHz ISM 频段，
+  提供 +20 dBm 输出功率、-148 dBm 接收灵敏度和 SPI 接口。

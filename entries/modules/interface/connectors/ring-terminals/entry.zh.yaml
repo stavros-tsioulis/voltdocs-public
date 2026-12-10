@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 绝缘环形端子
+summary: 压接式导线端子，带有闭合环形舌片，可安装在指定螺柱或螺钉下。
+assets:
+  - id: reference
+    title: 制造商应用参考

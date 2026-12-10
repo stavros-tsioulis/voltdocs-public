@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: XL6009 — 4A 400kHz 升压（Boost）DC-DC 转换器
+summary: >-
+  XLSEMI 4A 400kHz 升压开关稳压器 IC，内置 N 沟道功率 MOSFET，
+  常用于输出最高 38V 的大功率 DC-DC 升压模块。

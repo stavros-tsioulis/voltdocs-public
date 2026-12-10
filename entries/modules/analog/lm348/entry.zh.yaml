@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM348 — 四路 741 运算放大器
+summary: >-
+  Texas Instruments / STMicroelectronics 四运算放大器，在单片芯片上集成四个独立的 741 型运放，
+  具有低电源电流（每放大器 0.6mA）、连续短路保护以及无闩锁特性。

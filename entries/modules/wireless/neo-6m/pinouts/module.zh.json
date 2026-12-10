@@ -1,0 +1,19 @@
+{
+  "pins": {
+    "1": { "description": "电源输入（3.0 V 至 5.5 V DC，供板上 LDO 使用）。" },
+    "2": {
+      "description": "3.3 V UART 接收输入。",
+      "notes": [
+        { "severity": "danger", "text": "连接 5 V UART 发送端时请使用电平转换或分压电阻。" }
+      ]
+    },
+    "3": { "description": "3.3 V UART 发送输出。" },
+    "4": { "description": "接地参考。" },
+    "5": {
+      "description": "GPS 时间脉冲输出（PPS）。",
+      "notes": [
+        { "severity": "info", "text": "PPS/TP 为可选引脚，在五引脚克隆板上位置各不相同，请核对丝印。" }
+      ]
+    }
+  }
+}

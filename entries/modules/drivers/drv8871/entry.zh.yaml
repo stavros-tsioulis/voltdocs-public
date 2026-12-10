@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DRV8871 — 3.6A 带限流功能的刷式直流电机驱动芯片
+summary: >-
+  德州仪器 45V 3.6A 峰值刷式直流电机驱动芯片，集成电流检测，可通过单个外部电阻（ILIM）调节内部电流调节阈值，并采用简单的双输入 PWM 接口，封装为 8 引脚 PowerPAD。

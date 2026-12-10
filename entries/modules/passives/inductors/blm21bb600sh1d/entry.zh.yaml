@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Murata BLM21BB600SH1D — 60 Ω 铁氧体磁珠
+summary: Murata 0805 汽车级片式铁氧体磁珠，用于高速信号线 EMI 抑制：100 MHz 时 60 Ω ±25%，125 °C 下额定电流 800 mA，最大初始直流电阻 0.13 Ω。
+pinouts:
+  - id: ic
+    title: 两端铁氧体磁珠

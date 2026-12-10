@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "同相逻辑输入；未使用时接至 VDD。" },
+    "2": { "description": "驱动器地；靠近功率 MOSFET 源极连接。" },
+    "3": { "description": "第二个驱动器地连接；靠近功率 MOSFET 源极连接。" },
+    "4": { "description": "栅极放电灌电流输出；通过关断路径连接到 MOSFET 栅极。" },
+    "5": { "description": "栅极充电拉电流输出；通过导通路径连接到 MOSFET 栅极。" },
+    "6": { "description": "栅极驱动器电源输入；4.5 V 至 20 V 工作。" },
+    "7": { "description": "第二个栅极驱动器电源连接；旁路到 GND。" },
+    "8": { "description": "反相逻辑输入；未使用时接至 GND。" }
+  }
+}

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC151 — 带互补输出的 8 选 1 线路数据选择器 / 多路复用器
+summary: >-
+  高速 CMOS 8 输入 1 输出数字数据选择器/多路复用器，带 3 位二进制地址选择、
+  低电平有效使能，以及互补的真（Y）与反相（W）输出，16 引脚 DIP 封装。

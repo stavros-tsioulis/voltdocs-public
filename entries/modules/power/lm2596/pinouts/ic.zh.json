@@ -1,0 +1,9 @@
+{
+  "pins": {
+    "1": { "description": "未稳压 DC 电源输入引脚（+4.5 V 至 +40 V DC）" },
+    "2": { "description": "内部 NPN 开关输出（连接肖特基二极管与 33µH 电感）" },
+    "3": { "description": "接地参考（0 V）" },
+    "4": { "description": "电压反馈检测引脚（1.23V 基准）" },
+    "5": { "description": "逻辑控制输入（接 GND 为导通，高电平为关断）" }
+  }
+}

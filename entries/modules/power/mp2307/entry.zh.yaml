@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MP2307 — 3A 340kHz 23V 同步降压（Buck）转换器
+summary: >-
+  Monolithic Power Systems 3A 340kHz 同步整流降压转换器，集成高边与低边 MOSFET，
+  无需外部肖特基二极管即可实现最高 95% 效率。

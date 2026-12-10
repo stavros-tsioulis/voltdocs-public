@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: RT8125E — 同步降压 PWM 控制器
+summary: >-
+  Richtek 300kHz 同步降压控制器，带高边和低边 MOSFET 栅极驱动器、0.8V 基准和电源良好输出。

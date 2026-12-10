@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74LS14 — 六路施密特触发反相器（低功耗肖特基 TTL）
+summary: >-
+  经典低功耗肖特基 TTL（LS-TTL）双极型 IC，包含六个带施密特触发输入的反相门（典型回差 0.8V），用于复古计算机与数字硬件中的噪声抑制、按键去抖和 RC 脉冲振荡器。

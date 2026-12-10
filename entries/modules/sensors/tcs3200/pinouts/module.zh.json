@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "供电电压输入（+2.7V 至 +5.5V DC）" },
+    "2": { "description": "地（0V）" },
+    "3": { "description": "频率缩放选择位 0" },
+    "4": { "description": "频率缩放选择位 1" },
+    "5": { "description": "光电二极管滤色片选择位 0" },
+    "6": { "description": "光电二极管滤色片选择位 1" },
+    "7": { "description": "方波输出频率信号" },
+    "8": { "description": "照明白光 LED 使能控制引脚" }
+  }
+}

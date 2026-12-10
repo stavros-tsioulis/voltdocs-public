@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: W5500 — 硬件 TCP/IP 以太网控制器模块
+summary: >-
+  WIZnet 硬件 TCP/IP 以太网控制器，集成 10/100 PHY、32 KB 内部 socket 存储器、
+  8 个独立硬件 socket 以及最高 80 MHz 的高速 SPI 接口。

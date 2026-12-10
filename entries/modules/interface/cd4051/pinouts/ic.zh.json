@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": { "description": "模拟输入/输出通道 4" },
+    "2": { "description": "模拟输入/输出通道 6" },
+    "3": { "description": "公共模拟输入/输出端" },
+    "4": { "description": "模拟输入/输出通道 7" },
+    "5": { "description": "模拟输入/输出通道 5" },
+    "6": { "description": "禁止/使能控制（高电平 = 所有通道关闭，低电平 = 选中通道导通）" },
+    "7": { "description": "负模拟电源（0-5V 单电源使用时接 GND）" },
+    "8": { "description": "数字地（0 V）" },
+    "9": { "description": "二进制通道选择地址位 2（MSB）" },
+    "10": { "description": "二进制通道选择地址位 1" },
+    "11": { "description": "二进制通道选择地址位 0（LSB）" },
+    "12": { "description": "模拟输入/输出通道 3" },
+    "13": { "description": "模拟输入/输出通道 0" },
+    "14": { "description": "模拟输入/输出通道 1" },
+    "15": { "description": "模拟输入/输出通道 2" },
+    "16": { "description": "正电源（+3V 至 +20V DC）" }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "硬件 I2C 芯片地址位 0 输入。"
+    },
+    "2": {
+      "description": "硬件 I2C 芯片地址位 1 输入。"
+    },
+    "3": {
+      "description": "硬件 I2C 芯片地址位 2 输入。"
+    },
+    "4": {
+      "description": "接地参考（0 V）。"
+    },
+    "5": {
+      "description": "I2C 串行数据双向线。"
+    },
+    "6": {
+      "description": "I2C 串行时钟输入线。"
+    },
+    "7": {
+      "description": "硬件写保护引脚（高 = 写保护开启，低/GND = 写使能）。"
+    },
+    "8": {
+      "description": "正电源（+1.7V 至 +5.5V DC）。"
+    }
+  }
+}

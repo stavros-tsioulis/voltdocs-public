@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TIP42C — -100V -6A 硅功率 PNP BJT（TO-220）
+summary: >-
+  STMicroelectronics / onsemi -100V -6A 65W 硅功率 PNP BJT，TO-220 封装，
+  是 TIP41C 的官方互补 PNP 搭档，用于分立音频放大器和电源串联调整级。

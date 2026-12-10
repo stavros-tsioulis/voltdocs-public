@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4060 — 带片内振荡器的 14 级二进制计数器
+summary: >-
+  Texas Instruments 14 级二进制纹波计数器，集成 RC 或晶体振荡器驱动电路，
+  可分频至 16,384，用于长周期定时器。

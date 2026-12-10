@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BH1750FVI — 数字 16 位串行输出环境光传感器 IC
+summary: >-
+  ROHM Semiconductor 16 位数字环境光传感器 IC，具有 I2C 接口，
+  直接以 lux（1 至 65535 lx）输出照度，光谱响应接近人眼。

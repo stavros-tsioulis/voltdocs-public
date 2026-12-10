@@ -1,0 +1,7 @@
+{
+  "pins": {
+    "1": { "description": "栅极控制输入（经串联电阻接至 MCU GPIO）" },
+    "2": { "description": "源极端（连接到地 0 V）" },
+    "3": { "description": "漏极端（连接到负载的负极回路）" }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "pins": {
+    "1": { "description": "正电源电压（+5V DC）" },
+    "2": { "description": "数据输出（级联至下一颗像素的 DIN）" },
+    "3": { "description": "接地连接（0 V）" },
+    "4": { "description": "数据输入（NRZ 800kbps 控制信号）" }
+  }
+}

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AO3400 — N 沟道逻辑电平增强型 MOSFET（SOT-23）
+summary: >-
+  Alpha & Omega Semiconductor 超低 RDS(on)（28mΩ）N 沟道逻辑电平 MOSFET，SOT-23 封装，
+  支持 30V VDS 和最高 5.7A 漏极电流，用于紧凑功率开关。

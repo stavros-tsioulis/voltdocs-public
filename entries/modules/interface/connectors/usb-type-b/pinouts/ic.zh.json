@@ -1,0 +1,8 @@
+{
+  "pins": {
+    "1": { "description": "标称 5 V USB 总线电源触点；电流取决于主机、设备和 USB 电源模式。" },
+    "2": { "description": "USB 2.0 差分数据对的负导体。" },
+    "3": { "description": "USB 2.0 差分数据对的正导体。" },
+    "4": { "description": "USB 总线电源和信号回流。" }
+  }
+}

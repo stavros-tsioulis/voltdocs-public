@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: JST GH（1.25 mm）
+summary: 1.25 mm 间距带锁扣压接线对板连接器系列，用于紧凑信号和低电流电源线束。
+assets:
+  - id: reference-1
+    title: JST GH 系列数据手册

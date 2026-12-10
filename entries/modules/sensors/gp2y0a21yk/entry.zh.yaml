@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: GP2Y0A21YK0F — 模拟红外测距传感器（10–80 cm）
+summary: >-
+  Sharp 光学距离传感器，集成红外发射器、位置敏感探测器（PSD）和信号处理电路，
+  输出非线性模拟电压用于 10 cm 至 80 cm 距离测量。

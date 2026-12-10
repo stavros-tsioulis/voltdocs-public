@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IRF3205 — 55V 110A 超低 Rds(on)（8.0mΩ）N 沟道功率 MOSFET（TO-220）
+summary: >-
+  Infineon（International Rectifier）的大电流 55V 110A N 沟道 HEXFET 功率 MOSFET，
+  导通电阻低至 8.0mΩ，采用 TO-220 封装，广泛用于大功率 DC-AC 逆变器和电机控制器。

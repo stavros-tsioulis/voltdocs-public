@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4053 — 三路 2 通道模拟多路复用器/解复用器
+summary: >-
+  德州仪器三路 2 通道（SPDT）模拟多路复用器/解复用器 IC，
+  使用二进制控制输入独立路由 3 个独立模拟/音频通道。

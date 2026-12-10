@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MPR121 — 12 通道接近式电容触摸控制器
+summary: >-
+  NXP 12 通道电容触摸感应控制器，具备 I2C 接口、独立基线自动校准、8 个 LED 驱动 GPIO 引脚，
+  以及可编程的触摸/释放阈值，适用于触摸键盘。

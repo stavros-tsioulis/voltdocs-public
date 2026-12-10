@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 柔性传感器（2.2"）— 可变电阻弯曲传感器
+summary: >-
+  Spectra Symbol 2.2 英寸柔性碳阻条传感器，弯曲时电阻增大（平整时 10 kΩ，
+  弯曲 90° 时约 30-40 kΩ），适用于 VR 手套、机器人和可穿戴设备。

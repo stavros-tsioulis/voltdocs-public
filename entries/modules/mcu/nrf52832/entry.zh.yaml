@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: nRF52832 — ARM Cortex-M4 BLE 与 2.4GHz 无线 SoC
+summary: >-
+  Nordic Semiconductor 强大的多协议 32 位 ARM Cortex-M4 SoC，具有蓝牙 5、2.4GHz
+  专有无线电、NFC 标签、512KB Flash 和 64KB SRAM，适用于低功耗可穿戴和 IoT 设备。

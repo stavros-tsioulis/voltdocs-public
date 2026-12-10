@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TP4056 — 1A 独立线性锂离子 / 锂聚合物电池充电 IC
+summary: >-
+  NanJing Top Power 的完整恒流/恒压（CC/CV）1A 线性充电 IC，用于单节 3.7V
+  锂离子与锂聚合物电池，具备自动再充电和双状态 LED 指示。

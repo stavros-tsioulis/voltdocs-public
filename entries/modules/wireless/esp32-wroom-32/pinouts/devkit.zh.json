@@ -1,0 +1,190 @@
+{
+  "pins": {
+    "1": {
+      "description": "使能 / 复位引脚，高电平有效；拉高使模块运行。"
+    },
+    "2": {
+      "description": "VP / GPIO36，ADC1_CH0，仅可输入。"
+    },
+    "3": {
+      "description": "VN / GPIO39，ADC1_CH3，仅可输入。"
+    },
+    "4": {
+      "description": "GPIO34，ADC1_CH6，仅可输入，无内部上拉/下拉。"
+    },
+    "5": {
+      "description": "GPIO35，ADC1_CH7，仅可输入，无内部上拉/下拉。"
+    },
+    "6": {
+      "description": "GPIO32，触摸通道 9 / ADC1_CH4 / XTAL32。"
+    },
+    "7": {
+      "description": "GPIO33，触摸通道 8 / ADC1_CH5 / XTAL32。"
+    },
+    "8": {
+      "description": "GPIO25，可作 DAC1、ADC2_CH8 或 RTC_GPIO6。"
+    },
+    "9": {
+      "description": "GPIO26，可作 DAC2、ADC2_CH9 或 RTC_GPIO7。"
+    },
+    "10": {
+      "description": "GPIO27，触摸通道 7 / ADC2_CH17。"
+    },
+    "11": {
+      "description": "GPIO14，触摸通道 6 / ADC2_CH16 / HSPI_CLK。"
+    },
+    "12": {
+      "description": "GPIO12，触摸通道 5 / ADC2_CH15 / HSPI_MISO。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "这是启动配置引脚；外部电路可能导致启动或烧录失败。"
+        }
+      ]
+    },
+    "13": {
+      "description": "GPIO13，触摸通道 4 / ADC2_CH14 / HSPI_MOSI。"
+    },
+    "14": {
+      "description": "接地（0 V）。"
+    },
+    "15": {
+      "description": "5 V DC 电源输入，为板上 3.3V LDO 稳压器供电。"
+    },
+    "16": {
+      "description": "GPIO23（VSPI 主出从入）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        }
+      ]
+    },
+    "17": {
+      "description": "GPIO22，默认 I2C SCL。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        }
+      ]
+    },
+    "18": {
+      "description": "GPIO1 / TX0，UART0 发送端。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        }
+      ]
+    },
+    "19": {
+      "description": "GPIO3 / RX0，UART0 接收端。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        }
+      ]
+    },
+    "20": {
+      "description": "GPIO21，默认 I2C SDA。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        }
+      ]
+    },
+    "21": {
+      "description": "GPIO19（VSPI 主入从出）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        }
+      ]
+    },
+    "22": {
+      "description": "GPIO18（VSPI 串行时钟）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        }
+      ]
+    },
+    "23": {
+      "description": "GPIO5（VSPI 片选）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        },
+        {
+          "severity": "warning",
+          "text": "这是启动配置引脚；外部电路可能导致启动或烧录失败。"
+        }
+      ]
+    },
+    "24": {
+      "description": "GPIO17 / TX2，UART2 发送端。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        }
+      ]
+    },
+    "25": {
+      "description": "GPIO16 / RX2，UART2 接收端。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        }
+      ]
+    },
+    "26": {
+      "description": "GPIO4，触摸通道 0 / ADC2_CH0。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        }
+      ]
+    },
+    "27": {
+      "description": "GPIO2，触摸通道 2 / ADC2_CH2。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        },
+        {
+          "severity": "warning",
+          "text": "这是启动配置引脚；外部电路可能导致启动或烧录失败。"
+        }
+      ]
+    },
+    "28": {
+      "description": "GPIO15，触摸通道 3 / ADC2_CH3 / HSPI_CS。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 GPIO 不耐 5 V。"
+        },
+        {
+          "severity": "warning",
+          "text": "这是启动配置引脚；外部电路可能导致启动或烧录失败。"
+        }
+      ]
+    },
+    "29": {
+      "description": "接地（0 V）。"
+    },
+    "30": {
+      "description": "稳压 +3.3 V DC 输出（或 3.3V 电源输入）。"
+    }
+  }
+}

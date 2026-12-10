@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Waveshare 2.13 英寸电子纸显示 HAT（250x122）
+summary: >-
+  Waveshare 2.13 英寸超低功耗电子纸（E-Ink）显示模块，分辨率 250x122，
+  支持 3 线/4 线 SPI 接口和局部刷新，兼容 40 引脚 Raspberry Pi GPIO 排针。

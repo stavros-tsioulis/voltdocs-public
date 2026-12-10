@@ -1,0 +1,58 @@
+{
+  "pins": {
+    "1": {
+      "description": "RA2 GPIO 或比较器模拟输入 AN2；也可作为电压基准输出 VREF。"
+    },
+    "2": {
+      "description": "RA3 GPIO 或比较器模拟输入 AN3 及比较器输出 CMP1。"
+    },
+    "3": {
+      "description": "RA4 GPIO、Timer0 外部时钟 T0CKI 或比较器输出 CMP2；开漏输出需要上拉。"
+    },
+    "4": {
+      "description": "禁用 MCLR 时作为仅输入 GPIO；否则为低电平有效复位和 VPP 编程输入。"
+    },
+    "5": {
+      "description": "地参考与电源回流。"
+    },
+    "6": {
+      "description": "RB0 GPIO 或外部中断 INT 输入。"
+    },
+    "7": {
+      "description": "RB1 GPIO 或 USART 接收 RX / 同步数据 DT。"
+    },
+    "8": {
+      "description": "RB2 GPIO 或 USART 发送 TX / 同步时钟 CK。"
+    },
+    "9": {
+      "description": "RB3 GPIO 或 CCP1 捕获、比较和 PWM 信号。"
+    },
+    "10": {
+      "description": "RB4 GPIO、电平变化中断输入或低压编程 PGM。"
+    },
+    "11": {
+      "description": "RB5 GPIO，具有电平变化中断能力。"
+    },
+    "12": {
+      "description": "RB6 GPIO、Timer1 振荡器输出或外部时钟输入，以及 ICSP 编程时钟 PGC。"
+    },
+    "13": {
+      "description": "RB7 GPIO、Timer1 振荡器输入，以及 ICSP 编程数据 PGD。"
+    },
+    "14": {
+      "description": "正电源 2.0–5.5 V；在 VSS 附近去耦。"
+    },
+    "15": {
+      "description": "RA6 GPIO 或 OSC2/CLKOUT，取决于振荡器配置。"
+    },
+    "16": {
+      "description": "RA7 GPIO 或 OSC1/CLKIN，取决于振荡器配置。"
+    },
+    "17": {
+      "description": "RA0 GPIO 或比较器模拟输入 AN0。"
+    },
+    "18": {
+      "description": "RA1 GPIO 或比较器模拟输入 AN1。"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IRLB8743 — 30V 150A 极低 RDS(on) 逻辑电平 N 沟道 MOSFET（TO-220）
+summary: >-
+  Infineon / International Rectifier 的 30V 150A N 沟道逻辑电平功率 MOSFET，采用
+  TO-220AB 封装，具有出色的 3.2mΩ 导通电阻（4.5V VGS 时 4.2mΩ），非常适合超大电流
+  热床、大功率直流电机驱动和高效率同步开关。

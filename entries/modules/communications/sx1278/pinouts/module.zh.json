@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": { "description": "接地参考（0V）" },
+    "2": { "description": "电源输入（+1.8V 至 +3.7V DC）" },
+    "3": { "description": "低电平有效硬件复位引脚" },
+    "4": { "description": "数字 I/O 0（接收完成 / 发送完成中断）" },
+    "5": { "description": "数字 I/O 1（接收超时 / CAD 完成中断）" },
+    "6": { "description": "数字 I/O 2（FHSS 切换频道中断）" },
+    "7": { "description": "数字 I/O 3（有效包头 / 载荷 CRC 错误）" },
+    "8": { "description": "接地参考（0V）" },
+    "9": { "description": "接地参考（0V）" },
+    "10": { "description": "低电平有效 SPI 片选输入" },
+    "11": { "description": "SPI 串行时钟输入" },
+    "12": { "description": "SPI 主机输出从机输入" },
+    "13": { "description": "SPI 主机输入从机输出" },
+    "14": { "description": "数字 I/O 4（模式就绪中断）" },
+    "15": { "description": "数字 I/O 5（时钟输出中断）" },
+    "16": { "description": "接地参考（0V）" }
+  }
+}

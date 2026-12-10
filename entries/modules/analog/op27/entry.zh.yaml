@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: OP27 — 低噪声精密高速运算放大器
+summary: >-
+  Analog Devices / PMI 工业标准精密双极型运算放大器，具有超低电压噪声（3.0nV/√Hz）、
+  10µV 输入失调电压和 8.0MHz 增益带宽积，适用于精密音频与仪表应用。

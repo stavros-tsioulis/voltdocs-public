@@ -1,0 +1,7 @@
+{
+  "pins": {
+    "1": { "description": "主浪涌端子" },
+    "2": { "description": "主浪涌端子" },
+    "3": { "description": "断开监视引线" }
+  }
+}

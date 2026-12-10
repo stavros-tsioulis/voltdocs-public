@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LT1963A-3.3 — 1.5A 低噪声快速瞬态响应 LDO 稳压器
+summary: >-
+  Analog Devices 1.5A 低噪声（40µVrms）、快速瞬态响应 3.3V 固定低压差（LDO）
+  线性稳压器，用于高速 RF、ADC 和音频电源轨。

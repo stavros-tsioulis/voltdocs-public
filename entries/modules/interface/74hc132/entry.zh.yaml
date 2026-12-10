@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC132 — 四路 2 输入施密特触发 NAND 门
+summary: >-
+  高速 CMOS IC，包含四个独立 2 输入 NAND 逻辑门，所有输入均带施密特触发作用，
+  可实现无噪声脉冲整形、门控振荡器和开关去抖。

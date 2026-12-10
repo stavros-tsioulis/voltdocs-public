@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC164 — 8 位串入 / 并出移位寄存器
+summary: >-
+  高速 CMOS 8 位串入并出（SIPO）移位寄存器 IC，带双路与门串行输入和异步主复位（~CLR~），
+  无需中间锁存即可实现高速串并数据扩展。

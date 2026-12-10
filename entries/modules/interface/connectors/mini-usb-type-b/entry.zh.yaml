@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: USB 2.0 Mini-B 插座
+summary: 五触点 USB 2.0 Mini-B 设备插座，包含 VBUS、D−、D+、ID 和 GND；PCB 外壳脚和封装取决于所选零件。
+pinouts:
+  - id: ic
+    title: 五个 USB 接口触点

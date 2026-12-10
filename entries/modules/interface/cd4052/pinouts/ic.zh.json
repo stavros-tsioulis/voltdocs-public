@@ -1,0 +1,52 @@
+{
+  "pins": {
+    "1": {
+      "description": "通道 Y 输入/输出 0。"
+    },
+    "2": {
+      "description": "通道 Y 输入/输出 2。"
+    },
+    "3": {
+      "description": "公共通道 Y 输入/输出。"
+    },
+    "4": {
+      "description": "通道 Y 输入/输出 3。"
+    },
+    "5": {
+      "description": "通道 Y 输入/输出 1。"
+    },
+    "6": {
+      "description": "抑制输入（高 = 断开所有通道；低 = 使能活动通道）。"
+    },
+    "7": {
+      "description": "负电压轨（单电源时连接到 GND，或交流信号时连接负电压）。"
+    },
+    "8": {
+      "description": "数字地（0 V）。"
+    },
+    "9": {
+      "description": "二进制选择输入位 1（MSB）。"
+    },
+    "10": {
+      "description": "二进制选择输入位 0（LSB）。"
+    },
+    "11": {
+      "description": "通道 X 输入/输出 3。"
+    },
+    "12": {
+      "description": "通道 X 输入/输出 0。"
+    },
+    "13": {
+      "description": "公共通道 X 输入/输出。"
+    },
+    "14": {
+      "description": "通道 X 输入/输出 1。"
+    },
+    "15": {
+      "description": "通道 X 输入/输出 2。"
+    },
+    "16": {
+      "description": "正电源（+3.0V 至 +18.0V DC）。"
+    }
+  }
+}

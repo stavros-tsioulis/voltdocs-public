@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ADXL335 — 三轴低功耗模拟 MEMS 加速度计
+summary: >-
+  Analog Devices 的小型低功耗三轴 MEMS 加速度计，为 ±3g 加速度测量提供比例式模拟电压
+  输出（X、Y、Z），适用于机器人与倾斜检测。

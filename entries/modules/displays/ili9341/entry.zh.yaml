@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ILI9341 — 240RGB x 320 单芯片彩色 TFT-LCD 控制器
+summary: >-
+  ILITEK a-Si TFT LCD 驱动 IC，支持 240x320 QVGA 分辨率和 262K 色，
+  是 2.2 英寸、2.4 英寸和 2.8 英寸彩色显示模块的标配，配 SPI 接口和
+  电阻式触摸控制器（XPT2046）。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 接线柱（面板安装，4 mm）
+summary: 将一路电路引到前面连接的面板端子，通常可接受 4 mm 香蕉插头。
+assets:
+  - id: reference
+    title: 制造商连接器参考

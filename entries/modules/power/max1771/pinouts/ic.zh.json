@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "外部 N 沟道 MOSFET 栅极驱动输出。"
+    },
+    "2": {
+      "description": "正电源电压输入（+2.0V 至 +16.5V DC）。"
+    },
+    "3": {
+      "description": "反馈电压检测输入（对 AGND 的 $1.5\\text{V}$ 参考）。"
+    },
+    "4": {
+      "description": "高电平有效关断输入（高 = 关断；低 = 正常工作）。"
+    },
+    "5": {
+      "description": "内部 1.5V 参考输出（用 0.1µF 电容去耦到 AGND）。"
+    },
+    "6": {
+      "description": "模拟信号地（在芯片附近连接到 GND）。"
+    },
+    "7": {
+      "description": "大电流功率地。"
+    },
+    "8": {
+      "description": "电流检测输入（连接到与 N-FET 源极串联的检测电阻 $R_{SENSE}$）。"
+    }
+  }
+}

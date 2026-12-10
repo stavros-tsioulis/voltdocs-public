@@ -1,0 +1,19 @@
+{
+  "pins": {
+    "1": {
+      "description": "扩展板电源输入。常见模块包含 3.3 V 稳压器。"
+    },
+    "2": {
+      "description": "地参考。"
+    },
+    "3": {
+      "description": "I2C 串行时钟。"
+    },
+    "4": {
+      "description": "I2C 串行数据。"
+    },
+    "5": {
+      "description": "选择 I2C 从机地址。"
+    }
+  }
+}

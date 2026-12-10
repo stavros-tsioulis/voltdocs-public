@@ -1,0 +1,16 @@
+{
+  "pins": {
+    "1": {
+      "description": "控制 LED 阳极；通过限流电阻驱动。"
+    },
+    "2": {
+      "description": "控制 LED 阴极和输入电流回流。"
+    },
+    "3": {
+      "description": "隔离常开交流/直流 MOSFET 输出的一个端子。"
+    },
+    "4": {
+      "description": "隔离常开交流/直流 MOSFET 输出的另一个端子。"
+    }
+  }
+}

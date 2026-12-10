@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NAU7802 — 24 位双通道 I2C 称重传感器 ADC
+summary: >-
+  Nuvoton NAU7802 精密 24 位 Sigma-Delta ADC，具备低噪声 PGA（1x 至 128x）、双差分输入通道、
+  板载 LDO 稳压器以及 I2C 输出（0x2A），适用于称重秤。

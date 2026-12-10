@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: YF-S201 — 霍尔效应水流量传感器（1–30 L/min）
+summary: >-
+  通用型 1/2" DN15 直列式液体流量计，将尼龙涡轮与磁性销及内部数字霍尔效应传感器
+  组合，输出方波脉冲（每 L/min 对应 7.5 Hz），适用于 1 至 30 L/min 的流量。

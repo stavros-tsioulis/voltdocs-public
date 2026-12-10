@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CN5711 — 1.5 A 线性恒流 LED 驱动器
+summary: >-
+  Consonance 2.8–6 V 线性恒流 LED 驱动器，带内部调整管、最高 1.5 A 可编程 LED 电流、
+  热电流调节和使能引脚，采用外露焊盘 eSOP-8 封装。

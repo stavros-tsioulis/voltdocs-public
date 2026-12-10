@@ -1,0 +1,8 @@
+{
+  "pins": {
+    "1": { "description": "I2C 串行时钟输入（黄线）" },
+    "2": { "description": "I2C 串行数据线（白线）" },
+    "3": { "description": "供电输入（+3.3V 至 +5.5V DC，红线）" },
+    "4": { "description": "接地参考（0V，黑线）" }
+  }
+}

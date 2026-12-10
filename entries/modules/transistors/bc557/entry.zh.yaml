@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BC557 — 通用 PNP 双极结型晶体管
+summary: >-
+  STMicroelectronics / ON Semiconductor 欧洲标准通用 PNP BJT，TO-92 封装，
+  额定 VCEO -45V、IC -100mA，与 BC547 NPN 互补配对。

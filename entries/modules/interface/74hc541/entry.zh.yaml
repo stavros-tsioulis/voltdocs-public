@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC541 — 八路同相三态缓冲器（贯通式引脚布局）
+summary: >-
+  高速 CMOS 八路同相三态缓冲器 / 线驱动器 IC，采用贯通式引脚布局（输入在引脚 2-9，输出在引脚 11-18），
+  带双路门控低电平有效使能，便于整洁的 PCB 总线布线。

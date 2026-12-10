@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BZW04-5V8B — 5.8 V 双向 TVS
+summary: >-
+  STMicroelectronics DO-15 双向 TVS，耐压 5.8 V，
+  最小击穿 6.45 V，10/1000 µs 脉冲峰值功率 400 W。

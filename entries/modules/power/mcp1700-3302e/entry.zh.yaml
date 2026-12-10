@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MCP1700-3302E — 250mA 超低静态电流（1.6µA）3.3V LDO 稳压器
+summary: >-
+  Microchip 超低静态电流（1.6µA）3.3V 250mA 低压差（LDO）CMOS 线性稳压器，
+  采用 TO-92 封装，专为多年电池供电 IoT 和无线传感器节点设计。

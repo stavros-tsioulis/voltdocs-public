@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "逻辑参考地（$0\\text{ V}$）" },
+    "2": { "description": "控制逻辑 / PWM 输入 2" },
+    "3": { "description": "控制逻辑 / PWM 输入 1" },
+    "4": { "description": "限流设定端；将电阻 $R_{ILIM}$ 连接到 `GND`" },
+    "5": { "description": "电机电源输入（$+6.5\\text{ V}$ 至 $+45.0\\text{ V}$）" },
+    "6": { "description": "全桥输出 1" },
+    "7": { "description": "大电流功率地回流" },
+    "8": { "description": "全桥输出 2" }
+  }
+}

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BC337 — NPN 通用双极结型晶体管
+summary: >-
+  ON Semiconductor / Nexperia 通用 NPN 硅 BJT，TO-92 封装，
+  具有 800mA 高集电极电流额定值，用于驱动继电器线圈、小型电机和 LED。

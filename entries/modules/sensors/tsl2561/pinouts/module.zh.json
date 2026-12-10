@@ -1,0 +1,25 @@
+{
+  "pins": {
+    "1": {
+      "description": "稳压板输入（+3 V 至 +5 V）。"
+    },
+    "2": {
+      "description": "稳压 3.3 V 输出。"
+    },
+    "3": {
+      "description": "地参考。"
+    },
+    "4": {
+      "description": "I²C 地址选择。"
+    },
+    "5": {
+      "description": "低电平有效中断输出。"
+    },
+    "6": {
+      "description": "开漏 I²C 数据。"
+    },
+    "7": {
+      "description": "I²C 时钟。"
+    }
+  }
+}

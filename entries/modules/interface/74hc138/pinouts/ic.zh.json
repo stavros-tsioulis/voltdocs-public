@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": { "description": "地址输入位 0（LSB）" },
+    "2": { "description": "地址输入位 1" },
+    "3": { "description": "地址输入位 2（MSB）" },
+    "4": { "description": "低电平有效使能输入 A" },
+    "5": { "description": "低电平有效使能输入 B" },
+    "6": { "description": "高电平有效使能输入" },
+    "7": { "description": "低电平有效译码输出 7" },
+    "8": { "description": "地参考（0V）" },
+    "9": { "description": "低电平有效译码输出 6" },
+    "10": { "description": "低电平有效译码输出 5" },
+    "11": { "description": "低电平有效译码输出 4" },
+    "12": { "description": "低电平有效译码输出 3" },
+    "13": { "description": "低电平有效译码输出 2" },
+    "14": { "description": "低电平有效译码输出 1" },
+    "15": { "description": "低电平有效译码输出 0" },
+    "16": { "description": "正电源电压（+2.0V 至 +6.0V）" }
+  }
+}

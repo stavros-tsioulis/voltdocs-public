@@ -1,0 +1,16 @@
+{
+  "pins": {
+    "1": { "description": "电源输入（+3.3 V 至 +5.5 V DC）。" },
+    "2": { "description": "地参考。" },
+    "3": { "description": "Modbus TX 或 I²C SCL。" },
+    "4": { "description": "Modbus RX 或 I²C SDA。" },
+    "5": { "description": "数据就绪输出，新测量结果就绪时为高电平。" },
+    "6": { "description": "PWM 输出，占空比与 CO2 浓度成比例。" },
+    "7": {
+      "description": "接口选择输入。",
+      "notes": [
+        { "severity": "danger", "text": "SEL 电压不得超过 4 V。" }
+      ]
+    }
+  }
+}

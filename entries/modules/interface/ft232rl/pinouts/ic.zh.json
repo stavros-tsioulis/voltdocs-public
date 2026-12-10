@@ -1,0 +1,88 @@
+{
+  "pins": {
+    "1": {
+      "description": "UART 发送数据输出；连接到目标接收输入。"
+    },
+    "2": {
+      "description": "低电平有效数据终端就绪调制解调器控制输出。"
+    },
+    "3": {
+      "description": "低电平有效请求发送硬件流控输出。"
+    },
+    "4": {
+      "description": "UART 和 CBUS I/O 电压电源。"
+    },
+    "5": {
+      "description": "UART 接收数据输入；连接到目标发送输出。"
+    },
+    "6": {
+      "description": "低电平有效振铃指示调制解调器输入。"
+    },
+    "7": {
+      "description": "接地。"
+    },
+    "8": {
+      "description": "无连接。"
+    },
+    "9": {
+      "description": "低电平有效数据装置就绪调制解调器输入。"
+    },
+    "10": {
+      "description": "低电平有效数据载波检测调制解调器输入。"
+    },
+    "11": {
+      "description": "低电平有效清除发送硬件流控输入。"
+    },
+    "12": {
+      "description": "EEPROM 可配置控制/状态引脚 CBUS4。"
+    },
+    "13": {
+      "description": "EEPROM 可配置控制/状态引脚 CBUS2。"
+    },
+    "14": {
+      "description": "EEPROM 可配置控制/状态引脚 CBUS3。"
+    },
+    "15": {
+      "description": "USB D+ 数据线。"
+    },
+    "16": {
+      "description": "USB D− 数据线。"
+    },
+    "17": {
+      "description": "内部 3.3 V 稳压器输出；用 100 nF 去耦。"
+    },
+    "18": {
+      "description": "接地。"
+    },
+    "19": {
+      "description": "低电平有效外部复位输入。"
+    },
+    "20": {
+      "description": "内核电源输入。"
+    },
+    "21": {
+      "description": "接地。"
+    },
+    "22": {
+      "description": "EEPROM 可配置控制/状态引脚 CBUS1。"
+    },
+    "23": {
+      "description": "EEPROM 可配置控制/状态引脚 CBUS0。"
+    },
+    "24": {
+      "description": "无连接。"
+    },
+    "25": {
+      "description": "模拟地。"
+    },
+    "26": {
+      "description": "正常工作时连接到地。"
+    },
+    "27": {
+      "description": "可选外部 12 MHz 振荡器输入。"
+    },
+    "28": {
+      "description": "可选外部 12 MHz 振荡器输出。"
+    }
+  }
+}

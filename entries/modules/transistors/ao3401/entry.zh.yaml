@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AO3401 — -30V -4.0A P 沟道逻辑电平 MOSFET（SOT-23）
+summary: >-
+  Alpha & Omega Semiconductor 的 -30V -4.0A 低 RDS(on)（44mΩ）P 沟道逻辑电平增强型
+  MOSFET，采用 SOT-23 封装，非常适合高边负载开关与电池反接保护。

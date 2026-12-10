@@ -1,0 +1,64 @@
+{
+  "pins": {
+    "1": {
+      "description": "低电平有效使能输入（低 = 使能比较，高 = 强制输出为高）。"
+    },
+    "2": {
+      "description": "字 P 8 位输入引脚 0。"
+    },
+    "3": {
+      "description": "字 Q 8 位输入引脚 0。"
+    },
+    "4": {
+      "description": "字 P 8 位输入引脚 1。"
+    },
+    "5": {
+      "description": "字 Q 8 位输入引脚 1。"
+    },
+    "6": {
+      "description": "字 P 8 位输入引脚 2。"
+    },
+    "7": {
+      "description": "字 Q 8 位输入引脚 2。"
+    },
+    "8": {
+      "description": "字 P 8 位输入引脚 3。"
+    },
+    "9": {
+      "description": "字 Q 8 位输入引脚 3。"
+    },
+    "10": {
+      "description": "接地参考（0 V）。"
+    },
+    "11": {
+      "description": "字 P 8 位输入引脚 4。"
+    },
+    "12": {
+      "description": "字 Q 8 位输入引脚 4。"
+    },
+    "13": {
+      "description": "字 P 8 位输入引脚 5。"
+    },
+    "14": {
+      "description": "字 Q 8 位输入引脚 5。"
+    },
+    "15": {
+      "description": "字 P 8 位输入引脚 6。"
+    },
+    "16": {
+      "description": "字 Q 8 位输入引脚 6。"
+    },
+    "17": {
+      "description": "字 P 8 位输入引脚 7。"
+    },
+    "18": {
+      "description": "字 Q 8 位输入引脚 7。"
+    },
+    "19": {
+      "description": "低电平有效相等输出引脚（$P = Q$ 且 $\\overline{G} = 0$ 时为低）。"
+    },
+    "20": {
+      "description": "电源输入（+2.0V 至 +6.0V DC）。"
+    }
+  }
+}

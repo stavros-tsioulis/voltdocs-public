@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4050B — 六路同相缓冲器与逻辑电平下移器
+summary: >-
+  CMOS 4000 系列 IC，包含六个独立同相缓冲器，可进行高到低的逻辑电平转换（例如 15V 降到 5V 或 5V 降到 3.3V），输入不受 VDD 二极管钳位限制，并可驱动最多两个 TTL 负载。

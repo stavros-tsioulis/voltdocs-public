@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IRFP250N — 200V 30A 大功率 N 沟道 MOSFET（TO-247AC）
+summary: >-
+  Infineon（International Rectifier）的 200V 30A 大功率 N 沟道 HEXFET 功率 MOSFET，
+  采用重载 TO-247AC 封装，在高档 Nelson Pass 甲类音频放大器和 ZVS 感应加热器中备受推崇。

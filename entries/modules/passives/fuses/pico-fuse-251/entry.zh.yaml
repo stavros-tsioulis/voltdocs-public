@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Littelfuse 251 PICO II 超快熔保险丝
+summary: Littelfuse 251 系列轴向引线 PICO II 超快熔保险丝，用于二次电路保护，电流额定值 0.062 至 15 A；电压和分断能力取决于所选数值。
+pinouts:
+  - id: ic
+    title: 无极性轴向引线

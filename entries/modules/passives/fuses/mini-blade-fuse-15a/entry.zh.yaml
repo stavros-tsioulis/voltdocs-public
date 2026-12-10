@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Littelfuse MINI 297 — 15 A 片式保险丝
+summary: 蓝色 Littelfuse 297 系列 MINI 汽车片式保险丝，32 V DC 下 15 A，32 V DC 时分断能力 1 kA。
+pinouts:
+  - id: ic
+    title: 无极性片式端子

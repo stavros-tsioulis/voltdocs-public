@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: REG1117-3.3 — 800mA 固定 3.3V 低压差线性稳压器
+summary: >-
+  Texas Instruments（Burr-Brown）的 800mA 固定 +3.3V 低压差（LDO）正压线性稳压器（输入最高 15V，800mA 时压差 1.2V），采用 SOT-223 封装，内置电流限制与热过载保护。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TIP32C — PNP 功率双极结型晶体管
+summary: >-
+  STMicroelectronics / ON Semiconductor -100V、-3.0A PNP 功率 BJT，TO-220 封装；
+  它是 **TIP31C** 的直接 PNP 互补功率晶体管。。

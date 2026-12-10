@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC163 — 同步可预置 4 位二进制计数器
+summary: >-
+  高速 CMOS 4 位同步二进制加计数器 IC，具有同步并行加载、同步清零
+  和用于级联的 ripple carry 输出。

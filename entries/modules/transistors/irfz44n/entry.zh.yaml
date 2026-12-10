@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IRFZ44N — N 沟道功率 MOSFET（55V，49A）
+summary: >-
+  Infineon / IR TO-220 N 沟道功率 MOSFET，额定 55V VDS、49A 连续漏极电流，
+  10V VGS 时导通电阻低至 17.5mΩ，用于直流电机控制器和太阳能开关。

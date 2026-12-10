@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM75A — 数字温度传感器与温度看门狗
+summary: >-
+  NXP / TI 11 位数字温度传感器与温度看门狗，具备 I2C 接口（默认 0x48），
+  测量范围 -55°C 至 +125°C，分辨率 0.125°C，并提供开漏 OS 报警输出。

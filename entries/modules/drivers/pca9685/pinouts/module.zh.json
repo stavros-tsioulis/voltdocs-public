@@ -1,0 +1,190 @@
+{
+  "pins": {
+    "L-VCC": {
+      "description": "左侧级联排针触点。"
+    },
+    "L-V+": {
+      "description": "外部舵机/负载电源。左侧级联排针触点。"
+    },
+    "L-SDA": {
+      "description": "左侧级联排针触点。"
+    },
+    "L-SCL": {
+      "description": "左侧级联排针触点。"
+    },
+    "L-OE": {
+      "description": "低电平有效输出使能。左侧级联排针触点。"
+    },
+    "L-GND": {
+      "description": "地参考。左侧级联排针触点。"
+    },
+    "R-VCC": {
+      "description": "右侧级联排针触点。"
+    },
+    "R-V+": {
+      "description": "外部舵机/负载电源。右侧级联排针触点。"
+    },
+    "R-SDA": {
+      "description": "右侧级联排针触点。"
+    },
+    "R-SCL": {
+      "description": "右侧级联排针触点。"
+    },
+    "R-OE": {
+      "description": "低电平有效输出使能。右侧级联排针触点。"
+    },
+    "R-GND": {
+      "description": "地参考。右侧级联排针触点。"
+    },
+    "PWM0": {
+      "description": "通道 0 的可配置 PWM 信号。"
+    },
+    "V+0": {
+      "description": "通道 0 的舵机电源触点。"
+    },
+    "GND0": {
+      "description": "通道 0 的舵机地触点。"
+    },
+    "PWM1": {
+      "description": "通道 1 的可配置 PWM 信号。"
+    },
+    "V+1": {
+      "description": "通道 1 的舵机电源触点。"
+    },
+    "GND1": {
+      "description": "通道 1 的舵机地触点。"
+    },
+    "PWM2": {
+      "description": "通道 2 的可配置 PWM 信号。"
+    },
+    "V+2": {
+      "description": "通道 2 的舵机电源触点。"
+    },
+    "GND2": {
+      "description": "通道 2 的舵机地触点。"
+    },
+    "PWM3": {
+      "description": "通道 3 的可配置 PWM 信号。"
+    },
+    "V+3": {
+      "description": "通道 3 的舵机电源触点。"
+    },
+    "GND3": {
+      "description": "通道 3 的舵机地触点。"
+    },
+    "PWM4": {
+      "description": "通道 4 的可配置 PWM 信号。"
+    },
+    "V+4": {
+      "description": "通道 4 的舵机电源触点。"
+    },
+    "GND4": {
+      "description": "通道 4 的舵机地触点。"
+    },
+    "PWM5": {
+      "description": "通道 5 的可配置 PWM 信号。"
+    },
+    "V+5": {
+      "description": "通道 5 的舵机电源触点。"
+    },
+    "GND5": {
+      "description": "通道 5 的舵机地触点。"
+    },
+    "PWM6": {
+      "description": "通道 6 的可配置 PWM 信号。"
+    },
+    "V+6": {
+      "description": "通道 6 的舵机电源触点。"
+    },
+    "GND6": {
+      "description": "通道 6 的舵机地触点。"
+    },
+    "PWM7": {
+      "description": "通道 7 的可配置 PWM 信号。"
+    },
+    "V+7": {
+      "description": "通道 7 的舵机电源触点。"
+    },
+    "GND7": {
+      "description": "通道 7 的舵机地触点。"
+    },
+    "PWM8": {
+      "description": "通道 8 的可配置 PWM 信号。"
+    },
+    "V+8": {
+      "description": "通道 8 的舵机电源触点。"
+    },
+    "GND8": {
+      "description": "通道 8 的舵机地触点。"
+    },
+    "PWM9": {
+      "description": "通道 9 的可配置 PWM 信号。"
+    },
+    "V+9": {
+      "description": "通道 9 的舵机电源触点。"
+    },
+    "GND9": {
+      "description": "通道 9 的舵机地触点。"
+    },
+    "PWM10": {
+      "description": "通道 10 的可配置 PWM 信号。"
+    },
+    "V+10": {
+      "description": "通道 10 的舵机电源触点。"
+    },
+    "GND10": {
+      "description": "通道 10 的舵机地触点。"
+    },
+    "PWM11": {
+      "description": "通道 11 的可配置 PWM 信号。"
+    },
+    "V+11": {
+      "description": "通道 11 的舵机电源触点。"
+    },
+    "GND11": {
+      "description": "通道 11 的舵机地触点。"
+    },
+    "PWM12": {
+      "description": "通道 12 的可配置 PWM 信号。"
+    },
+    "V+12": {
+      "description": "通道 12 的舵机电源触点。"
+    },
+    "GND12": {
+      "description": "通道 12 的舵机地触点。"
+    },
+    "PWM13": {
+      "description": "通道 13 的可配置 PWM 信号。"
+    },
+    "V+13": {
+      "description": "通道 13 的舵机电源触点。"
+    },
+    "GND13": {
+      "description": "通道 13 的舵机地触点。"
+    },
+    "PWM14": {
+      "description": "通道 14 的可配置 PWM 信号。"
+    },
+    "V+14": {
+      "description": "通道 14 的舵机电源触点。"
+    },
+    "GND14": {
+      "description": "通道 14 的舵机地触点。"
+    },
+    "PWM15": {
+      "description": "通道 15 的可配置 PWM 信号。"
+    },
+    "V+15": {
+      "description": "通道 15 的舵机电源触点。"
+    },
+    "GND15": {
+      "description": "通道 15 的舵机地触点。"
+    },
+    "PWR+": {
+      "description": "大电流舵机电源端子。"
+    },
+    "PWR−": {
+      "description": "大电流电源回流端。"
+    }
+  }
+}

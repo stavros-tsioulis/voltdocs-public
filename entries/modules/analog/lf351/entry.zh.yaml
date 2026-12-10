@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LF351 — 单宽带 JFET 输入运算放大器
+summary: >-
+  Texas Instruments / STMicroelectronics 低成本、高速单 JFET 输入运算放大器 IC，
+  具有高输入阻抗（10^12 Ω）、快速压摆率（13V/µs）、4MHz 带宽和低输入偏置电流（50pA）。

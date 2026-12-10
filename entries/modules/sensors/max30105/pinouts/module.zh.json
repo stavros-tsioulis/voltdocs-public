@@ -1,0 +1,19 @@
+{
+  "pins": {
+    "1": {
+      "description": "电源电压输入（+3.3V 至 +5.0V DC）。"
+    },
+    "2": {
+      "description": "地参考（0V）。"
+    },
+    "3": {
+      "description": "I2C 串行时钟输入。"
+    },
+    "4": {
+      "description": "I2C 串行数据线。"
+    },
+    "5": {
+      "description": "低电平有效中断输出（FIFO 将满 / 数据就绪）。"
+    }
+  }
+}

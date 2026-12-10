@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM311 — 带选通功能的高速电压比较器
+summary: >-
+  Texas Instruments 经典高速电压比较器，响应时间 200ns，带选通控制，
+  并具有未接定的开集电极输出与隔离发射极，可以地或任一电源轨为参考切换最高 40V、50mA 的负载。

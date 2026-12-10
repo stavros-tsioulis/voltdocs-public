@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MIC29302WU — 3A 大电流超低压差（LDO）可调稳压器
+summary: >-
+  Microchip / Micrel 3A 大电流超低压差（LDO）可调线性稳压器（3A 时压差 370mV），
+  TO-263-5（D2PAK）封装，具有逻辑电平使能关断、完整故障保护和 1.24V 至 26V 可调输出。

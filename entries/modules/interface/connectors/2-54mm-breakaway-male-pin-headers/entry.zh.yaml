@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 2.54 mm 可掰断公排针
+summary: 2.54 mm 间距的可剪裁公排针条，用于通孔板间互连和原型制作。
+assets:
+  - id: reference-1
+    title: Samtec TSW 排针系列

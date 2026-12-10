@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: XPT2046 — 四线电阻式触摸屏控制器
+summary: >-
+  四线电阻式触摸屏控制器 IC，集成 12 位 SAR ADC、辅助模拟输入（温度与电池电压）
+  以及 SPI 接口（最高 2.5 MHz），常与 ILI9341 TFT 显示屏配合使用。

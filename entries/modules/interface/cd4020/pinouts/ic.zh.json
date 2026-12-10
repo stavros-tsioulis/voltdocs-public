@@ -1,0 +1,52 @@
+{
+  "pins": {
+    "1": {
+      "description": "第 12 级输出（$\\div 4,096$）。"
+    },
+    "2": {
+      "description": "第 13 级输出（$\\div 8,192$）。"
+    },
+    "3": {
+      "description": "第 14 级输出（$\\div 16,384$）。"
+    },
+    "4": {
+      "description": "第 6 级输出（$\\div 64$）。"
+    },
+    "5": {
+      "description": "第 5 级输出（$\\div 32$）。"
+    },
+    "6": {
+      "description": "第 7 级输出（$\\div 128$）。"
+    },
+    "7": {
+      "description": "第 4 级输出（$\\div 16$）。"
+    },
+    "8": {
+      "description": "数字地（0 V）。"
+    },
+    "9": {
+      "description": "第 1 级输出（$\\div 2$）。"
+    },
+    "10": {
+      "description": "主时钟输入（负边沿触发 $\\downarrow$）。"
+    },
+    "11": {
+      "description": "主复位（高电平有效：高 = 将所有级复位为低）。"
+    },
+    "12": {
+      "description": "第 9 级输出（$\\div 512$）。"
+    },
+    "13": {
+      "description": "第 8 级输出（$\\div 256$）。"
+    },
+    "14": {
+      "description": "第 10 级输出（$\\div 1,024$）。"
+    },
+    "15": {
+      "description": "第 11 级输出（$\\div 2,048$）。"
+    },
+    "16": {
+      "description": "正电源（+3.0V 至 +18.0V DC）。"
+    }
+  }
+}

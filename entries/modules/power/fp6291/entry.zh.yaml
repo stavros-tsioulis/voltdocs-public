@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: FP6291 — 1MHz 2.5A 升压（Boost）DC-DC 转换器
+summary: >-
+  Feeling Technology 的 FP6291 是一款采用 SOT-23-6 封装的电流模式升压（Boost）DC-DC 转换器 IC，工作频率 1.0MHz，内置 0.2Ω 功率 MOSFET、0.6V 反馈基准，并支持高达 2.5A 的可调过流保护。

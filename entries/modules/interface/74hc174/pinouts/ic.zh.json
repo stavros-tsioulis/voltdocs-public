@@ -1,0 +1,52 @@
+{
+  "pins": {
+    "1": {
+      "description": "公共主复位输入（异步，低电平有效）。"
+    },
+    "2": {
+      "description": "触发器 1 真输出。"
+    },
+    "3": {
+      "description": "触发器 1 数据输入。"
+    },
+    "4": {
+      "description": "触发器 2 数据输入。"
+    },
+    "5": {
+      "description": "触发器 2 真输出。"
+    },
+    "6": {
+      "description": "触发器 3 数据输入。"
+    },
+    "7": {
+      "description": "触发器 3 真输出。"
+    },
+    "8": {
+      "description": "接地参考（0 V）。"
+    },
+    "9": {
+      "description": "公共时钟输入（正边沿触发）。"
+    },
+    "10": {
+      "description": "触发器 4 真输出。"
+    },
+    "11": {
+      "description": "触发器 4 数据输入。"
+    },
+    "12": {
+      "description": "触发器 5 真输出。"
+    },
+    "13": {
+      "description": "触发器 5 数据输入。"
+    },
+    "14": {
+      "description": "触发器 6 数据输入。"
+    },
+    "15": {
+      "description": "触发器 6 真输出。"
+    },
+    "16": {
+      "description": "电源电压输入（+2.0V 至 +6.0V DC）。"
+    }
+  }
+}

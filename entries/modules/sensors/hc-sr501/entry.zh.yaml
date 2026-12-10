@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HC-SR501 — 热释电红外（PIR）人体移动传感器模块
+summary: >-
+  基于 BISS0001 微功耗 PIR IC 的通用热释电红外（PIR）移动传感器模块，
+  可检测人体或移动热源发出的红外辐射。

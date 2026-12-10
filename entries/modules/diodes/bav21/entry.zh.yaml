@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BAV21 — 250 V 开关二极管
+summary: >-
+  DO-35（DO-204AH）单高压开关二极管；250 V 重复反向额定值、
+  250 mA 连续正向电流额定值，测试条件下反向恢复 50 ns。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AD8232 — 单导联心率监测前端模块
+summary: >-
+  Analog Devices 的集成信号调理模块，用于 ECG 及其他生物电位测量应用，可在噪声环境下
+  提取、放大并滤波微弱的生物电位信号。

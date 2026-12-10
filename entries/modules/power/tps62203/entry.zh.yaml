@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TPS62203DBVT — 300mA 1MHz 同步降压转换器（3.3V）
+summary: >-
+  德州仪器 TPS62203DBVT 超紧凑 300mA 同步降压转换器，采用 5 引脚 SOT-23 封装，
+  从 2.5V-6V 输入提供固定 3.3V，静态电流 15µA，具有 100% 占空比低压差模式。

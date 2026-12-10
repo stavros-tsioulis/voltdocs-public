@@ -1,0 +1,9 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Grove 四针连接器系统
+summary: Seeed Grove 四线模块接口：两个应用特定信号、VCC 和地。
+assets:
+  - id: reference-1
+    title: Seeed Grove 系统指南
+  - id: reference-2
+    title: Seeed Grove 电缆指南

@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "低电平有效复位 / `ADC0` / `PCINT5` / `dW`（debugWIRE）" },
+    "2": { "description": "`ADC3` / 外部时钟输入（`CLKI`）/ `PCINT3`" },
+    "3": { "description": "`ADC2` / 时钟输出（`CLKO`）/ `PCINT4`" },
+    "4": { "description": "公共地参考（$0\\text{ V}$）" },
+    "5": { "description": "`MOSI`（ISP）/ `OC0A`（PWM 输出 0）/ `AIN0` / `PCINT0`" },
+    "6": { "description": "`MISO`（ISP）/ `OC0B`（PWM 输出 1）/ `AIN1` / `PCINT1`" },
+    "7": { "description": "`SCK`（ISP）/ `ADC1` / `T0`（定时器时钟）/ `PCINT2`" },
+    "8": { "description": "电源电压（$+1.8\\text{ V}$ 至 $+5.5\\text{ V}$ DC）" }
+  }
+}

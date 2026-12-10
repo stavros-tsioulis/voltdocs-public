@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX1771 — 高效率升压 DC-DC 控制器
+summary: >-
+  Analog Devices（Maxim）高效率电流模式升压 DC-DC 控制器 IC，可驱动外部 N-FET，
+  从 9V-12V 输入产生 170V-200V DC 供辉光管使用。

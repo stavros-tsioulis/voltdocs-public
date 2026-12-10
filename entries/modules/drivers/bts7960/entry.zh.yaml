@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BTS7960 — 43A 大电流半桥电机驱动 IC / 模块（NovalithIC）
+summary: >-
+  英飞凌带保护半桥电机驱动 IC（NovalithIC™），集成 P 沟道高边 MOSFET、N 沟道低边
+  MOSFET 和电流检测输出。43A 是典型电流限制阈值。

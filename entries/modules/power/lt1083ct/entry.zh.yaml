@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LT1083CT — 7.5A 低压差正压可调线性稳压器
+summary: >-
+  Analog Devices / Linear Technology 的 7.5A 低压差（7.5A 时最大 1.5V）三端正压可调线性稳压器，内置电流限制和热过载保护，适合大电流实验室与音频电源。

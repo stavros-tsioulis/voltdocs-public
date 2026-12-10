@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SHTC3 — 超低功耗数字湿度与温度传感器
+summary: >-
+  Sensirion 微型 2.0x2.0mm DFN 数字相对湿度与温度传感器，面向电池供电可穿戴设备和移动 IoT，
+  具有 ±2% RH 精度和 I2C 输出（0x70）。

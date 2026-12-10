@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: KY-038 — 声音检测传感器模块
+summary: >-
+  Keyes KY-038 声音传感扩展板，结合驻极体电容麦克风、LM393 比较器和电位器，
+  输出模拟（AO）与数字（DO）信号。

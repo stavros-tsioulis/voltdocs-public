@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1N5711 — 70 V 小信号肖特基二极管
+summary: >-
+  ST DO-35 肖特基二极管，用于 VHF/UHF 检波和脉冲；70 V 重复反向额定值、
+  15 mA 连续电流，1 mA 时最大压降 0.41 V。

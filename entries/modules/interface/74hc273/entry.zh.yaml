@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC273 — 带主复位的八路 D 型触发器
+summary: >-
+  高速 CMOS 8 位边沿触发 D 型触发器 IC，具有正边沿时钟触发和公共低电平有效异步主复位（~CLR~），
+  用于并行数据存储、缓冲寄存器和状态寄存器。

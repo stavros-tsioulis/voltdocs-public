@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TL074 — 四通道低噪声 JFET 输入运算放大器
+summary: >-
+  德州仪器 / STMicroelectronics 低噪声四通道 JFET 输入运算放大器，具有高转换速率
+  （13V/µs）、3MHz 增益带宽、低谐波失真（0.003%）和高输入阻抗，
+  适用于音频前置放大器、有源滤波器组和模块化合成器。

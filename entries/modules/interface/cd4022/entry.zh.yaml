@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4022B — 4 级约翰逊八进制计数器（8 路译码输出）
+summary: >-
+  CMOS 4 级约翰逊八进制计数器 IC，具有 8 路高电平有效译码输出（Q0-Q7）、CARRY OUT 信号以及时钟使能/复位功能，广泛用于 8 步音乐顺序器、8 路 LED 流水灯和模 8 分频。

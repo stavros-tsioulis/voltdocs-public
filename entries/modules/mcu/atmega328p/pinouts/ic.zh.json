@@ -1,0 +1,32 @@
+{
+  "pins": {
+    "1": { "description": "复位引脚（低电平有效）" },
+    "2": { "description": "USART 接收 / GPIO PD0" },
+    "3": { "description": "USART 发送 / GPIO PD1" },
+    "4": { "description": "外部中断 0 / GPIO PD2" },
+    "5": { "description": "外部中断 1 / PWM / GPIO PD3" },
+    "6": { "description": "GPIO PD4 / USART 外部时钟 XCK / Timer0 时钟输入 T0" },
+    "7": { "description": "数字电源电压（1.8V 至 5.5V）" },
+    "8": { "description": "接地参考（0 V）" },
+    "9": { "description": "晶体振荡器输入 / GPIO PB6" },
+    "10": { "description": "晶体振荡器输出 / GPIO PB7" },
+    "11": { "description": "Timer0 PWM 输出 / GPIO PD5" },
+    "12": { "description": "Timer0 PWM 输出 / GPIO PD6" },
+    "13": { "description": "GPIO PD7 / 模拟比较器负输入 AIN1" },
+    "14": { "description": "GPIO PB0 / Timer1 输入捕获 ICP1" },
+    "15": { "description": "Timer1 PWM 输出 / GPIO PB1" },
+    "16": { "description": "SPI 从机选择 / Timer1 PWM / GPIO PB2" },
+    "17": { "description": "SPI 主机输出从机输入 / PWM / GPIO PB3" },
+    "18": { "description": "SPI 主机输入从机输出 / GPIO PB4" },
+    "19": { "description": "SPI 串行时钟 / 板载 LED / GPIO PB5" },
+    "20": { "description": "ADC 供电电压" },
+    "21": { "description": "ADC 模拟参考电压" },
+    "22": { "description": "接地参考（0 V）" },
+    "23": { "description": "ADC 通道 0 / GPIO PC0" },
+    "24": { "description": "ADC 通道 1 / GPIO PC1" },
+    "25": { "description": "ADC 通道 2 / GPIO PC2" },
+    "26": { "description": "ADC 通道 3 / GPIO PC3" },
+    "27": { "description": "I2C 数据 / ADC 通道 4 / GPIO PC4" },
+    "28": { "description": "I2C 时钟 / ADC 通道 5 / GPIO PC5" }
+  }
+}

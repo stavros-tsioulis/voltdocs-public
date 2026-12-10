@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PCF8574 — I2C 总线远程 8 位 I/O 扩展器
+summary: >-
+  NXP 和 Texas Instruments 的 I2C 总线远程 8 位 I/O 扩展器，具备准双向 I/O
+  端口、开漏中断输出以及 3 个硬件地址选择引脚。

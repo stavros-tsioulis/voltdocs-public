@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC595 — 8 位串入并出移位寄存器
+summary: >-
+  高速 CMOS 8 位串入并出移位寄存器 IC/模块，带存储寄存器和三态输出，广泛用于通过 3 根控制线扩展数字输出引脚，驱动 LED、七段数码管和继电器。

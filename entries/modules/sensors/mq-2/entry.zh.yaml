@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MQ-2 — 可燃气体与烟雾传感器模块
+summary: >-
+  Winsen Electronics 二氧化锡（SnO2）半导体气体传感器模块，对 LPG、丙烷、甲烷、氢气、酒精和烟雾敏感，
+  提供模拟浓度输出和数字比较器阈值输出。

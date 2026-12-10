@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Bourns RLB0812-473KL — 47 mH 径向电感
+summary: 47 mH ±10% 径向引线电感，用于低电流滤波，最大直流电阻 162 Ω，额定直流电流 16 mA，最低自谐振频率 0.10 MHz。
+pinouts:
+  - id: ic
+    title: 单绕组引线

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Si7021 — 高精度数字湿度与温度传感器
+summary: >-
+  Silicon Labs 高精度数字相对湿度与温度传感器，具有 ±3% RH 湿度精度、±0.4°C 温度精度、
+  可选集成 PTFE 保护滤膜，以及 I2C 输出（0x40）。

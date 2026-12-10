@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CA3130 — 15MHz BiMOS 运算放大器（MOSFET 输入、CMOS 输出）
+summary: >-
+  Renesas（Intersil/RCA）15MHz BiMOS 运算放大器，将栅极保护的 PMOS 输入（5pA 偏置电流、
+  1.5TΩ 阻抗）与轨到轨 CMOS 输出摆幅结合在一起，采用 8 引脚 DIP 封装。

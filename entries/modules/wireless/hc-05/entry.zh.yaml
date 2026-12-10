@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HC-05 — 蓝牙 SPP（串口配置文件）模块
+summary: >-
+  基于 CSR BC417 芯片组的流行蓝牙 v2.0+EDR 串口配置文件（SPP）收发模块，
+  支持通过 UART 上的 AT 命令在主从角色间切换。

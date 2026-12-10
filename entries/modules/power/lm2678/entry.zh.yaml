@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM2678 — 5A 260kHz 降压（Buck）开关稳压器
+summary: >-
+  Texas Instruments 的 5A 降压（Buck）开关稳压器，以 260kHz 工作，集成 0.2Ω DMOS 开关，效率最高可达 92%。

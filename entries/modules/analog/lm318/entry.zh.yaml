@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM318 — 高速 50V/µs 精密运算放大器
+summary: >-
+  Texas Instruments 精密高速单运算放大器 IC，保证最小压摆率 50V/µs（典型 70V/µs）、
+  单位增益带宽 15MHz，并具有快速建立时间，适用于高频模拟信号处理和 DAC 缓冲。

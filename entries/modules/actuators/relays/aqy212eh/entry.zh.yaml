@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AQY212EH — PhotoMOS 1 Form A 继电器
+summary: Panasonic DIP4 PhotoMOS 常开继电器，LED 输入，推荐负载电压 48 V，连续负载电流额定 0.55 A。
+pinouts:
+  - id: ic
+    title: DIP-4 连接

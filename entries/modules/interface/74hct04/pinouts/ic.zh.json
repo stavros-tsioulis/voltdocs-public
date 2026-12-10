@@ -1,0 +1,18 @@
+{
+  "pins": {
+    "1": { "description": "反相器 1 输入（兼容 TTL/3.3V）" },
+    "2": { "description": "反相器 1 输出（$1Y = \\overline{1A}$）" },
+    "3": { "description": "反相器 2 输入" },
+    "4": { "description": "反相器 2 输出" },
+    "5": { "description": "反相器 3 输入" },
+    "6": { "description": "反相器 3 输出" },
+    "7": { "description": "接地参考（0 V）" },
+    "8": { "description": "反相器 4 输出" },
+    "9": { "description": "反相器 4 输入" },
+    "10": { "description": "反相器 5 输出" },
+    "11": { "description": "反相器 5 输入" },
+    "12": { "description": "反相器 6 输出" },
+    "13": { "description": "反相器 6 输入" },
+    "14": { "description": "电源电压（+4.5 V 至 +5.5 V DC）" }
+  }
+}

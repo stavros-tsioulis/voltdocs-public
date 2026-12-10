@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4093B — CMOS 四路 2 输入施密特触发 NAND 门
+summary: >-
+  CMOS 4000 系列 IC，包含四个独立的 2 输入 NAND 逻辑门，输入带施密特触发特性（电源可达 18V），广泛用于模块化合成器、门控 RC 音频振荡器和工业抗噪声控制。

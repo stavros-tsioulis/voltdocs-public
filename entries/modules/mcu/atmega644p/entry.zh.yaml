@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ATmega644P — 具有 64KB Flash 的 8 位 AVR 微控制器（DIP-40）
+summary: >-
+  Microchip（Atmel）高性能 8 位 AVR RISC 微控制器，采用 40 引脚 DIP 封装，
+  具备 64KB Flash、4KB SRAM、2KB EEPROM、32 条 GPIO、双硬件 USART 与 10 位 ADC，
+  是 Sanguino 与 3D 打印机主板的动力核心。

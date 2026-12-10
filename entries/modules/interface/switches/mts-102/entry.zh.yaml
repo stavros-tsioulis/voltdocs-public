@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MTS-102 微型 SPDT ON–ON 拨动开关
+summary: 三端面板安装 SPDT 拨动开关，具有两个保持型 ON 位置；中心触点选择两个外部掷之一。
+pinouts:
+  - id: ic
+    title: 电气触点

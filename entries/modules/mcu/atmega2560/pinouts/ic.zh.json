@@ -1,0 +1,304 @@
+{
+  "pins": {
+    "1": {
+      "description": "通用 GPIO PG5。"
+    },
+    "2": {
+      "description": "通用 GPIO PE0；USART0 RXD0。"
+    },
+    "3": {
+      "description": "通用 GPIO PE1；USART0 TXD0。"
+    },
+    "4": {
+      "description": "通用 GPIO PE2。"
+    },
+    "5": {
+      "description": "通用 GPIO PE3。"
+    },
+    "6": {
+      "description": "通用 GPIO PE4。"
+    },
+    "7": {
+      "description": "通用 GPIO PE5。"
+    },
+    "8": {
+      "description": "通用 GPIO PE6。"
+    },
+    "9": {
+      "description": "通用 GPIO PE7。"
+    },
+    "10": {
+      "description": "数字电源；为每对电源去耦。"
+    },
+    "11": {
+      "description": "接地参考；连接每个接地引线。"
+    },
+    "12": {
+      "description": "通用 GPIO PH0；USART2 RXD2。"
+    },
+    "13": {
+      "description": "通用 GPIO PH1；USART2 TXD2。"
+    },
+    "14": {
+      "description": "通用 GPIO PH2。"
+    },
+    "15": {
+      "description": "通用 GPIO PH3。"
+    },
+    "16": {
+      "description": "通用 GPIO PH4。"
+    },
+    "17": {
+      "description": "通用 GPIO PH5。"
+    },
+    "18": {
+      "description": "通用 GPIO PH6。"
+    },
+    "19": {
+      "description": "通用 GPIO PB0；SPI SS。"
+    },
+    "20": {
+      "description": "通用 GPIO PB1；SPI SCK。"
+    },
+    "21": {
+      "description": "通用 GPIO PB2；SPI MOSI。"
+    },
+    "22": {
+      "description": "通用 GPIO PB3；SPI MISO。"
+    },
+    "23": {
+      "description": "通用 GPIO PB4。"
+    },
+    "24": {
+      "description": "通用 GPIO PB5。"
+    },
+    "25": {
+      "description": "通用 GPIO PB6。"
+    },
+    "26": {
+      "description": "通用 GPIO PB7。"
+    },
+    "27": {
+      "description": "通用 GPIO PH7。"
+    },
+    "28": {
+      "description": "通用 GPIO PG3。"
+    },
+    "29": {
+      "description": "通用 GPIO PG4。"
+    },
+    "30": {
+      "description": "低电平有效复位输入。"
+    },
+    "31": {
+      "description": "数字电源；为每对电源去耦。"
+    },
+    "32": {
+      "description": "接地参考；连接每个接地引线。"
+    },
+    "33": {
+      "description": "外部振荡器或时钟连接。"
+    },
+    "34": {
+      "description": "外部振荡器或时钟连接。"
+    },
+    "35": {
+      "description": "通用 GPIO PL0。"
+    },
+    "36": {
+      "description": "通用 GPIO PL1。"
+    },
+    "37": {
+      "description": "通用 GPIO PL2。"
+    },
+    "38": {
+      "description": "通用 GPIO PL3。"
+    },
+    "39": {
+      "description": "通用 GPIO PL4。"
+    },
+    "40": {
+      "description": "通用 GPIO PL5。"
+    },
+    "41": {
+      "description": "通用 GPIO PL6。"
+    },
+    "42": {
+      "description": "通用 GPIO PL7。"
+    },
+    "43": {
+      "description": "通用 GPIO PD0；TWI SCL。"
+    },
+    "44": {
+      "description": "通用 GPIO PD1；TWI SDA。"
+    },
+    "45": {
+      "description": "通用 GPIO PD2；USART1 RXD1。"
+    },
+    "46": {
+      "description": "通用 GPIO PD3；USART1 TXD1。"
+    },
+    "47": {
+      "description": "通用 GPIO PD4。"
+    },
+    "48": {
+      "description": "通用 GPIO PD5。"
+    },
+    "49": {
+      "description": "通用 GPIO PD6。"
+    },
+    "50": {
+      "description": "通用 GPIO PD7。"
+    },
+    "51": {
+      "description": "通用 GPIO PG0。"
+    },
+    "52": {
+      "description": "通用 GPIO PG1。"
+    },
+    "53": {
+      "description": "通用 GPIO PC0。"
+    },
+    "54": {
+      "description": "通用 GPIO PC1。"
+    },
+    "55": {
+      "description": "通用 GPIO PC2。"
+    },
+    "56": {
+      "description": "通用 GPIO PC3。"
+    },
+    "57": {
+      "description": "通用 GPIO PC4。"
+    },
+    "58": {
+      "description": "通用 GPIO PC5。"
+    },
+    "59": {
+      "description": "通用 GPIO PC6。"
+    },
+    "60": {
+      "description": "通用 GPIO PC7。"
+    },
+    "61": {
+      "description": "数字电源；为每对电源去耦。"
+    },
+    "62": {
+      "description": "接地参考；连接每个接地引线。"
+    },
+    "63": {
+      "description": "通用 GPIO PJ0；USART3 RXD3。"
+    },
+    "64": {
+      "description": "通用 GPIO PJ1；USART3 TXD3。"
+    },
+    "65": {
+      "description": "通用 GPIO PJ2。"
+    },
+    "66": {
+      "description": "通用 GPIO PJ3。"
+    },
+    "67": {
+      "description": "通用 GPIO PJ4。"
+    },
+    "68": {
+      "description": "通用 GPIO PJ5。"
+    },
+    "69": {
+      "description": "通用 GPIO PJ6。"
+    },
+    "70": {
+      "description": "通用 GPIO PG2。"
+    },
+    "71": {
+      "description": "通用 GPIO PA7。"
+    },
+    "72": {
+      "description": "通用 GPIO PA6。"
+    },
+    "73": {
+      "description": "通用 GPIO PA5。"
+    },
+    "74": {
+      "description": "通用 GPIO PA4。"
+    },
+    "75": {
+      "description": "通用 GPIO PA3。"
+    },
+    "76": {
+      "description": "通用 GPIO PA2。"
+    },
+    "77": {
+      "description": "通用 GPIO PA1。"
+    },
+    "78": {
+      "description": "通用 GPIO PA0。"
+    },
+    "79": {
+      "description": "通用 GPIO PJ7。"
+    },
+    "80": {
+      "description": "数字电源；为每对电源去耦。"
+    },
+    "81": {
+      "description": "接地参考；连接每个接地引线。"
+    },
+    "82": {
+      "description": "通用 GPIO PK7；ADC 输入 15。"
+    },
+    "83": {
+      "description": "通用 GPIO PK6；ADC 输入 14。"
+    },
+    "84": {
+      "description": "通用 GPIO PK5；ADC 输入 13。"
+    },
+    "85": {
+      "description": "通用 GPIO PK4；ADC 输入 12。"
+    },
+    "86": {
+      "description": "通用 GPIO PK3；ADC 输入 11。"
+    },
+    "87": {
+      "description": "通用 GPIO PK2；ADC 输入 10。"
+    },
+    "88": {
+      "description": "通用 GPIO PK1；ADC 输入 9。"
+    },
+    "89": {
+      "description": "通用 GPIO PK0；ADC 输入 8。"
+    },
+    "90": {
+      "description": "通用 GPIO PF7；ADC 输入 7。"
+    },
+    "91": {
+      "description": "通用 GPIO PF6；ADC 输入 6。"
+    },
+    "92": {
+      "description": "通用 GPIO PF5；ADC 输入 5。"
+    },
+    "93": {
+      "description": "通用 GPIO PF4；ADC 输入 4。"
+    },
+    "94": {
+      "description": "通用 GPIO PF3；ADC 输入 3。"
+    },
+    "95": {
+      "description": "通用 GPIO PF2；ADC 输入 2。"
+    },
+    "96": {
+      "description": "通用 GPIO PF1；ADC 输入 1。"
+    },
+    "97": {
+      "description": "通用 GPIO PF0；ADC 输入 0。"
+    },
+    "98": {
+      "description": "ADC 基准输入；根据所选基准模式去耦。"
+    },
+    "99": {
+      "description": "接地参考；连接每个接地引线。"
+    },
+    "100": {
+      "description": "模拟电源；连接到 VCC 并为 ADC 精度滤波。"
+    }
+  }
+}

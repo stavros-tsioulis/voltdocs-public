@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: VEML7700 — 高精度 I2C 数字环境光传感器
+summary: >-
+  Vishay 16 位高精度数字环境光传感器，集成 Filtron 光谱响应技术、
+  120,000 Lux 动态范围和 I2C 输出（0x10）。

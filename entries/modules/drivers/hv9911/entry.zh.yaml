@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HV9911 — 大功率开关模式 LED 驱动控制器
+summary: >-
+  Microchip（Supertex）9–250 V 开关模式 LED 控制器，用于降压、升压、升降压和 SEPIC 转换器，
+  具有闭环电流控制和 0.2 A 拉 / 0.4 A 灌栅极驱动器。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TMC2208 — 静音步进电机驱动 IC
+summary: >-
+  Trinamic（Analog Devices）超静音两相步进电机驱动器，具有 StealthChop2 静音 PWM 算法、
+  1.2A RMS / 2.0A 峰值电流、256 微步插值和单线 UART 配置。

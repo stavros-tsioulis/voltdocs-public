@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: JST XH（B2B-XH-A / XHP-2/3/4）
+summary: 2.5 mm 间距压接线对板系列，具有 XHP 外壳和匹配 XH 排针，用于电源和信号线束。
+assets:
+  - id: reference-1
+    title: JST XH 系列数据手册

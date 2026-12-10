@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LP2950ACZ-3.3 — 100mA 低压差（LDO）3.3V 稳压器
+summary: >-
+  德州仪器 / National Semiconductor 微功耗低压差（LDO）线性稳压器，提供高精度（±0.5%）
+  +3.3V DC 输出，最高 100mA，380mV 压差，采用 3 引脚 TO-92 封装。

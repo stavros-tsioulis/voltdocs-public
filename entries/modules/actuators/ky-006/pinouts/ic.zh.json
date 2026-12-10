@@ -1,0 +1,7 @@
+{
+  "pins": {
+    "1": { "description": "Joy-IT KY-006 板上标记为 − 的接地/回流排针位置。" },
+    "2": { "description": "标记为 + 的中间位置；Joy-IT 在 Raspberry Pi 示例中将其连接到 3.3 V，但在 Arduino 示例中保持开路。" },
+    "3": { "description": "标记为 S 的信号输入；施加方波以设定可听音高。" }
+  }
+}

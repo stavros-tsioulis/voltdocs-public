@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM747 — 双通用运算放大器（双 741）
+summary: >-
+  Texas Instruments / Fairchild 经典双通用运算放大器，
+  在 14 引脚 DIP 封装中包含两个独立 741 型运放和失调调零引脚。

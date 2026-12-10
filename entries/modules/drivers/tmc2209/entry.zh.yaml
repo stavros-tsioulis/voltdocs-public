@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TMC2209 — 带 StallGuard4 的 QFN-28 步进电机驱动器
+summary: >-
+  Trinamic（Analog Devices）28V、2.0A RMS 静音步进驱动 IC，具有 StallGuard4 无传感器归零、
+  CoolStep 能效、256 微步插值和 4 地址 UART 总线控制。

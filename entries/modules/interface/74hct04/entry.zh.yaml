@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HCT04 — 六路反相器（TTL 兼容输入）
+summary: >-
+  高速硅栅 CMOS 六路反相器 IC，包含六个独立的反相缓冲器（NOT 门），引脚与 74HC04 兼容，但输入阈值电压与 TTL 兼容，可直接把 3.3 V 逻辑电平上移到 5 V。

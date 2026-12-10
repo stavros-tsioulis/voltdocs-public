@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SSD1306 — 128x64 点阵 OLED/PLED 控制器/驱动器
+summary: >-
+  Solomon Systech 单芯片 CMOS OLED/PLED 驱动控制器，用于 128x64 点阵图形显示系统，
+  支持 I2C 和 SPI 接口。

@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MBI6651 — 36V 1A 降压恒流 LED 驱动器
+summary: >-
+  Macroblock 6V–36V、1A 降压恒流 LED 驱动器，100mV 检测阈值和 PWM 调光。

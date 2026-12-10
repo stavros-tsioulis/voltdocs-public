@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM2576 — 3A 52kHz 降压（Buck）开关稳压器
+summary: >-
+  Texas Instruments 3A 降压（Buck）开关稳压器 IC，开关频率 52kHz，
+  提供固定（3.3V、5V、12V、15V）与 ADJ 版本。

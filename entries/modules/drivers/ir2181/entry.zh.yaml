@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IR2181 — 高压 600V 1.9A/2.3A 高边与低边栅极驱动芯片
+summary: >-
+  Infineon / International Rectifier 600V 高压高速半桥栅极驱动芯片，在紧凑的 8 引脚封装中提供 1.9A 拉电流和 2.3A 灌电流峰值输出，并具有匹配的传输延迟。

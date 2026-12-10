@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Newstar HD107S-5050 — 带时钟 RGB LED
+summary: 六焊盘 5 V 带时钟可寻址 RGB LED，具有独立的数据和时钟输入输出引脚、8 位颜色通道、5 位全局亮度，标称 PWM 速率高于 26 kHz。
+pinouts:
+  - id: ic
+    title: 六焊盘时钟与数据连接

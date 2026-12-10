@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TIP31C — NPN 功率双极结型晶体管
+summary: >-
+  STMicroelectronics / ON Semiconductor 100V、3.0A NPN 功率 BJT，TO-220 封装；
+  常与其 PNP 互补功率晶体管 **TIP32C** 配对使用。。

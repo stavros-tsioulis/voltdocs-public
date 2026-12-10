@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: A4950 — 3.5A 40V 全桥 DMOS PWM 电机驱动器
+summary: >-
+  Allegro MicroSystems 3.5A 峰值 40V 全桥 DMOS PWM 电机驱动器 IC，
+  带内部限流和过流保护。

@@ -1,0 +1,58 @@
+{
+  "pins": {
+    "1": {
+      "description": "地。"
+    },
+    "2": {
+      "description": "SPI 数据输出（MISO）。"
+    },
+    "3": {
+      "description": "SPI 数据输入（MOSI）。"
+    },
+    "4": {
+      "description": "SPI 时钟。"
+    },
+    "5": {
+      "description": "低电平有效 SPI 片选。"
+    },
+    "6": {
+      "description": "低电平有效复位。"
+    },
+    "7": {
+      "description": "软件可配置中断线 DIO5。"
+    },
+    "8": {
+      "description": "地。"
+    },
+    "9": {
+      "description": "50 Ω 天线连接。"
+    },
+    "10": {
+      "description": "地。"
+    },
+    "11": {
+      "description": "软件可配置中断线 DIO3。"
+    },
+    "12": {
+      "description": "软件可配置中断线 DIO4。"
+    },
+    "13": {
+      "description": "电源输入（+1.8 V 至 +3.7 V）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "切勿施加 5 V，或在无匹配天线时发射。"
+        }
+      ]
+    },
+    "14": {
+      "description": "软件可配置中断线 DIO0（RxDone / TxDone）。"
+    },
+    "15": {
+      "description": "软件可配置中断线 DIO1。"
+    },
+    "16": {
+      "description": "软件可配置中断线 DIO2。"
+    }
+  }
+}

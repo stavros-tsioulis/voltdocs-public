@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Cherry MX Brown
+summary: 具有触感但无咔嗒声的机械键盘开关；本条目数值指当前 Cherry MX2A Brown 变体。
+assets:
+  - id: manufacturer-data
+    title: Cherry MX2A Brown 规格

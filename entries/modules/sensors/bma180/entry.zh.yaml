@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BMA180 — 14 位三轴超高性能加速度计
+summary: >-
+  Bosch Sensortec 的 14 位三轴数字 MEMS 加速度计，提供从 ±1g 到 ±16g 的可选满量程范围、
+  低噪声、集成温度传感器以及 I2C/SPI 接口。

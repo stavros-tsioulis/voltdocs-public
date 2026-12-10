@@ -1,0 +1,33 @@
+{
+  "pins": {
+    "1": { "description": "接地引脚；连接到 PCB 地。" },
+    "2": { "description": "使能和欠压锁定控制。" },
+    "3": { "description": "缓冲 2 V 基准输出。" },
+    "4": { "description": "热电流降低控制输入。" },
+    "5": { "description": "接地引脚；连接到 PCB 地。" },
+    "6": { "description": "高 LED 电流水平和过流设定。" },
+    "7": { "description": "低 LED 电流水平设定。" },
+    "8": { "description": "软启动电容连接。" },
+    "9": { "description": "接地引脚；连接到 PCB 地。" },
+    "10": { "description": "开路 LED 过压保护的输出电压反馈。" },
+    "11": { "description": "平均电流环路检测输入；开尔文连接到外部检测电阻。" },
+    "12": { "description": "平均电流环路检测输入；开尔文连接到外部检测电阻。" },
+    "13": { "description": "低或高电流设定的电流环路补偿。" },
+    "14": { "description": "低或高电流设定的电流环路补偿。" },
+    "15": { "description": "到地电阻设定 200 kHz–1 MHz 开关频率。" },
+    "16": { "description": "外部同步时钟输入；未使用时接地。" },
+    "17": { "description": "选择高或低稳压电流水平。" },
+    "18": { "description": "PWM LED 调光输入。" },
+    "19": { "description": "外部 MOSFET 栅极驱动输出。" },
+    "20": { "description": "接地引脚；连接到 PCB 地。" },
+    "21": { "description": "接地引脚；连接到 PCB 地。" },
+    "22": { "description": "外部 MOSFET 栅极驱动输出。" },
+    "23": { "description": "外部 MOSFET 栅极驱动输出。" },
+    "24": { "description": "开关节点和浮动高边栅极驱动器的下电源轨。" },
+    "25": { "description": "浮动高边栅极驱动器电源；连接自举网络。" },
+    "26": { "description": "外部 MOSFET 栅极驱动输出。" },
+    "27": { "description": "用于逻辑和栅极驱动电源的稳压内部 5 V 输出。" },
+    "28": { "description": "6–36 V 输入电源；在本地旁路。" },
+    "29": { "description": "外露接地焊盘；焊接到 PCB 接地铜箔。" }
+  }
+}

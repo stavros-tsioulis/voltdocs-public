@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: INA128 — 精密低功耗仪表放大器
+summary: >-
+  Texas Instruments / Burr-Brown 精密低功耗（700µA）仪表放大器，具有 ±40V 输入过压保护、
+  最小 120dB 共模抑制比、激光修调的 50µV 最大输入失调电压，以及由单个电阻设定 1 至 10,000 的增益。

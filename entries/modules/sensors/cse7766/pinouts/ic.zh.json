@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "核心供电（+4.5V 至 +5.5V DC）" },
+    "2": { "description": "电流检测正输入（来自 1mΩ 分流器）" },
+    "3": { "description": "电流检测负输入" },
+    "4": { "description": "电压检测输入（来自电阻分压器）" },
+    "5": { "description": "UART 发送遥测输出引脚（4,800 bps 8-E-1）" },
+    "6": { "description": "UART 接收输入引脚（4,800 bps 8-E-1）" },
+    "7": { "description": "不连接" },
+    "8": { "description": "接地参考（0V）" }
+  }
+}

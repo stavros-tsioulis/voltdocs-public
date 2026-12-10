@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM7824 — 固定 +24V 1.5A 正线性稳压器
+summary: >-
+  STMicroelectronics / Texas Instruments / ON Semiconductor 三端固定 +24.0V 正线性稳压器，
+  输入电压最高 40V DC，输出电流超过 1.5A，具有内部热过载与短路保护。

@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "RSTO": {
+      "description": "复位输出；请勿驱动。"
+    },
+    "IRQ": {
+      "description": "低电平有效中断。"
+    },
+    "GND": {
+      "description": "地参考。"
+    },
+    "VCC": {
+      "description": "电源输入（3.3 V 至 5.0 V DC）。"
+    },
+    "SS": {
+      "description": "SPI 片选。"
+    },
+    "MOSI": {
+      "description": "SPI 主机输出从机输入。"
+    },
+    "MISO": {
+      "description": "SPI 主机输入从机输出。"
+    },
+    "SCK": {
+      "description": "SPI 串行时钟。"
+    }
+  }
+}

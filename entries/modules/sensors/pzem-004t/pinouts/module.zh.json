@@ -1,0 +1,8 @@
+{
+  "pins": {
+    "1": { "description": "光耦的电源输入（+5.0 V DC）。" },
+    "2": { "description": "UART 接收数据引脚（连接 MCU 的 TX）。" },
+    "3": { "description": "UART 发送数据引脚（连接 MCU 的 RX）。" },
+    "4": { "description": "低压地参考（0 V）。" }
+  }
+}

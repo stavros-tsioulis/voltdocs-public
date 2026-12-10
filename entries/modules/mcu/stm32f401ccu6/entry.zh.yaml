@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: STM32F401CCU6 — ARM Cortex-M4 32 位微控制器
+summary: >-
+  STMicroelectronics 高性能 32 位 ARM Cortex-M4 MCU，带 FPU，84MHz，256KB Flash、
+  64KB SRAM、USB 2.0 OTG 和 12 位 ADC，驱动流行的 Black Pill 开发板。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AS608 — 光学指纹读取传感器模块
+summary: >-
+  通用光学指纹传感器模块，集成了高性能 DSP 图像处理芯片、可存储 300 个模板的内部闪存，
+  以及用于生物识别门禁的 TTL UART 接口。

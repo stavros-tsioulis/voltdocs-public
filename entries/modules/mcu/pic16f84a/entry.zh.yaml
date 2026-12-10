@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PIC16F84A — 具有历史意义的 18 引脚 8 位 CMOS Flash 微控制器（DIP-18）
+summary: >-
+  Microchip 具有历史意义的 18 引脚 8 位 CMOS Flash RISC 微控制器，具备
+  1K 字（1.75KB）Flash、68B RAM、64B EEPROM 与 13 条 I/O 线，
+  在 1990 年代末推动了 DIY 微控制器革命的兴起。

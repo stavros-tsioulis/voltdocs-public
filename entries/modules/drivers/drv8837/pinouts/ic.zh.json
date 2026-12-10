@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "电机电源输入（$+1.8\\text{ V}$ 至 $+11.0\\text{ V}$）" },
+    "2": { "description": "H 桥输出 1" },
+    "3": { "description": "H 桥输出 2" },
+    "4": { "description": "器件接地参考（$0\\text{ V}$）" },
+    "5": { "description": "控制逻辑 / PWM 输入 2" },
+    "6": { "description": "控制逻辑 / PWM 输入 1" },
+    "7": { "description": "低电平有效休眠控制（`LOW` = 休眠 $< 120\\text{ nA}$，`HIGH` = 工作）" },
+    "8": { "description": "逻辑电源输入（$+1.8\\text{ V}$ 至 $+7.0\\text{ V}$）" }
+  }
+}

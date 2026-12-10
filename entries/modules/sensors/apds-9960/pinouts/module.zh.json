@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "VL": {
+      "description": "红外 LED 电源。"
+    },
+    "GND": {
+      "description": "地参考。"
+    },
+    "VCC": {
+      "description": "传感器电源（+2.4 V 至 +3.6 V DC）。"
+    },
+    "SDA": {
+      "description": "开漏 I²C 数据。"
+    },
+    "SCL": {
+      "description": "I²C 时钟。"
+    },
+    "INT": {
+      "description": "低电平有效中断。"
+    }
+  }
+}

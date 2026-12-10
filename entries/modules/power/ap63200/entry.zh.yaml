@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AP63200 — 2A 32V 同步降压转换器（带 EMI 抑制）
+summary: >-
+  Diodes Incorporated 的 AP63200 是一款 2A 32V 同步降压转换器，采用紧凑的 TSOT26 封装，具备频率扩展频谱（FSS）EMI 抑制、22µA 静态电流和 500kHz 开关频率。

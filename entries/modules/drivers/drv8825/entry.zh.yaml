@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DRV8825 — 步进电机驱动模块
+summary: >-
+  德州仪器 DRV8825 微步双极步进电机驱动扩展模块，支持 8.2V 至 45V 电机电源、
+  每相最高 2.2A（需冷却）和 1/32 微步。

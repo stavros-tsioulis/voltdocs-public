@@ -1,0 +1,52 @@
+{
+  "pins": {
+    "1": {
+      "description": "BCD 输入位 1（B）；A 为最低有效位。"
+    },
+    "2": {
+      "description": "BCD 输入位 2（C）；A 为最低有效位。"
+    },
+    "3": {
+      "description": "低电平有效灯测试；低电平点亮全部七个输出。"
+    },
+    "4": {
+      "description": "低电平有效消隐输入；低电平关闭全部七个输出。"
+    },
+    "5": {
+      "description": "锁存使能；高电平存储 BCD 代码，低电平允许输入变化通过。"
+    },
+    "6": {
+      "description": "BCD 输入位 3（D）；A 为最低有效位。"
+    },
+    "7": {
+      "description": "BCD 输入位 0（A）；A 为最低有效位。"
+    },
+    "8": {
+      "description": "接地参考。"
+    },
+    "9": {
+      "description": "显示段 e 的高电平有效输出。"
+    },
+    "10": {
+      "description": "显示段 d 的高电平有效输出。"
+    },
+    "11": {
+      "description": "显示段 c 的高电平有效输出。"
+    },
+    "12": {
+      "description": "显示段 b 的高电平有效输出。"
+    },
+    "13": {
+      "description": "显示段 a 的高电平有效输出。"
+    },
+    "14": {
+      "description": "显示段 g 的高电平有效输出。"
+    },
+    "15": {
+      "description": "显示段 f 的高电平有效输出。"
+    },
+    "16": {
+      "description": "正 CMOS 电源输入。"
+    }
+  }
+}

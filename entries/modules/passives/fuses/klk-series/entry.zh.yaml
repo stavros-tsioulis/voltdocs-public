@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Littelfuse KLK 系列快熔小型保险丝
+summary: Littelfuse KLK 10 × 38 mm 快熔辅助保险丝，提供 0.1 至 30 A，额定 600 V AC / 500 V DC，交流 100 kA、直流 50 kA 分断能力。
+pinouts:
+  - id: ic
+    title: 无极性管帽

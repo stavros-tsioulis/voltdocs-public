@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 24LC256 — 256-Kbit（32KB）I2C 串行 EEPROM
+summary: >-
+  Microchip 256-Kbit（32K x 8）I2C 非易失串行 EEPROM IC，具有 400kHz 快速模式 I2C、
+  64 字节页写和 1,000,000 次写周期耐久性。

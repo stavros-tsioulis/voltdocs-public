@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SM6T15A — 12.8 V 耐压 TVS
+summary: >-
+  STMicroelectronics 单向 SMB TVS，最大耐压 12.8 V，1 mA 时击穿 14.3–15.8 V，
+  10/1000 µs 峰值脉冲功率 600 W。

@@ -1,0 +1,40 @@
+{
+  "pins": {
+    "1": {
+      "description": "+5 V 电源输入。"
+    },
+    "2": {
+      "description": "+5 V 电源输入。"
+    },
+    "3": {
+      "description": "地参考。"
+    },
+    "4": {
+      "description": "地参考。"
+    },
+    "5": {
+      "description": "低电平有效复位输入。"
+    },
+    "6": {
+      "description": "保持悬空。"
+    },
+    "7": {
+      "description": "3.3 V UART 接收输入。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "5 V 主机输出请做电平转换。"
+        }
+      ]
+    },
+    "8": {
+      "description": "保持悬空。"
+    },
+    "9": {
+      "description": "3.3 V UART 发送输出。"
+    },
+    "10": {
+      "description": "待机选择输入；低电平选择待机。"
+    }
+  }
+}

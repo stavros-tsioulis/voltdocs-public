@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD40106B — 六路施密特触发反相器
+summary: >-
+  CMOS 4000 系列 IC，包含六个带施密特触发输入的独立反相缓冲门（5V 时回差 0.9V，15V 时最高 3.5V），广泛用于抗噪声波形整形、开关去抖和宽电压 RC 振荡器。

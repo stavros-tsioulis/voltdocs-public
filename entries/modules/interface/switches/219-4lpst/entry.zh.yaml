@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CTS 219-4LPST 四位 SMD DIP 开关
+summary: 低剖面鸥翼表面贴装 DIP 本体中的四个独立 SPST 滑动开关，用于配置输入。
+pinouts:
+  - id: ic
+    title: 触点功能

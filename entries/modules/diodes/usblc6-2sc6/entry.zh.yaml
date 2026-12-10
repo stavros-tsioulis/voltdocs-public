@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: USBLC6-2SC6 — 两线 USB ESD 保护器
+summary: >-
+  STMicroelectronics SOT23-6L ESD 阵列，保护两条 USB 2.0 数据线和 VBUS，
+  I/O 到地最大电容 3.5 pF。

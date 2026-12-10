@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1SS106 — 轴向肖特基检波二极管
+summary: >-
+  Jinan Jingheng DO-35 玻璃肖特基二极管，用于检波和小信号开关；
+  反向限制 10 V，平均整流电流 30 mA，最大电容 1.5 pF。

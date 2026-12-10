@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: FAN7392 — 大电流 3A/3A 高边与低边栅极驱动芯片
+summary: >-
+  ON Semiconductor / Fairchild 600V 单片高边与低边栅极驱动芯片，提供 3.0A 拉电流和 3.0A 灌电流峰值输出，具备先进的共模 dv/dt 噪声消除电路和独立的逻辑地，适用于大功率逆变器和 SMPS。

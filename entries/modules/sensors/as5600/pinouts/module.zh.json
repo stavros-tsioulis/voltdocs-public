@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "电源输入（+3.3V 或 +5V DC）" },
+    "2": { "description": "内部 3.3V LDO 输出 / 3.3V 模式下的电源引脚" },
+    "3": { "description": "比例式模拟电压或 12 位 PWM 输出" },
+    "4": { "description": "接地参考（0V）" },
+    "5": { "description": "I2C 串行时钟输入" },
+    "6": { "description": "I2C 串行数据线" },
+    "7": { "description": "编程选项引脚（拉低以进行 I2C 操作）" },
+    "8": { "description": "方向选择（GND = 顺时针递增，VDD = 逆时针递增）" }
+  }
+}

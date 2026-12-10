@@ -1,0 +1,7 @@
+{
+  "pins": {
+    "1": { "description": "PWM / 逻辑信号输入（+3.3V 至 +5.0V DC）" },
+    "2": { "description": "辅助电源输入 / 未连接" },
+    "3": { "description": "地参考（0V）" }
+  }
+}

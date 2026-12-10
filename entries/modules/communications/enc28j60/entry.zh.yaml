@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ENC28J60 — 带 SPI 接口的独立以太网控制器
+summary: >-
+  Microchip 28 引脚 IEEE 802.3 10BASE-T 以太网控制器，集成 MAC、10Mb PHY、
+  8 KB 双端口 SRAM 数据包缓冲区和 20 MHz SPI 接口，用于有线网络连接。

@@ -1,0 +1,46 @@
+{
+  "pins": {
+    "1": {
+      "description": "SPI 片选；也可用作 I2C 数据线或 UART 地址输入。",
+      "level": "3.3 V 逻辑",
+      "notes": [
+        "不要用 5 V GPIO 直接驱动此输入；请使用电平转换。"
+      ]
+    },
+    "2": {
+      "description": "SPI 串行时钟。",
+      "level": "3.3 V 逻辑",
+      "notes": [
+        "不要用 5 V GPIO 直接驱动此输入；请使用电平转换。"
+      ]
+    },
+    "3": {
+      "description": "SPI 主机到读卡器的数据。",
+      "level": "3.3 V 逻辑",
+      "notes": [
+        "不要用 5 V GPIO 直接驱动此输入；请使用电平转换。"
+      ]
+    },
+    "4": {
+      "description": "SPI 读卡器到主机的数据。",
+      "level": "3.3 V 逻辑"
+    },
+    "5": {
+      "description": "可编程中断请求。",
+      "level": "3.3 V 逻辑"
+    },
+    "6": {
+      "description": "接地参考。"
+    },
+    "7": {
+      "description": "低电平有效的复位与掉电输入。",
+      "level": "3.3 V 逻辑",
+      "notes": [
+        "不要用 5 V GPIO 直接驱动此输入；请使用电平转换。"
+      ]
+    },
+    "8": {
+      "description": "3.3 V 电源输入（2.5 V 至 3.6 V DC）。"
+    }
+  }
+}

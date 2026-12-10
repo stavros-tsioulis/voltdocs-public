@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC86 — 四路 2 输入异或（XOR）门
+summary: >-
+  高速 CMOS IC，包含四个独立的 2 输入异或（XOR）逻辑门，工作电压 2V 至 6V DC，
+  广泛用于二进制加法、奇偶校验生成/检测、相位检测和数字比较。

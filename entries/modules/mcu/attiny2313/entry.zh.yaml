@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ATtiny2313 — 带硬件 USART 的 20 引脚 8 位 AVR 微控制器（DIP-20）
+summary: >-
+  Microchip（Atmel）20 引脚 8 位 AVR RISC 微控制器，采用 DIP-20 封装，
+  具备 2KB Flash、128B SRAM、完整硬件 USART、4 个 PWM 通道与 18 条 GPIO。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HCT245 — 八路三态总线收发器（TTL 兼容输入）
+summary: >-
+  高速 CMOS 8 位双向三态总线收发器 IC，具有 TTL 兼容输入逻辑电平，
+  广泛用于将 3.3V 微控制器连接到 5V 总线。

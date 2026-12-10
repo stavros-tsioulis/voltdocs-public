@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BMP388 — 高精度数字气压传感器
+summary: >-
+  Bosch Sensortec 的 24 位高精度数字气压与温度传感器，具有超低噪声（0.08 Pa 分辨率）、
+  ±0.5 m 相对高度精度以及 I2C/SPI 接口。

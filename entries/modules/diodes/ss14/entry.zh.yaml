@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SS14 — 1 A、40 V 肖特基势垒整流器
+summary: >-
+  SMA（DO-214AC）肖特基势垒整流器，在数据手册热条件下额定重复峰值反向电压 40 V、
+  平均正向电流 1 A。

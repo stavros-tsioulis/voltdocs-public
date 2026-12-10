@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "连接到 32.768 kHz 晶体端子 1。" },
+    "2": { "description": "连接到 32.768 kHz 晶体端子 2。" },
+    "3": { "description": "备份 +3 V CR2032 锂电池输入。" },
+    "4": { "description": "地参考（0 V）。" },
+    "5": { "description": "I2C 串行数据线。" },
+    "6": { "description": "I2C 串行时钟线。" },
+    "7": { "description": "可编程方波输出或静态输出控制。" },
+    "8": { "description": "主供电电压输入（+4.5 V 至 +5.5 V DC）。" }
+  }
+}

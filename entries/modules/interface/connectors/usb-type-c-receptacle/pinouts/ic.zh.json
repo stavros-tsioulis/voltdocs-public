@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "A1": { "description": "接地回流触点。" },
+    "A2": { "description": "SuperSpeed 发送对 1 的正导体。" },
+    "A3": { "description": "SuperSpeed 发送对 1 的负导体。" },
+    "A4": { "description": "USB 总线电源触点。" },
+    "A5": { "description": "配置通道触点 1；用于连接和方向检测。" },
+    "A6": { "description": "插头方向 1 的 USB 2.0 D+ 触点。" },
+    "A7": { "description": "插头方向 1 的 USB 2.0 D− 触点。" },
+    "A8": { "description": "用于支持的备用功能的边带使用触点 1。" },
+    "A9": { "description": "USB 总线电源触点。" },
+    "A10": { "description": "SuperSpeed 接收对 2 的负导体。" },
+    "A11": { "description": "SuperSpeed 接收对 2 的正导体。" },
+    "A12": { "description": "接地回流触点。" },
+    "B1": { "description": "接地回流触点。" },
+    "B2": { "description": "SuperSpeed 发送对 2 的正导体。" },
+    "B3": { "description": "SuperSpeed 发送对 2 的负导体。" },
+    "B4": { "description": "USB 总线电源触点。" },
+    "B5": { "description": "配置通道触点 2；用于连接和方向检测。" },
+    "B6": { "description": "插头方向 2 的 USB 2.0 D+ 触点。" },
+    "B7": { "description": "插头方向 2 的 USB 2.0 D− 触点。" },
+    "B8": { "description": "用于支持的备用功能的边带使用触点 2。" },
+    "B9": { "description": "USB 总线电源触点。" },
+    "B10": { "description": "SuperSpeed 接收对 1 的负导体。" },
+    "B11": { "description": "SuperSpeed 接收对 1 的正导体。" },
+    "B12": { "description": "接地回流触点。" }
+  }
+}

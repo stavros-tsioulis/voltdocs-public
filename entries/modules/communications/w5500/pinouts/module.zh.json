@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "模块电源输入（+3.3V 至 +5V DC）" },
+    "2": { "description": "接地参考（0V）" },
+    "3": { "description": "SPI 串行数据输出（MISO）" },
+    "4": { "description": "SPI 串行数据输入（MOSI）" },
+    "5": { "description": "SPI 串行时钟输入（最高 80 MHz）" },
+    "6": { "description": "低电平有效 SPI 片选输入" },
+    "7": { "description": "低电平有效复位输入" },
+    "8": { "description": "低电平有效中断输出" }
+  }
+}

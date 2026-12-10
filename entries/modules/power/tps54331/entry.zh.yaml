@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TPS54331 — 3A 28V 570kHz 带 Eco-mode 的降压（Buck）转换器
+summary: >-
+  Texas Instruments 3A 28V 570kHz 降压转换器，具有脉冲跳跃 Eco-mode，
+  在轻载下保持高效率，并支持可编程软启动。

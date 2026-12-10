@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: JST VH（3.96 mm）
+summary: 3.96 mm 间距压接线对板系列，用于较高电流板级电源连接。
+assets:
+  - id: reference-1
+    title: JST VH 系列数据手册

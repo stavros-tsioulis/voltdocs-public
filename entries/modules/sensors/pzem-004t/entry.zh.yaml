@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PZEM-004T — 交流电能与功率监测模块
+summary: >-
+  Peacefair 单相交流电能监测模块，具备光耦隔离 TTL UART 输出，可测量交流电压
+  （80-260V）、电流（0-100A，经电流互感器）、有功功率、电能消耗、频率和功率因数。

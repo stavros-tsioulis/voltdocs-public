@@ -1,0 +1,14 @@
+{
+  "pins": {
+    "h1": { "description": "Pi 物理排针引脚 1；3.3 V 逻辑电源连接。" },
+    "h2": { "description": "Pi 物理排针引脚 2；5 V 放大器电源连接。" },
+    "h6": { "description": "Pi 物理排针引脚 6；接地参考。Pi 排针上还有其他接地引脚。" },
+    "h12": { "description": "Pi 物理引脚 12；来自 Pi 的 I²S 位时钟。" },
+    "h35": { "description": "Pi 物理引脚 35；来自 Pi 的 I²S 左/右声道时钟。" },
+    "h40": { "description": "Pi 物理引脚 40；来自 Pi 的 I²S 音频数据。" },
+    "lp": { "description": "左声道扬声器放大器的受驱动正输出；仅连接到左扬声器。" },
+    "lm": { "description": "左声道扬声器放大器的受驱动负输出；不是地。" },
+    "rp": { "description": "右声道扬声器放大器的受驱动正输出；仅连接到右扬声器。" },
+    "rm": { "description": "右声道扬声器放大器的受驱动负输出；不是地。" }
+  }
+}

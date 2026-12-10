@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TLV2372 — 快速轨到轨输入/输出双运算放大器
+summary: >-
+  德州仪器 3MHz 带宽、2.4V/µs 压摆率双运算放大器，
+  在 2.7V 至 16V 电源下具有完整轨到轨输入和输出摆幅。

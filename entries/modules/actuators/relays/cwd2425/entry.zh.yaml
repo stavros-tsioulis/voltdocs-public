@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CWD2425 — 25 A 面板安装交流 SSR
+summary: Sensata-Crydom 过零面板安装 SSR，具有 3–32 VDC 控制输入和 24–280 VAC、25 A 最大负载输出（需适当散热）。
+pinouts:
+  - id: ic
+    title: 螺钉端子连接

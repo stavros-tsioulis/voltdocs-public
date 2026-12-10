@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: L293D — 四路半 H 驱动器 / 双 H 桥电机驱动芯片
+summary: >-
+  Texas Instruments / STMicroelectronics 四路大电流半 H 驱动芯片，可在最高 36 V 电压和每通道最高 600 mA 电流下驱动双向直流电机、步进电机或继电器，并内置钳位二极管。

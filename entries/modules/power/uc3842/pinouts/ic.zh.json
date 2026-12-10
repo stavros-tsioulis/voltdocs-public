@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "误差放大器输出引脚（将环路补偿网络接到 VFB）"
+    },
+    "2": {
+      "description": "电压反馈检测输入引脚（$2.5\\text{V}$ 内部基准）"
+    },
+    "3": {
+      "description": "电流检测输入引脚（监测主 MOSFET 源极电阻压降）"
+    },
+    "4": {
+      "description": "振荡器定时引脚（$R_T$ 接 VREF，$C_T$ 接 GND）"
+    },
+    "5": {
+      "description": "地参考（0 V）"
+    },
+    "6": {
+      "description": "大电流图腾柱栅极输出（驱动外部 N 沟道 MOSFET 栅极）"
+    },
+    "7": {
+      "description": "电源电压输入（+12V 至 +30V DC）"
+    },
+    "8": {
+      "description": "$+5.0\\text{V}$ 精密基准电压输出"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Vishay VLHW4100 — 3 mm 白色 LED
+summary: Vishay 透明透镜 3 mm 白色指示 LED，20 mA 时典型强度 7150 mcd，全视角 45°。需要串联限流。
+pinouts:
+  - id: ic
+    title: 阳极和阴极

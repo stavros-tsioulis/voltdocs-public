@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 2N5401 — -150V -600mA 高压 PNP BJT（TO-92）
+summary: >-
+  onsemi / Fairchild -150V -600mA 高压小信号 PNP BJT，TO-92 封装，
+  是音频放大器 VAS 级和高压电平转换器中 2N5551 的标准互补对应产品。

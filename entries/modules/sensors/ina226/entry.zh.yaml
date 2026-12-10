@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: INA226 — 高精度双向电流和功率监测器
+summary: >-
+  Texas Instruments 16 位高精度双向电流和功率监测器，具有 I2C 接口，
+  以 10 µV LSB 分辨率测量分流电压（±81.92 mV）和总线电压（0V 至 36V）。

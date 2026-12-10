@@ -1,0 +1,6 @@
+{
+  "pins": {
+    "anode": { "description": "正极侧 LED 引线；通过串联限流连接。" },
+    "cathode": { "description": "Kingbright 封装图纸中标识的负极侧 LED 引线。" }
+  }
+}

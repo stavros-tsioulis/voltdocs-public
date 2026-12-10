@@ -1,0 +1,64 @@
+{
+  "pins": {
+    "1": {
+      "description": "1.8–3.6 V 器件电源；本地旁路到 DVSS。"
+    },
+    "2": {
+      "description": "GPIO；ADC A0、比较器 CA0、ACLK 或 Timer0 时钟输入。"
+    },
+    "3": {
+      "description": "GPIO；USCI_A0 UART 接收、SPI SOMI、Timer0_A0.0、ADC A1、比较器 CA1。"
+    },
+    "4": {
+      "description": "GPIO；USCI_A0 UART 发送、SPI SIMO、Timer0_A0.1、ADC A2、比较器 CA2。"
+    },
+    "5": {
+      "description": "GPIO；ADC A3、比较器 CA3/CAOUT、ADC 时钟或负参考输入。"
+    },
+    "6": {
+      "description": "GPIO；SMCLK、USCI_B0 SPI STE、USCI_A0 时钟、ADC A4 或正参考输入。"
+    },
+    "7": {
+      "description": "GPIO；USCI_B0 SPI 时钟、USCI_A0 STE、Timer0_A0.0、ADC A5。"
+    },
+    "8": {
+      "description": "GPIO；Timer1_A1.0 捕获/比较输出或输入。"
+    },
+    "9": {
+      "description": "GPIO；Timer1_A1.1 捕获/比较输出或输入。"
+    },
+    "10": {
+      "description": "GPIO；Timer1_A1.1 捕获/比较输出或输入。"
+    },
+    "11": {
+      "description": "GPIO；Timer1_A1.0 捕获/比较输出或输入。"
+    },
+    "12": {
+      "description": "GPIO；Timer1_A1.2 捕获/比较输出或输入。"
+    },
+    "13": {
+      "description": "GPIO；Timer1_A1.2 捕获/比较输出或输入。"
+    },
+    "14": {
+      "description": "GPIO；USCI_B0 I²C SCL 或 SPI SOMI、Timer0_A0.1、ADC A6、比较器 CA6。"
+    },
+    "15": {
+      "description": "GPIO；USCI_B0 I²C SDA 或 SPI SIMO、ADC A7、比较器 CA7/CAOUT。"
+    },
+    "16": {
+      "description": "低电平有效复位或 NMI 输入；编程和调试期间为 Spy-Bi-Wire 数据。"
+    },
+    "17": {
+      "description": "编程和调试期间的测试模式和 Spy-Bi-Wire 时钟输入。"
+    },
+    "18": {
+      "description": "选中时为 32.768 kHz 晶体输出；否则为 P2.7 GPIO。"
+    },
+    "19": {
+      "description": "选中时为 32.768 kHz 晶体输入；否则为 P2.6 GPIO 或 Timer0_A0.1。"
+    },
+    "20": {
+      "description": "器件电源和 I/O 的接地参考。"
+    }
+  }
+}

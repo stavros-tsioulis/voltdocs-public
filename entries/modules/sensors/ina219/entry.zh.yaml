@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: INA219 — 零漂移双向电流 / 功率监测器（I2C 接口）
+summary: >-
+  Texas Instruments 高边电流与功率监测 IC，具有 I2C 接口，测量精密检测电阻上的分流压降、
+  最高 26 V 的总线电压，并在片内计算电流与功率。

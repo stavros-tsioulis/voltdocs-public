@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "coil-a": { "description": "无极性 5 V、62 Ω 线圈的一个端子。" },
+    "coil-b": { "description": "无极性线圈的另一个端子。" },
+    "com-a": { "description": "第一个公共触点端子；与 COM B 电气成对。" },
+    "com-b": { "description": "第二个公共触点端子；与 COM A 电气成对。" },
+    "nc-a": { "description": "第一个常闭端子；线圈断电时连接到 COM。" },
+    "nc-b": { "description": "第二个常闭端子；与 NC A 电气成对。" },
+    "no-a": { "description": "第一个常开端子；线圈通电时连接到 COM。" },
+    "no-b": { "description": "第二个常开端子；与 NO A 电气成对。" }
+  }
+}

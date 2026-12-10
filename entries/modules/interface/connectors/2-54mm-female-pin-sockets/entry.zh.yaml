@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 2.54 mm 母排座
+summary: 2.54 mm 间距排座条，与尺寸合适的公柱配合；提供多种排数和尾部样式。
+assets:
+  - id: reference-1
+    title: Samtec SSW 排座系列

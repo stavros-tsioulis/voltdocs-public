@@ -1,0 +1,34 @@
+{
+  "pins": {
+    "1": {
+      "description": "电源输入（+3.3 V 至 +5.0 V DC）。"
+    },
+    "2": {
+      "description": "地参考（0 V）。"
+    },
+    "3": {
+      "description": "I2C 串行时钟 / SPI 时钟线。"
+    },
+    "4": {
+      "description": "I2C 串行数据 / SPI 串行数据输入线。"
+    },
+    "5": {
+      "description": "加速度/陀螺仪片选（高 = I2C 模式，低 = SPI 模式）。"
+    },
+    "6": {
+      "description": "磁力计片选（高 = I2C 模式，低 = SPI 模式）。"
+    },
+    "7": {
+      "description": "加速度/陀螺仪的 I2C 地址位（低 = 0x6A，高 = 0x6B）。"
+    },
+    "8": {
+      "description": "磁力计的 I2C 地址位（低 = 0x1C，高 = 0x1E）。"
+    },
+    "9": {
+      "description": "加速度/陀螺仪的中断 1 输出线。"
+    },
+    "10": {
+      "description": "磁力计的中断输出线。"
+    }
+  }
+}

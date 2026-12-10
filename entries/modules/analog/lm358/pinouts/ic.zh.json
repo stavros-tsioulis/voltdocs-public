@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "运放 A 输出"
+    },
+    "2": {
+      "description": "运放 A 反相输入"
+    },
+    "3": {
+      "description": "运放 A 同相输入"
+    },
+    "4": {
+      "description": "地参考（0 V）或负电源（-VCC）"
+    },
+    "5": {
+      "description": "运放 B 同相输入"
+    },
+    "6": {
+      "description": "运放 B 反相输入"
+    },
+    "7": {
+      "description": "运放 B 输出"
+    },
+    "8": {
+      "description": "正电源输入（+3.0V 至 +32V）"
+    }
+  }
+}

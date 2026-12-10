@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MUR460 — 4 A、600 V 超快恢复整流器
+summary: >-
+  onsemi 4 A 轴向超快恢复整流器，额定重复峰值反向电压 600 V，
+  规定开关测试下最大反向恢复 50 ns。

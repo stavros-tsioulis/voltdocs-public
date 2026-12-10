@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: OV2640 — 200 万像素 UXGA 彩色 CMOS 图像传感器
+summary: >-
+  OmniVision 1/4" 200 万像素 UXGA（1600x1200）CMOS 图像传感器，集成硬件 JPEG 压缩引擎
+  与并行 DVP 接口，广泛搭配 ESP32-CAM 开发板使用。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Suppo A2212/13 — 1000 KV 无刷外转子电机
+summary: Suppo A2212/13 三相无刷外转子电机，1000 rpm/V，2–3 节锂聚合物输入级别，60 秒电流能力 12 A。
+pinouts:
+  - id: ic
+    title: 三个电机相位

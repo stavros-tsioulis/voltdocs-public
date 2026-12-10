@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PC 3/4 针风扇连接器和打印机风扇引线
+summary: PC 风扇排针通常使用地、电源、测速和可选 PWM 控制；3D 打印机风扇插头可能使用其他外壳和接线。
+pinouts:
+  - id: ic
+    title: PC 四针 PWM 风扇分配

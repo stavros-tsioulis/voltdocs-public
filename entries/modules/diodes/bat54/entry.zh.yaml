@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BAT54 — 30 V 肖特基二极管
+summary: >-
+  SOT-23 小信号肖特基二极管，在制造商条件下额定反向电压 30 V、
+  平均整流输出电流 200 mA。

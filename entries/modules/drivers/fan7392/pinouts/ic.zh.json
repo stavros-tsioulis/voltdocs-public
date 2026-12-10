@@ -1,0 +1,18 @@
+{
+  "pins": {
+    "1": { "description": "低边栅极驱动输出，以 COM 为参考。" },
+    "2": { "description": "低边栅极驱动器回流地，也是 VCC 和 LO 的参考。" },
+    "3": { "description": "低边栅极驱动器电源电压，以 COM 为参考。" },
+    "4": { "description": "内部无连接；保持悬空。" },
+    "5": { "description": "高边浮充电源回流；连接到半桥开关节点。" },
+    "6": { "description": "高边浮充电源；在 VB 与 VS 之间连接自举电容。" },
+    "7": { "description": "高边栅极驱动输出，以 VS 为参考。" },
+    "8": { "description": "内部无连接；保持悬空。" },
+    "9": { "description": "逻辑电源电压，以 VSS 为参考。" },
+    "10": { "description": "高边逻辑输入；驱动器使能时控制 HO。" },
+    "11": { "description": "关断逻辑输入；高电平会禁用两个栅极输出。" },
+    "12": { "description": "低边逻辑输入；驱动器使能时控制 LO。" },
+    "13": { "description": "逻辑电源地参考。" },
+    "14": { "description": "内部无连接；保持悬空。" }
+  }
+}

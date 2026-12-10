@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Omron D2F-01L 铰链杠杆微动开关
+summary: 金触点 SPDT 超小型微动开关，带铰链杠杆，适用于低电流检测电路；COM 在 NC 和 NO 之间切换。
+pinouts:
+  - id: ic
+    title: 电气触点

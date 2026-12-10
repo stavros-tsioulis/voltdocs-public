@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM331 — 精密电压频率 / 频率电压转换器
+summary: >-
+  Texas Instruments / National Semiconductor LM331 精密电压频率转换器 IC，采用 8 引脚 DIP 封装，
+  具有 0.01% 非线性、100dB 动态范围，并可在 4V 至 40V DC 下工作。

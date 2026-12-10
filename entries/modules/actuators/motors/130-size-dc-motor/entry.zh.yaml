@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 130 规格有刷直流电机
+summary: 两端 130 规格有刷直流电机系列；电压、转速和堵转电流取决于绕组。Pololu 1117 是已记录的 6 V 示例。
+pinouts:
+  - id: ic
+    title: 基本电机端子

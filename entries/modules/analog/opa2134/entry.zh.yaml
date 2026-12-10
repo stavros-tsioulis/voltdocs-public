@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: OPA2134 — SoundPlus™ FET 输入双音频运算放大器
+summary: >-
+  Texas Instruments / Burr-Brown SoundPlus FET 输入双音频运放，
+  具有超低 0.00008% THD+N、8nV/√Hz 噪声和 5pA 输入偏置电流，用于发烧音频设备。

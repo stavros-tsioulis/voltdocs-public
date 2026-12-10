@@ -1,0 +1,18 @@
+{
+  "pins": {
+    "1": { "description": "电源电压输入（+3.3 V 至 +5.0 V DC）。" },
+    "2": { "description": "接地参考（0 V）。" },
+    "3": { "description": "LCD SPI 片选线（低电平有效）。" },
+    "4": { "description": "LCD 低电平有效硬件复位线。" },
+    "5": { "description": "LCD 数据/命令控制（LOW = 命令，HIGH = 数据）。" },
+    "6": { "description": "LCD SPI 主机输出从机输入数据线。" },
+    "7": { "description": "LCD SPI 串行时钟输入。" },
+    "8": { "description": "背光电源控制（+3.3 V DC 或 PWM 输入）。" },
+    "9": { "description": "LCD SPI 主机输入从机输出数据线。" },
+    "10": { "description": "XPT2046 触摸控制器 SPI 时钟输入。" },
+    "11": { "description": "XPT2046 触摸控制器 SPI 片选（低电平有效）。" },
+    "12": { "description": "XPT2046 触摸控制器 SPI 数据输入（MOSI）。" },
+    "13": { "description": "XPT2046 触摸控制器 SPI 数据输出（MISO）。" },
+    "14": { "description": "XPT2046 触摸控制器中断输出（低电平有效）。" }
+  }
+}

@@ -1,0 +1,275 @@
+# Display labels for Greek readers (locale `el`).
+#
+# `categories` maps a category path, or a single segment of one, to its label;
+# a path without its own label uses its last segment's. `fields` maps a field
+# key, or its base name without unit and min/max (`supply_voltage` for
+# `supply_voltage_min_v`), to its label. Anything left out keeps the site's
+# default (the prettified slug or key).
+categories:
+  "2.4ghz": 2,4 GHz
+  accelerometer: Επιταχυνσιόμετρα
+  acoustic: Ακουστικά
+  actuators: Ενεργοποιητές
+  adc: ADC
+  amplifier: Ενισχυτές
+  analog: Αναλογικά
+  arm: ARM
+  audio: Ήχος
+  avr: AVR
+  battery-management: Διαχείριση μπαταρίας
+  biomedical: Βιοϊατρικά
+  biometric: Βιομετρικά
+  bjt: BJT
+  bluetooth: Bluetooth
+  boost: Ανύψωσης (boost)
+  buck: Υποβιβασμού (buck)
+  buck-boost: Buck-boost
+  buffer: Απομονωτές
+  bus: Δίαυλος
+  buzzers: Βομβητές
+  camera: Κάμερες
+  capacitors: Πυκνωτές
+  cellular: Κινητή τηλεφωνία
+  charger: Φορτιστές
+  color: Χρώμα
+  communications: Επικοινωνίες
+  comparator: Συγκριτές
+  compass: Πυξίδες
+  connectors: Συνδετήρες
+  controller: Ελεγκτές
+  converter: Μετατροπείς
+  counter: Μετρητές
+  current: Ρεύμα
+  darlington: Darlington
+  decoder: Αποκωδικοποιητές
+  diodes: Δίοδοι
+  display: Οθόνη
+  displays: Οθόνες
+  distance: Απόσταση
+  drivers: Οδηγοί
+  e-paper: Ηλεκτρονικό χαρτί
+  eeprom: EEPROM
+  environmental: Περιβαλλοντικά
+  esd: Προστασία ESD
+  esp8266: ESP8266
+  ethernet: Ethernet
+  expansion: Επέκταση
+  flash: Flash
+  flex: Κάμψη
+  flow: Ροή
+  force: Δύναμη
+  fuses: Ασφάλειες
+  gas: Αέρια
+  germanium: Γερμανίου
+  gesture: Χειρονομίες
+  gpio: GPIO
+  gps: GPS
+  gyroscope: Γυροσκόπια
+  hall: Hall
+  hat: HAT
+  hats: HAT
+  humidity: Υγρασία
+  imu: IMU
+  inamp: Ενισχυτές οργάνων
+  inductors: Πηνία
+  interface: Διασύνδεση
+  ir: Υπέρυθρα
+  jfet: JFET
+  lcd: LCD
+  ldo: LDO
+  led: LED
+  led-matrix: Μήτρες LED
+  leds: LED
+  light: Φως
+  logic: Λογική
+  lora: LoRa
+  mcu: Μικροελεγκτές
+  modules: Μονάδες
+  moisture: Υγρασία εδάφους
+  mosfet: MOSFET
+  motion: Κίνηση
+  motor: Κινητήρας
+  motors: Κινητήρες
+  msp430: MSP430
+  multivibrator: Πολυδονητές
+  mux: Πολυπλέκτες
+  nfc: NFC
+  oled: OLED
+  opamp: Τελεστικοί ενισχυτές
+  optical: Οπτικά
+  opto: Οπτοηλεκτρονικά
+  optocoupler: Οπτοζεύκτες
+  optoelectronics: Οπτοηλεκτρονικά
+  oscillator: Ταλαντωτές
+  ota: OTA
+  passives: Παθητικά
+  pic: PIC
+  position: Θέση
+  power: Τροφοδοσία
+  pressure: Πίεση
+  processor: Επεξεργαστές
+  proximity: Εγγύτητα
+  pwm: PWM
+  rectifier: Ανορθωτές
+  rectifiers: Ανορθωτές
+  regulator: Σταθεροποιητές
+  regulators: Σταθεροποιητές
+  relays: Ηλεκτρονόμοι
+  resistors: Αντιστάσεις
+  rf: RF
+  rfid-nfc: RFID / NFC
+  riscv: RISC-V
+  rtc: Ρολόγια πραγματικού χρόνου
+  schottky: Schottky
+  sd: Κάρτες SD
+  sensors: Αισθητήρες
+  serial: Σειριακά
+  servo: Σερβοκινητήρες
+  soil: Έδαφος
+  speakers: Ηχεία
+  stepper: Βηματικοί
+  storage: Αποθήκευση
+  switch: Διακόπτες
+  switches: Διακόπτες
+  switching: Μεταγωγής
+  temperature: Θερμοκρασία
+  tft: TFT
+  thermal: Θερμικά
+  timer: Χρονιστές
+  timing: Χρονισμός
+  touch: Αφή
+  transistor: Τρανζίστορ
+  transistors: Τρανζίστορ
+  triacs: Triac
+  tvs: TVS
+  usb: USB
+  usb-uart: USB-UART
+  varistors: Βαρίστορ
+  vibration: Δόνηση
+  water: Νερό
+  wch: WCH
+  weight: Βάρος
+  wifi: Wi-Fi
+  wireless: Ασύρματα
+  zener: Zener
+fields:
+  manufacturer: Κατασκευαστής
+  package: Περίβλημα
+  ic_part_numbers: Κωδικοί ολοκληρωμένου
+  part_number: Κωδικός εξαρτήματος
+  interfaces: Διεπαφές
+  operating_temp: Θερμοκρασία λειτουργίας
+  temperature_range: Εύρος θερμοκρασίας
+  supply_voltage: Τάση τροφοδοσίας
+  supply_voltage_single: Τάση τροφοδοσίας (μονή)
+  supply_voltage_split: Τάση τροφοδοσίας (συμμετρική)
+  module_supply_voltage: Τάση τροφοδοσίας μονάδας
+  operating_voltage: Τάση λειτουργίας
+  operating_current: Ρεύμα λειτουργίας
+  quiescent_current: Ρεύμα ηρεμίας
+  standby_current: Ρεύμα αναμονής
+  sleep_current: Ρεύμα ύπνου
+  shutdown_current: Ρεύμα διακοπής
+  power_down_current: Ρεύμα απενεργοποίησης
+  i2c_address_default: Προεπιλεγμένη διεύθυνση I²C
+  i2c_address_alternate: Εναλλακτική διεύθυνση I²C
+  diode_type: Τύπος διόδου
+  transistor_type: Τύπος τρανζίστορ
+  regulator_type: Τύπος σταθεροποιητή
+  capacitor_type: Τύπος πυκνωτή
+  driver_type: Τύπος οδηγού
+  device_type: Τύπος συσκευής
+  output_type: Τύπος εξόδου
+  tvs_type: Τύπος TVS
+  connector_type: Τύπος συνδετήρα
+  logic_family: Λογική οικογένεια
+  total_power_dissipation: Συνολική κατανάλωση ισχύος
+  max_power_dissipation: Μέγιστη κατανάλωση ισχύος
+  propagation_delay: Καθυστέρηση διάδοσης
+  input_voltage: Τάση εισόδου
+  input_voltage_v: Τάση εισόδου
+  output_voltage: Τάση εξόδου
+  output_voltage_accuracy: Ακρίβεια τάσης εξόδου
+  output_current: Ρεύμα εξόδου
+  output_drive_current: Ρεύμα οδήγησης εξόδου
+  peak_output_current: Μέγιστο ρεύμα εξόδου
+  dropout_voltage: Τάση πτώσης (dropout)
+  reference_voltage: Τάση αναφοράς
+  collector_emitter_voltage_vceo: Τάση συλλέκτη-εκπομπού (VCEO)
+  collector_base_voltage_vcbo: Τάση συλλέκτη-βάσης (VCBO)
+  emitter_base_voltage_vebo: Τάση εκπομπού-βάσης (VEBO)
+  continuous_collector_current_ic: Συνεχές ρεύμα συλλέκτη (IC)
+  pulsed_collector_current_ic: Παλμικό ρεύμα συλλέκτη (IC)
+  collector_saturation_voltage_vce_sat: Τάση κόρου συλλέκτη (VCE(sat))
+  dc_current_gain_hfe: Κέρδος ρεύματος DC (hFE)
+  transition_frequency_ft: Συχνότητα μετάβασης (fT)
+  drain_source_voltage_vdss: Τάση απαγωγού-πηγής (VDSS)
+  continuous_drain_current_id: Συνεχές ρεύμα απαγωγού (ID)
+  pulsed_drain_current_id: Παλμικό ρεύμα απαγωγού (ID)
+  gate_threshold_voltage_vgs_th: Τάση κατωφλίου πύλης (VGS(th))
+  rds_on_vgs_10v_mohm: RDS(on) στα 10 V
+  switching_frequency: Συχνότητα μεταγωγής
+  efficiency: Απόδοση
+  slew_rate_v: Ρυθμός ανόδου (slew rate)
+  gain_bandwidth: Γινόμενο κέρδους-εύρους ζώνης
+  gain_bandwidth_product: Γινόμενο κέρδους-εύρους ζώνης
+  input_offset_voltage: Τάση εκτροπής εισόδου
+  input_bias_current: Ρεύμα πόλωσης εισόδου
+  opamp_channels: Κανάλια τελεστικού
+  channels: Κανάλια
+  adc_resolution: Ανάλυση ADC
+  adc_channels: Κανάλια ADC
+  resolution: Ανάλυση
+  core: Πυρήνας
+  gpio_count: Ακροδέκτες GPIO
+  max_clock_speed: Μέγιστη συχνότητα ρολογιού
+  max_clock_frequency: Μέγιστη συχνότητα ρολογιού
+  spi_clock: Ρολόι SPI
+  flash_memory: Μνήμη flash
+  flash_memory_kb: Μνήμη flash (KB)
+  sram_memory: Μνήμη SRAM
+  sram_memory_kb: Μνήμη SRAM (KB)
+  timers: Χρονιστές
+  pwm_channels: Κανάλια PWM
+  gates_count: Πλήθος πυλών
+  pinout_order: Σειρά ακροδεκτών
+  capacitance: Χωρητικότητα
+  resistance: Αντίσταση
+  tolerance: Ανοχή
+  power: Ισχύς
+  four_band_color_code: Χρωματικός κώδικας 4 λωρίδων
+  polarized: Πολωμένος
+  pitch: Βήμα ακροδεκτών
+  mounting: Τοποθέτηση
+  termination: Ακροδέκτες
+  connection: Σύνδεση
+  contact_form: Διάταξη επαφών
+  nominal_zener_voltage: Ονομαστική τάση Zener
+  zener_test_current: Ρεύμα δοκιμής Zener
+  min_zener_voltage_at_test_current: Ελάχιστη τάση Zener στο ρεύμα δοκιμής
+  max_zener_voltage_at_test_current: Μέγιστη τάση Zener στο ρεύμα δοκιμής
+  max_zener_impedance_at_test_current: Μέγιστη σύνθετη αντίσταση Zener
+  peak_repetitive_reverse_voltage_vrrm: Μέγιστη επαναλαμβανόμενη ανάστροφη τάση (VRRM)
+  repetitive_peak_reverse_voltage: Επαναλαμβανόμενη μέγιστη ανάστροφη τάση
+  average_rectified_forward_current: Μέσο ανορθωμένο ορθό ρεύμα
+  max_forward_voltage: Μέγιστη ορθή τάση
+  forward_voltage_test_current: Ρεύμα δοκιμής ορθής τάσης
+  nonrepetitive_peak_surge_current: Μη επαναλαμβανόμενο μέγιστο ρεύμα υπέρτασης
+  one_cycle_forward_surge_current: Ρεύμα υπέρτασης ενός κύκλου
+  peak_pulse_power: Μέγιστη ισχύς παλμού
+  minimum_breakdown_voltage: Ελάχιστη τάση διάσπασης
+  maximum_breakdown_voltage: Μέγιστη τάση διάσπασης
+  breakdown_test_current: Ρεύμα δοκιμής διάσπασης
+  maximum_reverse_standoff_voltage: Μέγιστη ανάστροφη τάση αναμονής
+  maximum_clamping_voltage: Μέγιστη τάση περιορισμού
+  temperature_accuracy: Ακρίβεια θερμοκρασίας
+  humidity_range: Εύρος υγρασίας
+  pressure_range: Εύρος πίεσης
+  frequency: Συχνότητα
+  frequency_mhz: Συχνότητα
+  data_rate_kbps: Ρυθμός δεδομένων (kbps)
+  output_power_dbm: Ισχύς εξόδου (dBm)
+  rx_sensitivity_dbm: Ευαισθησία λήψης (dBm)
+  tx_current: Ρεύμα εκπομπής
+  rx_current: Ρεύμα λήψης
+  spi_max_mbit: Μέγιστος ρυθμός SPI

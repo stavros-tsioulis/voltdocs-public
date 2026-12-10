@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LT3476 — 大电流四路输出 DC/DC LED 驱动器
+summary: >-
+  Analog Devices / Linear Technology 四通道 DC/DC 升压/降压 LED 驱动器，
+  具有四个独立 1.5A 36V 内部开关、True Color PWM 调光（最高 1000:1）
+  和 200kHz 至 2MHz 可编程开关频率。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: FS90R — 连续旋转微型舵机
+summary: FEETECH 4.8–6 V 模拟微型舵机，脉冲宽度控制轮速和方向，而不是轴位置。
+pinouts:
+  - id: ic
+    title: 舵机线缆连接

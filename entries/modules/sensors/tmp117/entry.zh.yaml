@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TMP117 — 高精度数字温度传感器（±0.1°C 精度）
+summary: >-
+  Texas Instruments 医疗级高精度 16 位数字温度传感器，在 -20°C 至 +50°C 范围内提供 ±0.1°C 精度
+  （分辨率 0.0078125°C），具 NIST 可追溯性和 I2C 输出（0x48）。

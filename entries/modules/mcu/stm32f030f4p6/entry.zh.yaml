@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: STM32F030F4P6 — 入门级 ARM Cortex-M0 32 位 MCU（48MHz，16KB Flash）
+summary: >-
+  STMicroelectronics 的经济型 32 位 ARM Cortex-M0 微控制器，运行频率 48MHz，
+  具备 16KB Flash、4KB SRAM、12 位 ADC、高级电机控制定时器以及硬件
+  I2C/SPI/USART，采用紧凑的 20 引脚 TSSOP 封装。

@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "SCK": {
+      "description": "I²S 串行位时钟输入。"
+    },
+    "WS": {
+      "description": "I²S 字选择（左右声道时钟）输入。"
+    },
+    "L/R": {
+      "description": "声道选择配置脚；请勿悬空。"
+    },
+    "SD": {
+      "description": "I²S 串行数据输出。"
+    },
+    "VDD": {
+      "description": "电源（1.8 V 至 3.3 V DC）。"
+    },
+    "GND": {
+      "description": "地参考。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Raspberry Pi Sense HAT — Astro Pi 多传感器与 LED 点阵扩展板
+summary: >-
+  Raspberry Pi 基金会官方多传感器 HAT，配备 8x8 RGB LED 点阵、5 按键摇杆、
+  9 自由度 IMU（LSM9DS1）、气压/温度传感器（LPS25H）和湿度/温度传感器（HTS221），经 I2C 连接。

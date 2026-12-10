@@ -15,11 +15,13 @@ are the parts of it that are easy to get wrong, not a substitute for it.
 ## Repository layout
 
 ```
-voltdocs.config.yaml     # repo manifest: schemaVersion, name, entriesDir
+voltdocs.config.yaml     # repo manifest: schemaVersion, name, entriesDir, locales
+locales/el.yaml          # Greek category and field labels
 entries/                 # everything below is discovered from here
   <category>/.../<slug>/ # one ENTRY per folder (folder name is a human slug, not the id)
     entry.yaml            # required marker file — a folder is an entry iff this exists
     index.md               # body referenced by entry.yaml's `body:` field
+    entry.el.yaml / index.el.md / pinouts/*.el.json  # optional Greek translation siblings
     assets/                 # optional in-repo binaries (datasheets, images…)
     revisions/<revisionId>/ # optional historical revisions, each a full mini-entry
   _folder.yaml            # optional, per-folder inheritable defaults (category, tags)
@@ -56,6 +58,11 @@ is vendored in-repo).
 - **`fields` is an open, category-specific map** — no fixed schema in v1. Keep it flat scalars/
   arrays (see the mfrc522 example) rather than inventing nested structures, so generic
   search/filtering keeps working across unrelated categories.
+- **Translations are text-only siblings** (SPEC.md §1.7, AUTHORING.md "Translations"):
+  `entry.el.yaml` holds only `title`, `summary` and per-id text for `guides`, `pinouts` and
+  `assets`, and its presence is what marks the entry as translated. Bodies, guides and pinouts
+  fall back to English file by file. Never put fields, tags or links in an overlay, and never
+  translate pin names. Revisions under `revisions/<id>/` need their own translation files.
 - **Duplicate `id`s across the whole repo are invalid**, not just within a folder — check for
   collisions when adding an entry.
 

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Sanwa OBSF-30 卡入式街机按钮
+summary: 30 mm 卡入式街机按钮组件，使用 SW-68 瞬时开关触点对，用于游戏控制输入。
+pinouts:
+  - id: ic
+    title: SW-68 触点对

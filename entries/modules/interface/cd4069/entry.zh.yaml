@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4069UB — CMOS 六路反相器（无缓冲）
+summary: >-
+  CMOS 4000 系列无缓冲六路反相器 IC，包含六个独立单级反相门，广泛用于 CMOS 晶体/RC 振荡器、低频数字逻辑，以及音频合成器和吉他法兹电路中的模拟线性放大。

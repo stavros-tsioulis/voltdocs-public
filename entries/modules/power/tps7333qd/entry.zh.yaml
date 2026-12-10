@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TPS7333QD — 500 mA 固定 3.3 V 微功耗低压差稳压器，集成上电复位
+summary: >-
+  德州仪器 500 mA 微功耗固定 +3.3 V 低压差（LDO）线性稳压器，集成 200 ms 延迟上电复位监控器
+  和低电平有效使能，采用 8 引脚 SOIC 封装。

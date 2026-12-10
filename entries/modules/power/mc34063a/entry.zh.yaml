@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MC34063A — 1.5A 通用 DC-DC 转换器
+summary: >-
+  ON Semiconductor / Texas Instruments 的 1.5A 峰值电流单片控制 IC，设计用于降压（Buck）、升压（Boost）和电压反相 DC-DC 转换器，工作频率最高 100kHz。

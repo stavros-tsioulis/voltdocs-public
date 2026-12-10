@@ -1,0 +1,24 @@
+{
+  "pins": {
+    "1": { "description": "PA2 默认为低电平有效复位与 debugWIRE；仅在使用熔丝禁用复位后才可作为 GPIO；PCINT10。" },
+    "2": { "description": "PD0 GPIO、硬件 USART RXD 输入，或 PCINT11。" },
+    "3": { "description": "PD1 GPIO、硬件 USART TXD 输出，或 PCINT12。" },
+    "4": { "description": "PA1 GPIO、晶体振荡器 XTAL2 输出，或 PCINT9。" },
+    "5": { "description": "PA0 GPIO、晶体振荡器 XTAL1 或外部时钟 CLKI 输入，或 PCINT8。" },
+    "6": { "description": "PD2 GPIO、外部中断 INT0、同步 USART 时钟 XCK、时钟输出，或 PCINT13。" },
+    "7": { "description": "PD3 GPIO、外部中断 INT1，或 PCINT14。" },
+    "8": { "description": "PD4 GPIO、Timer0 外部时钟 T0 输入，或 PCINT15。" },
+    "9": { "description": "PD5 GPIO、Timer0 OC0B 输出、Timer1 外部时钟 T1 输入，或 PCINT16。" },
+    "10": { "description": "接地参考与电源回路。" },
+    "11": { "description": "PD6 GPIO、Timer1 输入捕获 ICP，或 PCINT17。" },
+    "12": { "description": "PB0 GPIO、模拟比较器 AIN0 输入，或 PCINT0。" },
+    "13": { "description": "PB1 GPIO、模拟比较器 AIN1 输入，或 PCINT1。" },
+    "14": { "description": "PB2 GPIO、Timer0 OC0A 输出，或 PCINT2。" },
+    "15": { "description": "PB3 GPIO、Timer1 OC1A 输出，或 PCINT3。" },
+    "16": { "description": "PB4 GPIO、Timer1 OC1B 输出，或 PCINT4。" },
+    "17": { "description": "PB5 GPIO、SPI MOSI、USI DI、I2C SDA，或 PCINT5。" },
+    "18": { "description": "PB6 GPIO、SPI MISO、USI DO，或 PCINT6。" },
+    "19": { "description": "PB7 GPIO、SPI SCK、USI USCK、I2C SCL，或 PCINT7。" },
+    "20": { "description": "1.8–5.5 V 正电源；在靠近 GND 处去耦。" }
+  }
+}

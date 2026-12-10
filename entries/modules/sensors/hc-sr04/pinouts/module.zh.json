@@ -1,0 +1,16 @@
+{
+  "pins": {
+    "1": { "description": "电源输入（4.5 V 至 5.5 V，标称 5.0 V）。" },
+    "2": { "description": "施加至少 10 µs 的脉冲以开始测量。" },
+    "3": {
+      "description": "5 V 脉冲，其宽度代表往返时间。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "将 ECHO 连接到仅支持 3.3 V 的 GPIO 之前，请使用分压器或电平转换器。"
+        }
+      ]
+    },
+    "4": { "description": "接地参考。" }
+  }
+}

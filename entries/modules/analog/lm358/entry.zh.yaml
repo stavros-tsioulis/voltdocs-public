@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM358 — 双路低功耗通用运算放大器
+summary: >-
+  Texas Instruments / ON Semiconductor 行业标准双运算放大器，可在单电源（3V 至 32V）
+  或双电源（±1.5V 至 ±16V）下工作，电流消耗低至 500µA。

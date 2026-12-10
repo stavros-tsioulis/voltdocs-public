@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BL0940 — 单相电能测量 IC（UART / 脉冲）
+summary: >-
+  Shanghai Belling 的单相电能计量 IC，配备双 16 位 ADC 和 UART 接口（4800 bps），可在
+  智能插座中测量有功功率、有效值电压、有效值电流和电能消耗。

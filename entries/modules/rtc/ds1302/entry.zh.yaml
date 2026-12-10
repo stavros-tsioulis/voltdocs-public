@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DS1302 — 涓流充电实时时钟模块
+summary: >-
+  Maxim Integrated 的涓流充电实时时钟芯片，封装为带 CR2032 电池座的 5 引脚转接模块，
+  通过三线串行接口（CE、IO、SCLK）进行计时管理。

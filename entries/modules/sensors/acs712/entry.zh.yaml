@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ACS712 — 完全集成的霍尔效应线性电流传感器 IC
+summary: >-
+  Allegro MicroSystems 完全集成、基于霍尔效应的线性电流传感器 IC，提供电气隔离
+  （2.1 kV RMS）以及正比于交流或直流电流的模拟电压输出。

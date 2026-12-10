@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 4N26 — 通用 6 引脚光电晶体管光耦（DIP-6）
+summary: >-
+  Vishay / onsemi 的 6 引脚 DIP 光电晶体管光耦，具备 5000V RMS 电气隔离，
+  并引出基极端子，可用于交流过零检测、MIDI 输入和微处理器隔离。

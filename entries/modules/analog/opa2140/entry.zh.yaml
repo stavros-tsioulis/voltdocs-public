@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: OPA2140 — 精密低噪声 JFET 输入轨到轨输出双通道运算放大器
+summary: >-
+  德州仪器 / Burr-Brown 精密双通道 JFET 输入运算放大器，具有超低输入失调电压
+  （最大 120µV）、1µV/°C 漂移、最大 10pA 偏置电流、5.1nV/√Hz 噪声，
+  以及 11MHz 增益带宽积和轨到轨输出摆幅。

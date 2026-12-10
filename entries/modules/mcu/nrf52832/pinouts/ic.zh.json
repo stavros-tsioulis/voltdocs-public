@@ -1,0 +1,151 @@
+{
+  "pins": {
+    "1": {
+      "description": "内部稳压器去耦节点；仅将指定电容连接到地。"
+    },
+    "2": {
+      "description": "GPIO P0.00；可选 32.768 kHz 晶振连接。"
+    },
+    "3": {
+      "description": "GPIO P0.01；可选 32.768 kHz 晶振连接。"
+    },
+    "4": {
+      "description": "GPIO P0.02；SAADC/COMP 模拟输入 0。"
+    },
+    "5": {
+      "description": "GPIO P0.03；SAADC/COMP 模拟输入 1。"
+    },
+    "6": {
+      "description": "GPIO P0.04；SAADC/COMP 模拟输入 2。"
+    },
+    "7": {
+      "description": "GPIO P0.05；SAADC/COMP 模拟输入 3。"
+    },
+    "8": {
+      "description": "GPIO P0.06（通用输入输出引脚）。"
+    },
+    "9": {
+      "description": "GPIO P0.07（通用输入输出引脚）。"
+    },
+    "10": {
+      "description": "GPIO P0.08（通用输入输出引脚）。"
+    },
+    "11": {
+      "description": "GPIO NFC1；默认作为 NFC 天线端子。"
+    },
+    "12": {
+      "description": "GPIO NFC2；默认作为 NFC 天线端子。"
+    },
+    "13": {
+      "description": "主电源；在每个电源引线处去耦。"
+    },
+    "14": {
+      "description": "GPIO P0.11（通用输入输出引脚）。"
+    },
+    "15": {
+      "description": "GPIO P0.12（通用输入输出引脚）。"
+    },
+    "16": {
+      "description": "GPIO P0.13（通用输入输出引脚）。"
+    },
+    "17": {
+      "description": "GPIO P0.14；跟踪接口功能。"
+    },
+    "18": {
+      "description": "GPIO P0.15；跟踪接口功能。"
+    },
+    "19": {
+      "description": "GPIO P0.16；跟踪接口功能。"
+    },
+    "20": {
+      "description": "GPIO P0.17（通用输入输出引脚）。"
+    },
+    "21": {
+      "description": "GPIO P0.18；跟踪接口功能。"
+    },
+    "22": {
+      "description": "GPIO P0.19（通用输入输出引脚）。"
+    },
+    "23": {
+      "description": "GPIO P0.20；跟踪接口功能。"
+    },
+    "24": {
+      "description": "GPIO P0.21；可配置低电平有效复位。"
+    },
+    "25": {
+      "description": "串行线调试时钟输入。"
+    },
+    "26": {
+      "description": "串行线调试数据输入/输出。"
+    },
+    "27": {
+      "description": "GPIO P0.22（通用输入输出引脚）。"
+    },
+    "28": {
+      "description": "GPIO P0.23（通用输入输出引脚）。"
+    },
+    "29": {
+      "description": "GPIO P0.24（通用输入输出引脚）。"
+    },
+    "30": {
+      "description": "单端 2.4 GHz 无线电天线连接；使用指定 RF 匹配网络。"
+    },
+    "31": {
+      "description": "地；连接到接地平面。"
+    },
+    "32": {
+      "description": "内部稳压器去耦节点；仅将指定电容连接到地。"
+    },
+    "33": {
+      "description": "内部稳压器去耦节点；仅将指定电容连接到地。"
+    },
+    "34": {
+      "description": "32 MHz 晶振连接。"
+    },
+    "35": {
+      "description": "32 MHz 晶振连接。"
+    },
+    "36": {
+      "description": "主电源；在每个电源引线处去耦。"
+    },
+    "37": {
+      "description": "GPIO P0.25（通用输入输出引脚）。"
+    },
+    "38": {
+      "description": "GPIO P0.26（通用输入输出引脚）。"
+    },
+    "39": {
+      "description": "GPIO P0.27（通用输入输出引脚）。"
+    },
+    "40": {
+      "description": "GPIO P0.28；SAADC/COMP 模拟输入 4。"
+    },
+    "41": {
+      "description": "GPIO P0.29；SAADC/COMP 模拟输入 5。"
+    },
+    "42": {
+      "description": "GPIO P0.30；SAADC/COMP 模拟输入 6。"
+    },
+    "43": {
+      "description": "GPIO P0.31；SAADC/COMP 模拟输入 7。"
+    },
+    "44": {
+      "description": "未连接；保持断开。"
+    },
+    "45": {
+      "description": "地；连接到接地平面。"
+    },
+    "46": {
+      "description": "内部稳压器去耦节点；仅将指定电容连接到地。"
+    },
+    "47": {
+      "description": "DC/DC 稳压器输出；按 Nordic 参考电路连接外部电感/电容。"
+    },
+    "48": {
+      "description": "主电源；在每个电源引线处去耦。"
+    },
+    "49": {
+      "description": "外露芯片焊盘；连接到地以确保器件正常工作。"
+    }
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "pins": {
+    "1": {
+      "description": "接地。"
+    },
+    "2": {
+      "description": "3.0–3.6 V 模块电源输入（标称 3.3 V）。"
+    },
+    "3": {
+      "description": "使能（复位）引脚，高电平有效；拉高使模块运行。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "4": {
+      "description": "SENSOR_VP / GPIO36，ADC1_CH0，仅可输入。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "5": {
+      "description": "SENSOR_VN / GPIO39，ADC1_CH3，仅可输入。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "6": {
+      "description": "GPIO34，ADC1_CH6，仅可输入，无内部上拉/下拉。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "7": {
+      "description": "GPIO35，ADC1_CH7，仅可输入，无内部上拉/下拉。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "8": {
+      "description": "GPIO32，支持触摸与 ADC1_CH4，可双向使用。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "9": {
+      "description": "GPIO33，支持触摸与 ADC1_CH5，可双向使用。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "10": {
+      "description": "GPIO25，DAC1 / ADC2_CH8，可双向使用。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "11": {
+      "description": "GPIO26，DAC2 / ADC2_CH9，可双向使用。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "12": {
+      "description": "GPIO27，触摸通道 7 / ADC2_CH17，可双向使用。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "13": {
+      "description": "GPIO14，触摸通道 6 / ADC2_CH16 / HSPI_CLK。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "14": {
+      "description": "GPIO12，触摸通道 5 / ADC2_CH15 / HSPI_MISO。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "启动配置引脚；外部电路可能导致启动失败。"
+        },
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "15": {
+      "description": "接地。"
+    },
+    "16": {
+      "description": "GPIO13，触摸通道 4 / ADC2_CH14 / HSPI_MOSI。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "17": {
+      "description": "SHD / SD2，模块内置 SPI 闪存的数据线。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "专供模块板载 SPI 闪存使用，不可作为通用 I/O。"
+        },
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "18": {
+      "description": "SWP / SD3，模块内置 SPI 闪存的数据线。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "专供模块板载 SPI 闪存使用，不可作为通用 I/O。"
+        },
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "19": {
+      "description": "SCS / CMD，模块内置 SPI 闪存的片选/命令线。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "专供模块板载 SPI 闪存使用，不可作为通用 I/O。"
+        },
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "20": {
+      "description": "SCK / CLK，模块内置 SPI 闪存的时钟线。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "专供模块板载 SPI 闪存使用，不可作为通用 I/O。"
+        },
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "21": {
+      "description": "SDO / SD0，模块内置 SPI 闪存的数据输出线。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "专供模块板载 SPI 闪存使用，不可作为通用 I/O。"
+        },
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "22": {
+      "description": "SDI / SD1，模块内置 SPI 闪存的数据输入线。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "专供模块板载 SPI 闪存使用，不可作为通用 I/O。"
+        },
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "23": {
+      "description": "GPIO15，触摸通道 3 / ADC2_CH3 / HSPI_CS。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "启动配置引脚；外部电路可能导致启动失败。"
+        },
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "24": {
+      "description": "GPIO2，触摸通道 2 / ADC2_CH2。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "启动配置引脚；外部电路可能导致启动失败。"
+        },
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "25": {
+      "description": "GPIO0，启动模式选择引脚。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "启动配置引脚；外部电路可能导致启动失败。"
+        },
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "26": {
+      "description": "GPIO4，触摸通道 0 / ADC2_CH0。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "27": {
+      "description": "GPIO16，可作 UART2 RX 等复用功能。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "28": {
+      "description": "GPIO17，可作 UART2 TX 等复用功能。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "29": {
+      "description": "GPIO5，VSPI_CS，可双向使用。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "启动配置引脚；外部电路可能导致启动失败。"
+        },
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "30": {
+      "description": "GPIO18（VSPI 串行时钟）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "31": {
+      "description": "GPIO19（VSPI 主入从出）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "32": {
+      "description": "未连接（NC），请勿接线。"
+    },
+    "33": {
+      "description": "GPIO21，默认 I2C SDA。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "34": {
+      "description": "RXD0 / GPIO3，UART0 接收端。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "35": {
+      "description": "TXD0 / GPIO1，UART0 发送端。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "36": {
+      "description": "GPIO22，默认 I2C SCL。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "37": {
+      "description": "GPIO23（VSPI 主出从入）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "ESP32 引脚不耐 5 V。"
+        }
+      ]
+    },
+    "38": {
+      "description": "接地。"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "通道 1 放大器输出" },
+    "2": { "description": "正电源电压（+1.8V 至 +15.0V）" },
+    "3": { "description": "通道 2 放大器输出" },
+    "4": { "description": "接地参考（0V）" },
+    "5": { "description": "通道 2 反相输入" },
+    "6": { "description": "通道 2 同相输入" },
+    "7": { "description": "通道 1 同相输入" },
+    "8": { "description": "通道 1 反相输入" }
+  }
+}

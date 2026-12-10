@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: INA3221 — 三通道高侧电流和总线电压监测器
+summary: >-
+  Texas Instruments 3 通道高侧电流和总线电压监测器，可通过 I2C（0x40）在三个独立通道上
+  测量高达 ±3.2A 的电流和 0V 至 26V 的总线电压。

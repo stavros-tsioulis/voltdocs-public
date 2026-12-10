@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "正电源电压（+2.0 V 至 +5.5 V DC）。"
+    },
+    "2": {
+      "description": "GPIO / 时钟：T1CKI（Timer1 时钟）/ OSC1 / CLKIN。"
+    },
+    "3": {
+      "description": "GPIO / 模拟：AN3 / T1G（Timer1 门控）/ OSC2 / CLKOUT。"
+    },
+    "4": {
+      "description": "数字输入：MCLR（主清零/复位）/ VPP（编程电压）（仅输入）。"
+    },
+    "5": {
+      "description": "GPIO / 模拟：AN2 / T0CKI / INT / COUT / CCP1（PWM 输出）。"
+    },
+    "6": {
+      "description": "GPIO / 模拟：AN1 / CIN- / VREF / ICSPCLK（编程时钟）。"
+    },
+    "7": {
+      "description": "GPIO / 模拟：AN0 / CIN+ / ICSPDAT（编程数据）。"
+    },
+    "8": {
+      "description": "公共接地参考（0 V）。"
+    }
+  }
+}

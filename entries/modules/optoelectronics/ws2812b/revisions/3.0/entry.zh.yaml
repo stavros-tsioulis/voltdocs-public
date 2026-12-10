@@ -1,0 +1,8 @@
+# Chinese translation of revision 3.0. Translated independently of the
+# current revision: a revision without its own translation stays in English.
+title: WS2812B — 智能控制集成 LED 光源（v3.0）
+summary: >-
+  WS2812B 修订版 3.0。改进了内部振荡器稳定性和信号整形电路。
+assets:
+  - id: photo
+    title: WS2812B 转接模块

@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "供电输入（+2.7 V 至 +5.5 V DC）" },
+    "2": { "description": "接地参考（0 V）" },
+    "3": { "description": "I2C 串行时钟" },
+    "4": { "description": "I2C 串行数据" },
+    "5": { "description": "I2C 地址选择引脚" },
+    "6": { "description": "低电平有效的严重过流中断" },
+    "7": { "description": "低电平有效的警告过流中断" },
+    "8": { "description": "电源有效状态输出" }
+  }
+}

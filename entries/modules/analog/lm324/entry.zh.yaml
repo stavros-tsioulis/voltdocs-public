@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM324 — 四路低功耗运算放大器
+summary: >-
+  Texas Instruments / STMicroelectronics 行业标准 4 通道（四路）运放 IC，14 引脚 DIP 封装，
+  可在单电源（3V 至 32V）或双电源（±1.5V 至 ±16V）下工作。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PiJuice HAT — 不间断电源（UPS）与电池 HAT
+summary: >-
+  用于 Raspberry Pi 的 Pi Supply 智能硬件 UPS HAT，集成 1820mAh LiPo 电池、
+  板载 MCU 电源管理、实时时钟（RTC）、太阳能充电输入以及 I2C 遥测（0x14）。

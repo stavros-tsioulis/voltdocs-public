@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AM312 — 超微型低功耗 PIR 人体移动传感器
+summary: >-
+ 紧凑 13x10mm 低功耗热释电红外（PIR）移动检测模块，工作电压 2.7V 至 12V DC，
+  待机电流 15 µA，3.3V 数字输出，适用于电池供电 IoT。

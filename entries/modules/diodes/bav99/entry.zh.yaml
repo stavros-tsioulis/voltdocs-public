@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BAV99 — 75 V 开关二极管对
+summary: >-
+  SOT-23 中硅开关二极管串联对；75 V 重复反向额定值、
+  300 mA 连续正向电流额定值，测试条件下反向恢复 4 ns。

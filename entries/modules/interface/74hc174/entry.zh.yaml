@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC174 — 带主复位六路 D 型触发器
+summary: >-
+  高速 CMOS 6 位 D 型触发器 IC，具有正边沿时钟触发和公共低电平有效主复位，
+  用于数字存储和寄存器应用。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4553 — 3 位 BCD 计数器
+summary: >-
+  onsemi 三位同步 BCD 计数器 IC，具有内部多路复用 4 位 BCD 输出和 3 条低电平有效位选线，
+  适用于直接多位数显示系统。

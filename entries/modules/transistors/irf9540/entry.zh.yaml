@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IRF9540 — -100V -23A P 沟道 HEXFET 功率 MOSFET（TO-220）
+summary: >-
+  Infineon / International Rectifier 的 -100V -23A P 沟道 HEXFET 功率 MOSFET，采用
+  TO-220 封装，是 IRF540N 的经典互补搭档，适用于分立音频放大器和 H 桥电机驱动。

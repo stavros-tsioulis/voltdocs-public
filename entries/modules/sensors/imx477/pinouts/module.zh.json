@@ -1,0 +1,49 @@
+{
+  "pins": {
+    "1": {
+      "description": "地参考（0V）"
+    },
+    "2": {
+      "description": "MIPI CSI 数据通道 0 差分负端"
+    },
+    "3": {
+      "description": "MIPI CSI 数据通道 0 差分正端"
+    },
+    "4": {
+      "description": "地参考（0V）"
+    },
+    "5": {
+      "description": "MIPI CSI 数据通道 1 差分负端"
+    },
+    "6": {
+      "description": "MIPI CSI 数据通道 1 差分正端"
+    },
+    "7": {
+      "description": "地参考（0V）"
+    },
+    "8": {
+      "description": "MIPI CSI 时钟通道差分负端"
+    },
+    "9": {
+      "description": "MIPI CSI 时钟通道差分正端"
+    },
+    "10": {
+      "description": "地参考（0V）"
+    },
+    "11": {
+      "description": "相机使能 / 关断控制"
+    },
+    "12": {
+      "description": "I2C CCI 串行时钟"
+    },
+    "13": {
+      "description": "I2C CCI 串行数据"
+    },
+    "14": {
+      "description": "+3.3V 电源"
+    },
+    "15": {
+      "description": "地参考（0V）"
+    }
+  }
+}

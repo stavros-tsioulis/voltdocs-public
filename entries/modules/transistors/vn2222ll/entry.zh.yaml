@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: VN2222LL — 60V 230mA 小信号 N 沟道 MOSFET（TO-92）
+summary: >-
+  Microchip（Supertex）/ Siliconix 的 60V 230mA 小信号 N 沟道 DMOS FET，采用 TO-92
+  封装，是 2N7000 的亚 10ns 超快逻辑电平开关替代方案。

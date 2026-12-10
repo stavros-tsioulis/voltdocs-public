@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 2N3906 — 通用 PNP 双极结型晶体管
+summary: >-
+  ON Semiconductor / Fairchild 行业标准通用 PNP BJT，TO-92 封装，
+  额定 VCEO -40V、IC -200mA，与 2N3904 NPN 互补配对。

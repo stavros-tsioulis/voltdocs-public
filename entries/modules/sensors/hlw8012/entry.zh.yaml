@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HLW8012 — 单相电能监测 IC
+summary: >-
+  HLW 单相电能计量 IC，具有双路频率脉冲输出（CF 为有功功率，CF1 为可选电压或电流），
+  内置于 Sonoff POW 智能开关中。

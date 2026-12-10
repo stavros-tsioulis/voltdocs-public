@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SW-420 — 常闭型振动 / 冲击传感器模块
+summary: >-
+  通用振动与冲击检测模块，基于 SW-420 滚珠振动开关配合 LM393 比较器和电位器，
+  在检测到运动时输出数字信号（DO）。

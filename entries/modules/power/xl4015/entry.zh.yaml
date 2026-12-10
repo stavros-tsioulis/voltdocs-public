@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: XL4015 — 5A 180kHz 36V 降压（Buck）DC-DC 转换器
+summary: >-
+  XLSEMI 5A 180kHz 36V 降压 DC-DC 转换器 IC，内置功率 MOSFET，效率最高 96%，
+  广泛用于 5A CC/CV 电池充电模块。

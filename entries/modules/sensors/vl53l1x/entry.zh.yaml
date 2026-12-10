@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: VL53L1X — 长距离飞行时间（ToF）距离传感器（最远 4m）
+summary: >-
+  STMicroelectronics FlightSense 第二代飞行时间（ToF）激光距离传感器，可通过 I2C
+  （0x29）以最高 50 Hz 测量最远 4 米距离，并支持可编程感兴趣区域（ROI）。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Sumida CDRH127NP-100MC — 10 µH 电感
+summary: 屏蔽型 10 µH ±20% SMD 功率电感，最大直流电阻 21.6 mΩ，规定饱和电流 7.6 A，温升电流 6.3 A。
+pinouts:
+  - id: ic
+    title: 单绕组端子

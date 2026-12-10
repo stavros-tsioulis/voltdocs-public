@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: UF4001 — 50 V、1 A 超快恢复整流器
+summary: >-
+  Onsemi 轴向 DO-41、case 017AH 整流器，在 onsemi 数据手册条件下额定重复反向电压 50 V、
+  平均正向电流 1 A。

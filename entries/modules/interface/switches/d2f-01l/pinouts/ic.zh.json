@@ -1,0 +1,7 @@
+{
+  "pins": {
+    "COM": { "description": "活动公共触点，静止时连接到 NC，动作时连接到 NO。" },
+    "NC": { "description": "常闭触点，动作前与 COM 相连。" },
+    "NO": { "description": "常开触点，动作后与 COM 相连。" }
+  }
+}

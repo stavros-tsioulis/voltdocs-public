@@ -1,0 +1,32 @@
+{
+  "pins": {
+    "1": { "description": "恒流 LED 灌电流输出 0" },
+    "2": { "description": "恒流 LED 灌电流输出 1" },
+    "3": { "description": "恒流 LED 灌电流输出 2" },
+    "4": { "description": "恒流 LED 灌电流输出 3" },
+    "5": { "description": "恒流 LED 灌电流输出 4" },
+    "6": { "description": "电压编程模式（低电平 = 灰度 PWM，高电平 = 点校正）" },
+    "7": { "description": "串行数据输入" },
+    "8": { "description": "串行数据移位时钟" },
+    "9": { "description": "数据锁存信号（上升沿锁存移位寄存器数据）" },
+    "10": { "description": "消隐信号（高电平关闭输出并复位 GS 计数器）" },
+    "11": { "description": "灰度寄存器选择电源" },
+    "12": { "description": "灰度时钟（驱动 12 位内部 PWM 计数器）" },
+    "13": { "description": "串行数据输出（用于级联到下一片 TLC5940 的 SIN）" },
+    "14": { "description": "热错误与 LED 开路故障输出（开漏，低电平有效）" },
+    "15": { "description": "参考电流输出（将 RIREF 电阻接到 GND）" },
+    "16": { "description": "恒流 LED 灌电流输出 5" },
+    "17": { "description": "恒流 LED 灌电流输出 6" },
+    "18": { "description": "恒流 LED 灌电流输出 7" },
+    "19": { "description": "恒流 LED 灌电流输出 8" },
+    "20": { "description": "恒流 LED 灌电流输出 9" },
+    "21": { "description": "恒流 LED 灌电流输出 10" },
+    "22": { "description": "恒流 LED 灌电流输出 11" },
+    "23": { "description": "恒流 LED 灌电流输出 12" },
+    "24": { "description": "恒流 LED 灌电流输出 13" },
+    "25": { "description": "恒流 LED 灌电流输出 14" },
+    "26": { "description": "恒流 LED 灌电流输出 15" },
+    "27": { "description": "接地连接（0 V）" },
+    "28": { "description": "逻辑电源（+3.0V 至 +5.5V DC）" }
+  }
+}

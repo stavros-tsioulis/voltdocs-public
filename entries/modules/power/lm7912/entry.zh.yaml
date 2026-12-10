@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM7912 — 固定 -12V 1.5A 负线性电压稳压器
+summary: >-
+  STMicroelectronics / Texas Instruments 三端固定 -12.0V 负线性电压稳压器，
+  可从最高 -35V DC 负输入提供超过 1.5A 输出电流，常与 LM7812 配对构成 ±12V 运放音频电源。

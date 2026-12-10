@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Kingbright L-7113SYC-E — 5 mm 黄色 LED
+summary: 水透明 5 mm 超高亮黄色指示 LED。Kingbright 特定 2002 数据手册规定 20 mA 时典型正向电压 2.0 V、典型强度 1600 mcd。
+pinouts:
+  - id: ic
+    title: 阳极和阴极

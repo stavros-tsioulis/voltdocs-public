@@ -1,0 +1,19 @@
+{
+  "pins": {
+    "1": {
+      "description": "电源输入（+2.9V 至 +5.7V DC）。"
+    },
+    "2": {
+      "description": "地参考（0V）。"
+    },
+    "3": {
+      "description": "整流并积分后的模拟肌肉包络电压（0V 至 VCC）。"
+    },
+    "4": {
+      "description": "原始交流 EMG 波形输出（以 VCC/2 为中心）。"
+    },
+    "5": {
+      "description": "参考线缆屏蔽层连接。"
+    }
+  }
+}

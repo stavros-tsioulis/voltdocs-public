@@ -1,0 +1,34 @@
+{
+  "pins": {
+    "1": {
+      "description": "+5 V 风扇与传感器电源输入。"
+    },
+    "2": {
+      "description": "地参考。"
+    },
+    "3": {
+      "description": "待机选择输入；低电平选择待机。"
+    },
+    "4": {
+      "description": "3.3 V UART 接收输入。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "5 V 主机输出请做电平转换。"
+        }
+      ]
+    },
+    "5": {
+      "description": "3.3 V UART 发送输出。"
+    },
+    "6": {
+      "description": "低电平有效复位输入。"
+    },
+    "7": {
+      "description": "保持悬空。"
+    },
+    "8": {
+      "description": "保持悬空。"
+    }
+  }
+}

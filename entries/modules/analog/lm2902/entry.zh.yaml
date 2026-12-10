@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM2902 — 汽车级四运算放大器
+summary: >-
+  Texas Instruments / STMicroelectronics 汽车级四运算放大器，可采用单电源（3V 至 32V）
+  或双电源（±1.5V 至 ±16V）工作，覆盖 -40°C 至 +125°C 的扩展温度范围，并具有可检测地的共模输入。

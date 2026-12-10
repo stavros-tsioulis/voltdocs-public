@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DRV8848 — 双路 H 桥电机驱动器
+summary: >-
+  德州仪器双路全桥电机驱动 IC（每桥峰值 2A，4V 至 18V），
+  可驱动两个直流电机或一个步进电机，内置 PWM 电流调节。

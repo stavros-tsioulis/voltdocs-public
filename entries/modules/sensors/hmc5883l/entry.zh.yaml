@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HMC5883L — 3 轴数字磁力计 / 罗盘 IC
+summary: >-
+  Honeywell 表面贴装 3 轴数字罗盘 / 磁阻磁力计 IC，通过 I2C 接口提供 12 位磁场测量。

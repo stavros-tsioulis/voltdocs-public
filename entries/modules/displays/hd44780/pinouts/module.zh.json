@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": { "description": "接地参考。" },
+    "2": { "description": "电源电压输入（4.5V 至 5.5V，标称 5.0V）。" },
+    "3": { "description": "LCD 对比度输入。" },
+    "4": { "description": "寄存器选择。" },
+    "5": { "description": "读/写选择。" },
+    "6": { "description": "使能选通。" },
+    "7": { "description": "并行数据总线第 0 位。" },
+    "8": { "description": "并行数据总线第 1 位。" },
+    "9": { "description": "并行数据总线第 2 位。" },
+    "10": { "description": "并行数据总线第 3 位。" },
+    "11": { "description": "并行数据总线第 4 位。" },
+    "12": { "description": "并行数据总线第 5 位。" },
+    "13": { "description": "并行数据总线第 6 位。" },
+    "14": { "description": "并行数据总线第 7 位。" },
+    "15": {
+      "description": "背光阳极。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "部分 LCD 模块自带背光限流电阻，另一些则没有。除非确认模块已内置，否则请外加限流电阻。"
+        }
+      ]
+    },
+    "16": { "description": "背光阴极。" }
+  }
+}

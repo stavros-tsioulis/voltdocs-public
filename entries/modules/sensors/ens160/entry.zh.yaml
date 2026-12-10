@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ENS160 — 数字多气体室内空气质量传感器
+summary: >-
+  ScioSense 基于 4 个独立 MOX 微热板敏感元件构建的多气体室内空气质量传感器，
+  通过 I2C/SPI 输出 AQI（1-5）、TVOC（ppb）和 eCO2（ppm），并支持自动基线补偿。

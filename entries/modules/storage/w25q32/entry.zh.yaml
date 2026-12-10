@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: W25Q32 — 32-Mbit（4MB）SPI NOR 串行闪存
+summary: >-
+  Winbond 32-Mbit（4MB）SPI NOR 串行闪存 IC，支持 Dual/Quad SPI 时钟速率
+  最高 104 MHz（等效 208/416 MHz）、100,000 次擦写循环和 20 年数据保存。

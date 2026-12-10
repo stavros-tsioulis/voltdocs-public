@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "地参考。"
+    },
+    "2": {
+      "description": "启动配置；启动时必须为高电平。"
+    },
+    "3": {
+      "description": "复位时为低电平选择 UART 下载模式。"
+    },
+    "4": {
+      "description": "UART 接收 / GPIO3。"
+    },
+    "5": {
+      "description": "UART 发送 / GPIO1。"
+    },
+    "6": {
+      "description": "芯片使能；拉高以运行。"
+    },
+    "7": {
+      "description": "低电平有效复位。"
+    },
+    "8": {
+      "description": "电源电压（仅 +3.3 V DC）。"
+    }
+  }
+}

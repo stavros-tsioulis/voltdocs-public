@@ -1,0 +1,6 @@
+{
+  "pins": {
+    "A": { "description": "保持型 SPST 翘板开关的第一个触点；ON 位置连接到 SW B。" },
+    "B": { "description": "保持型 SPST 翘板开关的第二个触点；无触点极性。" }
+  }
+}

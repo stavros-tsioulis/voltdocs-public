@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MQ-135 — 有害气体与空气质量传感器模块
+summary: >-
+  Winsen Electronics 二氧化锡（SnO2）半导体气体传感器，对 NH3、NOx、酒精、苯、烟雾和 CO2 敏感，
+  提供模拟输出和数字阈值比较器输出。

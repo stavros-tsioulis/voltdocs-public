@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: FT232RL — USB 2.0 转全握手 UART 接口 IC
+summary: >-
+  FTDI 行业标准 USB 2.0 全速转 UART 接口 IC，集成时钟发生器、
+  128 字节 EEPROM 和完整调制解调器握手线。

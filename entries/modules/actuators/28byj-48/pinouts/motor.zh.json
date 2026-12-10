@@ -1,0 +1,19 @@
+{
+  "pins": {
+    "1": {
+      "description": "A 相绕组。"
+    },
+    "2": {
+      "description": "B 相绕组。"
+    },
+    "3": {
+      "description": "C 相绕组。"
+    },
+    "4": {
+      "description": "D 相绕组。"
+    },
+    "5": {
+      "description": "公共 +5 V 绕组连接端。"
+    }
+  }
+}

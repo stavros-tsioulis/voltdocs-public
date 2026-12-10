@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: JST PH（S2B-PH-K，PHR-2）
+summary: 2.0 mm 间距压接线对板系列；PHR-2 外壳与 S2B-PH-K 侧入口排针配合。
+assets:
+  - id: reference-1
+    title: JST PH 系列数据手册

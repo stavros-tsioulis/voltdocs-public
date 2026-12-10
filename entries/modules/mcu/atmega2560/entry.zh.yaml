@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ATmega2560 — 带 256KB Flash 的 8 位 AVR 微控制器
+summary: >-
+  Microchip（Atmel）高性能 8 位 AVR RISC 微控制器，具有 256KB Flash、8KB SRAM、
+  4KB EEPROM、86 条 I/O、4 个 USART 和 16 通道 ADC，驱动 Arduino Mega 2560。

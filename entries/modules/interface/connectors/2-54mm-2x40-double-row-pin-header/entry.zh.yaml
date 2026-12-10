@@ -1,0 +1,9 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 2.54 mm 2×40 双排排针
+summary: 非屏蔽 80 触点、2.54 mm 间距双排排针；2×20 段与 Raspberry Pi 40 针 GPIO 排针的物理触点数匹配。
+assets:
+  - id: reference-1
+    title: Samtec TSW 排针系列
+  - id: reference-2
+    title: Raspberry Pi 40 针排针文档

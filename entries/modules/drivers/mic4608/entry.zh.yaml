@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MIC4608 — 600V 半桥 MOSFET/IGBT 栅极驱动 IC
+summary: >-
+  Micrel 600 V 半桥 MOSFET 或 IGBT 栅极驱动器，14 引脚 SOIC，支持独立或单 PWM 控制、
+  直通保护和 1 A 峰值拉/灌驱动。

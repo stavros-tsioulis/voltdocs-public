@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX30102 — 脉搏血氧仪与心率传感器模块
+summary: >-
+  Maxim Integrated / Analog Devices 集成脉搏血氧与心率监测模块，在 I2C 上结合红光与红外 LED、
+  光电探测器、光学元件和具环境光抑制的低噪声电子电路。

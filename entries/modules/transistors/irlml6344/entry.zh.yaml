@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IRLML6344 — 30V 5A 超低 Rds(on)（22mΩ）N 沟道逻辑电平 MOSFET（SOT-23）
+summary: >-
+  Infineon（International Rectifier）的 30V 5A N 沟道逻辑电平功率 MOSFET，具有 22mΩ
+  超低导通电阻和低于 1V 的栅极阈值，可在紧凑的 SOT-23 封装中由 1.8V/3.3V 直接开关。

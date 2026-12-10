@@ -1,0 +1,7 @@
+{
+  "pins": {
+    "1": { "description": "0V 至 2.3V 模拟电压输出" },
+    "2": { "description": "电源输入（+3.3 V 至 +5.5 V DC）" },
+    "3": { "description": "地参考（0 V）" }
+  }
+}

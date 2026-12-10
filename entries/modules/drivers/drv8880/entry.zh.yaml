@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DRV8880 — 带 Smart Tune 的 2 A 步进电机驱动器
+summary: >-
+  德州仪器双桥步进驱动器，具有 Smart Tune 电流衰减、最高 2.0 A 满量程或 1.4 A RMS 电流、
+  6.5–45 V 电机电源、扭矩缩放和最高 1/16 微步。所示引脚图针对 PWP HTSSOP-28 封装。

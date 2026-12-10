@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Bourns MF-SM150 可复位 PTC
+summary: Bourns MF-SM150 表面贴装聚合物 PTC 保护器，23 °C 时保持电流 1.5 A、跳闸电流 3 A，最大电压 15 V。
+pinouts:
+  - id: ic
+    title: 无极性表面贴装端子

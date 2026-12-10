@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: USB 2.0 Standard-A 插座
+summary: 四触点 USB 2.0 Standard-A 主机/下行连接器，包含 VBUS、D−、D+ 和 GND；外壳和封装因型号而异。
+pinouts:
+  - id: ic
+    title: 四个 USB 接口触点

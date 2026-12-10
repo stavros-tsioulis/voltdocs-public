@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LV8729 — 高细分（1/128）步进电机驱动器
+summary: >-
+  onsemi LV8729V 双极步进驱动 IC，9–32 V 电机电源，硬件选择的最高 1/128 细分，
+  以及 1.8 A 绝对最大输出电流额定值。

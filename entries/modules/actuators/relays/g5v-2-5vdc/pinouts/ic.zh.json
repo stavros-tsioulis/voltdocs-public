@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "5 V、50 Ω 线圈的一端；标准型号没有标记极性。"
+    },
+    "4": {
+      "description": "A 极公共端子；线圈断电时连接到 NC A。"
+    },
+    "6": {
+      "description": "A 极常闭触点；线圈断电时连接到 COM A。"
+    },
+    "8": {
+      "description": "A 极常开触点；线圈通电时连接到 COM A。"
+    },
+    "9": {
+      "description": "B 极常开触点；线圈通电时连接到 COM B。"
+    },
+    "11": {
+      "description": "B 极常闭触点；线圈断电时连接到 COM B。"
+    },
+    "13": {
+      "description": "B 极公共端子；线圈断电时连接到 NC B。"
+    },
+    "16": {
+      "description": "5 V、50 Ω 线圈的另一端；标准型号没有标记极性。"
+    }
+  }
+}

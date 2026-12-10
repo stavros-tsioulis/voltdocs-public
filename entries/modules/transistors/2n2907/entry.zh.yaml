@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 2N2907 — PNP 通用双极结型晶体管
+summary: >-
+  ON Semiconductor / Microchip 通用 PNP 硅 BJT，采用 TO-92（PN2907）或 TO-18 金属壳封装，
+  与 2N2222 互补，额定 VCEO 60V、集电极电流 600mA。

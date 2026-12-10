@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "集成 MOSFET 的源极，同时是初级侧控制器的地。" },
+    "2": { "description": "第二个 MOSFET 源极，也是初级侧接地端。" },
+    "3": { "description": "反馈输入，用于控制漏极峰值电流；有效控制范围约为 0–1 V。" },
+    "4": { "description": "控制器供电；内部高压启动电流源为外部 VDD 电容充电。" },
+    "5": { "description": "集成高压 MOSFET 的漏极，同时是启动电流源的连接端。" },
+    "6": { "description": "第二个集成 MOSFET 漏极连接端。" },
+    "7": { "description": "第三个集成 MOSFET 漏极连接端。" },
+    "8": { "description": "第四个集成 MOSFET 漏极连接端。" }
+  }
+}

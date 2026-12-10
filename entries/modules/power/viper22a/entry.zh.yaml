@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: VIPer22A — 离线式初级 SMPS 开关 IC（集成 730V MOSFET）
+summary: >-
+  STMicroelectronics 的离线式初级 SMPS 转换 IC，在单个 DIP-8 封装中集成了专用电流模式
+  PWM 控制器和 730V 坚固功率 MOSFET，适用于紧凑的隔离式与非隔离式 AC-DC 电源。

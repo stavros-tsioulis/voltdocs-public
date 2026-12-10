@@ -1,0 +1,52 @@
+{
+  "pins": {
+    "1": {
+      "description": "BCD 位 1 输入（$2^1 = 2$）。"
+    },
+    "2": {
+      "description": "BCD 位 2 输入（$2^2 = 4$）。"
+    },
+    "3": {
+      "description": "灯测试输入（低电平有效：低 = 点亮全部段 $a \\dots g$）。"
+    },
+    "4": {
+      "description": "消隐输入（低电平有效：低 = 关闭全部段 $a \\dots g$）。"
+    },
+    "5": {
+      "description": "锁存使能输入（低电平有效：低 = 直通；高 = 锁存 BCD 数据）。"
+    },
+    "6": {
+      "description": "BCD 位 3 输入（$2^3 = 8$，MSB）。"
+    },
+    "7": {
+      "description": "BCD 位 0 输入（$2^0 = 1$，LSB）。"
+    },
+    "8": {
+      "description": "接地参考（0 V）。"
+    },
+    "9": {
+      "description": "7 段高电平有效 LED 驱动输出 e。"
+    },
+    "10": {
+      "description": "7 段高电平有效 LED 驱动输出 d。"
+    },
+    "11": {
+      "description": "7 段高电平有效 LED 驱动输出 c。"
+    },
+    "12": {
+      "description": "7 段高电平有效 LED 驱动输出 b。"
+    },
+    "13": {
+      "description": "7 段高电平有效 LED 驱动输出 a。"
+    },
+    "14": {
+      "description": "7 段高电平有效 LED 驱动输出 g。"
+    },
+    "15": {
+      "description": "7 段高电平有效 LED 驱动输出 f。"
+    },
+    "16": {
+      "description": "正电源（+2.0V 至 +6.0V DC）。"
+    }
+  }
+}

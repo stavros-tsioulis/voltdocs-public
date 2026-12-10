@@ -1,0 +1,18 @@
+{
+  "pins": {
+    "1": { "description": "串行数据输入 A（内部与 B 相与）" },
+    "2": { "description": "串行数据输入 B（内部与 A 相与）" },
+    "3": { "description": "并行输出级 0（最先装入的位）" },
+    "4": { "description": "并行输出级 1" },
+    "5": { "description": "并行输出级 2" },
+    "6": { "description": "并行输出级 3" },
+    "7": { "description": "地参考（$0\\text{ V}$）" },
+    "8": { "description": "时钟输入（数据在上升沿 $\\uparrow$ 移位）" },
+    "9": { "description": "主清除（低电平有效异步复位；将所有输出清为 `LOW`）" },
+    "10": { "description": "并行输出级 4" },
+    "11": { "description": "并行输出级 5" },
+    "12": { "description": "并行输出级 6" },
+    "13": { "description": "并行输出级 7（最后一位）" },
+    "14": { "description": "正电源电压（$+2.0\\text{ V}$ 至 $+6.0\\text{ V}$）" }
+  }
+}

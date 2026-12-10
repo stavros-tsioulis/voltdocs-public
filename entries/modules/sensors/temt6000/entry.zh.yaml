@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TEMT6000 — 硅 NPN 光电晶体管环境光传感器
+summary: >-
+  Vishay 高灵敏度硅 NPN 光电晶体管，安装在模拟扩展板模块上，
+  将环境光强度转换为符合人眼光谱灵敏度（峰值 570nm）的线性输出电压。

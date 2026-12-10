@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AD620 — 低成本低功耗精密仪表放大器
+summary: >-
+  Analog Devices 经典的低成本、高精度仪表放大器，仅需一个外部电阻即可将增益设定在 1 至 10,000 之间，
+  最小 CMRR 为 100dB，最大输入失调电压低至 50µV，电源电流仅 1.3mA，
+  适用于医疗 ECG、桥式传感器和数据采集。

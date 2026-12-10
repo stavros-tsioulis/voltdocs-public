@@ -1,0 +1,46 @@
+{
+  "pins": {
+    "1": {
+      "description": "门 1 输入 A"
+    },
+    "2": {
+      "description": "门 1 输入 B"
+    },
+    "3": {
+      "description": "门 1 输出（$1Y = \\overline{1A + 1B}$）"
+    },
+    "4": {
+      "description": "门 2 输出（$2Y = \\overline{2A + 2B}$）"
+    },
+    "5": {
+      "description": "门 2 输入 A"
+    },
+    "6": {
+      "description": "门 2 输入 B"
+    },
+    "7": {
+      "description": "地参考（0 V）"
+    },
+    "8": {
+      "description": "门 3 输入 A"
+    },
+    "9": {
+      "description": "门 3 输入 B"
+    },
+    "10": {
+      "description": "门 3 输出（$3Y = \\overline{3A + 3B}$）"
+    },
+    "11": {
+      "description": "门 4 输出（$4Y = \\overline{4A + 4B}$）"
+    },
+    "12": {
+      "description": "门 4 输入 A"
+    },
+    "13": {
+      "description": "门 4 输入 B"
+    },
+    "14": {
+      "description": "正电源电压（+3.0V 至 +18.0V DC）"
+    }
+  }
+}

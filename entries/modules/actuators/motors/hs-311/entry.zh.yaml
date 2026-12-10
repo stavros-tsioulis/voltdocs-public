@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HS-311 — 标准模拟位置舵机
+summary: Hitec 标准尺寸 4.8–6 V 模拟位置舵机，树脂齿轮，6 V 下最大扭矩 3.7 kg·cm。
+pinouts:
+  - id: ic
+    title: 舵机线缆连接

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TMC2130 — 带 SPI 和 StallGuard2 的静音步进电机驱动器
+summary: >-
+  Trinamic（Analog Devices）4.75–46 V 步进驱动器 IC，带 SPI、STEP/DIR、StealthChop、
+  SpreadCycle、StallGuard2 和 CoolStep。本条目涵盖 QFN-36 封装。

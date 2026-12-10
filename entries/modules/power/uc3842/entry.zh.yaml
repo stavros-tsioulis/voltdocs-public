@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: UC3842 — 电流模式 PWM 控制器（16V/10V UVLO）
+summary: >-
+  Texas Instruments 电流模式 PWM 控制器 IC，具有 16V 开通 / 10V 关断 UVLO 阈值、
+  1A 图腾柱 MOSFET 栅极驱动器和 500kHz 最高频率，适用于离线开关电源。

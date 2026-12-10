@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MBR0530 — 30 V 整流器
+summary: >-
+  SOD-123 肖特基整流器，在源条件下额定重复反向电压 30 V、
+  平均正向电流 0.5 A。

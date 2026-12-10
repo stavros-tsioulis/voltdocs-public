@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "扩展板电源输入。带稳压的六引脚模块通常可接受 3.3 V 或 5 V。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "裸 BMP280 器件和无稳压扩展板限于 3.6 V。施加 5 V 前请确认板型。"
+        }
+      ]
+    },
+    "2": {
+      "description": "地参考。"
+    },
+    "3": {
+      "description": "串行时钟输入。"
+    },
+    "4": {
+      "description": "I2C 数据或 SPI 数据输入；在 3 线 SPI 模式下为双向。"
+    },
+    "5": {
+      "description": "低电平有效的 SPI 片选。保持高电平以使用 I2C。"
+    },
+    "6": {
+      "description": "SPI 数据输出。在 I2C 模式下，低电平选择地址 0x76，高电平选择 0x77。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1N4934 — 100 V、1 A 快恢复整流器
+summary: >-
+  Onsemi 轴向 case 59-10（DO-41）整流器，在 onsemi 数据手册条件下额定重复反向电压 100 V、
+  平均正向电流 1 A。

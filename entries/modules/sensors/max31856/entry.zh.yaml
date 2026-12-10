@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX31856 — 精密热电偶转数字转换器（多类型）
+summary: >-
+  Maxim Integrated 19 位精密冷端补偿热电偶转数字转换器，支持 K、J、N、R、S、T、E 和 B 型
+  热电偶，并提供 SPI 接口。

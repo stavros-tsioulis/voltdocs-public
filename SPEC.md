@@ -40,6 +40,11 @@ inheritable defaults; they carry no identity.
 schemaVersion: 1
 name: Example Component Library
 entriesDir: entries
+# Optional — see §1.7. The first locale (or `defaultLocale`) is the language
+# the plain files are written in.
+locales: [en, el]
+# defaultLocale: en
+# localesDir: locales
 ```
 
 ### 1.2 Entry manifest — `entry.yaml`
@@ -144,6 +149,65 @@ pinouts:
   - id: module
     path: pinouts/module.json
 ```
+
+---
+
+### 1.7 Translations
+
+A repository may be read in more than one language. `locales` in
+`voltdocs.config.yaml` lists them (lower-case BCP 47 tags such as `en`, `el`,
+`pt-br`); `defaultLocale` — the first entry of `locales` unless set — is the
+language every plain file is written in. A repository without `locales` has one
+locale, `en`, and none of this applies.
+
+Translations are **sibling files**. Each translatable file gains a copy with the
+locale before its extension; ids, fields, tags, asset locations and everything
+else that is not prose come only from the original:
+
+```
+rfid-nfc/mfrc522/
+├── entry.yaml            # the entry, in the default locale
+├── entry.el.yaml         # Greek text overlay — marks the entry as translated
+├── index.md
+├── index.el.md           # Greek body
+├── guides/esp32-spi.md
+├── guides/esp32-spi.el.md
+├── pinouts/module.json
+└── pinouts/module.el.json
+locales/
+└── el.yaml               # Greek category and field labels (localesDir)
+```
+
+- **`entry.<locale>.yaml`** carries only text: `title`, `summary`, and per-id
+  text for the lists the entry declares — `guides[{id, title, summary}]`,
+  `assets[{id, title, description}]`, `pinouts[{id, title}]`. Items are matched
+  by `id`; an id the entry does not declare is ignored. Its
+  presence is what makes the entry *translated* into that locale
+  (`Entry.translations`); an entry without one reads in the default locale even
+  if some of its files have translations.
+- **Bodies and guides** (`index.md`, `guides/*.md`) are translated whole, as
+  `index.<locale>.md`. A missing translation falls back to the original **per
+  file**, so a half-translated entry shows what is translated and English for
+  the rest. `DocumentBody.locale` says which language a body was actually read
+  in, so a site can say when a body lags behind its entry.
+- **Pinouts** are translated by `<file>.<locale>.json`, which holds only text:
+  `{ "title"?, "label"?, "pins": { "<pin id>": { "description"?, "level"?,
+  "notes"?: ["…"] } } }`. Notes match the original's notes by position and keep
+  their severity. Pin names, functions and layout are never translated.
+- **Historical revisions** are translated independently: `revisions/1.0/` needs
+  its own `entry.<locale>.yaml` and bodies.
+- **`locales/<locale>.yaml`** holds display labels:
+  `categories` maps a category path or a single segment (`wireless`,
+  `wireless/2.4ghz`) to its label, and `fields` maps a field key or its base
+  name without unit and min/max (`supply_voltage` for `supply_voltage_min_v`) to
+  its label. Anything missing keeps the reader's default (the prettified slug).
+  Adapters expose them as `RepositoryInfo.labels`.
+
+Reading: `getEntry(id, { locale })` and `search({ locale })` return entries in
+that locale when translated, else in the default locale; `Entry.locale` (and
+`EntrySummary.locale`) says which. A regional tag falls back to its language
+(`el-gr` → `el`); an unknown locale reads the default. Search matches the text
+of the locale being read, ignoring case and accents.
 
 ---
 
@@ -258,7 +322,7 @@ Two independent axes of history exist; the spec keeps them distinct:
 | **Duplicate ids** | Detected at `setup()` and rejected with a clear error — ids must be unique across the whole repo. |
 | **Draft / unpublished work** | `status: draft`; callers filter with `Query.status`. |
 | **Deleted entries** | Removing the folder removes the entry at the next `setup()`. Where downstream indexes must learn of deletions, keep a tombstone entry with `status: archived` rather than deleting outright. |
-| **Localisation (i18n)** | Out of scope for v1; the reserved approach is per-locale body files (`index.<locale>.md`) resolved by the adapter. Flagged here so it is not designed *out*. |
+| **Localisation (i18n)** | Sibling translation files with per-file fallback; see §1.7. |
 | **Schema evolution** | `schemaVersion` in the config lets adapters migrate or refuse an unknown version rather than mis-parse it. |
 | **Private / access-controlled repos** | Handled *below* the adapter: the git checkout is produced with the caller's credentials. Per-entry visibility can be layered via `fields`/`status` and a filtering wrapper adapter. |
 
@@ -300,3 +364,6 @@ A repository conforms to `schemaVersion: 1` when:
 6. Historical revisions, if any, live under `revisions/<id>/` with their own
    `entry.yaml`.
 7. Every declared pinout conforms to [`PINOUT.md`](./PINOUT.md) §6.
+8. Every locale in `locales` is a valid tag, and every translation file
+   (`*.<locale>.*`) names a locale the config lists and matches a file the
+   entry declares (§1.7).

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PC817 — 通用 4 引脚光电耦合器 / 光耦
+summary: >-
+  Sharp Microelectronics / Lite-On 4 引脚 DIP 光电耦合器，具有 5000V RMS 电气隔离、
+  80V VCEO 光电晶体管和 50% 至 600% CTR，用于噪声隔离和微控制器到市电的反馈。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NCP1117ST33T3G — 1.0A 固定 3.3V 低压差线性稳压器
+summary: >-
+  ON Semiconductor 1.0A 固定 +3.3V 低压差（LDO）线性稳压器（输入最高 20V，
+  800mA 时压差 1.07V），具有内部限流和热关断，是 AMS1117-3.3 和 LM1117-3.3 的高可靠性等效产品。

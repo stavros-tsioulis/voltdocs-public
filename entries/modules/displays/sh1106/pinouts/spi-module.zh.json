@@ -1,0 +1,25 @@
+{
+  "pins": {
+    "1": {
+      "description": "地参考。"
+    },
+    "2": {
+      "description": "电源电压（+3.3 V 至 +5.0 V DC）。"
+    },
+    "3": {
+      "description": "SPI 时钟输入线。"
+    },
+    "4": {
+      "description": "SPI 主输出数据线。"
+    },
+    "5": {
+      "description": "硬件复位线（低电平有效）。"
+    },
+    "6": {
+      "description": "数据 / 命令控制引脚（低电平 = 命令，高电平 = 数据）。"
+    },
+    "7": {
+      "description": "SPI 片选（低电平有效）。"
+    }
+  }
+}

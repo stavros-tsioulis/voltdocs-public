@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NKK M2012SS1W01 SPDT 微型拨动开关
+summary: 衬套安装的微型 SPDT ON–ON 拨动开关，带焊片端子；中心端子 2 在掷 1 和 3 之间切换。
+pinouts:
+  - id: ic
+    title: 触点功能

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4503 — CMOS 六路同相三态缓冲器
+summary: >-
+  CMOS 6 通道同相三态缓冲器 IC，具有独立的 4 位和 2 位低电平有效输出使能控制，
+  适用于面向总线的数字系统。

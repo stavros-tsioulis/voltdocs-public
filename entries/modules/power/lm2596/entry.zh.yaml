@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM2596 — 3A 150kHz 降压（Buck）开关稳压器
+summary: >-
+  Texas Instruments 的 3A 降压（Buck）开关稳压器 IC，开关频率 150kHz，在固定（3.3V、5V、12V）和 ADJ 版本上效率均超过 80%。

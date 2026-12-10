@@ -1,0 +1,64 @@
+{
+  "pins": {
+    "1": {
+      "description": "方向控制引脚（高 = A 到 B，低 = B 到 A）。"
+    },
+    "2": {
+      "description": "A 侧双向总线引脚 1。"
+    },
+    "3": {
+      "description": "A 侧双向总线引脚 2。"
+    },
+    "4": {
+      "description": "A 侧双向总线引脚 3。"
+    },
+    "5": {
+      "description": "A 侧双向总线引脚 4。"
+    },
+    "6": {
+      "description": "A 侧双向总线引脚 5。"
+    },
+    "7": {
+      "description": "A 侧双向总线引脚 6。"
+    },
+    "8": {
+      "description": "A 侧双向总线引脚 7。"
+    },
+    "9": {
+      "description": "A 侧双向总线引脚 8。"
+    },
+    "10": {
+      "description": "接地参考（0 V）。"
+    },
+    "11": {
+      "description": "B 侧双向总线引脚 8。"
+    },
+    "12": {
+      "description": "B 侧双向总线引脚 7。"
+    },
+    "13": {
+      "description": "B 侧双向总线引脚 6。"
+    },
+    "14": {
+      "description": "B 侧双向总线引脚 5。"
+    },
+    "15": {
+      "description": "B 侧双向总线引脚 4。"
+    },
+    "16": {
+      "description": "B 侧双向总线引脚 3。"
+    },
+    "17": {
+      "description": "B 侧双向总线引脚 2。"
+    },
+    "18": {
+      "description": "B 侧双向总线引脚 1。"
+    },
+    "19": {
+      "description": "低电平有效输出使能（低 = 使能，高 = 高阻断开）。"
+    },
+    "20": {
+      "description": "电源输入（+4.5V 至 +5.5V DC）。"
+    }
+  }
+}

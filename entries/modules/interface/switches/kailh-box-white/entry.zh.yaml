@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Kailh BOX 白轴机械键盘开关
+summary: 清脆段落感瞬时键盘开关，带两个电气触点；有文档记录的 BOX 白轴标称 45 gf 触发力和 1.8 mm 预行程。
+pinouts:
+  - id: ic
+    title: 电气触点

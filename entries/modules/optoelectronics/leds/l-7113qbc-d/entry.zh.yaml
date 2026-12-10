@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Kingbright L-7113QBC-D — 5 mm 蓝色 LED
+summary: 水透明、窄光束 5 mm 蓝色指示 LED；20 mA 时典型正向电压 3.3 V。需要外部限流。
+pinouts:
+  - id: ic
+    title: 阳极和阴极

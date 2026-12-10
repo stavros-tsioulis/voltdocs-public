@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: P6KE18A — 15.3 V 耐压、600 W TVS 二极管
+summary: >-
+  单向 DO-15 轴向 TVS，最大工作耐压 15.3 V，
+  1 mA 时击穿 17.1–18.9 V，规定 10/1000 µs 波形下峰值脉冲额定 600 W。

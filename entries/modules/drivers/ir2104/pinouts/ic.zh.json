@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "低边固定电源电压及逻辑电源输入（+10V 至 +20V DC）" },
+    "2": { "description": "用于互补栅极驱动的单逻辑输入（控制 HO 和 LO）" },
+    "3": { "description": "低电平有效关断控制输入（LOW = 关断/两路均 OFF，HIGH = 使能）" },
+    "4": { "description": "逻辑及低边功率地回流" },
+    "5": { "description": "低边栅极驱动输出" },
+    "6": { "description": "高边浮充电源回流（半桥开关节点 / MOSFET 源极）" },
+    "7": { "description": "高边栅极驱动输出" },
+    "8": { "description": "高边浮充自举电源电压引脚" }
+  }
+}

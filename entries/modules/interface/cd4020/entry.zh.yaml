@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4020 — 14 级二进制 ripple 计数器 / 分频器
+summary: >-
+  德州仪器 14 级二进制 ripple 计数器和分频器 IC，
+  通过 12 个缓冲级输出将输入时钟频率分频至最高 16,384。

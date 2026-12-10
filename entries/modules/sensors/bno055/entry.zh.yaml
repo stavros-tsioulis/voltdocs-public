@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BNO055 — 集成传感器融合的 9 自由度绝对姿态传感器
+summary: >-
+  Bosch Sensortec 的系统级封装（SiP），集成 3 轴 14 位加速度计、3 轴 16 位陀螺仪、
+  3 轴地磁传感器，以及运行传感器融合软件的 32 位 Cortex-M0+ 微控制器。

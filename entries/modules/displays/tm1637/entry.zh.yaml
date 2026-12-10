@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TM1637 — 4 位数码管 LED 显示驱动模块
+summary: >-
+  Titan Micro Electronics 两线串行 LED 驱动 IC，可控制 4 位（最多 6 位）7 段 LED 显示器，
+  亮度 8 级可调。

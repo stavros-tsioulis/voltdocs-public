@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM1875 — 20W 单片高保真音频功率放大器
+summary: >-
+  德州仪器 20W 单片高保真音频功率放大器 IC，向 4 欧姆或 8 欧姆负载提供 0.015% THD，
+  具有热关断和短路保护。

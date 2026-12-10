@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1N4148 — 快速小信号开关二极管（100V，200mA）
+summary: >-
+  行业标准 DO-35 轴向封装快速小信号硅开关二极管，额定反向 100V、正向约 200mA，
+  具有 4ns 反向恢复时间，用于高速逻辑、钳位和保护。

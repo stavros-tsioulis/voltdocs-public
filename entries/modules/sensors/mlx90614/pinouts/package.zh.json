@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "1": {
+      "description": "SMBus 时钟 / 齐纳端。"
+    },
+    "2": {
+      "description": "SMBus 数据或 PWM 输出。"
+    },
+    "3": {
+      "description": "电源；有效范围取决于 Axx/Bxx 后缀。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "允许的电源电压取决于确切的 Axx/Bxx 后缀。"
+        }
+      ]
+    },
+    "4": {
+      "description": "地及金属壳连接。"
+    }
+  }
+}

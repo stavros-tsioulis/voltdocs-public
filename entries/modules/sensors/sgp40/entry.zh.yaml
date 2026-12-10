@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SGP40 — 数字挥发性有机化合物（VOC）气体传感器
+summary: >-
+  Sensirion MOX 多像素数字 VOC 气体传感器，通过 I2C（0x59）配合 Sensirion VOC 指数算法，
+  为室内空气质量监测生成实时 VOC 指数（0 至 500）。

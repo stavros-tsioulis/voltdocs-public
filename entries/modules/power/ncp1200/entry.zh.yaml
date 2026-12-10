@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NCP1200 — 带动态自供电的电流模式 PWM 控制器（DIP-8）
+summary: >-
+  onsemi 的电流模式 PWM 控制器 IC，用于小功率离线开关电源，采用动态自供电（DSS）技术直接从 450V DC 母线为 IC 供电，无需辅助变压器绕组。

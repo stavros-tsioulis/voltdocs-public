@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC138 — 3 线到 8 线译码器 / 解复用器
+summary: >-
+  高速 CMOS 3 线到 8 线译码器/解复用器 IC，具有 3 个低电平有效与高电平有效使能输入，
+  面向高性能存储器地址译码和总线解复用。

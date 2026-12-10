@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC02 — 四路 2 输入 NOR 门
+summary: >-
+  高速 CMOS IC，包含四个独立的 2 输入 NOR 逻辑门，
+  是构建任意数字逻辑功能的通用构建模块，工作电压 2V 至 6V DC。

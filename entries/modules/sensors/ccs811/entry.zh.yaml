@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CCS811 — 室内空气质量数字气体传感器
+summary: >-
+  ams OSRAM 超低功耗数字气体传感器，可监测总挥发性有机物（TVOC）和等效 CO2（eCO2）浓度，
+  由板载 MCU 处理数据并通过 I2C 输出。

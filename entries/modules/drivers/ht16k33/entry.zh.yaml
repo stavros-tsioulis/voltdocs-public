@@ -1,0 +1,11 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HT16K33 — RAM 映射 16x8 LED 驱动 / 矩阵控制器（I2C）
+summary: >-
+  Holtek I²C LED 矩阵驱动器，带按键扫描和 16 级调光。28 引脚封装提供 16×8 矩阵；
+  24 引脚封装提供 12×8 矩阵，引脚分配不同。
+pinouts:
+  - id: ic
+    title: 28 引脚 SOP-A
+  - id: sop24
+    title: 24 引脚 SOP-A

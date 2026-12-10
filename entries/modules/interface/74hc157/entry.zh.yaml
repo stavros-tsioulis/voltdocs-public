@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC157 — 四路 2 选 1 线路数据选择器 / 多路复用器（同相）
+summary: >-
+  高速 CMOS 四路 2 输入 1 输出数字数据选择器/多路复用器，带公共选择线和公共低电平有效选通，
+  16 引脚 DIP 封装，广泛用于 4 位总线切换和 DRAM 地址复用。

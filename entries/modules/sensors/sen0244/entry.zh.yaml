@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SEN0244 — 模拟 TDS（总溶解固体）水质传感器
+summary: >-
+  DFRobot SEN0244 模拟总溶解固体（TDS）测量传感器套件，采用交流激励探头，
+  可测量 0 至 1000 ppm 的水质纯净度，适用于水培、水族箱和水质检测。

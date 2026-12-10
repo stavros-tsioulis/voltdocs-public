@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SI1145 — 数字紫外线指数、红外与可见光传感器
+summary: >-
+  Silicon Labs 低功耗多波段光学传感器，通过集成红外与可见光光电二极管计算太阳紫外线指数，
+  并具有接近检测（0 至 50cm）和 I2C 输出（0x60）。

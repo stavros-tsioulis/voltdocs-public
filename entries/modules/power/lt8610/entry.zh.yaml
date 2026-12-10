@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LT8610 — 42V 2.5A 同步降压稳压器（2.5µA 静态电流）
+summary: >-
+  Linear Technology（Analog Devices）的 LT8610 单片 42V 2.5A 同步降压稳压器，采用 MSOP-16 封装，具有 2.5µA 超低静态电流、最高 96% 效率以及 2MHz 以上高频工作能力，实现低 EMI。

@@ -1,0 +1,19 @@
+{
+  "pins": {
+    "1": {
+      "description": "电源电压（+4.5 V 至 +20.0 V DC）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "克隆模块可能将 VCC 与 GND 反置。施加电源前请核对板子丝印。"
+        }
+      ]
+    },
+    "2": {
+      "description": "3.3 V 移动检测输出。"
+    },
+    "3": {
+      "description": "地参考。"
+    }
+  }
+}

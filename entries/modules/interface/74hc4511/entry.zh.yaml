@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC4511 — 高速 CMOS BCD 转 7 段锁存/译码/驱动器
+summary: >-
+  高速 CMOS IC，将 4 位 BCD 输入信号转换为高电平有效 7 段 LED 显示输出，
+  具有内部数据存储锁存器和 25mA 段驱动电流。

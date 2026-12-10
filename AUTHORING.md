@@ -70,6 +70,40 @@ Keep the vocabulary small and consistent so readers learn to trust the symbols:
 - Use `inline code` for pin names, register names, part numbers, and signals
   (`MOSI`, `COMMAND`, `Vgs(th)`, `2N2222`).
 
+### Translations
+
+The repository is written in English, with Greek (`el`) translations alongside;
+the file layout is specified in [`SPEC.md`](./SPEC.md) §1.7. To translate an
+entry:
+
+1. Add `entry.el.yaml` next to `entry.yaml` with the translated `title` and
+   `summary`, plus `title`/`summary` for each guide, `title` for each pinout and
+   `title`/`description` for each asset, matched by `id`. Nothing else goes in
+   it: fields, tags and links stay in `entry.yaml`. This file is what makes the
+   page count as translated.
+2. Translate the body as `index.el.md`, keeping **the same sections in the same
+   order**, the same tables, and every `pinout` block, code block, formula and
+   diagram unchanged. A body you have not translated yet can wait: the site
+   shows the English one with a "not translated yet" note.
+3. Translate guides as `guides/<name>.el.md`, and pinout text as
+   `pinouts/<name>.el.json` (`description`, `level` and `notes` per pin id; see
+   SPEC.md §1.7). Pin names and types are never translated.
+4. A historical revision under `revisions/<id>/` is translated on its own.
+
+Conventions for Greek:
+
+- Use the decimal comma in prose and tables (`3,3 V`, `13,56 MHz`). Keep
+  inline code, register names and part numbers exactly as in English.
+- Keep established English terms where Greek engineers use them (`SPI`,
+  `GPIO`, `flip-flop`, `datasheet`, `passkey`), and translate the rest.
+- Translate the same section headings the same way across entries:
+  Επισκόπηση (Overview), Σύντομη αναφορά (Quick reference), Ακροδέκτες /
+  Διάταξη ακροδεκτών (Pinout / Pin configuration), Προδιαγραφές
+  (Specifications), Χάρτης καταχωρητών (Register map), Συνδεσμολογία (Wiring),
+  Συνηθισμένα λάθη (Common mistakes), Σημειώσεις (Notes).
+- Category and field labels are not per entry: add or fix them once in
+  `locales/el.yaml`.
+
 ---
 
 ## The categories

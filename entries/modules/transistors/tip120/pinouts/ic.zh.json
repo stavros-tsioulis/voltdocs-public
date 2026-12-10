@@ -1,0 +1,13 @@
+{
+  "pins": {
+    "1": {
+      "description": "基极控制输入（通过 $1\\text{k}\\Omega$ 电阻连接到 MCU GPIO）。"
+    },
+    "2": {
+      "description": "集电极端子（内部连接到安装片）。"
+    },
+    "3": {
+      "description": "发射极端子（地参考 0 V）。"
+    }
+  }
+}

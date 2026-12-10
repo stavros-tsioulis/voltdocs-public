@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ICL7660 — CMOS 开关电容电压转换器
+summary: >-
+  Renesas/Intersil CMOS 开关电容电荷泵电压转换器 IC，无需电感即可生成负电源轨（-VIN）
+  或实现倍压（2xVIN）。

@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": {
+      "name": "+VS",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "将 +VS 与 GND 反接会迅速使传感器过热并损坏。"
+        }
+      ],
+      "description": "正电源输入（+VS，+2.7 V 至 +5.5 V DC）。"
+    },
+    "2": {
+      "description": "与温度成比例的模拟电压输出。"
+    },
+    "3": {
+      "description": "地参考。"
+    }
+  }
+}

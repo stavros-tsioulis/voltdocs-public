@@ -1,0 +1,8 @@
+{
+  "pins": {
+    "1": { "description": "稳压后的 3.3 V 板级电源轨。" },
+    "2": { "description": "SWD 调试数据，连接到 PA13。" },
+    "3": { "description": "SWD 调试时钟，连接到 PA14。" },
+    "4": { "description": "接地参考。" }
+  }
+}

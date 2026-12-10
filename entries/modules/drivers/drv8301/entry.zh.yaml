@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DRV8301 — 带降压稳压器的三相 BLDC 栅极驱动器
+summary: >-
+  德州仪器 60V 三相无刷直流栅极驱动器，具有 1.7A/2.3A 峰值驱动电流、
+  双可编程电流分流放大器、1.5A 降压稳压器和 SPI 接口。

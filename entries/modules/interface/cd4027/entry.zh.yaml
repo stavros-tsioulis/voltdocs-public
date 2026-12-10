@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4027 — 带置位与复位的 CMOS 双 J-K 主从触发器
+summary: >-
+  Texas Instruments / ON Semiconductor 高压 CMOS 双 J-K 主从触发器 IC，具有独立的 J、K、时钟、置位和复位输入以及互补的 Q 与 ~Q 输出，电源范围为 3V 至 18V。

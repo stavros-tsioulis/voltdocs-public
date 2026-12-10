@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: VL6180X — 飞行时间（ToF）接近与环境光传感器
+summary: >-
+  STMicroelectronics FlightSense 三合一光学传感器，集成 850nm VCSEL 激光发射器、
+  ToF 接近测距（0 至 10cm / 40cm）、16 位环境光传感器（ALS）和 I2C 输出（0x29）。

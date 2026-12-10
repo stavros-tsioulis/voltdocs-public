@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IRF520 MOSFET 驱动模块（0–24V / 5A）
+summary: >-
+  广受欢迎的 3 引脚转接模块，搭载 IRF520 N 沟道功率 MOSFET、板载栅极驱动晶体管电路和螺钉接线端子，可切换 0V 至 24V DC、最高 5A 的负载。

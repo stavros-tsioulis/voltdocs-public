@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 22 pF 陶瓷
+summary: 通用 22 pF 陶瓷电容，用于小信号滤波、振荡器微调或 RF 网络；所选零件的电压、容差和工作限值必须核对。
+assets:
+  - id: application-guidance
+    title: Murata 陶瓷电容直流偏置常见问题

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SMAJ33A — 33 V 耐压、400 W TVS 二极管
+summary: >-
+  单向 SMA (DO-214AC) surface mount TVS，最大工作耐压 33 V，
+  1 mA 时击穿 36.7–40.6 V，规定 10/1000 µs 波形下峰值脉冲额定 400 W。

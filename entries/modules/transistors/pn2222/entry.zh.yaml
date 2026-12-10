@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PN2222A — 通用 NPN 双极结型晶体管
+summary: >-
+  标准 TO-92 塑料封装 NPN 硅开关 BJT，额定集电极-发射极电压（VCEO）40V
+  和集电极电流（IC）600mA，用于继电器、蜂鸣器和直流电机。

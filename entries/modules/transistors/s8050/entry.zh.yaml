@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: S8050 — 低压大电流 NPN BJT 晶体管（25V，700mA）
+summary: >-
+  通用 TO-92 塑料封装低压大电流 NPN 硅 BJT，额定集电极-发射极电压（VCEO）25V
+  和集电极电流（IC）700mA，用于小型电机和继电器。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TT 电机 — 1:48 塑料齿轮箱
+summary: 用于小型机器人轮子的两端 1:48 TT 样式有刷直流齿轮电机；Adafruit 3777 产品是 3–6 V 示例，6 V 时实测堵转电流 1.5 A。
+pinouts:
+  - id: ic
+    title: 基本电机端子

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MPSA92 — -300V -500mA 超高压 PNP 双极晶体管（TO-92）
+summary: >-
+  onsemi / Fairchild 的 -300V -500mA 超高压小信号 PNP 双极晶体管，采用 TO-92 封装，
+  是 MPSA42 在辉光数码管显示、霓虹指示灯和音频 VAS 级中的首选高边开关搭档。

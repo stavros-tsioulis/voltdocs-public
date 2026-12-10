@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Kingbright L-53YD — 5 mm 黄色漫射 LED
+summary: Kingbright 5 mm 通孔黄色指示 LED，带黄色漫射透镜。典型主波长 588 nm；使用限流电阻并注意阳极/阴极极性。
+pinouts:
+  - id: ic
+    title: 阳极和阴极

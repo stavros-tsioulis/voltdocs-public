@@ -1,0 +1,32 @@
+{
+  "pins": {
+    "1": { "description": "端口 B 通用 I/O 引脚 GPB0。" },
+    "2": { "description": "端口 B 通用 I/O 引脚 GPB1。" },
+    "3": { "description": "端口 B 通用 I/O 引脚 GPB2。" },
+    "4": { "description": "端口 B 通用 I/O 引脚 GPB3。" },
+    "5": { "description": "端口 B 通用 I/O 引脚 GPB4。" },
+    "6": { "description": "端口 B 通用 I/O 引脚 GPB5。" },
+    "7": { "description": "端口 B 通用 I/O 引脚 GPB6。" },
+    "8": { "description": "端口 B 通用 I/O 引脚 GPB7。" },
+    "9": { "description": "正电源电压（+1.8 V 至 +5.5 V DC）。" },
+    "10": { "description": "接地参考。" },
+    "11": { "description": "未连接。" },
+    "12": { "description": "I2C 串行时钟输入。" },
+    "13": { "description": "I2C 串行数据线（开漏）。" },
+    "14": { "description": "未连接。" },
+    "15": { "description": "硬件地址输入 A0。" },
+    "16": { "description": "硬件地址输入 A1。" },
+    "17": { "description": "硬件地址输入 A2。" },
+    "18": { "description": "低电平有效复位。" },
+    "19": { "description": "端口 B 中断输出。" },
+    "20": { "description": "端口 A 中断输出。" },
+    "21": { "description": "端口 A 通用 I/O 引脚 GPA0。" },
+    "22": { "description": "端口 A 通用 I/O 引脚 GPA1。" },
+    "23": { "description": "端口 A 通用 I/O 引脚 GPA2。" },
+    "24": { "description": "端口 A 通用 I/O 引脚 GPA3。" },
+    "25": { "description": "端口 A 通用 I/O 引脚 GPA4。" },
+    "26": { "description": "端口 A 通用 I/O 引脚 GPA5。" },
+    "27": { "description": "端口 A 通用 I/O 引脚 GPA6。" },
+    "28": { "description": "端口 A 通用 I/O 引脚 GPA7。" }
+  }
+}

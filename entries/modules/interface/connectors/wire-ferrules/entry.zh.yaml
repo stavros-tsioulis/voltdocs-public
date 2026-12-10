@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 绝缘线端套管（管型端子）
+summary: 带绝缘套环的压接金属套管，可将绞合导线端部集束，用于兼容的接线端子。
+assets:
+  - id: reference
+    title: 制造商应用参考

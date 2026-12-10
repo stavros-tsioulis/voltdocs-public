@@ -1,0 +1,14 @@
+{
+  "pins": {
+    "IP+": { "description": "大电流导体输入（与 AC/DC 负载串联）。" },
+    "IP−": { "description": "大电流导体输出（接负载）。" },
+    "VCC": { "description": "电源输入（4.5 V 至 5.5 V DC，标称 5.0 V）。" },
+    "GND": { "description": "接地参考。" },
+    "OUT": {
+      "description": "模拟电压输出，与流过导体的电流成正比。",
+      "notes": [
+        { "severity": "danger", "text": "输出可能接近 4.5 V；请保护 3.3 V ADC 输入。" }
+      ]
+    }
+  }
+}

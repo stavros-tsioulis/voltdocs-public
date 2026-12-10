@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ESP32-C3 — 单核 32 位 RISC-V Wi-Fi 与 BLE 5.0 SoC
+summary: >-
+  Espressif Systems 低功耗 32 位单核 RISC-V Wi-Fi 和蓝牙 5（LE）SoC，
+  运行频率 160MHz，具有 400KB SRAM、384KB ROM 和硬件加密，适用于成本敏感的 IoT 应用。

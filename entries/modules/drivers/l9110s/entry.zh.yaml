@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: L9110S — 双通道电机驱动 IC / 模块
+summary: >-
+  低压双通道 H 桥电机驱动 IC，工作电压 2.5V 至 12V DC，每通道连续电流 800mA，
+  用于迷你机器人小车中的小型直流电机和两相步进电机。

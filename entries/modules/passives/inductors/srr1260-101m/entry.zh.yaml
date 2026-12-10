@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Bourns SRR1260-101M — 100 µH 电感
+summary: 屏蔽型 100 µH ±20% SMD 功率电感，最大直流电阻 180 mΩ，最大 RMS 电流 1.70 A，典型饱和电流 1.70 A。
+pinouts:
+  - id: ic
+    title: 单绕组端子

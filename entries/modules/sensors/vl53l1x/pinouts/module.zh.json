@@ -1,0 +1,10 @@
+{
+  "pins": {
+    "1": { "description": "供电输入（+3.3 V 至 +5.0 V DC）" },
+    "2": { "description": "地参考（0 V）" },
+    "3": { "description": "I2C 串行时钟" },
+    "4": { "description": "I2C 串行数据" },
+    "5": { "description": "低电平有效关断输入（拉低以硬件复位 / I2C 重新寻址）" },
+    "6": { "description": "低电平有效中断输出（新数据采样就绪）" }
+  }
+}

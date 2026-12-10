@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: OPA134 — SoundPlus™ 高性能音频运算放大器
+summary: >-
+  德州仪器 / Burr-Brown SoundPlus 单通道 FET 输入音频运算放大器，具有超低
+  0.00008% THD+N、8nV/√Hz 噪声和 5pA 输入偏置电流，转换速率 20V/µs，
+  适用于高保真音频前置放大器和有源滤波器。

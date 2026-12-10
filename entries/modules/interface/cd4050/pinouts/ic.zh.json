@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": { "description": "正电源电压（+3.0 V 至 +18.0 V DC；做 5V 到 3.3V 转换时设为 3.3V）" },
+    "2": { "description": "缓冲器 1 输出" },
+    "3": { "description": "缓冲器 1 输入（无论 $V_{DD}$ 多少均可接受高达 18V）" },
+    "4": { "description": "缓冲器 2 输出" },
+    "5": { "description": "缓冲器 2 输入" },
+    "6": { "description": "缓冲器 3 输出" },
+    "7": { "description": "缓冲器 3 输入" },
+    "8": { "description": "接地参考（0 V）" },
+    "9": { "description": "缓冲器 4 输入" },
+    "10": { "description": "缓冲器 4 输出" },
+    "11": { "description": "缓冲器 5 输入" },
+    "12": { "description": "缓冲器 5 输出" },
+    "13": { "description": "内部无连接" },
+    "14": { "description": "缓冲器 6 输入" },
+    "15": { "description": "缓冲器 6 输出" },
+    "16": { "description": "内部无连接" }
+  }
+}

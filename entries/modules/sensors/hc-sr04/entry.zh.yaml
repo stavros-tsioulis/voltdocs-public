@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HC-SR04 — 超声波测距模块
+summary: >-
+  通用 40 kHz 超声波测距模块，利用脉冲回波计时实现 2 cm 至 400 cm 的非接触测量，
+  测距精度 3 mm。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HC-SR505 — 微型被动红外（PIR）人体移动传感器
+summary: >-
+  4.5V 至 20V 微型 PIR 移动探测模块，集成菲涅尔透镜（100° 锥角，最远 3 米），
+  具有自动可重复触发延时（约 8 秒）和低于 60 µA 的电流。

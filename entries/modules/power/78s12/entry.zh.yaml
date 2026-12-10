@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 78S12 — 固定 +12V 2.0A 正压稳压器
+summary: >-
+  TO-220 封装标准 7812 正压稳压器的高输出 2.0A 版本（STMicroelectronics L78S12CV），提供固定 +12V DC 输出并内置热过载保护，同时也存在可直接替换的高效率开关稳压器替代品。

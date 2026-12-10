@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Cherry MX Red
+summary: 具有线性手感且无咔嗒声的机械键盘开关；本条目数值指当前 Cherry MX2A Red 变体。
+assets:
+  - id: manufacturer-data
+    title: Cherry MX2A Red 规格

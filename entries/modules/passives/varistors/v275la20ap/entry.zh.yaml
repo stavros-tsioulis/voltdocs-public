@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: V275LA20AP
+summary: Littelfuse 14 mm 径向 MOV，额定 275 V AC RMS 连续电压和短时过压瞬态。
+assets:
+  - id: datasheet
+    title: Littelfuse LA 系列数据手册

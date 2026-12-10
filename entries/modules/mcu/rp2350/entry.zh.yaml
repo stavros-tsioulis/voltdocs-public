@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: RP2350 — 双核 Cortex-M33 / Hazard3 RISC-V 微控制器 IC
+summary: >-
+  Raspberry Pi 第二代双架构微控制器 IC，具有双 150MHz ARM Cortex-M33 或双 Hazard3
+  RISC-V 核心、520KB SRAM、12 个 PIO 状态机、TrustZone 安全和 QSPI 接口。

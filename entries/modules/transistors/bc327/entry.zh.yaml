@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BC327 — PNP 通用双极结型晶体管
+summary: >-
+  ON Semiconductor / Nexperia 通用 PNP 硅 BJT，TO-92 封装，额定 VCEO -45V、
+  集电极电流 -800mA，与 BC337 互补，用于高边开关和音频输出级。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4081B — 四路 2 输入 AND 门
+summary: >-
+  CMOS 4000 系列 IC，包含四个独立的 2 输入 AND 逻辑门，
+  可在 3V 至 18V DC 的宽电源范围内工作，具有缓冲输出和高噪声容限。

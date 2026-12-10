@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Bourns PEC11R-4215F-S0024 增量编码器
+summary: 12 mm 接触式旋转编码器，具有 A/B 正交触点、公共端和集成瞬时按钮开关。
+pinouts:
+  - id: ic
+    title: 触点功能

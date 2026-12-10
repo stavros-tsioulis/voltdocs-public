@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "连接状态输出；蓝牙链路活动时有效。"
+    },
+    "2": {
+      "description": "UART 接收输入。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "由 5 V UART 发送器驱动时，请使用电平转换器或电阻分压器。"
+        }
+      ]
+    },
+    "3": {
+      "description": "UART 发送输出。"
+    },
+    "4": {
+      "description": "地参考。"
+    },
+    "5": {
+      "description": "扩展板电源输入。载板为该电源稳压以供 3.3 V 射频模块使用。"
+    },
+    "6": {
+      "description": "在常见 HC-05 扩展板上，上电时拉高可进入完整 AT 命令模式。"
+    }
+  }
+}

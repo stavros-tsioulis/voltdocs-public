@@ -1,0 +1,13 @@
+{
+  "pins": {
+    "1": {
+      "description": "基极输入（通过 $1\\text{ k}\\Omega$ 电阻由 MCU GPIO 直接驱动）。"
+    },
+    "2": {
+      "description": "集电极输出（内部连接到金属安装片）。"
+    },
+    "3": {
+      "description": "发射极端子（连接到公共地 / $0\\text{ V}$）。"
+    }
+  }
+}

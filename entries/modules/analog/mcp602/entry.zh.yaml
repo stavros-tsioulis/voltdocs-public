@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MCP602 — 双轨到轨输入/输出运算放大器
+summary: >-
+  Microchip 低功耗（每通道 325µA）、低偏置电流（1pA）CMOS 双运算放大器，
+  具有完整轨到轨输入和输出摆幅，适用于 2.7V 至 6.0V 单电源电路。

@@ -1,0 +1,18 @@
+{
+  "pins": {
+    "1": { "description": "门 1 输入 A。" },
+    "2": { "description": "门 1 施密特触发反相器输出。" },
+    "3": { "description": "门 2 输入 A。" },
+    "4": { "description": "门 2 施密特触发反相器输出。" },
+    "5": { "description": "门 3 输入 A。" },
+    "6": { "description": "门 3 施密特触发反相器输出。" },
+    "7": { "description": "接地参考（0 V）。" },
+    "8": { "description": "门 4 施密特触发反相器输出。" },
+    "9": { "description": "门 4 输入 A。" },
+    "10": { "description": "门 5 施密特触发反相器输出。" },
+    "11": { "description": "门 5 输入 A。" },
+    "12": { "description": "门 6 施密特触发反相器输出。" },
+    "13": { "description": "门 6 输入 A。" },
+    "14": { "description": "逻辑 IC 的正电源。" }
+  }
+}

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ST7735 — 132RGB x 162 单芯片彩色 TFT-LCD 控制器
+summary: >-
+  Sitronix 262K 色图形 TFT-LCD 单芯片控制器/驱动器，
+  通过高速 4 线 SPI 接口驱动 128x160 和 80x160 分辨率面板。

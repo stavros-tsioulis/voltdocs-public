@@ -1,0 +1,64 @@
+{
+  "pins": {
+    "1": {
+      "description": "电源输入（+3.3 V 至 +5.0 V）。"
+    },
+    "2": {
+      "description": "地参考。"
+    },
+    "3": {
+      "description": "I2C 时钟线。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-521 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    },
+    "4": {
+      "description": "I2C 数据线。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-521 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    },
+    "5": {
+      "description": "辅助 I2C 数据。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-521 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    },
+    "6": {
+      "description": "辅助 I2C 时钟。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-521 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    },
+    "7": {
+      "description": "I2C 地址选择。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-521 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    },
+    "8": {
+      "description": "可编程中断输出。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-521 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    }
+  }
+}

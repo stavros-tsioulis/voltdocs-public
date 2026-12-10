@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: A3144 — 单极数字霍尔效应开关
+summary: >-
+  Allegro 的非锁存单极数字霍尔效应开关 IC（TO-92 / 转接模块），在受到南极磁场作用时将
+  开集电极输出拉低，非常适合转速计和门磁传感器。

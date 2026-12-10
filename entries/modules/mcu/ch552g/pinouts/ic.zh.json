@@ -1,0 +1,52 @@
+{
+  "pins": {
+    "1": {
+      "description": "GPIO，具有 INT0、UART1 TXD1_、USB VBUS1 检测和 ADC AIN3 备用功能。"
+    },
+    "2": {
+      "description": "GPIO，具有 SPI SCS、ADC AIN1、触摸 TIN2、Timer2 和 USB-C UCC1 功能。"
+    },
+    "3": {
+      "description": "GPIO，具有 SPI MOSI、PWM1、ADC AIN2、触摸 TIN3 和 USB-C UCC2 功能。"
+    },
+    "4": {
+      "description": "GPIO，具有 SPI MISO、UART1 RXD1 和触摸 TIN4 功能。"
+    },
+    "5": {
+      "description": "GPIO，具有 SPI SCK、UART1 TXD1 和触摸 TIN5 功能。"
+    },
+    "6": {
+      "description": "高电平有效外部复位输入，带内部下拉；还支持备用 Timer2 功能。"
+    },
+    "7": {
+      "description": "GPIO，具有 UART0 TXD 和反相 PWM2_ 备用功能。"
+    },
+    "8": {
+      "description": "GPIO，具有 UART0 RXD 和反相 PWM1_ 备用功能。"
+    },
+    "9": {
+      "description": "GPIO，具有 ADC AIN0、触摸 TIN1、USB VBUS2 检测和 Timer2 功能。"
+    },
+    "10": {
+      "description": "GPIO，具有外部中断 INT1 备用功能。"
+    },
+    "11": {
+      "description": "GPIO，具有 PWM2、UART1 RXD1_ 和 Timer0 T0 备用功能。"
+    },
+    "12": {
+      "description": "USB D+ 设备数据引脚；不串联电阻直接连接到连接器 D+。"
+    },
+    "13": {
+      "description": "USB D− 设备数据引脚；不串联电阻直接连接到连接器 D−。"
+    },
+    "14": {
+      "description": "内核和 USB 接口的接地参考。"
+    },
+    "15": {
+      "description": "主 2.8–5 V 电源输入；用至少 100 nF 去耦到地。"
+    },
+    "16": {
+      "description": "USB 3.3 V 电源轨：VCC 为 5 V 时旁路到地；VCC 低于 3.6 V 时连接到 VCC。"
+    }
+  }
+}

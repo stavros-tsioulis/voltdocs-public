@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "开关电流限制（接 `VIN` 为完整 1A 限值，或串入电阻以降低限值）" },
+    "2": { "description": "输入电源（$+1.0\\text{ V}$ 至 $+30.0\\text{ V}$）" },
+    "3": { "description": "内部 NPN 功率开关晶体管的集电极" },
+    "4": { "description": "内部 NPN 功率开关晶体管的发射极" },
+    "5": { "description": "系统公共地参考（$0\\text{ V}$）" },
+    "6": { "description": "辅助比较器输出（开集电极，当 `SET` < 200mV 时拉低）" },
+    "7": { "description": "辅助比较器输入（相对 GND 的 $200\\text{ mV}$ 阈值）" },
+    "8": { "description": "电压反馈输入（可调版本为 $212\\text{ mV}$ 阈值，-5/-12 版本则直接检测 $V_{OUT}$）" }
+  }
+}

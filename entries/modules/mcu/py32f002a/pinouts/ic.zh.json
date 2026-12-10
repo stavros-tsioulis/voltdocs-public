@@ -1,0 +1,24 @@
+{
+  "pins": {
+    "1": { "description": "MCU 及其数字和模拟电路的接地参考。" },
+    "2": { "description": "复位后的串行线调试数据；可重新分配为 GPIO 或外设 I/O。" },
+    "3": { "description": "复位后的串行线调试时钟；可重新分配为 GPIO 或外设 I/O。" },
+    "4": { "description": "具有比较器输入和 USART、SPI 或定时器备用功能的 GPIO。" },
+    "5": { "description": "PB6 GPIO 或 PF4 启动模式输入的共用封装引线；BOOT0 具有内部下拉。" },
+    "6": { "description": "GPIO 和 ADC 输入 6；备用功能包括 SPI MISO 和定时器刹车输入。" },
+    "7": { "description": "GPIO 和 ADC 输入 5；备用功能包括 SPI SCK 和低功耗定时器输入。" },
+    "8": { "description": "GPIO 或外部振荡器输入；还支持 USART RX 和 I2C SDA。" },
+    "9": { "description": "GPIO 或外部振荡器输出；还支持 USART TX 和 I2C SCL。" },
+    "10": { "description": "GPIO 或低电平有效外部复位，通过选项字节选择。" },
+    "11": { "description": "GPIO 和 ADC 输入 0；支持 USART CTS、定时器输出和 SPI MISO。" },
+    "12": { "description": "GPIO 和 ADC 输入 1；支持 SPI SCK 或 MOSI、定时器输出和 USART RTS。" },
+    "13": { "description": "GPIO 和 ADC 输入 2；支持 SPI MOSI 或 SCK、USART TX 和 I2C SDA。" },
+    "14": { "description": "GPIO 和 ADC 输入 3；支持 USART RX、SPI MOSI 和 I2C SCL。" },
+    "15": { "description": "GPIO 和 ADC 输入 4；支持 SPI NSS 和 USART 时钟。" },
+    "16": { "description": "GPIO 和 ADC 输入 7；支持 USART TX、I2C SDA 和定时器输出。" },
+    "17": { "description": "具有 SPI NSS、定时器输出和比较器输出备用功能的 GPIO。" },
+    "18": { "description": "具有 USART RX 和比较器输入备用功能的 GPIO。" },
+    "19": { "description": "GPIO 和 ADC 输入 9；支持定时器输出和比较器输入。" },
+    "20": { "description": "1.7–5.5 V 外部电源；在 VSS 附近放置本地旁路电容。" }
+  }
+}

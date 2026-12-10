@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MCP3208 — 12 位 8 通道 SPI ADC
+summary: >-
+  Microchip 12 位模数转换器（ADC）IC，具有 8 个单端或 4 个伪差分输入通道、
+  100 ksps 采样率以及 4 线 SPI 接口。

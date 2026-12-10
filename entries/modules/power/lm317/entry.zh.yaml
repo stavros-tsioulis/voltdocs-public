@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM317 — 1.5A 可调正电压稳压器
+summary: >-
+  德州仪器 / ON Semiconductor 标志性三端可调正线性稳压器，在 1.25V 至 37V 范围内提供超过 1.5A 输出，并具有内部热保护。

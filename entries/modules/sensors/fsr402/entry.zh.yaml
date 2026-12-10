@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: FSR 402 — 圆形力敏电阻（0.2N – 20N）
+summary: >-
+  Interlink Electronics 0.5 英寸（12.7 mm）有效直径的单区力敏电阻（FSR），
+  电阻随施加的力增大而减小（未按压时 >1 MΩ，满载时 <1 kΩ）。

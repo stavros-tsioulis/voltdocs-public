@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4543 — 用于 LCD 和 LED 的 BCD 转 7 段锁存/译码/驱动器
+summary: >-
+  德州仪器 18V BCD 转 7 段锁存/译码/驱动器 IC，具有相位输入（PH），
+  可驱动液晶显示器（LCD）或共阳极/共阴极 LED。

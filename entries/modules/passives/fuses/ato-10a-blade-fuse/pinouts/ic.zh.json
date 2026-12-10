@@ -1,0 +1,6 @@
+{
+  "pins": {
+    "a": { "description": "第一个扁平插片；插入 ATO/ATOF 保险丝座的一个触点。" },
+    "b": { "description": "第二个扁平插片；插入 ATO/ATOF 保险丝座的另一个触点。" }
+  }
+}

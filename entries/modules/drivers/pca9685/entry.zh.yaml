@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PCA9685 — 用于 I2C 总线的 16 通道 12 位 PWM / 舵机驱动器
+summary: >-
+  NXP Semiconductors 16 通道 I2C 总线控制 12 位 LED 与舵机 PWM 控制器，
+  内置 25 MHz 振荡器，输出频率可从 24 Hz 编程至 1526 Hz。

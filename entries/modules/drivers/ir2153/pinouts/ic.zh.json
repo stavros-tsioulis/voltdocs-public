@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "逻辑及低边栅极驱动电源电压（内部钳位于 $15.6\\text{ V}$）" },
+    "2": { "description": "振荡器定时电阻连接端；输出驱动 `CT` 的充电/放电" },
+    "3": { "description": "振荡器定时电容到地（`COM`）的连接端" },
+    "4": { "description": "芯片地及低边驱动器回流" },
+    "5": { "description": "低边功率 MOSFET / IGBT 栅极驱动输出" },
+    "6": { "description": "高边浮充电源回流 / 半桥开关节点" },
+    "7": { "description": "高边功率 MOSFET / IGBT 栅极驱动输出" },
+    "8": { "description": "高边浮充自举电源电压" }
+  }
+}

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MLX90640 — 32x24 像素 FIR 热成像相机阵列
+summary: >-
+  Melexis 768 像素（32x24）远红外（FIR）热电堆热成像阵列相机传感器，可通过 I2C（0x33）
+  非接触测量 -40°C 至 +300°C 的物体温度。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PT2399 — CMOS 数字音频回声 / 延迟处理器
+summary: >-
+  Princeton Technology CMOS 数字音频延迟处理器 IC，具有 44K 位 SRAM、集成 ADC/DAC
+  和可调延迟时间（30ms 至 340ms），用于吉他效果器和卡拉 OK 系统。

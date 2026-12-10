@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: S8550 — PNP 低压大电流双极结型晶体管
+summary: >-
+  Micro Commercial Components / 通用低压大电流 PNP 硅 BJT，TO-92 封装，
+  额定 VCEO -25V、集电极电流 -700mA，在入门套件中与 S8050 互补。

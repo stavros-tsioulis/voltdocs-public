@@ -1,0 +1,24 @@
+{
+  "pins": {
+    "1": { "description": "低电平有效输出使能 1；两个使能均为低电平才能驱动输出。" },
+    "2": { "description": "通道 1 数据输入。" },
+    "3": { "description": "通道 2 数据输入。" },
+    "4": { "description": "通道 3 数据输入。" },
+    "5": { "description": "通道 4 数据输入。" },
+    "6": { "description": "通道 5 数据输入。" },
+    "7": { "description": "通道 6 数据输入。" },
+    "8": { "description": "通道 7 数据输入。" },
+    "9": { "description": "通道 8 数据输入。" },
+    "10": { "description": "地参考（0 V）。" },
+    "11": { "description": "通道 8 同相三态输出。" },
+    "12": { "description": "通道 7 同相三态输出。" },
+    "13": { "description": "通道 6 同相三态输出。" },
+    "14": { "description": "通道 5 同相三态输出。" },
+    "15": { "description": "通道 4 同相三态输出。" },
+    "16": { "description": "通道 3 同相三态输出。" },
+    "17": { "description": "通道 2 同相三态输出。" },
+    "18": { "description": "通道 1 同相三态输出。" },
+    "19": { "description": "低电平有效输出使能 2；两个使能均为低电平才能驱动输出。" },
+    "20": { "description": "逻辑 IC 的正电源。" }
+  }
+}

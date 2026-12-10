@@ -1,0 +1,9 @@
+# Chinese translation of revision 1.0. Translated independently of the
+# current revision: a revision without its own translation stays in English.
+title: nRF24L01 — 2.4 GHz 单芯片 RF 收发器（原始版）
+summary: >-
+  Nordic 原始 nRF24L01 收发器，采用 QFN-20 封装。支持 1 和 2 Mbps 空中数据速率、
+  动态负载长度和选择性确认；其载波检测寄存器与 nRF24L01+ 的接收功率检测器不同。
+assets:
+  - id: photo
+    title: nRF24L01 转接模块

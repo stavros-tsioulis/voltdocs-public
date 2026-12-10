@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TC4420 — 6A 高速同相 MOSFET 栅极驱动器
+summary: >-
+  Microchip 6A 峰值同相高速 CMOS MOSFET 栅极驱动芯片，可在 4.5V 至 18V 电源下于 25ns 内对 2500pF 栅极电容进行充电和放电，具有抗闩锁能力和负输入瞬变耐受能力。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Pololu 微型金属齿轮电机 HP 6V
+summary: Pololu 6 V 高功率有刷直流微型齿轮电机系列，具有多种减速比和两端可逆电机；使用速度和扭矩数值前请选择减速比。
+pinouts:
+  - id: ic
+    title: 电机端子

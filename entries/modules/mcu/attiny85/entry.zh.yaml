@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ATtiny85 — 8 位 AVR 微控制器（DIP-8）
+summary: >-
+  Microchip（Atmel）低功耗 8 位 AVR RISC 微控制器，采用 8 引脚 DIP 封装，
+  具有 8KB 闪存、512B SRAM、4 通道 10 位 ADC 和内部 8MHz RC 振荡器。

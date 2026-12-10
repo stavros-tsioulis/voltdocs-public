@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MicroSD 卡模块 — SPI SD 卡转接板
+summary: >-
+  通用 MicroSD 卡转接模块，具有 SPI 通信、板载 3.3V LDO 稳压器和 5V 转 3.3V
+  电平转换 IC，可与 5V 或 3.3V 微控制器配合进行数据记录。

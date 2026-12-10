@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC574 — 带三态输出与贯通式引脚布局的八路边沿触发 D 型触发器
+summary: >-
+  高速 CMOS 8 位边沿触发 D 型触发器 IC，采用整洁的贯通式总线引脚布局（输入在一侧、输出对侧），
+  具有正边沿时钟触发和低电平有效三态输出使能（~OE~）。

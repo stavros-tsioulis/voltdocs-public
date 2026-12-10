@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Mabuchi RS-380SH-4535 — 有刷直流电机
+summary: Mabuchi RS-380SH-4535 有刷直流电机：3–6 V 工作范围，6 V 时空载转速 18,000 rpm，6 V 时堵转电流 24 A。
+pinouts:
+  - id: ic
+    title: 电机端子

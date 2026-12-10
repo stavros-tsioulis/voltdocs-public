@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "失调平衡端子 1（将 $25\\text{ k}\\Omega$ 微调电位器滑动端连接到 V-）。"
+    },
+    "2": {
+      "description": "反相模拟输入（JFET 高阻抗栅极）。"
+    },
+    "3": {
+      "description": "同相模拟输入（JFET 高阻抗栅极）。"
+    },
+    "4": {
+      "description": "负电源轨（$-5\\text{V}$ 至 $-18\\text{V}$ 或 GND）。"
+    },
+    "5": {
+      "description": "失调平衡端子 2。"
+    },
+    "6": {
+      "description": "模拟运算放大器输出。"
+    },
+    "7": {
+      "description": "正电源轨（$+5\\text{V}$ 至 $+18\\text{V}$）。"
+    },
+    "8": {
+      "description": "无内部连接。"
+    }
+  }
+}

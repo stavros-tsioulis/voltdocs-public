@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: J201 — 超低噪声小信号 N 沟道 JFET（音频 / 吉他前级）
+summary: >-
+  TO-92 / SOT-23 封装的超低噪声小信号 N 沟道耗尽型 JFET，因在吉他过载踏板中模拟真空管、
+  用作高阻抗音频缓冲器和麦克风头而闻名。

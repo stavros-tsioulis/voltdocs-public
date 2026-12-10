@@ -1,0 +1,25 @@
+{
+  "pins": {
+    "1": { "description": "保持悬空不连接。" },
+    "2": { "description": "保持悬空不连接。" },
+    "3": { "description": "保持悬空不连接。" },
+    "4": { "description": "保持悬空不连接。" },
+    "5": { "description": "保持悬空不连接。" },
+    "6": { "description": "地参考。" },
+    "7": { "description": "主电源输入（+2.4 V 至 +5.5 V）。" },
+    "8": { "description": "保持悬空不连接。" },
+    "9": { "description": "保持悬空不连接。" },
+    "10": { "description": "开漏 I²C 时钟输入。" },
+    "11": { "description": "保持悬空不连接。" },
+    "12": { "description": "保持悬空不连接。" },
+    "13": { "description": "保持悬空不连接。" },
+    "14": { "description": "保持悬空不连接。" },
+    "15": { "description": "开漏 I²C 数据线（双向）。" },
+    "16": { "description": "保持悬空不连接。" },
+    "17": { "description": "保持悬空不连接。" },
+    "18": { "description": "保持悬空不连接。" },
+    "19": { "description": "在靠近传感器处连接到 VDD。" },
+    "20": { "description": "地参考。" },
+    "21": { "description": "中央底部焊盘（地）。" }
+  }
+}

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Newstar APA107（5050）— 带时钟 RGB LED
+summary: 六焊盘 5 V 可寻址 RGB LED，具有独立的时钟和数据输入输出、8 位 RGB 通道以及 5 位全局亮度设置。
+pinouts:
+  - id: ic
+    title: 六焊盘时钟与数据连接

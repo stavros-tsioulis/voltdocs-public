@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CPC1017N — 60 V OptoMOS 继电器
+summary: Littelfuse 四引脚 SOP 常开 OptoMOS 继电器，峰值最高 60 V，连续交流/直流负载电流 100 mA。
+pinouts:
+  - id: ic
+    title: SOP-4 引脚配置

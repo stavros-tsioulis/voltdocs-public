@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC283 — 带快速进位的 4 位二进制全加器
+summary: >-
+  高速 CMOS 4 位二进制全加器 IC，计算两个 4 位数与进位输入的算术和，
+  具有快速内部先行进位生成。

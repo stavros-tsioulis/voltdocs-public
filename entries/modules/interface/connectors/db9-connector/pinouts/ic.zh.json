@@ -1,0 +1,13 @@
+{
+  "pins": {
+    "1": { "description": "传统 RS-232 DTE 端口的载波检测状态输入。" },
+    "2": { "description": "传统 RS-232 DTE 端口的接收数据输入。" },
+    "3": { "description": "传统 RS-232 DTE 端口的发送数据输出。" },
+    "4": { "description": "传统 RS-232 DTE 端口的数据终端就绪控制输出。" },
+    "5": { "description": "RS-232 信号回流；连接器外壳是独立连接。" },
+    "6": { "description": "传统 RS-232 DTE 端口的数据装置就绪状态输入。" },
+    "7": { "description": "传统 RS-232 DTE 端口的请求发送流控制输出。" },
+    "8": { "description": "传统 RS-232 DTE 端口的清除发送流控制输入。" },
+    "9": { "description": "传统 RS-232 DTE 端口的振铃指示状态输入。" }
+  }
+}

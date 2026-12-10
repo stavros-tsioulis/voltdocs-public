@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1kΩ 1/4W 5%
+summary: 通用 1 kΩ ±5% 通孔电阻，标称功率 0.25 W；无极性零件，用于上拉或下拉网络、晶体管偏置和分压器。
+assets:
+  - id: resistor-color-code
+    title: Vishay 四色环电阻色环图

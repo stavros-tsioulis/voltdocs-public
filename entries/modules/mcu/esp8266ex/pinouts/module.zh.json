@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": { "description": "复位引脚（低电平有效，正常工作时拉高）" },
+    "2": { "description": "10 位 ADC 通道 A0（最大 0V 至 1.0V）" },
+    "3": { "description": "芯片使能（高电平有效，通过 10k 电阻拉高才能运行）" },
+    "4": { "description": "GPIO 16 / 深度休眠唤醒引脚（连接到 RST 可实现自动唤醒）" },
+    "5": { "description": "复用功能：GPIO 14 / 硬件 SPI 时钟 HSPI_CLK" },
+    "6": { "description": "复用功能：GPIO 12 / 硬件 SPI 主机输入从机输出 HSPI_MISO" },
+    "7": { "description": "复用功能：GPIO 13 / 硬件 SPI 主机输出从机输入 HSPI_MOSI / UART0 CTS" },
+    "8": { "description": "主电源电压（3.0V 至 3.6V DC，标称 3.3V）" },
+    "9": { "description": "接地参考（0 V）" },
+    "10": { "description": "GPIO 15 / 硬件 SPI 片选 HSPI_CS / 启动配置引脚（必须拉低才能启动）" },
+    "11": { "description": "GPIO 2 / UART1 发送 / 启动配置引脚（必须拉高才能启动）" },
+    "12": { "description": "GPIO 0 / 启动配置引脚（低电平 = 烧录模式，高电平 = 正常启动）" },
+    "13": { "description": "GPIO 4 / I2C 数据线 SDA" },
+    "14": { "description": "GPIO 5 / I2C 时钟线 SCL" },
+    "15": { "description": "GPIO 3 / UART0 接收 RXD" },
+    "16": { "description": "GPIO 1 / UART0 发送 TXD" }
+  }
+}

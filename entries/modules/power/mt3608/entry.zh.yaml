@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MT3608 — 2A 1.2MHz 升压（Boost）转换器
+summary: >-
+  Aerosemi 的 2A 升压（Boost）DC-DC 转换器 IC，采用 SOT23-6 封装或紧凑的升压扩展板，以 1.2MHz 开关频率工作，可将低 DC 电压（2V-24V）升到最高 28V。

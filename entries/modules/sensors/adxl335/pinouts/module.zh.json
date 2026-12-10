@@ -1,0 +1,9 @@
+{
+  "pins": {
+    "1": { "description": "模块电源输入（+3.3V 至 +5V DC）" },
+    "2": { "description": "地（0V）" },
+    "3": { "description": "X 轴加速度模拟电压输出" },
+    "4": { "description": "Y 轴加速度模拟电压输出" },
+    "5": { "description": "Z 轴加速度模拟电压输出" }
+  }
+}

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC10 — 三路 3 输入 NAND 门
+summary: >-
+  高速 CMOS IC，包含三个独立的 3 输入 NAND 逻辑门，工作电压 2V 至 6V DC，
+  具有低功耗和高噪声容限。

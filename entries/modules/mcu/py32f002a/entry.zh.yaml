@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PY32F002A — 20 KB Cortex-M0+ 微控制器
+summary: >-
+  Puya Cortex-M0+ 微控制器，最高 20 KB Flash、3 KB SRAM、12 位 ADC、1.7–5.5 V 电源范围，
+  以及 USART、SPI 和 I2C 接口。所示引脚图针对 TSSOP-20 的 PY32F002AF15P。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: JST PA（2.0 mm）
+summary: 2.0 mm 间距连接器系列，包括 PA 线对板、固定器、IDC 和 PAL 线对线变体。
+assets:
+  - id: reference-1
+    title: JST PA 系列数据手册

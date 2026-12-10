@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AS5600 — 12 位非接触式磁旋转位置传感器
+summary: >-
+  ams 的 12 位（0.087° 分辨率）非接触式磁旋转位置传感器，可通过 I2C（0x36）、模拟电压或 PWM
+  测量径向充磁磁铁的 360 度旋转。

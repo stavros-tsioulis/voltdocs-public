@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TDA2822 — 双通道低压音频功率放大器
+summary: >-
+  STMicroelectronics 双通道低压单片音频功率放大器 IC，可在低至 1.8V 的电源下工作，
+  立体声模式下每通道输出最高 1W，桥接负载（BTL）单声道模式下输出 2W。

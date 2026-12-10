@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AMS1117-3.3 — 800mA 固定 3.3V 低压差（LDO）稳压器
+summary: >-
+  Advanced Monolithic Systems 低压差（LDO）正线性稳压器，提供固定 +3.3V DC 输出，
+  最高 800mA，压差 1.1V，广泛用于 Arduino 和 ESP 开发板。

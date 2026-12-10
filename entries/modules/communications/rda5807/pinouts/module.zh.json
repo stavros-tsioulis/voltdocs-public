@@ -1,0 +1,14 @@
+{
+  "pins": {
+    "1": { "description": "I2C 串行数据" },
+    "2": { "description": "I2C 串行时钟" },
+    "3": { "description": "接地参考（0V）" },
+    "4": { "description": "不连接" },
+    "5": { "description": "电源输入（+2.7V 至 +3.6V DC）" },
+    "6": { "description": "接地参考（0V）" },
+    "7": { "description": "右声道音频输出（32Ω 耳机 / 放大器）" },
+    "8": { "description": "左声道音频输出（32Ω 耳机 / 放大器）" },
+    "9": { "description": "音频接地参考" },
+    "10": { "description": "FM 天线连接（75 cm 导线）" }
+  }
+}

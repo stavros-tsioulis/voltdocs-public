@@ -1,0 +1,18 @@
+{
+  "pins": {
+    "1": { "description": "触发器 1 低电平有效清零 / 异步复位" },
+    "2": { "description": "触发器 1 数据输入" },
+    "3": { "description": "触发器 1 时钟输入（低到高边沿触发）" },
+    "4": { "description": "触发器 1 低电平有效预置 / 异步置位" },
+    "5": { "description": "触发器 1 同相输出" },
+    "6": { "description": "触发器 1 反相输出" },
+    "7": { "description": "接地参考（0 V）" },
+    "8": { "description": "触发器 2 反相输出" },
+    "9": { "description": "触发器 2 同相输出" },
+    "10": { "description": "触发器 2 低电平有效预置 / 异步置位" },
+    "11": { "description": "触发器 2 时钟输入（低到高边沿触发）" },
+    "12": { "description": "触发器 2 数据输入" },
+    "13": { "description": "触发器 2 低电平有效清零 / 异步复位" },
+    "14": { "description": "正电源（+2V 至 +6V DC）" }
+  }
+}

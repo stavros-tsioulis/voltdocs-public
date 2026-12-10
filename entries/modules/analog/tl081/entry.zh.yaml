@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TL081 — 单通道 JFET 输入通用运算放大器
+summary: >-
+  德州仪器单通道高速 JFET 输入通用运算放大器，具有 13V/µs 转换速率、3MHz 带宽、
+  低至 30pA 的输入偏置电流和 10^12 Ω 的高输入阻抗，
+  广泛用作经典 741 的升级替代品。

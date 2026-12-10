@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM7805 — 固定 +5V 1.5A 正线性电压稳压器
+summary: >-
+  STMicroelectronics / Texas Instruments / ON Semiconductor 标志性三端固定 +5.0V 正线性电压稳压器，
+  可从最高 35V DC 输入提供超过 1.5A 输出电流。

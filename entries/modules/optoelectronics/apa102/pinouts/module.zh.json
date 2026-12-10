@@ -1,0 +1,10 @@
+{
+  "pins": {
+    "1": { "description": "电源输入（+5V DC）" },
+    "2": { "description": "串行时钟输入" },
+    "3": { "description": "串行数据输入" },
+    "4": { "description": "接地（0V）" },
+    "5": { "description": "串行时钟输出（送往下一颗 LED）" },
+    "6": { "description": "串行数据输出（送往下一颗 LED）" }
+  }
+}

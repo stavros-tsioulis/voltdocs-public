@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 8P8C 模块化插座（RJ45 外形）
+summary: 八位八触点模块化插座，常用于双绞线以太网；触点编号固定，但线对分配遵循所选布线方案。
+pinouts:
+  - id: ic
+    title: 触点编号和 T568B 线对

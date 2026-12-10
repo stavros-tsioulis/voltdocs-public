@@ -1,0 +1,46 @@
+{
+  "pins": {
+    "1": {
+      "description": "Q2 P 沟道 MOSFET 漏极。"
+    },
+    "2": {
+      "description": "Q2 P 沟道 MOSFET 源极。"
+    },
+    "3": {
+      "description": "Q2 P 沟道和 N 沟道 MOSFET 的公共栅极。"
+    },
+    "4": {
+      "description": "Q2 N 沟道 MOSFET 源极。"
+    },
+    "5": {
+      "description": "Q2 N 沟道 MOSFET 漏极。"
+    },
+    "6": {
+      "description": "Q1 P 沟道和 N 沟道 MOSFET 的公共栅极。"
+    },
+    "7": {
+      "description": "负电源和 N 沟道衬底；也是 Q1 N 沟道源极。"
+    },
+    "8": {
+      "description": "Q1 N 沟道 MOSFET 漏极。"
+    },
+    "9": {
+      "description": "Q3 N 沟道 MOSFET 源极。"
+    },
+    "10": {
+      "description": "Q3 P 沟道和 N 沟道 MOSFET 的公共栅极。"
+    },
+    "11": {
+      "description": "Q3 P 沟道 MOSFET 漏极。"
+    },
+    "12": {
+      "description": "共享的 Q3 N 沟道漏极和 P 沟道源极端子。"
+    },
+    "13": {
+      "description": "Q1 P 沟道 MOSFET 源极。"
+    },
+    "14": {
+      "description": "正电源和 P 沟道衬底；也是 Q1 P 沟道漏极。"
+    }
+  }
+}

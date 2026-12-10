@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4007UB — CMOS 双互补对加反相器晶体管阵列
+summary: >-
+  Texas Instruments / onsemi CMOS 阵列，在 14 引脚 DIP 封装中包含 3 个 P 沟道和
+  3 个 N 沟道增强型 MOSFET 及可访问端子，广泛用于分立模拟和数字设计。

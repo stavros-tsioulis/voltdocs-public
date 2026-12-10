@@ -1,0 +1,187 @@
+{
+  "pins": {
+    "1": {
+      "description": "IOVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "2": {
+      "description": "用户 GPIO 0；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "3": {
+      "description": "用户 GPIO 1；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "4": {
+      "description": "用户 GPIO 2；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "5": {
+      "description": "用户 GPIO 3；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "6": {
+      "description": "DVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "7": {
+      "description": "用户 GPIO 4；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "8": {
+      "description": "用户 GPIO 5；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "9": {
+      "description": "用户 GPIO 6；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "10": {
+      "description": "用户 GPIO 7；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "11": {
+      "description": "IOVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "12": {
+      "description": "用户 GPIO 8；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "13": {
+      "description": "用户 GPIO 9；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "14": {
+      "description": "用户 GPIO 10；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "15": {
+      "description": "用户 GPIO 11；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "16": {
+      "description": "用户 GPIO 12；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "17": {
+      "description": "用户 GPIO 13；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "18": {
+      "description": "用户 GPIO 14；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "19": {
+      "description": "用户 GPIO 15；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "20": {
+      "description": "IOVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "21": {
+      "description": "外部晶振/时钟连接。"
+    },
+    "22": {
+      "description": "外部晶振/时钟连接。"
+    },
+    "23": {
+      "description": "DVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "24": {
+      "description": "串行线调试 SWCLK 信号。"
+    },
+    "25": {
+      "description": "串行线调试 SWDIO 信号。"
+    },
+    "26": {
+      "description": "低电平有效复位和运行控制。"
+    },
+    "27": {
+      "description": "用户 GPIO 16；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "28": {
+      "description": "用户 GPIO 17；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "29": {
+      "description": "用户 GPIO 18；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "30": {
+      "description": "IOVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "31": {
+      "description": "用户 GPIO 19；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "32": {
+      "description": "用户 GPIO 20；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "33": {
+      "description": "用户 GPIO 21；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "34": {
+      "description": "用户 GPIO 22；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "35": {
+      "description": "用户 GPIO 23；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "36": {
+      "description": "用户 GPIO 24；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "37": {
+      "description": "用户 GPIO 25；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "38": {
+      "description": "IOVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "39": {
+      "description": "DVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "40": {
+      "description": "用户 GPIO 26；ADC 通道 ADC0；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "41": {
+      "description": "用户 GPIO 27；ADC 通道 ADC1；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "42": {
+      "description": "用户 GPIO 28；ADC 通道 ADC2；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "43": {
+      "description": "用户 GPIO 29；ADC 通道 ADC3；多路复用外设功能包括 PIO 和串行接口。"
+    },
+    "44": {
+      "description": "ADC_AVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "45": {
+      "description": "IOVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "46": {
+      "description": "VREG_AVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "47": {
+      "description": "内部稳压器功率地；按参考设计连接。"
+    },
+    "48": {
+      "description": "开关稳压器电感节点。"
+    },
+    "49": {
+      "description": "VREG_VIN 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "50": {
+      "description": "内部稳压器反馈输入；按参考电路布线。"
+    },
+    "51": {
+      "description": "USB 1.1 数据 D−。"
+    },
+    "52": {
+      "description": "USB 1.1 数据 D+。"
+    },
+    "53": {
+      "description": "USB_OTP_VDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "54": {
+      "description": "QSPI_IOVDD 电源轨；按 RP2350 数据手册连接和去耦。"
+    },
+    "55": {
+      "description": "外部 QSPI flash 接口信号 QSPI_SD3。"
+    },
+    "56": {
+      "description": "外部 QSPI flash 接口信号 QSPI_SCLK。"
+    },
+    "57": {
+      "description": "外部 QSPI flash 接口信号 QSPI_SD0。"
+    },
+    "58": {
+      "description": "外部 QSPI flash 接口信号 QSPI_SD2。"
+    },
+    "59": {
+      "description": "外部 QSPI flash 接口信号 QSPI_SD1。"
+    },
+    "60": {
+      "description": "外部 QSPI flash 接口信号 QSPI_SS。"
+    },
+    "61": {
+      "description": "外露散热和接地焊盘；连接到接地平面。"
+    }
+  }
+}

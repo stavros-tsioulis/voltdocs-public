@@ -1,0 +1,76 @@
+{
+  "pins": {
+    "1": {
+      "description": "数字 I/O 电源（+2.8V DC）。"
+    },
+    "2": {
+      "description": "地（0V）。"
+    },
+    "3": {
+      "description": "并行数据位 2（DVP D0）。"
+    },
+    "4": {
+      "description": "并行数据位 3（DVP D1）。"
+    },
+    "5": {
+      "description": "并行数据位 4（DVP D2）。"
+    },
+    "6": {
+      "description": "并行数据位 5（DVP D3）。"
+    },
+    "7": {
+      "description": "并行数据位 6（DVP D4）。"
+    },
+    "8": {
+      "description": "并行数据位 7（DVP D5）。"
+    },
+    "9": {
+      "description": "并行数据位 8（DVP D6）。"
+    },
+    "10": {
+      "description": "并行数据位 9（DVP D7）。"
+    },
+    "11": {
+      "description": "像素时钟输出。"
+    },
+    "12": {
+      "description": "主时钟输入（20 MHz）。"
+    },
+    "13": {
+      "description": "水平参考输出。"
+    },
+    "14": {
+      "description": "垂直同步 / 帧输出。"
+    },
+    "15": {
+      "description": "低电平有效复位输入。"
+    },
+    "16": {
+      "description": "高电平有效掉电输入。"
+    },
+    "17": {
+      "description": "SCCB 控制时钟（I2C SCL）。"
+    },
+    "18": {
+      "description": "SCCB 控制数据（I2C SDA）。"
+    },
+    "19": {
+      "description": "模拟地。"
+    },
+    "20": {
+      "description": "模拟核心电源（+2.8V DC）。"
+    },
+    "21": {
+      "description": "数字核心电源（+1.2V DC）。"
+    },
+    "22": {
+      "description": "地（0V）。"
+    },
+    "23": {
+      "description": "地（0V）。"
+    },
+    "24": {
+      "description": "地（0V）。"
+    }
+  }
+}

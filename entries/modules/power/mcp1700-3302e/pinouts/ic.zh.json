@@ -1,0 +1,7 @@
+{
+  "pins": {
+    "1": { "description": "公共系统地参考（$0\\text{ V}$）" },
+    "2": { "description": "电池/直流输入（$+3.5\\text{ V}$ 至 $+6.0\\text{ V}$）" },
+    "3": { "description": "稳压 $+3.3\\text{ V}$ DC 输出（需要至少 $1.0\\ \\mu\\text{F}$ 陶瓷电容）" }
+  }
+}

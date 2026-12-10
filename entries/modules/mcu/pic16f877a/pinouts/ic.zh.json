@@ -1,0 +1,124 @@
+{
+  "pins": {
+    "1": {
+      "description": "低电平有效主复位与高压编程输入。"
+    },
+    "2": {
+      "description": "RA0 GPIO；10 位 ADC 通道 AN0。"
+    },
+    "3": {
+      "description": "RA1 GPIO；10 位 ADC 通道 AN1。"
+    },
+    "4": {
+      "description": "RA2 GPIO；ADC AN2、负电压参考或比较器参考输出。"
+    },
+    "5": {
+      "description": "RA3 GPIO；ADC AN3 或正电压参考。"
+    },
+    "6": {
+      "description": "RA4 GPIO；Timer0 外部时钟输入或比较器 1 输出。"
+    },
+    "7": {
+      "description": "RA5 GPIO；ADC AN4、SPI 从机选择或比较器 2 输出。"
+    },
+    "8": {
+      "description": "RE0 GPIO；ADC AN5 或并行从端口读选通。"
+    },
+    "9": {
+      "description": "RE1 GPIO；ADC AN6 或并行从端口写选通。"
+    },
+    "10": {
+      "description": "RE2 GPIO；ADC AN7 或并行从端口片选。"
+    },
+    "11": {
+      "description": "正电源 2.0–5.5 V 输入；两个 VDD 引脚都要连接并旁路。"
+    },
+    "12": {
+      "description": "地回流；两个 VSS 引脚都要接到电路地。"
+    },
+    "13": {
+      "description": "振荡器放大器输入或外部时钟输入。"
+    },
+    "14": {
+      "description": "振荡器放大器输出或时钟输出，取决于振荡器配置。"
+    },
+    "15": {
+      "description": "RC0 GPIO；Timer1 时钟输入或振荡器输出。"
+    },
+    "16": {
+      "description": "RC1 GPIO；Timer1 振荡器输入或 CCP2 捕获/比较/PWM。"
+    },
+    "17": {
+      "description": "RC2 GPIO；CCP1 捕获/比较/PWM。"
+    },
+    "18": {
+      "description": "RC3 GPIO；SPI 时钟（SCK）或 I2C 时钟（SCL）。"
+    },
+    "19": {
+      "description": "RD0 GPIO 或并行从端口数据位 0。"
+    },
+    "20": {
+      "description": "RD1 GPIO 或并行从端口数据位 1。"
+    },
+    "21": {
+      "description": "RD2 GPIO 或并行从端口数据位 2。"
+    },
+    "22": {
+      "description": "RD3 GPIO 或并行从端口数据位 3。"
+    },
+    "23": {
+      "description": "RC4 GPIO；SPI 数据输入（SDI）或 I2C 数据（SDA）。"
+    },
+    "24": {
+      "description": "RC5 GPIO；SPI 数据输出（SDO）。"
+    },
+    "25": {
+      "description": "RC6 GPIO；USART 发送数据或同步时钟。"
+    },
+    "26": {
+      "description": "RC7 GPIO；USART 接收数据或同步数据。"
+    },
+    "27": {
+      "description": "RD4 GPIO 或并行从端口数据位 4。"
+    },
+    "28": {
+      "description": "RD5 GPIO 或并行从端口数据位 5。"
+    },
+    "29": {
+      "description": "RD6 GPIO 或并行从端口数据位 6。"
+    },
+    "30": {
+      "description": "RD7 GPIO 或并行从端口数据位 7。"
+    },
+    "31": {
+      "description": "地回流；两个 VSS 引脚都要接到电路地。"
+    },
+    "32": {
+      "description": "正电源 2.0–5.5 V 输入；两个 VDD 引脚都要连接并旁路。"
+    },
+    "33": {
+      "description": "RB0 GPIO；外部中断输入（INT）。"
+    },
+    "34": {
+      "description": "RB1 GPIO，具有电平变化中断能力。"
+    },
+    "35": {
+      "description": "RB2 GPIO，具有电平变化中断能力。"
+    },
+    "36": {
+      "description": "RB3 GPIO；低压编程输入（PGM）。"
+    },
+    "37": {
+      "description": "RB4 GPIO，具有电平变化中断能力。"
+    },
+    "38": {
+      "description": "RB5 GPIO，具有电平变化中断能力。"
+    },
+    "39": {
+      "description": "RB6 GPIO；ICSP 编程时钟（PGC）。"
+    },
+    "40": {
+      "description": "RB7 GPIO；ICSP 编程数据（PGD）。"
+    }
+  }
+}

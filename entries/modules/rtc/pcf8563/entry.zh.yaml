@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PCF8563 — 低功耗实时时钟与日历 IC
+summary: >-
+  NXP 的低功耗 CMOS 实时时钟（RTC）与日历 IC，通过 I2C（0x51）提供世纪标志、可编程闹钟、
+  定时器和 32.768 kHz 时钟输出，备份电流仅 0.25 µA。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TSL2591 — 高动态范围 I2C 数字光传感器
+summary: >-
+  ams / TAOS 超高动态范围（600,000,000:1）数字环境光传感器，配备双光电二极管
+  （可见光+红外、仅红外）、16 位分辨率（188 µLux 下限至 88,000 Lux）和 I2C 输出（0x29）。

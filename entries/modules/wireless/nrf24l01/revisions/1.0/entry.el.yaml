@@ -1,0 +1,10 @@
+# Greek translation of revision 1.0. Translated independently of the
+# current revision: a revision without its own translation stays in English.
+title: nRF24L01 — Πομποδέκτης RF 2,4 GHz σε ένα ολοκληρωμένο (αρχική έκδοση)
+summary: >-
+  Ο αρχικός πομποδέκτης nRF24L01 της Nordic σε QFN-20. Υποστηρίζει ρυθμούς 1 και 2 Mbps,
+  δυναμικό μήκος φορτίου και επιλεκτικές επιβεβαιώσεις· ο καταχωρητής ανίχνευσης φέροντος
+  διαφέρει από τον ανιχνευτή λαμβανόμενης ισχύος του nRF24L01+.
+assets:
+  - id: photo
+    title: Πλακέτα nRF24L01

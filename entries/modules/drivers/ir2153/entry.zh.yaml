@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IR2153 — 自振荡半桥栅极驱动芯片
+summary: >-
+  Infineon / International Rectifier 600V 自振荡半桥栅极驱动芯片，内置类似 555 定时器的前端振荡器、微功耗启动、1.2µs 内部死区时间，以及 VCC 上内部 15.6V 齐纳钳位，用于驱动 N 沟道功率 MOSFET 和 IGBT。

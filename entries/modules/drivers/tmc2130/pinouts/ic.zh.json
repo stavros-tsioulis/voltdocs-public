@@ -1,0 +1,115 @@
+{
+  "pins": {
+    "1": {
+      "description": "可选外部时钟；接地则使用内部时钟。"
+    },
+    "2": {
+      "description": "低电平有效 SPI 片选，或独立配置输入。"
+    },
+    "3": {
+      "description": "SPI 时钟或独立配置输入。"
+    },
+    "4": {
+      "description": "SPI 数据输入或独立配置输入。"
+    },
+    "5": {
+      "description": "SPI 数据输出或独立配置输入。"
+    },
+    "6": {
+      "description": "STEP 脉冲输入。"
+    },
+    "7": {
+      "description": "方向输入。"
+    },
+    "8": {
+      "description": "3.3 V 或 5 V 数字 I/O 电源。"
+    },
+    "9": {
+      "description": "不要连接；保持开路。"
+    },
+    "10": {
+      "description": "高电平选择 SPI；低电平选择独立 CFG 模式。内部上拉。"
+    },
+    "11": {
+      "description": "未使用引线；按 Trinamic 规定连接到地。"
+    },
+    "12": {
+      "description": "功率地；在引脚附近连接到地平面。"
+    },
+    "13": {
+      "description": "电机线圈 B 输出 1。"
+    },
+    "14": {
+      "description": "线圈 B 电流检测电阻连接。"
+    },
+    "15": {
+      "description": "电机线圈 B 输出 2。"
+    },
+    "16": {
+      "description": "电机电源输入；在 GNDP 附近旁路。"
+    },
+    "17": {
+      "description": "DcStep 就绪输出。"
+    },
+    "18": {
+      "description": "SPI 模式下 DcStep 使能，或独立配置输入。"
+    },
+    "19": {
+      "description": "用于轴同步的 DcStep 门控，或独立配置输入。"
+    },
+    "20": {
+      "description": "可配置诊断输出；开漏模式下添加上拉。"
+    },
+    "21": {
+      "description": "可配置诊断输出；开漏模式下添加上拉。"
+    },
+    "22": {
+      "description": "低电平有效功率级使能，或独立配置输入。"
+    },
+    "23": {
+      "description": "模拟电流基准或内部检测参考电流输入。"
+    },
+    "24": {
+      "description": "模拟地；连接到地平面。"
+    },
+    "25": {
+      "description": "内部 5 V 稳压器输出；旁路到 GNDA。"
+    },
+    "26": {
+      "description": "5 V 内部逻辑和电荷泵电源；旁路到地。"
+    },
+    "27": {
+      "description": "电荷泵电容输出。"
+    },
+    "28": {
+      "description": "电荷泵电容输入；将 22 nF 连接到 CPO。"
+    },
+    "29": {
+      "description": "电荷泵电压；将 100 nF 连接到 VS。"
+    },
+    "30": {
+      "description": "内部 5 V 稳压器的模拟电源；通常连接到 VS。"
+    },
+    "31": {
+      "description": "电机电源输入；在 GNDP 附近旁路。"
+    },
+    "32": {
+      "description": "电机线圈 A 输出 2。"
+    },
+    "33": {
+      "description": "线圈 A 电流检测电阻连接。"
+    },
+    "34": {
+      "description": "电机线圈 A 输出 1。"
+    },
+    "35": {
+      "description": "功率地；在引脚附近连接到地平面。"
+    },
+    "36": {
+      "description": "测试模式输入；直接连接到地。"
+    },
+    "PAD": {
+      "description": "底面数字地和散热焊盘；通过过孔连接到地平面。"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4066 — 四路双向模拟开关
+summary: >-
+  德州仪器四路双向模拟开关 IC，具有四个独立 SPST CMOS 开关和低 80Ω 导通电阻，
+  用于模拟和数字信号路由。

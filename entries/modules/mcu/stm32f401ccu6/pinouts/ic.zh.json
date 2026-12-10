@@ -1,0 +1,148 @@
+{
+  "pins": {
+    "1": {
+      "description": "备份域电源；不使用备份电源时连接到 VDD。"
+    },
+    "2": {
+      "description": "GPIO PC13；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "3": {
+      "description": "振荡器连接；仅与相应的外部时钟或晶振配置一起使用。"
+    },
+    "4": {
+      "description": "振荡器连接；仅与相应的外部时钟或晶振配置一起使用。"
+    },
+    "5": {
+      "description": "振荡器连接；仅与相应的外部时钟或晶振配置一起使用。"
+    },
+    "6": {
+      "description": "振荡器连接；仅与相应的外部时钟或晶振配置一起使用。"
+    },
+    "7": {
+      "description": "低电平有效系统复位输入。"
+    },
+    "8": {
+      "description": "接地参考；VSSA 是模拟地和 ADC 负基准。"
+    },
+    "9": {
+      "description": "模拟电源和 ADC 正基准；按数据手册去耦和连接。"
+    },
+    "10": {
+      "description": "GPIO PA0；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "11": {
+      "description": "GPIO PA1；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "12": {
+      "description": "GPIO PA2；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "13": {
+      "description": "GPIO PA3；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "14": {
+      "description": "GPIO PA4；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "15": {
+      "description": "GPIO PA5；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "16": {
+      "description": "GPIO PA6；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "17": {
+      "description": "GPIO PA7；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "18": {
+      "description": "GPIO PB0；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "19": {
+      "description": "GPIO PB1；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "20": {
+      "description": "GPIO PB2；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "21": {
+      "description": "GPIO PB10；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "22": {
+      "description": "内部稳压器输出；将所需外部电容连接到地，不要用作电源。"
+    },
+    "23": {
+      "description": "接地参考；VSSA 是模拟地和 ADC 负基准。"
+    },
+    "24": {
+      "description": "数字电源；为每对电源去耦。"
+    },
+    "25": {
+      "description": "GPIO PB12；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "26": {
+      "description": "GPIO PB13；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "27": {
+      "description": "GPIO PB14；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "28": {
+      "description": "GPIO PB15；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "29": {
+      "description": "GPIO PA8；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "30": {
+      "description": "GPIO PA9；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "31": {
+      "description": "GPIO PA10；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "32": {
+      "description": "GPIO PA11；USB OTG FS D− 备用功能。"
+    },
+    "33": {
+      "description": "GPIO PA12；USB OTG FS D+ 备用功能。"
+    },
+    "34": {
+      "description": "GPIO PA13；SWDIO/JTMS 调试接口。"
+    },
+    "35": {
+      "description": "GPIO PA14；SWCLK/JTCK 调试接口。"
+    },
+    "36": {
+      "description": "接地参考；VSSA 是模拟地和 ADC 负基准。"
+    },
+    "37": {
+      "description": "数字电源；为每对电源去耦。"
+    },
+    "38": {
+      "description": "GPIO PA15；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "39": {
+      "description": "GPIO PB3；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "40": {
+      "description": "GPIO PB4；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "41": {
+      "description": "GPIO PB5；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "42": {
+      "description": "GPIO PB6；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "43": {
+      "description": "GPIO PB7；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "44": {
+      "description": "启动模式选择输入，复位期间采样；设置为预期启动源。"
+    },
+    "45": {
+      "description": "GPIO PB8；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "46": {
+      "description": "GPIO PB9；备用外设和 ADC 功能取决于所选引脚配置。"
+    },
+    "47": {
+      "description": "接地参考；VSSA 是模拟地和 ADC 负基准。"
+    },
+    "48": {
+      "description": "数字电源；为每对电源去耦。"
+    }
+  }
+}

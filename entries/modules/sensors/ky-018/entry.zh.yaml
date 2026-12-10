@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: KY-018 — 光敏电阻（LDR）光传感器模块
+summary: >-
+  Keyes KY-018 光传感扩展板，采用 CdS 光敏电阻（LDR）与 10 kΩ 电阻构成分压电路，
+  输出模拟电压（AO）。

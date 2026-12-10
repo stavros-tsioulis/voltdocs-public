@@ -1,0 +1,124 @@
+{
+  "pins": {
+    "1": {
+      "description": "通过堆叠连接器引出的 Raspberry Pi 3.3 V 电源轨。"
+    },
+    "2": {
+      "description": "共用的 5 V 电源轨；PiJuice 可由电池为 Raspberry Pi 供电，或从该电源轨取电。"
+    },
+    "3": {
+      "description": "Raspberry Pi 与 PiJuice 控制器之间的 I2C SDA（默认地址 0x14）。"
+    },
+    "4": {
+      "description": "共用的 5 V 电源轨；PiJuice 可由电池为 Raspberry Pi 供电，或从该电源轨取电。"
+    },
+    "5": {
+      "description": "从 Raspberry Pi 到 PiJuice 控制器的 I2C 时钟。"
+    },
+    "6": {
+      "description": "通过 HAT 堆叠连接器引出的共用接地参考。"
+    },
+    "7": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "8": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "9": {
+      "description": "通过 HAT 堆叠连接器引出的共用接地参考。"
+    },
+    "10": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "11": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "12": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "13": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "14": {
+      "description": "通过 HAT 堆叠连接器引出的共用接地参考。"
+    },
+    "15": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "16": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "17": {
+      "description": "通过堆叠连接器引出的 Raspberry Pi 3.3 V 电源轨。"
+    },
+    "18": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "19": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "20": {
+      "description": "通过 HAT 堆叠连接器引出的共用接地参考。"
+    },
+    "21": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "22": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "23": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "24": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "25": {
+      "description": "通过 HAT 堆叠连接器引出的共用接地参考。"
+    },
+    "26": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "27": {
+      "description": "HAT 识别 EEPROM 数据线；PiJuice 文档注明该线路在识别完成后可复用。"
+    },
+    "28": {
+      "description": "HAT 识别 EEPROM 时钟线；PiJuice 文档注明该线路在识别完成后可复用。"
+    },
+    "29": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "30": {
+      "description": "通过 HAT 堆叠连接器引出的共用接地参考。"
+    },
+    "31": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "32": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "33": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "34": {
+      "description": "通过 HAT 堆叠连接器引出的共用接地参考。"
+    },
+    "35": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "36": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "37": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "38": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    },
+    "39": {
+      "description": "通过 HAT 堆叠连接器引出的共用接地参考。"
+    },
+    "40": {
+      "description": "PiJuice 堆叠排针直通的 Raspberry Pi GPIO；PiJuice 本身不使用该引脚。"
+    }
+  }
+}

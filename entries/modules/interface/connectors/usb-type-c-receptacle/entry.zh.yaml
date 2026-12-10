@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: USB Type-C 插座
+summary: 可反转 24 触点 USB Type-C 插座，具有 CC 方向检测、USB 2.0 数据、SuperSpeed 对、边带触点、VBUS 和地。
+pinouts:
+  - id: ic
+    title: 全功能 24 触点插座接口

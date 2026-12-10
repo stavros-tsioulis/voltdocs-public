@@ -1,0 +1,19 @@
+{
+  "pins": {
+    "2": {
+      "description": "来自 Pi 排针的 5V 电源轨输入（引脚 2）。"
+    },
+    "3": {
+      "description": "I2C 串行数据信号线（GPIO 2，引脚 3）。"
+    },
+    "4": {
+      "description": "来自 Pi 排针的 5V 电源轨输入（引脚 4）。"
+    },
+    "5": {
+      "description": "I2C 串行时钟信号线（GPIO 3，引脚 5）。"
+    },
+    "6": {
+      "description": "地参考（引脚 6）。"
+    }
+  }
+}

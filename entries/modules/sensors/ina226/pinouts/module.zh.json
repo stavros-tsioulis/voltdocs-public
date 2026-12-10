@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "逻辑电源（+2.7V 至 +5.5V DC）" },
+    "2": { "description": "接地参考（0V）" },
+    "3": { "description": "I2C 串行时钟" },
+    "4": { "description": "I2C 串行数据" },
+    "5": { "description": "开漏可编程报警 / 中断输出" },
+    "6": { "description": "差分分流电压正检测输入" },
+    "7": { "description": "差分分流电压负检测输入" },
+    "8": { "description": "总线电压测量输入（0V 至 36V DC）" }
+  }
+}

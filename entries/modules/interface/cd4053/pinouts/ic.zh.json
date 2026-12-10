@@ -1,0 +1,52 @@
+{
+  "pins": {
+    "1": {
+      "description": "通道 B 开关状态 1。"
+    },
+    "2": {
+      "description": "通道 B 开关状态 0。"
+    },
+    "3": {
+      "description": "通道 C 开关状态 1。"
+    },
+    "4": {
+      "description": "通道 C 公共端子。"
+    },
+    "5": {
+      "description": "通道 C 开关状态 0。"
+    },
+    "6": {
+      "description": "抑制输入（高 = 断开所有通道；低 = 使能活动开关）。"
+    },
+    "7": {
+      "description": "负电压轨（单电源时连接到 GND）。"
+    },
+    "8": {
+      "description": "数字地（0 V）。"
+    },
+    "9": {
+      "description": "通道 C 选择线（低 = `c0`；高 = `c1`）。"
+    },
+    "10": {
+      "description": "通道 B 选择线（低 = `b0`；高 = `b1`）。"
+    },
+    "11": {
+      "description": "通道 A 选择线（低 = `a0`；高 = `a1`）。"
+    },
+    "12": {
+      "description": "通道 A 开关状态 0。"
+    },
+    "13": {
+      "description": "通道 A 开关状态 1。"
+    },
+    "14": {
+      "description": "通道 A 公共端子。"
+    },
+    "15": {
+      "description": "通道 B 公共端子。"
+    },
+    "16": {
+      "description": "正电源（+3.0V 至 +18.0V DC）。"
+    }
+  }
+}

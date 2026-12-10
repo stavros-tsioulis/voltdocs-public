@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ATtiny84 — 具有 8KB Flash 的 14 引脚 8 位 AVR 微控制器（DIP-14）
+summary: >-
+  Microchip（Atmel）14 引脚 8 位 AVR RISC 微控制器，采用紧凑的 DIP-14 封装，
+  具备 8KB Flash、512B SRAM、512B EEPROM、8 通道 10 位 ADC、16 位定时器
+  与 12 条 GPIO。

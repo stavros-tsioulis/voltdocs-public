@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4028 — BCD 转十进制 / 二进制转八进制译码器
+summary: >-
+  Texas Instruments 18V BCD 转十进制译码器 IC，将 4 位 BCD 码转换为 10 个互斥的高电平有效输出
+  （Q0-Q9），用于计数器译码和辉光管驱动。

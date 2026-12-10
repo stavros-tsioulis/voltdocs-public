@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MCP601 — 2.7V 至 6.0V 单电源轨到轨运算放大器
+summary: >-
+  Microchip 单路低功耗（230µA）、低偏置电流（1pA）CMOS 运算放大器，具有轨到轨输出摆幅和 2.8MHz 宽带宽，
+  适用于 2.7V 至 6.0V 单电源电池传感器电路。

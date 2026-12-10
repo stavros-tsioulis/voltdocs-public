@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MQ-3 — 半导体酒精/乙醇气体传感器
+summary: >-
+  Winsen 二氧化锡（SnO2）半导体酒精气体传感器模块，对乙醇蒸气（0.05 mg/L 至 10 mg/L）
+  具有高灵敏度，提供模拟电压与数字阈值双重输出，适用于 DIY 呼气酒精检测仪。

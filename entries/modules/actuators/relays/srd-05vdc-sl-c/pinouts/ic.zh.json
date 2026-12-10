@@ -1,0 +1,9 @@
+{
+  "pins": {
+    "coil-a": { "description": "无极性 5 V、70 Ω 线圈的一个端子。" },
+    "com": { "description": "活动触点；线圈断电时连接到 NC，通电时连接到 NO。" },
+    "coil-b": { "description": "无极性线圈的另一个端子。" },
+    "nc": { "description": "常闭触点；线圈断电时连接到 COM。" },
+    "no": { "description": "常开触点；线圈通电时连接到 COM。" }
+  }
+}

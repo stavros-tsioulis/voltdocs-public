@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PIC16F877A — 8 位 CMOS 闪存微控制器
+summary: >-
+  Microchip 经典 8 位 PIC RISC 微控制器，具有 8K 字（14KB）闪存、368 字节 RAM、
+  256 字节 EEPROM、8 通道 10 位 ADC 和 33 个 I/O 引脚，40 引脚 DIP 封装。

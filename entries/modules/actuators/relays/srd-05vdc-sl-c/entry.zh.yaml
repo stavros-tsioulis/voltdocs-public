@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Songle SRD-05VDC-SL-C — 5 V SPDT 继电器
+summary: 密封 PCB 功率继电器，5 V、70 Ω 线圈和一个转换触点。L 线圈消耗约 71 mA；选择负载前请核实特定继电器上印刷的触点额定值。
+pinouts:
+  - id: ic
+    title: 功能端子排列

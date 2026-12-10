@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 宏发 HF115F/005-1ZS3 — 5 V 16 A SPDT 继电器
+summary: 宏发 5 V DC PCB 功率继电器，一个转换触点、62 Ω 线圈，阻性负载额定 16 A / 250 VAC。1ZS3 版本采用八端子 5 mm 引脚布局。
+pinouts:
+  - id: ic
+    title: 功能端子（PCB 焊盘位置见数据手册仰视图）

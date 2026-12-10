@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PCF8591 — 8 位 4 通道 ADC 与 1 通道 DAC 模块
+summary: >-
+  NXP 单芯片低功耗 8 位 CMOS 数据采集器件，具有 4 路模拟输入、1 路模拟输出（DAC）和 I2C 总线接口，
+  常以含板载热敏电阻、光敏电阻和电位器的入门扩展板形式销售。

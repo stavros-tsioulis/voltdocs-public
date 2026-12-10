@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX232 — 双路 RS-232 线路驱动器 / 接收器 IC
+summary: >-
+  Texas Instruments / Maxim Integrated 标志性的双路 RS-232 驱动器和接收器 IC，内置电容式电荷泵，可由单 5V DC 电源产生 +10V/-10V 电源轨。

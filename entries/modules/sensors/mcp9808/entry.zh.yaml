@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MCP9808 — 高精度数字温度传感器（±0.25°C 精度）
+summary: >-
+  Microchip 高精度 16 位数字温度传感器，在 -40°C 至 +125°C 范围内典型精度为 ±0.25°C，
+  支持用户可选分辨率（默认 0.0625°C）、报警输出以及 I2C 输出（0x18）。

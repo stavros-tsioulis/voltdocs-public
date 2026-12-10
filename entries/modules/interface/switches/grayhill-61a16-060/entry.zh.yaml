@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Grayhill 61A16-060 绝对光学编码器
+summary: 16 位光学旋转编码器，具有四位绝对代码输出、5 V DC 电源和电缆端接。
+pinouts:
+  - id: ic
+    title: 七位电缆接口

@@ -1,0 +1,18 @@
+{
+  "pins": {
+    "1": { "description": "门 1 输入 A。" },
+    "2": { "description": "门 1 输入 B。" },
+    "3": { "description": "门 1 NAND 输出。" },
+    "4": { "description": "门 2 输入 A。" },
+    "5": { "description": "门 2 输入 B。" },
+    "6": { "description": "门 2 NAND 输出。" },
+    "7": { "description": "接地参考（0 V）。" },
+    "8": { "description": "门 3 NAND 输出。" },
+    "9": { "description": "门 3 输入 A。" },
+    "10": { "description": "门 3 输入 B。" },
+    "11": { "description": "门 4 NAND 输出。" },
+    "12": { "description": "门 4 输入 A。" },
+    "13": { "description": "门 4 输入 B。" },
+    "14": { "description": "逻辑 IC 的正电源。" }
+  }
+}

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: KY-006 — 无源压电蜂鸣器模块
+summary: Joy-IT SensorKit KY-006 无源压电模块：用方波信号产生音调，通常在 1.5–2.5 kHz 声音范围内。
+pinouts:
+  - id: ic
+    title: Joy-IT KY-006 三针排针

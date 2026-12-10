@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 鳄鱼夹测试引线
+summary: 带弹簧夹钳的临时测试引线，用于在台架工作中连接裸露导体。
+assets:
+  - id: reference
+    title: 制造商连接器参考

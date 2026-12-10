@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LIS3DH — 超低功耗 3 轴 MEMS 加速度计
+summary: >-
+  STMicroelectronics 超低功耗 3 轴线性加速度计，具备可选量程（±2g/±4g/±8g/±16g）、
+  I2C/SPI 接口、16 位输出，以及用于运动与敲击检测的硬件中断发生器。

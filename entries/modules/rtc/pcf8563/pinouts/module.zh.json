@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "32.768 kHz 晶振振荡器输入" },
+    "2": { "description": "32.768 kHz 晶振振荡器输出" },
+    "3": { "description": "低电平有效开漏中断输出引脚" },
+    "4": { "description": "接地参考（0V）" },
+    "5": { "description": "I2C 串行数据线" },
+    "6": { "description": "I2C 串行时钟输入" },
+    "7": { "description": "可编程方波时钟输出（开漏）" },
+    "8": { "description": "供电电源输入（+1.8V 至 +5.5V DC）" }
+  }
+}

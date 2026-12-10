@@ -1,0 +1,17 @@
+{
+  "pins": {
+    "1": { "description": "大电流导体输入（与 AC/DC 负载串联）" },
+    "2": { "description": "大电流导体输入（与引脚 1 内部相连）" },
+    "3": { "description": "大电流导体输出（通往负载）" },
+    "4": { "description": "大电流导体输出（与引脚 3 内部相连）" },
+    "5": { "description": "接地参考。" },
+    "6": { "description": "外接滤波电容端。" },
+    "7": {
+      "description": "模拟电压输出，与流过导体的电流成正比。",
+      "notes": [
+        { "severity": "danger", "text": "5 V 供电时输出可能超过 3.3 V ADC 的额定输入。" }
+      ]
+    },
+    "8": { "description": "电源输入（4.5 V 至 5.5 V DC，标称 5.0 V）。" }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": { "description": "接地连接（0 V）" },
+    "2": { "description": "发送数据输出（UART 串行输出到 MCU RXD）" },
+    "3": { "description": "接收数据输入（来自 MCU TXD 的 UART 串行输入，耐 5V）" },
+    "4": { "description": "3.3V 稳压器旁路（5V 模式时经 100nF 电容接地；3.3V 模式时接 VCC）" },
+    "5": { "description": "USB D+ 差分数据线" },
+    "6": { "description": "USB D- 差分数据线" },
+    "7": { "description": "12 MHz 晶体振荡器输入" },
+    "8": { "description": "12 MHz 晶体振荡器输出" },
+    "9": { "description": "清除发送（CTS）调制解调器控制输入（低电平有效）" },
+    "10": { "description": "数据装置就绪（DSR）调制解调器控制输入（低电平有效）" },
+    "11": { "description": "振铃指示（RI）调制解调器控制输入（低电平有效）" },
+    "12": { "description": "数据载波检测（DCD）调制解调器控制输入（低电平有效）" },
+    "13": { "description": "数据终端就绪（DTR）调制解调器控制输出（低电平有效，用于 MCU 自动复位）" },
+    "14": { "description": "请求发送（RTS）调制解调器控制输出（低电平有效）" },
+    "15": { "description": "辅助控制引脚（正常 UART 模式时接低电平）" },
+    "16": { "description": "电源输入（3.3V 或 5.0V DC）" }
+  }
+}

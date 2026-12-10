@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IR2110 — 高压 500V 2A 高边与低边栅极驱动芯片
+summary: >-
+  Infineon / International Rectifier 业界标准的 500V 高压高速 2A 拉/灌半桥栅极驱动芯片，具有独立的高边与低边参考输出通道、独立逻辑地以及关断功能。

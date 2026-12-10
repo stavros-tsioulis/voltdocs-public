@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BAT54S — 30 V 肖特基二极管对
+summary: >-
+  SOT-23 封装中两个串联肖特基二极管，引脚 3 为其结点；
+  在规定条件下反向额定 30 V，输出电流额定 200 mA。

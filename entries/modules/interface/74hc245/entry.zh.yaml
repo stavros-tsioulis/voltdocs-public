@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC245 — 八路三态同相双向总线收发器
+summary: >-
+  采用高速硅栅 CMOS 工艺制造的八路三态同相双向总线收发器，具有 8 个通道、
+  方向控制引脚（DIR）和低电平有效输出使能引脚（/OE），用于数据总线间的异步 8 位双向通信。

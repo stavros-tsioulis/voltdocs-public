@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM741 — 单通用运算放大器
+summary: >-
+  德州仪器经典单内部补偿运算放大器 IC，具有短路保护、高电压范围
+  和失调调零能力。

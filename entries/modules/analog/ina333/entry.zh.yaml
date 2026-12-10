@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: INA333 — 微功耗（50µA）精密轨到轨输出仪表放大器
+summary: >-
+  Texas Instruments 超低功耗（50µA）精密仪表放大器，可在 1.8V 至 5.5V 单电源下工作，
+  具有轨到轨输出摆幅、25µV 最大失调、100dB 共模抑制比，并可通过单个电阻编程增益（1 至 1000），
+  适用于电池供电的医疗与可穿戴生物信号测量。

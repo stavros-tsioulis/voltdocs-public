@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SPT08 / PT08-Z185R — 外驱式压电蜂鸣器
+summary: SPL SPT08 系列 24 mm 压电蜂鸣器，带两根引线。PT08-Z185R 版本为外驱式，电容约 14 nF，需要交替音调信号才能发声。
+pinouts:
+  - id: ic
+    title: 压电引线功能

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 4 mm RC 香蕉插头连接器对
+summary: 用于可拆卸 RC 电机和电调接线的公母单芯香蕉插头触点对。
+assets:
+  - id: reference-1
+    title: Castle Creations 4 mm 香蕉插头连接器套装

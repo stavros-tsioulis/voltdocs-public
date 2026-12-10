@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: KCD1-101 两端翘板开关
+summary: 微型保持型 SPST ON–OFF 翘板开关，带两个无极性电气端子；请选择确切制造商零件以确定面板尺寸和额定值。
+pinouts:
+  - id: ic
+    title: 电气触点

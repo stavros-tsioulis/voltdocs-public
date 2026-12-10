@@ -1,0 +1,31 @@
+{
+  "pins": {
+    "1": {
+      "description": "模拟电压输出（0.4 V 至 2.0 V，可选）。"
+    },
+    "2": {
+      "description": "保持悬空。"
+    },
+    "3": {
+      "description": "地参考。"
+    },
+    "4": {
+      "description": "电源输入（+4.5 V 至 +5.5 V DC）。"
+    },
+    "5": {
+      "description": "UART 接收线（3.3V TTL 逻辑输入）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "使用 TTL 电平，切勿使用 RS-232 电压。"
+        }
+      ]
+    },
+    "6": {
+      "description": "UART 发送线（3.3V TTL 逻辑输出）。"
+    },
+    "7": {
+      "description": "保持悬空。"
+    }
+  }
+}

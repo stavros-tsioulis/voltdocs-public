@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ESP-12E — 2.4GHz Wi-Fi IoT 模块（ESP8266EX，4MB Flash）
+summary: >-
+  AI-Thinker / Espressif 2.4GHz 802.11 b/g/n Wi-Fi IoT 模块，集成 80MHz/160MHz 的
+  ESP8266EX 32 位 Tensilica L106 MCU、4MB SPI Flash 和 PCB 天线，采用 22 引脚半孔 SMD 外形。

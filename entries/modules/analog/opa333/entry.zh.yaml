@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: OPA333 — 1.8V 零漂移微功耗 CMOS 运算放大器
+summary: >-
+  德州仪器 OPA333 精密微功耗 CMOS 运算放大器，采用自校准零漂移技术
+  （最大失调 10µV、漂移 0.05µV/°C），静态电流 17µA，
+  支持 1.8V 至 5.5V 供电并具备轨到轨输入输出。

@@ -1,0 +1,6 @@
+{
+  "pins": {
+    "1": { "description": "香蕉插头的金属触点" },
+    "2": { "description": "配合插座；插入时与 PLUG 相连" }
+  }
+}

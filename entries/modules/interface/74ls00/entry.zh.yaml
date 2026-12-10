@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74LS00 — 四路 2 输入 NAND 门（低功耗肖特基 TTL）
+summary: >-
+  经典低功耗肖特基 TTL（LS-TTL）双极型 IC，包含四个独立的 2 输入 NAND 逻辑门，广泛用于早期计算机、8 位复古系统和传统数字电子设备。

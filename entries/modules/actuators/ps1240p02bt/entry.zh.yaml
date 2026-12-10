@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PS1240P02BT — 12.2 mm 无源压电蜂鸣器
+summary: TDK 两端外驱式压电蜂鸣器，额定测试频率 4 kHz，规定驱动条件下 10 cm 处最低声压 70 dB(A)。
+pinouts:
+  - id: ic
+    title: 两个压电端子

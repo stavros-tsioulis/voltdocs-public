@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "供电输入（+3.3 V 至 +5.0 V DC）。" },
+    "2": { "description": "接地参考（0 V）。" },
+    "3": { "description": "I2C 串行时钟线。" },
+    "4": { "description": "I2C 串行数据线。" },
+    "5": { "description": "低电平有效的唤醒引脚（启用 I2C 时必须接至 GND）。" },
+    "6": { "description": "低电平有效的中断输出引脚。" },
+    "7": { "description": "低电平有效的硬件复位引脚。" },
+    "8": { "description": "I2C 地址选择引脚（低 = 0x5A，高 = 0x5B）。" }
+  }
+}

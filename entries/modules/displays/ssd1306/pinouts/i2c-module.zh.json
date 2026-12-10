@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "地参考。"
+    },
+    "2": {
+      "description": "电源输入（+3.3 V 至 +5.0 V DC）。"
+    },
+    "3": {
+      "description": "I2C 串行时钟输入。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "模块电源可承受 5 V 并不保证信号引脚耐 5 V；请核对该板的具体电平转换。"
+        }
+      ]
+    },
+    "4": {
+      "description": "I2C 串行数据线。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "模块电源可承受 5 V 并不保证信号引脚耐 5 V；请核对该板的具体电平转换。"
+        }
+      ]
+    }
+  }
+}

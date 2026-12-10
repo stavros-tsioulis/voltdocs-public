@@ -1,0 +1,7 @@
+{
+  "pins": {
+    "1": { "description": "稳压后的电压输出端。" },
+    "2": { "description": "接地端。" },
+    "3": { "description": "电压输入端。" }
+  }
+}

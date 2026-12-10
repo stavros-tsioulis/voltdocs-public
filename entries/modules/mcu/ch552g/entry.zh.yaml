@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CH552G — 增强型 8 位 8051 微控制器，原生 USB 2.0 全速
+summary: >-
+  WCH 8 位 E8051 微控制器，16 引脚 SOP，16 KB 程序存储器、USB 2.0 全/低速设备控制器、
+  ADC 输入、触摸感应和两个 UART。

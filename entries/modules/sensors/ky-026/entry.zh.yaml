@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: KY-026 — 红外火焰探测传感器模块
+summary: >-
+  Keyes KY-026 红外火焰探测模块，采用对火焰红外波段（760nm 至 1100nm）敏感的高速
+  NPN 光电晶体管，并提供模拟电压和数字阈值双路输出。

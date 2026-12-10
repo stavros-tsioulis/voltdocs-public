@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TIP122 — 100V 5A NPN 功率达林顿晶体管（TO-220）
+summary: >-
+  STMicroelectronics / onsemi 100V 5A 高增益（hFE >= 1000）NPN 达林顿功率晶体管，
+  TO-220 封装，广泛用于从 MCU 引脚驱动 24V/48V CNC 步进电机、电磁铁和重感性负载。

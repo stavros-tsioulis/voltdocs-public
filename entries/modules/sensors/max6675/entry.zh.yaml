@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX6675 — 冷端补偿 K 型热电偶转换器
+summary: >-
+  Maxim Integrated 12 位冷端补偿 K 型热电偶转换器 IC，测量 0°C 至 +1024°C 的温度，
+  分辨率 0.25°C，具有只读 SPI 输出。

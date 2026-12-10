@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM3671MF-3.3 — 600mA 2MHz 降压 DC-DC 转换器（3.3V）
+summary: >-
+  德州仪器 LM3671MF-3.3 超紧凑 600mA 同步降压转换器，采用 SOT-23-5 封装，2MHz 工作，
+  具有自动 PFM/PWM 模式切换和 16µA 静态电流，针对单节锂离子电池电源优化。

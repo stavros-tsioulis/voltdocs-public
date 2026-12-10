@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TPS7A4700 — 36V 1A 超低噪声（4.17µVrms）RF LDO 稳压器
+summary: >-
+  德州仪器 1A 低噪声 LDO，推荐输入范围 3V–35V，可通过 ANY-OUT 无需电阻在
+  1.4V 至 20.5V 之间以 100mV 步进编程。

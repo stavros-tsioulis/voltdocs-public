@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: KSP2222A — 40V 600mA 大电流 NPN BJT（现代 TO-92 版 2N2222A）
+summary: >-
+  onsemi / Fairchild 现代商用目录 TO-92 封装版本，等效于经典 2N2222A
+  高速大电流 NPN 开关晶体管（40V、600mA、300MHz）。

@@ -3,3 +3,7 @@ schemaVersion: 1
 name: VoltDocs Public Library
 # Directory (relative to this file) that entries are discovered under.
 entriesDir: entries
+# Languages entries may be translated into. The first is the default: an
+# entry's plain files (`entry.yaml`, `index.md`) are written in it, and each
+# other language adds `<name>.<locale>.<ext>` siblings. See SPEC.md, "Translations".
+locales: [en, el, zh]

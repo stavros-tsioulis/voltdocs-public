@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Littelfuse MEGA、MIDI 和 MAXI 汽车保险丝
+summary: 三个独立 Littelfuse 汽车保险丝系列对比：螺栓固定 MEGA 和 MIDI，以及插入式 MAXI 片式保险丝。每个系列有自己的电流范围和保险丝座。
+pinouts:
+  - id: ic
+    title: 两端概念视图

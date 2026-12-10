@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ESD9B3.3ST5G — 3.3 V 双向 ESD 保护器
+summary: >-
+  onsemi 单线双向 ESD 二极管，SOD-923 封装，
+  最大耐压 3.3 V，2 A（8/20 µs）时最大钳位 11.5 V。

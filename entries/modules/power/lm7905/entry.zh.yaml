@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM7905 — 固定 -5.0V 1.5A 负线性电压稳压器
+summary: >-
+  STMicroelectronics / Texas Instruments 三端固定 -5.0V 负线性电压稳压器，
+  可从最高 -25V DC 负输入提供超过 1.5A 输出电流，常与 LM7805 配对构成 ±5V 分裂电源。

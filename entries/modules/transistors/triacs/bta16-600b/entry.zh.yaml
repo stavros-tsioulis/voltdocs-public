@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BTA16-600B — 16 A 600 V 标准双向晶闸管
+summary: STMicroelectronics 16 A、600 V 标准双向晶闸管，采用绝缘 TO-220AB 封装，用于受控交流负载。
+assets:
+  - id: datasheet
+    title: STMicroelectronics BTA16 数据手册

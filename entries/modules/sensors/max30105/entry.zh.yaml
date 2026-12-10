@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX30105 — 高灵敏度光学颗粒与粉尘传感器
+summary: >-
+  Maxim Integrated 高灵敏度光学传感器模块，集成红光（660nm）、红外（880nm）和绿光（537nm）
+  LED 以及低噪声 18 位 ADC，可用于颗粒计数、烟雾检测和脉搏血氧测量。

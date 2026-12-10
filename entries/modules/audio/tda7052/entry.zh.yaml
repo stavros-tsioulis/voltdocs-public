@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TDA7052 — 1W 单声道 BTL 音频功率放大器
+summary: >-
+  NXP Semiconductors（Philips）1W 单声道桥接负载（BTL）音频功率放大器 IC，
+  可在 3V 至 18V DC 下工作，无需输出耦合电容。

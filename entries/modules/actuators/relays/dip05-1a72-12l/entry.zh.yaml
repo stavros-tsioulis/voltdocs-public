@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Standex DIP05-1A72-12L — 5 V 干簧继电器
+summary: Standex 低剖面 DIP 干簧继电器，5 V、500 Ω 线圈和一个常开触点；开关限制为 10 W、200 V 和 0.5 A。
+pinouts:
+  - id: ic
+    title: 引脚图 12，俯视图

@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "输出端子 A（电机引线 1）。"
+    },
+    "2": {
+      "description": "电源输入（+2.5V 至 +12V）。"
+    },
+    "3": {
+      "description": "输出端子 B（电机引线 2）。"
+    },
+    "4": {
+      "description": "地参考（0V）。"
+    },
+    "5": {
+      "description": "未连接。"
+    },
+    "6": {
+      "description": "控制逻辑输入 B。"
+    },
+    "7": {
+      "description": "控制逻辑输入 A。"
+    },
+    "8": {
+      "description": "未连接。"
+    }
+  }
+}

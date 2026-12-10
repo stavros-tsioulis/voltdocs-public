@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TPS63020 — 4A 开关高效率升降压转换器
+summary: >-
+  德州仪器单电感升降压转换器，典型 4A 开关电流限制，在合适条件下输出能力最高 3A。

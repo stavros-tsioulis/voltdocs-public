@@ -1,0 +1,17 @@
+{
+  "pins": {
+    "1": { "description": "数字核心电源（+3.3V DC）" },
+    "2": { "description": "接地参考（0V）" },
+    "3": { "description": "低电平有效的 SPI 片选输入" },
+    "4": { "description": "SPI 串行时钟输入" },
+    "5": { "description": "SPI 串行数据输入（MOSI）" },
+    "6": { "description": "SPI 串行数据输出（MISO）" },
+    "7": { "description": "低电平有效中断输出（电压跌落 / 过流）" },
+    "8": { "description": "A 相电压检测输入" },
+    "9": { "description": "B 相电压检测输入" },
+    "10": { "description": "C 相电压检测输入" },
+    "11": { "description": "A 相电流互感器差分输入" },
+    "12": { "description": "B 相电流互感器差分输入" },
+    "13": { "description": "C 相电流互感器差分输入" }
+  }
+}

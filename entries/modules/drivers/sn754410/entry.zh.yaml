@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SN754410 — 四路半 H 电机驱动器（每通道 1A）
+summary: >-
+  Texas Instruments 四路大电流半 H 驱动芯片，可在最高 36V 电压下每通道提供最高 1A 连续输出电流（2A 峰值），与经典 L293D 引脚兼容，并集成用于感性负载的输出钳位二极管。

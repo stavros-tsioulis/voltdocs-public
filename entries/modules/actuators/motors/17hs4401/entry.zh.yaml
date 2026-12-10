@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MotionKing 17HS4401 — NEMA 17 步进电机
+summary: 四线 1.8° NEMA 17 双极步进电机；MotionKing 17HS4401 额定每相 1.7 A，最小保持转矩 40 N·cm，机身长 40 mm。
+pinouts:
+  - id: ic
+    title: 逻辑双极相位连接

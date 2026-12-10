@@ -1,0 +1,6 @@
+{
+  "pins": {
+    "anode": { "description": "正极侧 LED 引线；通过限流电阻连接到驱动源。" },
+    "cathode": { "description": "负极侧 LED 引线，由封装图纸中的阴极标记识别。" }
+  }
+}

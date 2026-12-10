@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MIC5219-3.3 — 500mA 峰值超低噪声固定 3.3V LDO 稳压器
+summary: >-
+  Microchip / Micrel 500mA 峰值超低噪声（260nV/√Hz）固定 3.3V 低压差线性稳压器，
+  具有使能控制和反接电池保护，采用紧凑 SOT-23-5 封装，适用于 RF、传感器和电池供电的 Arduino 扩展板。

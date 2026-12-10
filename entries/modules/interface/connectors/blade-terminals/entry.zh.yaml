@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 快速断开片式端子（2.8/4.8/6.3 mm）
+summary: 按标称配合插片宽度标识的推入式插片和插座端子系列；导线和插片厚度也必须匹配。
+assets:
+  - id: reference
+    title: 制造商应用参考

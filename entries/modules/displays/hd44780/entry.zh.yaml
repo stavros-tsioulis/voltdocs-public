@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HD44780 — 点阵液晶显示控制器/驱动器
+summary: >-
+  业界标准的日立字符 LCD 控制器芯片，通过 4 位/8 位并行接口或 I2C 扩展背板
+  驱动单色 16x2 与 20x4 点阵显示屏。

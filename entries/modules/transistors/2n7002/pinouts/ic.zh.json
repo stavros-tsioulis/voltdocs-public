@@ -1,0 +1,13 @@
+{
+  "pins": {
+    "1": {
+      "description": "栅极"
+    },
+    "2": {
+      "description": "源极"
+    },
+    "3": {
+      "description": "漏极"
+    }
+  }
+}

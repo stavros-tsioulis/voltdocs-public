@@ -1,0 +1,25 @@
+{
+  "pins": {
+    "1": {
+      "description": "电源输入（+3.3 V 至 +5.0 V DC）。"
+    },
+    "2": {
+      "description": "地参考（0 V）。"
+    },
+    "3": {
+      "description": "SPI 主机输入从机输出（MISO）。"
+    },
+    "4": {
+      "description": "SPI 主机输出从机输入（MOSI）。"
+    },
+    "5": {
+      "description": "低电平有效 SPI 片选。"
+    },
+    "6": {
+      "description": "SPI 串行时钟。"
+    },
+    "7": {
+      "description": "低电平有效故障或数据就绪中断引脚。"
+    }
+  }
+}

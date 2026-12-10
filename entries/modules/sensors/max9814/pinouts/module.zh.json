@@ -1,0 +1,19 @@
+{
+  "pins": {
+    "A/R": {
+      "description": "起音/释放比选择。"
+    },
+    "GAIN": {
+      "description": "增益选择。"
+    },
+    "OUT": {
+      "description": "音频输出，偏置约 1.25 V。"
+    },
+    "GND": {
+      "description": "地参考。"
+    },
+    "VDD": {
+      "description": "正电源输入。"
+    }
+  }
+}

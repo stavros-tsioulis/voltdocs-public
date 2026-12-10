@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TCS3200 — 可编程颜色光-频率转换器
+summary: >-
+  AMS/TAOS 可编程颜色光-频率转换器，集成 8x8 滤波光电二极管阵列（红、绿、蓝、全色）
+  与方波频率输出，输出频率与光照强度成正比。

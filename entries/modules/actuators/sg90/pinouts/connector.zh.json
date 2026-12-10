@@ -1,0 +1,13 @@
+{
+  "pins": {
+    "1": {
+      "description": "地参考。"
+    },
+    "2": {
+      "description": "电源（+4.8 V 至 +6.0 V DC）。"
+    },
+    "3": {
+      "description": "50 Hz 位置控制输入。"
+    }
+  }
+}

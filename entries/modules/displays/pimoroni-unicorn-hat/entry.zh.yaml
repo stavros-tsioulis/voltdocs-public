@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Pimoroni Unicorn HAT — 8x8 RGB LED 点阵扩展板
+summary: >-
+  Pimoroni Unicorn HAT 是面向 Raspberry Pi 的 8x8 RGB LED 点阵扩展板，
+  在 65x56 mm HAT 尺寸内集成 64 颗 WS2812B（NeoPixel）RGB LED，通过 GPIO 18 的 PWM/DMA 驱动。

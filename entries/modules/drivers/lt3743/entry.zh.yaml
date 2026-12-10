@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LT3743 — 大电流同步降压 LED 驱动控制器（最高 20A）
+summary: >-
+  Analog Devices 同步降压 LED 控制器，6–36 V 输入，外部功率 MOSFET，快速三态电流控制。
+  数据手册展示 20 A LED 应用。

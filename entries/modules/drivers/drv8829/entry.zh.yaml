@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DRV8829 — 5A 大电流单通道有刷直流电机驱动器
+summary: >-
+  德州仪器单路 H 桥电机驱动器，采用带 PowerPAD 的 28 引脚 HTSSOP 封装，
+  工作电压 8.2–45 V，在 PCB 散热设计充分时额定峰值 5 A、RMS 3.5 A。
+  包含 PWM 电流调节和五位电流缩放器。

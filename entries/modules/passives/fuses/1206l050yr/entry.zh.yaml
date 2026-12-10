@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Littelfuse 1206L050YR — 0.5 A 可复位 PPTC
+summary: Littelfuse 1206 表面贴装可复位 PTC 保护器，保持电流 0.50 A，跳闸电流 1.00 A，最大工作电压 6 V DC。YR 表示卷带包装。
+pinouts:
+  - id: ic
+    title: 两个无极性焊接端子

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: XC6206P332MR — 200mA 低压差 3.3V 正电压稳压器
+summary: >-
+  Torex 高精度、低功耗 3.3V 200mA 低压差（LDO）正 CMOS 稳压器，采用紧凑 SOT-23
+  封装（标记 662K），广泛用作微控制器转接板、ESP 模块和电池供电 IoT 设备上的 3.3V 电源轨。

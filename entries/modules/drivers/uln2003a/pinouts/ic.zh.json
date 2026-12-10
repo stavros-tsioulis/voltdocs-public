@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": { "description": "通道 1 输入控制引脚" },
+    "2": { "description": "通道 2 输入控制引脚" },
+    "3": { "description": "通道 3 输入控制引脚" },
+    "4": { "description": "通道 4 输入控制引脚" },
+    "5": { "description": "通道 5 输入控制引脚" },
+    "6": { "description": "通道 6 输入控制引脚" },
+    "7": { "description": "通道 7 输入控制引脚" },
+    "8": { "description": "公共地参考（0 V）" },
+    "9": { "description": "共阴极钳位二极管连接端（连接到 +VLOAD）" },
+    "10": { "description": "开集电极输出通道 7" },
+    "11": { "description": "开集电极输出通道 6" },
+    "12": { "description": "开集电极输出通道 5" },
+    "13": { "description": "开集电极输出通道 4" },
+    "14": { "description": "开集电极输出通道 3" },
+    "15": { "description": "开集电极输出通道 2" },
+    "16": { "description": "开集电极输出通道 1" }
+  }
+}

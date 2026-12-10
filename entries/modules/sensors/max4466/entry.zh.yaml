@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX4466 — 可调增益驻极体麦克风放大器
+summary: >-
+  Maxim Integrated 低噪声驻极体电容麦克风放大器 IC，具有高电源抑制比（112 dB PSRR）、
+  单端模拟输出，以及板载 25x-125x 微调电位器增益调节。

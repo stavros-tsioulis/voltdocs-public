@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: KY-024 — 线性霍尔效应磁场传感器模块
+summary: >-
+  Keyes KY-024 线性磁场检测模块，结合 49E 线性霍尔元件与 LM393 比较器，
+  提供模拟电压和数字阈值双输出。

@@ -1,0 +1,17 @@
+{
+  "pins": {
+    "VMOT": { "description": "电机电源输入。" },
+    "PGND": { "description": "地参考。" },
+    "5V": { "description": "逻辑电源输入；当 5V 使能跳线安装时作为稳压输出。" },
+    "OUT1": { "description": "电机 A 输出 1。" },
+    "OUT2": { "description": "电机 A 输出 2。" },
+    "OUT3": { "description": "电机 B 输出 1。" },
+    "OUT4": { "description": "电机 B 输出 2。" },
+    "ENA": { "description": "电机 A 使能 / PWM 输入。" },
+    "IN1": { "description": "电机 A 方向输入 1。" },
+    "IN2": { "description": "电机 A 方向输入 2。" },
+    "IN3": { "description": "电机 B 方向输入 1。" },
+    "IN4": { "description": "电机 B 方向输入 2。" },
+    "ENB": { "description": "电机 B 使能 / PWM 输入。" }
+  }
+}

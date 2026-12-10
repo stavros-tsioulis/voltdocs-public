@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ESP32-S3-WROOM-1 — 带向量指令的 Wi-Fi + 蓝牙 5（LE）MCU 模块
+summary: >-
+  Espressif Systems 强大的双核 32 位 Xtensa LX7 Wi-Fi + 蓝牙 5（LE）MCU 模块，
+  运行频率 240MHz，具有 AI 向量指令、USB 2.0 OTG、4MB 至 16MB Flash 和可选 PSRAM。

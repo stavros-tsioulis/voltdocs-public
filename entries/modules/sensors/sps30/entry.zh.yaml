@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SPS30 — 光学颗粒物传感器（PM1.0、PM2.5、PM4、PM10）
+summary: >-
+  Sensirion 高精度光学 PM 传感器，可测量 PM1.0、PM2.5、PM4 和 PM10 的质量与数量浓度，
+  采用抗污染技术和自动风扇清洁，寿命超过 10 年。

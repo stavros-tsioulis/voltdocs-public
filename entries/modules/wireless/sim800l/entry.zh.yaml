@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SIM800L — 四频 GSM / GPRS 蜂窝模块
+summary: >-
+  SIMCom 四频 GSM/GPRS 模块，工作在 850/900/1800/1900 MHz，可在紧凑的 IoT 蜂窝应用中
+  收发语音、SMS 短信和 GPRS 数据包。

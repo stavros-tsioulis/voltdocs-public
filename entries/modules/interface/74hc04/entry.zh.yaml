@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC04 — 六路反相器
+summary: >-
+  高速 CMOS IC，包含六个独立反相缓冲门（NOT 门），
+  用于逻辑反相、信号缓冲和晶体振荡器电路。

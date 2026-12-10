@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DS3218 — 数字高扭矩舵机
+summary: DSServo 4.8–6.8 V 数字位置舵机，6.8 V 下堵转扭矩 21.5 kg·cm；提供 180° 和 270° 行程变体。
+pinouts:
+  - id: ic
+    title: 舵机线缆连接

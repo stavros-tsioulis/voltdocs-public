@@ -1,0 +1,10 @@
+{
+  "pins": {
+    "1": { "description": "模块电源输入（+3.6V 至 +6.0V DC）" },
+    "2": { "description": "接地参考（0V）" },
+    "3": { "description": "UART 发送输出（3.3V 逻辑电平）" },
+    "4": { "description": "UART 接收输入" },
+    "5": { "description": "高电平有效的手指检测触摸输出" },
+    "6": { "description": "3.3V 稳压输出（最大 20 mA）" }
+  }
+}

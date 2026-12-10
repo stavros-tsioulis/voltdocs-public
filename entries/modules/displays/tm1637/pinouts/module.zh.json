@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "1": {
+      "description": "串行时钟输入。"
+    },
+    "2": {
+      "description": "双向串行数据。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "在许多 5 V 模块上 DIO 被上拉到 VCC；若主机不耐 5 V，请使用电平转换。"
+        }
+      ]
+    },
+    "3": {
+      "description": "电源电压（+3.3 V 至 +5.5 V DC）。"
+    },
+    "4": {
+      "description": "地参考。"
+    }
+  }
+}

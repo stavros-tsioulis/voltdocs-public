@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1N4744A — 15 V、1000 mW 齐纳二极管
+summary: >-
+  15 V 标称轴向齐纳二极管，17 mA 测试电流下 14.25–15.75 V，
+  规定热条件下 1000 mW。

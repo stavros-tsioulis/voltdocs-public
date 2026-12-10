@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: FQP27P06 — -60V -27A P 沟道 QFET 功率 MOSFET（TO-220）
+summary: >-
+  onsemi / Fairchild 的 -60V -27A P 沟道 QFET 功率 MOSFET，采用 TO-220 封装，具有
+  70mΩ 的 RDS(on) 和 120W 功耗，广泛用于 12V/24V 高边负载开关和分立 H 桥电机逆变器。

@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "1": { "description": "直流电机 1 正极输出端子" },
+    "2": { "description": "直流电机 1 负极输出端子" },
+    "3": { "description": "直流电机 2 正极输出端子" },
+    "4": { "description": "直流电机 2 负极输出端子" },
+    "5": { "description": "ADS1015 12 位 ADC 输入通道 1（0V 至 5V）" },
+    "6": { "description": "ADS1015 12 位 ADC 输入通道 2（0V 至 5V）" },
+    "7": { "description": "ADS1015 12 位 ADC 输入通道 3（0V 至 5V）" },
+    "8": { "description": "ADS1015 12 位 ADC 输入通道 4（0V 至 5V）" },
+    "9": { "description": "5V 缓冲输出 1（500mA 灌电流）" },
+    "10": { "description": "5V 缓冲输出 2（500mA 灌电流）" },
+    "11": { "description": "5V 缓冲输出 3（500mA 灌电流）" },
+    "12": { "description": "5V 缓冲输出 4（500mA 灌电流）" },
+    "13": { "description": "5V 耐压数字输入 1" },
+    "14": { "description": "5V 耐压数字输入 2" },
+    "15": { "description": "5V 耐压数字输入 3" },
+    "16": { "description": "5V 耐压数字输入 4" },
+    "17": { "description": "+5V 电源轨输出" },
+    "18": { "description": "地参考（0V）" }
+  }
+}

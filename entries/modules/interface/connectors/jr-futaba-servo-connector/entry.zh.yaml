@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: JR/Futaba 三导体 RC 舵机连接器
+summary: 三位 2.54 mm RC 舵机连接，地线和信号在两端，舵机电源在中间；请按舵机核实极性和电压。
+pinouts:
+  - id: ic
+    title: 功能顺序，编号仅作示意

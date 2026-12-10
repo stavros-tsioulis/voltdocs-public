@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4049UB — 六路反相缓冲器与逻辑电平下移器
+summary: >-
+  CMOS 4000 系列 IC，包含六个独立反相缓冲门，可进行高到低的逻辑电平下移（输入可达 18V，与 VDD 无关），并可驱动最多两个标准 TTL 负载。

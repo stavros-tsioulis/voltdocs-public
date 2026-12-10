@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 78M05 — 500mA 固定 5.0V 正压线性稳压器
+summary: >-
+  采用 TO-220 / DPAK 封装的业界标准三端正压固定 +5.0V 线性稳压器，可提供高达 500mA 电流，填补了 100mA 的 78L05 与 1.5A 的 LM7805 之间的空缺。

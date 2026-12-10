@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 2N4403 — -40V -600mA 通用 PNP BJT（TO-92）
+summary: >-
+  onsemi / Fairchild -40V -600mA 通用 PNP 双极结型晶体管，TO-92 封装，
+  提供 2N3906 三倍的集电极电流，用于高边继电器、灯和电机开关。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HDC1080 — 低功耗高精度数字湿度与温度传感器
+summary: >-
+  Texas Instruments 低功耗 14 位数字湿度与温度传感器，具有 ±2% RH 湿度精度、±0.2°C 温度精度、
+  内部加热器和 I2C 输出（0x40）。

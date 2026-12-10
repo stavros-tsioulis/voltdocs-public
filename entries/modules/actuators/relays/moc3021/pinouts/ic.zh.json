@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "1": {
+      "description": "输入 LED 阳极"
+    },
+    "2": {
+      "description": "输入 LED 阴极"
+    },
+    "3": {
+      "description": "无内部连接"
+    },
+    "4": {
+      "description": "双向晶闸管驱动器主端子"
+    },
+    "5": {
+      "description": "不要连接；双向晶闸管衬底"
+    },
+    "6": {
+      "description": "双向晶闸管驱动器主端子"
+    }
+  }
+}

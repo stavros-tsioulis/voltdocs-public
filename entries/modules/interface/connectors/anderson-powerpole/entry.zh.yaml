@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Anderson Powerpole PP15/30/45
+summary: 模块化单极电源连接器系列，使用通用 PP15/45 外壳，触点和导线选择决定组装额定值。
+assets:
+  - id: reference-1
+    title: Anderson Power PP15/45 数据手册

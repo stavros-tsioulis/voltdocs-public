@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PIC12F683 — 8 引脚 8 位 CMOS Flash 微控制器（nanoWatt）
+summary: >-
+  Microchip 8 引脚 8 位 CMOS Flash RISC 微控制器，2K 字（3.5KB）Flash、128B RAM、
+  256B EEPROM、4 通道 10 位 ADC、CCP（PWM）和内部 8MHz RC 振荡器，DIP-8 封装。

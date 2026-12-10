@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 2SC1815 — NPN 通用双极结型晶体管
+summary: >-
+  Toshiba 标志性通用 NPN 硅 BJT，TO-92 封装，额定 VCEO 50V、集电极电流 150mA，
+  著名于音频前置放大器、振荡器和信号开关。

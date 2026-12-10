@@ -1,0 +1,46 @@
+{
+  "pins": {
+    "1": {
+      "description": "运放通道 1 输出"
+    },
+    "2": {
+      "description": "运放通道 1 反相输入"
+    },
+    "3": {
+      "description": "运放通道 1 同相输入"
+    },
+    "4": {
+      "description": "正电源（+3.0V 至 +32V DC）"
+    },
+    "5": {
+      "description": "运放通道 2 同相输入"
+    },
+    "6": {
+      "description": "运放通道 2 反相输入"
+    },
+    "7": {
+      "description": "运放通道 2 输出"
+    },
+    "8": {
+      "description": "运放通道 3 输出"
+    },
+    "9": {
+      "description": "运放通道 3 反相输入"
+    },
+    "10": {
+      "description": "运放通道 3 同相输入"
+    },
+    "11": {
+      "description": "地参考（0V）或负电源（-VCC）"
+    },
+    "12": {
+      "description": "运放通道 4 同相输入"
+    },
+    "13": {
+      "description": "运放通道 4 反相输入"
+    },
+    "14": {
+      "description": "运放通道 4 输出"
+    }
+  }
+}

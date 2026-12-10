@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SCT-013-030 — 非侵入式分芯交流电流互感器（0–30A）
+summary: >-
+  YHDC 非侵入式分芯电流互感器钳，可在不剥开带电线路的情况下测量 0 至 30A 交流有效值
+  电流，并通过内部负载电阻输出 0 至 1V 交流有效值电压。

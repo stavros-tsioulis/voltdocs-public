@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 100nF（0.1µF）陶瓷电容 — '104' 独石 / MLCC
+summary: >-
+  通用的 100nF（0.1µF，标记 '104'）50V 多层陶瓷电容（MLCC），是电子领域库存
+  量最大的无源元件，用于高频数字 IC 电源去耦与噪声滤波。

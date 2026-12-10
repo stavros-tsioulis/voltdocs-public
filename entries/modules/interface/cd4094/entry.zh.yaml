@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4094B — 8 级移位存储总线寄存器（三态输出）
+summary: >-
+  CMOS 8 级串入/并出移位寄存器，带内部存储锁存器、三态输出缓冲器和双路串行级联输出（QS 与 Q'S），可在 3V 至 18V 下工作，适用于高压显示屏驱动和总线扩展。

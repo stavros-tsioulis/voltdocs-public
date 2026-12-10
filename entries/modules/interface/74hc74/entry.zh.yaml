@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC74 — 双 D 型正边沿触发触发器
+summary: >-
+  高速 CMOS 双 D 型触发器 IC，每个触发器具有独立的数据（D）、时钟（CLK）、置位（PRE）和复位（CLR）输入，广泛用于锁存、分频和脉冲边沿检测。

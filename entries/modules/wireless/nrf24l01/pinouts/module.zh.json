@@ -1,0 +1,22 @@
+{
+  "label": "nRF24L01+",
+  "pins": {
+    "1": { "description": "接地参考。" },
+    "2": {
+      "description": "模块电源输入。",
+      "notes": ["不要将此引脚连接到 5 V。控制输入耐 5 V，但电源不耐 5 V。"]
+    },
+    "3": {
+      "description": "芯片使能。高电平根据 CONFIG 寄存器激活接收或发送操作。",
+      "level": "3.3 V 逻辑；耐 5 V"
+    },
+    "4": { "description": "低电平有效的 SPI 片选。", "level": "3.3 V 逻辑；耐 5 V" },
+    "5": { "description": "SPI 串行时钟输入，最高 10 MHz。", "level": "3.3 V 逻辑；耐 5 V" },
+    "6": { "description": "来自主机的 SPI 数据输入。", "level": "3.3 V 逻辑；耐 5 V" },
+    "7": { "description": "发往主机的 SPI 数据输出。", "level": "3.3 V 逻辑" },
+    "8": {
+      "description": "低电平有效中断输出，用于接收数据就绪、发送完成和达到最大重发次数事件。",
+      "level": "3.3 V 逻辑"
+    }
+  }
+}

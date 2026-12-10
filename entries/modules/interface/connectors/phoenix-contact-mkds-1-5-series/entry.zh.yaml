@@ -1,0 +1,9 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Phoenix Contact MKDS 1,5 PCB 接线端子
+summary: 固定螺钉夹 PCB 接线端子系列，间距 5.0 或 5.08 mm；MKDS 不是可插拔 PT 连接器。
+assets:
+  - id: reference-1
+    title: Phoenix Contact MKDS 1,5/5 数据手册
+  - id: reference-2
+    title: Phoenix Contact PT 1,5/2-5,0-H 产品页面

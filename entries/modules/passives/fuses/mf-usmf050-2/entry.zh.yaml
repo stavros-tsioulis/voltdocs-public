@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Bourns MF-USMF050-2 可复位 PTC
+summary: Bourns MF-USMF050-2 1210 表面贴装聚合物 PTC 保护器，保持电流 0.5 A，跳闸电流 1.0 A，最大电压 13.2 V。
+pinouts:
+  - id: ic
+    title: 无极性表面贴装端子

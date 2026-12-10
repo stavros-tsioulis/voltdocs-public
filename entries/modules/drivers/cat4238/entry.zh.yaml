@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CAT4238 — 高压升压 LED 驱动器（38V 输出）
+summary: >-
+  ON Semiconductor 1.0MHz CMOS 升压 LED 驱动器 IC，可产生最高 38V 输出，
+  从单节 2.8V-5.5V 锂离子电池驱动最多 10 个串联白光 LED。

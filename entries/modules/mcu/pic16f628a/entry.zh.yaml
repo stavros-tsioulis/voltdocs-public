@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PIC16F628A — 带硬件 USART 的 18 引脚 8 位闪存微控制器（DIP-18）
+summary: >-
+  Microchip 18 引脚 8 位闪存 RISC 微控制器，具有 2K 字（3.5KB）闪存、224B RAM、128B EEPROM、
+  可寻址硬件 USART、双模拟比较器和内部 4MHz 振荡器，是 PIC16F84A 的现代化替代。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ESP8266 — Wi-Fi 微控制器模块（ESP-01 / ESP-12E / NodeMCU）
+summary: >-
+  Espressif Systems 低成本 Wi-Fi 微型模块，集成 32 位 Tensilica Xtensa L106 MCU 内核、
+  完整 TCP/IP 协议栈和 802.11 b/g/n Wi-Fi 射频。

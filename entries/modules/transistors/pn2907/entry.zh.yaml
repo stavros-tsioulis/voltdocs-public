@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PN2907A — 通用 PNP 双极晶体管（塑料 TO-92，2N2907A）
+summary: >-
+  onsemi / Fairchild 塑料 TO-92 封装的 -60V -600mA 通用高速 PNP 开关双极晶体管，
+  是 2N2907A 金属壳的免焊接面包板等效型号，也是 PN2222A 的互补器件。

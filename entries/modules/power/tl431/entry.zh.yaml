@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TL431 — 可调精密并联稳压器
+summary: >-
+  德州仪器 / STMicroelectronics 行业标准三端可调并联稳压器 IC，具有热稳定性，
+  可使用两个外部电阻将输出从 Vref（2.495 V）编程到 36 V。

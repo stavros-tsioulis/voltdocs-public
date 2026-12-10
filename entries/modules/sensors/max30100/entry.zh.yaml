@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX30100 — 脉搏血氧仪与心率传感器 IC
+summary: >-
+  Maxim Integrated 脉搏血氧与心率监测传感器，集成红光（660nm）与红外（880nm）LED、
+  光电探测器、低噪声模拟处理、16 位 ADC，并提供 I2C 输出（0x57）。

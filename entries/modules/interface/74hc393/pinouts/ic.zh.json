@@ -1,0 +1,46 @@
+{
+  "pins": {
+    "1": {
+      "description": "计数器 1 时钟输入；下降沿计数。"
+    },
+    "2": {
+      "description": "计数器 1 高电平有效异步清零。"
+    },
+    "3": {
+      "description": "计数器 1 输出 QA（最低有效位）。"
+    },
+    "4": {
+      "description": "计数器 1 输出 QB。"
+    },
+    "5": {
+      "description": "计数器 1 输出 QC。"
+    },
+    "6": {
+      "description": "计数器 1 输出 QD（最高有效位）。"
+    },
+    "7": {
+      "description": "接地参考。"
+    },
+    "8": {
+      "description": "计数器 2 输出 QD（最高有效位）。"
+    },
+    "9": {
+      "description": "计数器 2 输出 QC。"
+    },
+    "10": {
+      "description": "计数器 2 输出 QB。"
+    },
+    "11": {
+      "description": "计数器 2 输出 QA（最低有效位）。"
+    },
+    "12": {
+      "description": "计数器 2 高电平有效异步清零。"
+    },
+    "13": {
+      "description": "计数器 2 时钟输入；下降沿计数。"
+    },
+    "14": {
+      "description": "正电源（+2.0V 至 +6.0V DC）。"
+    }
+  }
+}

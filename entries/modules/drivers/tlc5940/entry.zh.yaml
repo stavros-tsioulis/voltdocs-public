@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TLC5940 — 带点校正与 12 位 PWM 的 16 通道 LED 驱动器
+summary: >-
+  Texas Instruments 的 16 通道恒流 LED 驱动 IC，每通道提供 12 位（4096 级）灰度 PWM 控制、
+  6 位（64 级）点校正，串行接口速率最高 30 MHz，输出电流可调至 120 mA。

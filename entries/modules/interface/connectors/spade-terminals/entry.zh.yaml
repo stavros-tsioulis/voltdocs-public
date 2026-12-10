@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 绝缘铲形/叉形端子
+summary: 压接式导线端子，带有开口叉形舌片，用于兼容的螺钉或螺柱连接。
+assets:
+  - id: reference
+    title: 制造商应用参考

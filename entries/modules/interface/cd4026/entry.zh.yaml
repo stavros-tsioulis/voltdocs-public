@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4026 — 带 7 段译码显示输出的十进制计数器
+summary: >-
+  高压 CMOS 十进制计数器 IC，集成 7 段译码输出，
+  无需外部 BCD 译码器即可直接驱动共阴极 LED 显示器。

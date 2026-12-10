@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TIP120 — NPN 功率达林顿晶体管
+summary: >-
+  STMicroelectronics / ON Semiconductor 高增益（hFE >= 1000）60V、5A NPN 达林顿功率晶体管，
+  TO-220 封装，用于直接从 MCU 逻辑引脚驱动继电器、电磁铁和直流电机。

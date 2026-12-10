@@ -1,0 +1,52 @@
+{
+  "pins": {
+    "1": {
+      "description": "OTA 1 的偏置电流输入 IABC；该电流控制跨导。"
+    },
+    "2": {
+      "description": "OTA 1 的线性化二极管偏置输入；按规定使用以降低输入失真。"
+    },
+    "3": {
+      "description": "OTA 1 的同相差分输入。"
+    },
+    "4": {
+      "description": "OTA 1 的反相差分输入。"
+    },
+    "5": {
+      "description": "OTA 1 的高阻无缓冲电流输出；请提供合适的负载或缓冲。"
+    },
+    "6": {
+      "description": "负电源轨；单电源电路时接地。"
+    },
+    "7": {
+      "description": "OTA 1 片内缓冲器的输入。"
+    },
+    "8": {
+      "description": "OTA 1 片内缓冲器的输出。"
+    },
+    "9": {
+      "description": "OTA 2 片内缓冲器的输出。"
+    },
+    "10": {
+      "description": "OTA 2 片内缓冲器的输入。"
+    },
+    "11": {
+      "description": "两个跨导放大器共用的正电源轨。"
+    },
+    "12": {
+      "description": "OTA 2 的高阻无缓冲电流输出；请提供合适的负载或缓冲。"
+    },
+    "13": {
+      "description": "OTA 2 的反相差分输入。"
+    },
+    "14": {
+      "description": "OTA 2 的同相差分输入。"
+    },
+    "15": {
+      "description": "OTA 2 的线性化二极管偏置输入；按规定使用以降低输入失真。"
+    },
+    "16": {
+      "description": "OTA 2 的偏置电流输入 IABC；该电流控制跨导。"
+    }
+  }
+}

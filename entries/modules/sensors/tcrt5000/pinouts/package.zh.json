@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "C": {
+      "description": "光电晶体管集电极。"
+    },
+    "E": {
+      "description": "光电晶体管发射极。"
+    },
+    "A": {
+      "description": "红外 LED 阳极；需要限流。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "切勿在无限流电阻的情况下驱动 LED。"
+        }
+      ]
+    },
+    "K": {
+      "description": "红外 LED 阴极。"
+    }
+  }
+}

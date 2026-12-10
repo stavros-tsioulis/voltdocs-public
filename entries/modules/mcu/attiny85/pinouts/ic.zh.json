@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "复位引脚（低电平有效）/ ADC3 / PCINT5 / GPIO PB5"
+    },
+    "2": {
+      "description": "ADC 通道 3 / PCINT3 / XTAL1 / GPIO PB3"
+    },
+    "3": {
+      "description": "ADC 通道 2 / PCINT4 / XTAL2 / PWM / GPIO PB4"
+    },
+    "4": {
+      "description": "地参考（0 V）"
+    },
+    "5": {
+      "description": "复用功能：SPI MOSI / I²C SDA / AREF / PWM0 / GPIO PB0"
+    },
+    "6": {
+      "description": "复用功能：SPI MISO / DO / PWM1 / GPIO PB1"
+    },
+    "7": {
+      "description": "复用功能：SPI SCK / I²C SCL / ADC1 / PCINT2 / GPIO PB2"
+    },
+    "8": {
+      "description": "电源电压（+2.7V 至 +5.5V DC）"
+    }
+  }
+}

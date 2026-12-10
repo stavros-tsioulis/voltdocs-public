@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CSE7766 — 带 UART 的单相电能计量 IC
+summary: >-
+  China Silergy / CSE 单相电能计量 IC，具有 4,800 波特率的光耦 UART 接口，
+  在 Sonoff S31 和 POW R2 智能插座中输出原始 RMS 电压、RMS 电流、有功功率
+  和电能遥测帧。

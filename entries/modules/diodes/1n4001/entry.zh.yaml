@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1N4001 — 50V 1A 通用整流二极管
+summary: >-
+  ON Semiconductor / Vishay 标准 1.0A 硅整流二极管，轴向 DO-41 封装，
+  额定 50V 峰值重复反向电压和 30A 浪涌电流。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SHT40 — 第四代数字相对湿度与温度传感器
+summary: >-
+  Sensirion 第四代超低功耗数字相对湿度与温度传感器，具有 ±1.8% RH 湿度精度、±0.2°C 温度精度、
+  大功率加热器和 I2C 输出（0x44）。

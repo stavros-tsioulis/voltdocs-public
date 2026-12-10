@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ATmega32U4 — 带 USB 2.0 的 8 位 AVR 微控制器
+summary: >-
+  Microchip（Atmel）8 位 AVR RISC 微控制器，具有全速 USB 2.0 控制器、32KB Flash、
+  2.5KB SRAM、1KB EEPROM 和 12 通道 ADC，驱动 Arduino Leonardo、Pro Micro 和自定义机械键盘。

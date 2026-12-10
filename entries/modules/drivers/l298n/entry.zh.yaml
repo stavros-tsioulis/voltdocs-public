@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: L298N — 双全桥电机驱动芯片 / 模块
+summary: >-
+  STMicroelectronics 高压、大电流双全桥驱动芯片/模块，可驱动两个直流电机或一个双极步进电机，每通道最高 46V/2A。

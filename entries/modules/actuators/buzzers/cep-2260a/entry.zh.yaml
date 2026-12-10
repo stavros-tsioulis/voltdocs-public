@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CEP-2260A — 12 V 面板安装压电指示器
+summary: Same Sky 自振荡压电警报指示器，带红/黑引线，额定 12 V DC，30 cm 处最低声压 93 dB。
+pinouts:
+  - id: ic
+    title: 红色和黑色引线

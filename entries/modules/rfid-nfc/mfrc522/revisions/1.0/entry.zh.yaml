@@ -1,0 +1,6 @@
+# Chinese translation of revision 1.0. Translated independently of the
+# current revision: a revision without its own translation stays in English.
+title: MFRC522 — 13.56 MHz 非接触式读卡器 IC（v1.0）
+summary: >-
+  原始 MFRC52201HN1 硅片修订版。已被 v2.0（MFRC52202HN1）取代，
+  后者增加了稳定性并改进了定时器。

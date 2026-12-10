@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PA1010D — 集成贴片天线的迷你 GPS / GNSS 模块
+summary: >-
+  GlobalTop / Adafruit 99 通道 MTK3333 GNSS 接收模块，集成陶瓷贴片天线，可同时跟踪
+  GPS/GLONASS，并通过 I2C（0x10）或 UART 输出 NMEA-0183 数据。

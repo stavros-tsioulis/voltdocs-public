@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MC33886 — 5.0A H 桥电机驱动 IC
+summary: >-
+  NXP / Freescale 5.0A 连续单片 H 桥电机驱动 IC（5.0V 至 28V 工作，瞬态最高 40V），
+  具有开漏故障状态、两个禁用控制、欠压锁定和热保护。

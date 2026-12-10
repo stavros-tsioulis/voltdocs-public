@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MG92B — 数字金属齿轮微型舵机
+summary: TowerPro 5.0–6.6 V 数字金属齿轮微型位置舵机，6 V 下堵转扭矩 3.5 kg·cm，速度 0.08 s/60°。
+pinouts:
+  - id: ic
+    title: 舵机线缆连接

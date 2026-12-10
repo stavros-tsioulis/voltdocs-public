@@ -1,0 +1,34 @@
+{
+  "pins": {
+    "H1": {
+      "description": "逻辑电源（+3.0 V 至 +5.5 V）。"
+    },
+    "H2": {
+      "description": "地参考。"
+    },
+    "H3": {
+      "description": "I²C 时钟。"
+    },
+    "H4": {
+      "description": "开漏 I²C 数据。"
+    },
+    "H5": {
+      "description": "电流分流负端连接。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "无电气隔离；切勿用于市电。"
+        }
+      ]
+    },
+    "H6": {
+      "description": "电流分流正端连接。"
+    },
+    "T1": {
+      "description": "到 VIN− 的重复螺钉端子连接。"
+    },
+    "T2": {
+      "description": "到 VIN+ 的重复螺钉端子连接。"
+    }
+  }
+}

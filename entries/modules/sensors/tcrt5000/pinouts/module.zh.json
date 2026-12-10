@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "VCC": {
+      "description": "电源电压输入（+3.3 V 至 +5.0 V DC）。"
+    },
+    "GND": {
+      "description": "地参考（0 V）。"
+    },
+    "DO": {
+      "description": "数字阈值输出，由 LM393 比较器驱动。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "可能被上拉到 5 V。"
+        }
+      ]
+    },
+    "AO": {
+      "description": "与反射红外光强度成比例的模拟电压输出。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "可能接近 5 V；请保护 3.3 V ADC。"
+        }
+      ]
+    }
+  }
+}

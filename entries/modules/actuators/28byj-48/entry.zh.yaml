@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 28BYJ-48 — 5V 单极步进电机（含 ULN2003 驱动板）
+summary: >-
+  极为常见的 5V DC 四相单极减速步进电机，通常与 ULN2003 达林顿晶体管阵列驱动扩展板搭配，
+  由微控制器驱动实现精确位置控制。

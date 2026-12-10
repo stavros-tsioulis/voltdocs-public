@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CDSOD323-T05C — 5 V 双向 TVS
+summary: >-
+  Bourns 单线 SOD-323 双向 TVS，工作峰值电压 5 V，最小击穿 6 V，
+  8/20 µs 脉冲峰值额定 350 W。

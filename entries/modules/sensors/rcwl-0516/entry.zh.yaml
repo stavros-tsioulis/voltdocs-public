@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: RCWL-0516 — 微波多普勒雷达移动传感器
+summary: >-
+  通用多普勒雷达微波移动传感器模块，工作频率 3.18 GHz，可穿透墙壁、玻璃和塑料障碍，
+  具有 360 度检测角。

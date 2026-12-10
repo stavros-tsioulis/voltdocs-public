@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NCL30100 — 固定关断时间 LED 驱动控制器
+summary: >-
+  onsemi 六引脚峰值电流 LED 驱动控制器，用于外部 N 沟道 MOSFET。使用外部定时电容和电流检测网络；
+  IC 电源工作范围为 6.35 V 至 18 V。

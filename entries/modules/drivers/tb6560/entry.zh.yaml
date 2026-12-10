@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TB6560 — 3.5A 双极步进电机驱动器
+summary: >-
+  Toshiba TB6560AHQ 双极步进驱动芯片，采用 HZIP-25 封装，电机电源 4.5–34 V，逻辑电源 4.5–5.5 V，每相峰值输出电流最高 3.5 A。裸芯片具有逻辑输入；隔离与否取决于转接板。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Schurter FIN 0031.1351 — 5 × 20 mm 面板保险丝座
+summary: Schurter FIN 0031.1351 前面板保险丝座，用于 5 × 20 mm 管式保险丝，额定 10 A、250 V AC，焊接端子，前后 IP67 密封。
+pinouts:
+  - id: ic
+    title: 保险丝座焊接端子

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 2N4401 — 40V 600mA 通用 NPN BJT（TO-92）
+summary: >-
+  onsemi / Fairchild 40V 600mA 通用 NPN 双极结型晶体管，TO-92 封装，
+  提供 2N3904 三倍的集电极电流，用于驱动继电器、蜂鸣器和直流电机。

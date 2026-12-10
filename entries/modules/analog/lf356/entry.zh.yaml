@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LF356 — 单片 JFET 输入精密高速运算放大器
+summary: >-
+  Texas Instruments / National Semiconductor 标志性 BI-FET 单片 JFET 输入运算放大器，
+  具有快速建立（1.5µs 至 0.01%）、5MHz 带宽、12V/µs 压摆率和 30pA 输入偏置电流，
+  在复古合成器和音频滤波器电路中享有盛名。

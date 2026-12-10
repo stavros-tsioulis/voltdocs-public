@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM339 — 四路差分电压比较器
+summary: >-
+  Texas Instruments 四路差分比较器 IC，内含四个独立电压比较器，
+  可采用 2V–36V 单电源或双电源工作，输出为开集电极。

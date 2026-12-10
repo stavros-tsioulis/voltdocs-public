@@ -1,0 +1,19 @@
+{
+  "pins": {
+    "1": {
+      "description": "电源电压（+3.3 V 至 +5.0 V DC）。"
+    },
+    "2": {
+      "description": "地参考。"
+    },
+    "3": {
+      "description": "I2C 串行时钟输入。"
+    },
+    "4": {
+      "description": "I2C 串行数据线。"
+    },
+    "5": {
+      "description": "数据就绪输出。"
+    }
+  }
+}

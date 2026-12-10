@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DB-25 — PC 并口连接器
+summary: 25 触点 D-sub 连接器，显示传统 PC 并口 SPP/ECP 分配；EPP 和 CNC 转接板可能以不同方式使用触点。
+pinouts:
+  - id: ic
+    title: 传统 PC 并口信号

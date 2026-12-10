@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AT24C32 — 32-Kbit（4KB）I2C 串行 EEPROM
+summary: >-
+  Microchip/Atmel 32-Kbit（4K x 8）I2C 串行 EEPROM IC，工作 1.7V 至 5.5V，
+  通常集成在 DS3231 RTC 扩展模块上用于持久记录。

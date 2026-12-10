@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": { "description": "触摸屏 X+ 驱动 / 检测端子" },
+    "2": { "description": "触摸屏 Y+ 驱动 / 检测端子" },
+    "3": { "description": "触摸屏 X- 驱动 / 检测端子" },
+    "4": { "description": "触摸屏 Y- 驱动 / 检测端子" },
+    "5": { "description": "接地参考（0V）" },
+    "6": { "description": "辅助电池电压监测输入" },
+    "7": { "description": "辅助模拟输入通道" },
+    "8": { "description": "电源输入（+2.7V 至 +5.5V DC）" },
+    "9": { "description": "电源输入（+2.7V 至 +5.5V DC）" },
+    "10": { "description": "内部 2.5V 电压基准输出 / 外部基准输入" },
+    "11": { "description": "低电平有效的触摸中断输出（触摸时输出低电平）" },
+    "12": { "description": "SPI 串行数据输出" },
+    "13": { "description": "ADC 忙状态输出线" },
+    "14": { "description": "SPI 串行数据输入" },
+    "15": { "description": "低电平有效的 SPI 片选输入" },
+    "16": { "description": "SPI 时钟输入（最高 2.5 MHz）" }
+  }
+}

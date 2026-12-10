@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: OP07 — 超低失调电压精密运算放大器
+summary: >-
+  Texas Instruments / Analog Devices 工业标准超低失调电压双极型运算放大器，
+  最大输入失调电压 75µV、最大漂移 1.3µV/°C、高开环增益（400V/mV），并支持外部失调调零，
+  适用于高精度传感器与仪表应用。

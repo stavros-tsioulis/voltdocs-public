@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM2931AZ-5.0 — 汽车级 100mA 5.0V 低压差（LDO）稳压器
+summary: >-
+  德州仪器 / onsemi 汽车级低压差（LDO）线性稳压器，提供最高 100mA 的 +5.0V DC 输出，
+  具有 60V 负载突降保护、-18V 反接电池耐受和镜像引脚插入免疫。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Vishay IHLP2020BZER100M01 — 10 µH 电感
+summary: Vishay Dale 屏蔽 2020 功率电感：10 µH ±20%，典型热额定电流 2.3 A，20% 电感下降时典型饱和电流 4.0 A，最大 DCR 199 mΩ。
+pinouts:
+  - id: ic
+    title: 单绕组端子

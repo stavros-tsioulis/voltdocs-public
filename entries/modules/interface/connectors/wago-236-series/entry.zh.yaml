@@ -1,0 +1,9 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: WAGO 236 系列 PCB 接线端子
+summary: CAGE CLAMP PCB 接线端子系列，包括 236-102 等 5.0/5.08 mm 多极型号。
+assets:
+  - id: reference-1
+    title: WAGO 236-102 产品页面
+  - id: reference-2
+    title: WAGO 236-110 产品页面

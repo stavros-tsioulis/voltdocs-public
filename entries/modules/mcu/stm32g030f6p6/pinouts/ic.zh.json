@@ -1,0 +1,64 @@
+{
+  "pins": {
+    "1": {
+      "description": "PB7 和 PB8 的共享封装引线；选择兼容功能，切勿让绑定端口相互驱动。"
+    },
+    "2": {
+      "description": "PB9 和 PC14/OSC32_IN 的共享封装引线；PC14 可用作 32 kHz 振荡器输入。"
+    },
+    "3": {
+      "description": "PC15/OSC32_OUT GPIO 或 32 kHz 振荡器输出；驱动能力有限。"
+    },
+    "4": {
+      "description": "组合数字和模拟 2.0–3.6 V 电源；在封装附近旁路。"
+    },
+    "5": {
+      "description": "组合数字和模拟接地回流。"
+    },
+    "6": {
+      "description": "低电平有效复位输入，带内部弱上拉。"
+    },
+    "7": {
+      "description": "GPIO 或 ADC_IN0；还支持 SPI2_SCK 和 USART2_CTS。"
+    },
+    "8": {
+      "description": "GPIO 或 ADC_IN1；还支持 SPI1_SCK 和 USART2_RTS。"
+    },
+    "9": {
+      "description": "GPIO 或 ADC_IN2；还支持 USART2_TX 和 SPI1_MOSI。"
+    },
+    "10": {
+      "description": "GPIO 或 ADC_IN3；还支持 USART2_RX 和 SPI2_MISO。"
+    },
+    "11": {
+      "description": "GPIO 或 ADC_IN4；还支持 SPI1_NSS 和 TIM14_CH1。"
+    },
+    "12": {
+      "description": "GPIO 或 ADC_IN5；还支持 SPI1_SCK。"
+    },
+    "13": {
+      "description": "GPIO 或 ADC_IN6；还支持 SPI1_MISO、TIM3_CH1 和 TIM16_CH1。"
+    },
+    "14": {
+      "description": "GPIO 或 ADC_IN7；还支持 SPI1_MOSI、TIM3_CH2 和 TIM1_CH1N。"
+    },
+    "15": {
+      "description": "PB0、PB1、PB2 和 PA8 的共享封装引线；功能包括 ADC_IN8–10 和 TIM1_CH1。"
+    },
+    "16": {
+      "description": "PA11 封装引线；PA9 可由 SYSCFG 重映射到这里。支持 TIM1_CH4 和 USART1_CTS。"
+    },
+    "17": {
+      "description": "PA12 封装引线；PA10 可由 SYSCFG 重映射到这里。支持 USART1_RTS 和 TIM1_ETR。"
+    },
+    "18": {
+      "description": "复位时的串行线调试数据 SWDIO；也是 GPIO 或 ADC_IN17。"
+    },
+    "19": {
+      "description": "PA14-BOOT0 和 PA15 的共享引线；复位时 SWCLK 位于 PA14。"
+    },
+    "20": {
+      "description": "PB3、PB4、PB5 和 PB6 的共享封装引线；选择一个兼容的备用功能。"
+    }
+  }
+}

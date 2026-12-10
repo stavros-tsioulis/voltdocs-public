@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: XL6001 — 24V 输入、2A 开关升压 LED 驱动器
+summary: >-
+  XLSEMI 400kHz 升压 LED 恒流驱动器，SOP-8 封装，3.6V–24V 输入，
+  典型 2A 开关电流限制，220mV 反馈基准。

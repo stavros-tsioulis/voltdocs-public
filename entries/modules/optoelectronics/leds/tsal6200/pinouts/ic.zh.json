@@ -1,0 +1,6 @@
+{
+  "pins": {
+    "anode": { "description": "红外二极管的正极侧端子；通过限流电路连接。" },
+    "cathode": { "description": "红外二极管的负极侧端子；引线方向遵循 Vishay 封装图纸。" }
+  }
+}

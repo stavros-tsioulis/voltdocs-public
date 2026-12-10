@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HCT00 — 带 TTL 兼容输入的四路 2 输入 NAND 门
+summary: >-
+  高速 CMOS IC，包含四个独立的 2 输入 NAND 逻辑门，具有 TTL 兼容输入切换阈值
+  （VIH >= 2.0V，VIL <= 0.8V），是 3.3V/5V TTL 逻辑接入 5V CMOS 系统的标准接口器件。

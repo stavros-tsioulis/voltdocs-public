@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC244 — 八路同相缓冲器 / 线驱动器（三态输出）
+summary: >-
+  行业标准高速硅栅 CMOS 八路同相缓冲器 / 线驱动器 IC，具有双低电平有效输出使能，
+  用于总线缓冲、存储器地址/数据线驱动和双向总线隔离。

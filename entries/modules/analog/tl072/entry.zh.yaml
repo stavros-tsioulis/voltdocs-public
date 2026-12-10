@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TL072 — 双通道低噪声 JFET 输入运算放大器
+summary: >-
+  德州仪器高速 JFET 输入双通道运算放大器，具有低噪声、低输入偏置电流、
+  13V/µs 快速转换速率和 3MHz 带宽，广泛用于音频前置放大器、有源滤波器和吉他效果器踏板。

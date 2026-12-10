@@ -1,0 +1,7 @@
+{
+  "pins": {
+    "1": { "description": "稳压 $+5.0\\text{ V}$ DC 输出（需要至少 $100\\ \\mu\\text{F}$ 电解或 $22\\ \\mu\\text{F}$ 钽电容）" },
+    "2": { "description": "公共系统地参考（$0\\text{ V}$）" },
+    "3": { "description": "汽车直流输入（$+6.0\\text{ V}$ 至 $+26.0\\text{ V}$，可承受 $+60\\text{V}$ 负载突降）" }
+  }
+}

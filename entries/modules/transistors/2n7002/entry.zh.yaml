@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 2N7002 — 小信号 N 沟道增强型 MOSFET（SOT-23）
+summary: >-
+  ON Semiconductor / Microchip 通用表面贴装（SOT-23）N 沟道 FET，额定 VDS 60V、
+  连续漏极电流 115mA，栅极阈值电压低至 1.0V 至 2.5V，用于 SMD 逻辑电平转换和低功耗开关。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1N4733A — 5.1 V、1000 mW 齐纳二极管
+summary: >-
+  5.1 V 标称轴向齐纳二极管，49 mA 测试电流下 4.845–5.355 V，
+  规定热条件下 1000 mW。

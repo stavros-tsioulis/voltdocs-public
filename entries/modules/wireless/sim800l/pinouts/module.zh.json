@@ -1,0 +1,26 @@
+{
+  "pins": {
+    "NET": { "description": "螺旋天线的无源射频馈电端。" },
+    "VCC": {
+      "description": "电源输入（+3.4 V 至 +4.4 V DC，标称 4.0 V）。",
+      "notes": [
+        { "severity": "danger", "text": "电源必须能承受约 2 A 的发射突发电流；5 V 会损坏模块。" }
+      ]
+    },
+    "RST": { "description": "低电平有效的复位输入。" },
+    "RXD": {
+      "description": "2.8 V UART 接收输入。",
+      "notes": [
+        { "severity": "danger", "text": "2.8 V UART 输入；切勿直接用 5 V 逻辑驱动。" }
+      ]
+    },
+    "TXD": { "description": "2.8 V UART 发送输出。" },
+    "GND": { "description": "接地参考。" },
+    "RING": { "description": "低电平有效的振铃指示输出。" },
+    "DTR": { "description": "睡眠模式控制输入（高电平使能睡眠）。" },
+    "MIC+": { "description": "驻极体麦克风差分输入正端。" },
+    "MIC−": { "description": "驻极体麦克风差分输入负端。" },
+    "SPK+": { "description": "8 Ω 扬声器差分输出正端。" },
+    "SPK−": { "description": "8 Ω 扬声器差分输出负端。" }
+  }
+}

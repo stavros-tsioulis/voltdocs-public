@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "供电输入（+3.3V 至 +5.0V DC）" },
+    "2": { "description": "接地参考（0V）" },
+    "3": { "description": "I2C 串行时钟 / SPI 时钟输入" },
+    "4": { "description": "I2C 串行数据 / SPI 数据输入" },
+    "5": { "description": "SPI 数据输出（SPI 模式下）" },
+    "6": { "description": "片选（高=I2C 模式，低=SPI 模式）" },
+    "7": { "description": "I2C 地址选择（高=0x53，低=0x52）" },
+    "8": { "description": "低电平有效的中断输出（数据就绪）" }
+  }
+}

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TQ2-5V — 有极性 DPDT 信号继电器
+summary: Panasonic 单稳态 5 V 有极性 DPDT 信号继电器，28.1 mA 线圈电流，两个转换触点额定 30 VDC 阻性负载下 1 A。
+pinouts:
+  - id: ic
+    title: 仰视端子排列

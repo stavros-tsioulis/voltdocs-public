@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TLC555 — LinCMOS™ 低功耗精密定时器
+summary: >-
+  Texas Instruments 的 555 定时器 LinCMOS 低功耗版本，具有超低电源电流（5V 时 170µA）、
+  高输入阻抗（10^12 Ω）和最高 2.1MHz 的工作频率。

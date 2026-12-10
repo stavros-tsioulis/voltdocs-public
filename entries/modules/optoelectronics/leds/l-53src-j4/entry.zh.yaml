@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Kingbright L-53SRC-J4 — 5 mm 超高亮红色 LED
+summary: 水透明 5 mm 红色指示 LED，20° 视角。20 mA 时典型正向电压 2.1 V，发光强度 5000 mcd。
+pinouts:
+  - id: ic
+    title: 阳极和阴极

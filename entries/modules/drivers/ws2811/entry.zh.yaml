@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: WS2811 — 三通道可寻址 LED 驱动器
+summary: >-
+  Worldsemi 八引脚单线 RGB LED 驱动器，具有三个约 16.5 mA 恒流灌电流输出
+  和级联 24 位数据流。

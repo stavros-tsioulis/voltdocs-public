@@ -1,0 +1,9 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Hirose DF11（2.0 mm）
+summary: 2.0 mm 双排压接连接器系列，具有线对板、线对线和板对板变体。
+assets:
+  - id: reference-1
+    title: Hirose DF11 系列目录
+  - id: reference-2
+    title: Hirose DF11 系列概览

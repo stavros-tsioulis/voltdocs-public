@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TIP127 — -100V -5A PNP 功率达林顿晶体管（TO-220）
+summary: >-
+  STMicroelectronics / onsemi -100V -5A 高增益（hFE >= 1000）PNP 达林顿功率晶体管，
+  TO-220 封装，作为 TIP120/TIP122 的高边互补搭档用于完整 H 桥电机驱动器。

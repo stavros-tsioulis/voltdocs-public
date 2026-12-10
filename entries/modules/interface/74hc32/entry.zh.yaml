@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC32 — 四路 2 输入 OR 门
+summary: >-
+  高速 CMOS IC，包含四个独立的 2 输入 OR 逻辑门和标准推挽输出，
+  工作电压为 2V 至 6V DC。

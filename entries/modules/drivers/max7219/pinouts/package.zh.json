@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": { "description": "串行数据输入" },
+    "2": { "description": "位阴极电流灌入端（位 0）" },
+    "3": { "description": "位阴极电流灌入端（位 4）" },
+    "4": { "description": "地；两个引脚都必须连接" },
+    "5": { "description": "位阴极电流灌入端（位 6）" },
+    "6": { "description": "位阴极电流灌入端（位 2）" },
+    "7": { "description": "位阴极电流灌入端（位 3）" },
+    "8": { "description": "位阴极电流灌入端（位 7）" },
+    "9": { "description": "地；两个引脚都必须连接" },
+    "10": { "description": "位阴极电流灌入端（位 5）" },
+    "11": { "description": "位阴极电流灌入端（位 1）" },
+    "12": { "description": "低电平有效片选及锁存输入" },
+    "13": { "description": "串行时钟" },
+    "14": { "description": "段电流源（段 A）" },
+    "15": { "description": "段电流源（段 F）" },
+    "16": { "description": "段电流源（段 B）" },
+    "17": { "description": "段电流源（段 G）" },
+    "18": { "description": "段电流编程电阻端子" },
+    "19": { "description": "+4.0 V 至 +5.5 V 电源" },
+    "20": { "description": "段电流源（段 C）" },
+    "21": { "description": "段电流源（段 E）" },
+    "22": { "description": "段电流源（小数点 DP）" },
+    "23": { "description": "段电流源（段 D）" },
+    "24": { "description": "用于菊链的推挽串行数据输出" }
+  }
+}

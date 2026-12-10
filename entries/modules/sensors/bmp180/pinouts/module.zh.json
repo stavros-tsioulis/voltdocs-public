@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "1": {
+      "description": "稳压板电源输入（+3.3 V 至 +5.0 V）。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "可承受 5 V 的稳压器并不意味着 I²C 上拉耐 5 V；请核对该板。"
+        }
+      ]
+    },
+    "2": {
+      "description": "地参考。"
+    },
+    "3": {
+      "description": "3.3 V I²C 时钟。"
+    },
+    "4": {
+      "description": "3.3 V 开漏 I²C 数据。"
+    }
+  }
+}

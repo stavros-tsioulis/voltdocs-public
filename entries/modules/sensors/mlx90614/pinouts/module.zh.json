@@ -1,0 +1,16 @@
+{
+  "pins": {
+    "VIN": {
+      "description": "模块稳压电源输入。"
+    },
+    "GND": {
+      "description": "地参考。"
+    },
+    "SCL": {
+      "description": "SMBus 时钟。"
+    },
+    "SDA": {
+      "description": "SMBus 数据或 PWM 输出。"
+    }
+  }
+}

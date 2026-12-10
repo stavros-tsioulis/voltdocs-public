@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NEO-M8N — 并发 GNSS（GPS、GLONASS、北斗、QZSS）模块
+summary: >-
+  u-blox 并发 GNSS 接收器模块，可同时跟踪 GPS、GLONASS、北斗和 QZSS 星座，
+  用于无人机、跟踪器和导航系统的高精度定位。

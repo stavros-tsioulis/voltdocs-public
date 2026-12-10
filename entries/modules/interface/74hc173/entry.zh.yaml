@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC173 — 带三态输出的 4 位 D 型寄存器
+summary: >-
+  高速 CMOS 4 位 D 型寄存器 IC，具有正边沿时钟触发、双路低电平有效数据装入使能、
+  异步主复位以及双路三态输出使能，面向总线式微型计算机系统。

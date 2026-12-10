@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TLC5947 — 24 通道 12 位 PWM 恒流 LED 驱动器
+summary: >-
+  德州仪器 24 通道恒流灌电流 LED 驱动器，每通道 12 位（4096 步）PWM 灰度控制、
+  内部振荡器和 30MHz 串行接口。

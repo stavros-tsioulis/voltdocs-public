@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ULN2003A — 7 通道达林顿晶体管阵列
+summary: >-
+  高压大电流 7 通道 NPN 达林顿晶体管阵列 IC，每通道输出电流 500mA、耐压 50V，
+  内置续流钳位二极管，适合驱动步进电机和继电器。

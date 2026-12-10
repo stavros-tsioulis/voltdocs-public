@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: PIC18F4550 — 高性能 8 位 Flash USB 微控制器（DIP-40）
+summary: >-
+  Microchip 旗舰级 8 位 PIC18 RISC 微控制器，运行频率 48MHz，集成 USB 2.0
+  全速收发器、32KB Flash、2KB RAM、13 通道 10 位 ADC 以及 nanoWatt 技术，
+  采用 40 引脚 DIP 封装。

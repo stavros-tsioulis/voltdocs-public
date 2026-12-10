@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Gateron G Pro 3.0 红轴机械键盘开关
+summary: 线性机械键盘开关，带两个无极性电气触点；G Pro 3.0 红轴标称 45 gf 操作力和约 2.0 mm 预行程。
+pinouts:
+  - id: ic
+    title: 电气触点

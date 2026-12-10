@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Eaton GMA-3-R — 3 A 快熔玻璃保险丝
+summary: Eaton Bussmann GMA-3-R 5 × 20 mm 玻璃管保险丝，额定 3 A、250 V AC，快熔，250 V AC 时分断能力 100 A。
+pinouts:
+  - id: ic
+    title: 无极性管帽

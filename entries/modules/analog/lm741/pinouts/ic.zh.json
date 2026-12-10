@@ -1,0 +1,28 @@
+{
+  "pins": {
+    "1": {
+      "description": "失调调零引脚 1（将 $10\\text{k}\\Omega$ 电位器滑动端连接到 $V-$）。"
+    },
+    "2": {
+      "description": "反相输入。"
+    },
+    "3": {
+      "description": "同相输入。"
+    },
+    "4": {
+      "description": "负电源（$V-$ 或 GND）。"
+    },
+    "5": {
+      "description": "失调调零引脚 2。"
+    },
+    "6": {
+      "description": "运放输出。"
+    },
+    "7": {
+      "description": "正电源（$V+$ 或 $V_{CC}$）。"
+    },
+    "8": {
+      "description": "无内部连接。"
+    }
+  }
+}

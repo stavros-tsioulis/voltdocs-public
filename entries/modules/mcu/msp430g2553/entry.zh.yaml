@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MSP430G2553 — 16 位超低功耗 RISC 微控制器，16KB Flash
+summary: >-
+  德州仪器 16 位超低功耗 RISC 微控制器，16KB Flash、512B RAM、10 位 200ksps ADC、
+  双 16 位定时器、电容触摸 PinOsc 和 USCI（UART/SPI/I2C），TI LaunchPad 标配。

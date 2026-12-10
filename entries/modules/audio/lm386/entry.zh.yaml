@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM386 — 低压音频功率放大器
+summary: >-
+  Texas Instruments 低压音频功率放大器 IC，可向 8 欧姆扬声器输出最高 1.0W，
+  内部电压增益为 20（通过外部电容可扩展至 200）。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM4562 — 超低失真双音频运算放大器
+summary: >-
+  德州仪器双高性能音频运算放大器，超低失真（0.00003% THD+N）、低噪声（2.7nV/√Hz）
+  和 55MHz 增益带宽，用于高保真音频。

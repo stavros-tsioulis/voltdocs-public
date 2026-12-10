@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: UCC27714 — 600V 4A/4A 高速高边低边栅极驱动 IC
+summary: >-
+  德州仪器 600 V 高边和低边栅极驱动器，独立输入、4 A 峰值拉/灌电流、
+  90 ns 标称传播延迟，14 引脚 SOIC 封装。

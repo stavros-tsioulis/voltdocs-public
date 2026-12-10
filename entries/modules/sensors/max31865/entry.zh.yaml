@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX31865 — RTD 铂电阻温度检测器转换器
+summary: >-
+  Maxim Integrated 15 位精密电阻转数字转换器，专为 2 线、3 线和 4 线铂电阻温度检测器
+  （PT100 与 PT1000 RTD）优化，并提供 SPI 输出。

@@ -1,0 +1,16 @@
+{
+  "pins": {
+    "2": {
+      "description": "+5V 电源输入轨（Pi 排针引脚 2）。"
+    },
+    "4": {
+      "description": "+5V 电源输入轨（Pi 排针引脚 4）。"
+    },
+    "6": {
+      "description": "地参考（Pi 排针引脚 6）。"
+    },
+    "12": {
+      "description": "WS2812B 800kHz 串行数据控制线（PWM0 通道，Pi 排针引脚 12）。"
+    }
+  }
+}

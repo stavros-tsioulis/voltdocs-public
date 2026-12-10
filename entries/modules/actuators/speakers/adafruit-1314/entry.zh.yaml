@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Adafruit 1314 — 3 英寸 4 Ω 3 W 扬声器
+summary: 裸 3 英寸动圈扬声器，4 Ω 标称阻抗，3 W 额定输入，两个焊接端子和四个安装脚。使用适合 4 Ω 负载的音频放大器。
+pinouts:
+  - id: ic
+    title: 扬声器端子

@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX7219 — 串行接口 8 位 LED 显示驱动芯片
+summary: >-
+  Maxim Integrated / Analog Devices 紧凑型串行输入/输出共阴极显示驱动芯片，可将微控制器与 7 段数码 LED 显示（最多 8 位）或 8x8 点阵 LED 显示连接。

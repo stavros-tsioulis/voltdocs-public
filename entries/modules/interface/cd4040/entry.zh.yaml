@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4040 — 12 级二进制 ripple 计数器 / 分频器
+summary: >-
+  德州仪器 12 级二进制 ripple 计数器和分频器 IC，全部 12 个级输出（Q1 至 Q12）
+  都在外部引脚上可用，分频比最高 4,096。

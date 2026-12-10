@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 裸端与绝缘对接接头连接器
+summary: 用于将两根导线端部直线连接的压接套管；裸端和预绝缘版本需要不同的绝缘处理。
+assets:
+  - id: reference-1
+    title: TE Connectivity 端子和接头指南

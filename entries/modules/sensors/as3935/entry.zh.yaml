@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AS3935 — Franklin 闪电传感器 IC
+summary: >-
+  ams AS3935 可编程 Franklin 闪电传感器 IC，通过 I2C/SPI 分析 500 kHz 射频发射，可检测
+  云对地与云间闪电的存在及其距离（1 km 至 40 km）。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC139 — 双路 2 到 4 线译码器/解复用器
+summary: >-
+  高速 CMOS 双路 2 到 4 线译码器/解复用器 IC，具有低电平有效使能控制和低电平有效输出，
+  用于地址译码和存储器片选。

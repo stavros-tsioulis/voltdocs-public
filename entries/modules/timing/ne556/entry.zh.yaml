@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NE556 — 双路精密 CMOS/双极型定时器 IC
+summary: >-
+  业界标准 555 定时器 IC 的双路版本，采用 14-pin DIP 封装，包含两个完全独立的
+  定时电路，可在 4.5V 至 16V 下工作于无稳态、单稳态和 PWM 模式。

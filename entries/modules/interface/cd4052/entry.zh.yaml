@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4052 — 双 4 通道模拟多路复用器 / 解复用器
+summary: >-
+  德州仪器双 4 通道模拟多路复用器/解复用器 IC，
+  使用二进制选择输入在两个通道（X 和 Y）上独立路由四个模拟/数字信号之一。

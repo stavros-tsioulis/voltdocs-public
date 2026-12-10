@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LSM9DS1 — 9 轴运动传感器模块
+summary: >-
+  STMicroelectronics 9 自由度（9-DoF）系统级封装，集成 3 轴加速度计、3 轴陀螺仪和
+  3 轴磁力计，具备 I2C 与 SPI 数字接口，可用于 3D 姿态追踪。

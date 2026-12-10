@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DE-9（DB9）— RS-232 DTE 连接器
+summary: 九触点 DE-9 D-sub 连接器；有文档记录的引脚分配是传统 RS-232 DTE 分配，其他协议也可复用同一外壳。
+pinouts:
+  - id: ic
+    title: 传统 RS-232 DTE 信号

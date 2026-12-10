@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "1": { "description": "数字输入通道 1（兼容 5V TTL/CMOS）" },
+    "2": { "description": "数字输入通道 2" },
+    "3": { "description": "数字输入通道 3" },
+    "4": { "description": "数字输入通道 4" },
+    "5": { "description": "数字输入通道 5" },
+    "6": { "description": "数字输入通道 6" },
+    "7": { "description": "数字输入通道 7" },
+    "8": { "description": "数字输入通道 8" },
+    "9": { "description": "公共发射极地参考（0 V）" },
+    "10": { "description": "共阴极续流抑制二极管的端子（连接到负载 V+）" },
+    "11": { "description": "开集电极输出通道 8（可灌入最高 500mA）" },
+    "12": { "description": "开集电极输出通道 7" },
+    "13": { "description": "开集电极输出通道 6" },
+    "14": { "description": "开集电极输出通道 5" },
+    "15": { "description": "开集电极输出通道 4" },
+    "16": { "description": "开集电极输出通道 3" },
+    "17": { "description": "开集电极输出通道 2" },
+    "18": { "description": "开集电极输出通道 1（可灌入最高 500mA）" }
+  }
+}

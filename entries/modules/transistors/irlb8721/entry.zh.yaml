@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IRLB8721 — 30V 62A 超低 RDS(on) 逻辑电平 N 沟道 MOSFET（TO-220）
+summary: >-
+  Infineon / International Rectifier 的 30V 62A N 沟道逻辑电平功率 MOSFET，采用
+  TO-220AB 封装，具有 8.7mΩ 超低导通电阻和 8.4nC 低栅极电荷，是 3D 打印机热床、
+  电机驱动器和 3.3V/5V MCU 负载开关的标准选择。

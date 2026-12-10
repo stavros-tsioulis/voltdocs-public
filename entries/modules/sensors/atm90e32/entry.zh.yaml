@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ATM90E32 — 三相多相电能计量 IC
+summary: >-
+  Microchip 的三相高性能多相 AFE 电能计量 IC，配备 6 个独立 16 位 ADC，可通过 SPI 对三条
+  线路的电流和电压同时采样。

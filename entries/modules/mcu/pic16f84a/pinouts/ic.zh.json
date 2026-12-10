@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "1": { "description": "端口 A 第 2 位，可配置为数字输入或输出。" },
+    "2": { "description": "端口 A 第 3 位，可配置为数字输入或输出。" },
+    "3": { "description": "端口 A 第 4 位与 Timer0 外部时钟输入 T0CKI；开漏输出需要外部上拉才能输出高电平。" },
+    "4": { "description": "低电平有效的 MCLR 复位输入与 VPP 编程电压输入。" },
+    "5": { "description": "接地参考与电源回路。" },
+    "6": { "description": "端口 B 第 0 位，可配置 GPIO 与外部中断 INT 输入。" },
+    "7": { "description": "端口 B 第 1 位，可配置为数字输入或输出。" },
+    "8": { "description": "端口 B 第 2 位，可配置为数字输入或输出。" },
+    "9": { "description": "端口 B 第 3 位，可配置为数字输入或输出。" },
+    "10": { "description": "端口 B 第 4 位，具备电平变化中断能力的 GPIO。" },
+    "11": { "description": "端口 B 第 5 位，具备电平变化中断能力的 GPIO。" },
+    "12": { "description": "端口 B 第 6 位，具备电平变化中断与 ICSP 串行时钟功能的 GPIO。" },
+    "13": { "description": "端口 B 第 7 位，具备电平变化中断与 ICSP 串行数据功能的 GPIO。" },
+    "14": { "description": "正工作电源；对 VSS 去耦。" },
+    "15": { "description": "振荡器输出 OSC2；在适用的振荡器模式下也作为时钟输出 CLKOUT。" },
+    "16": { "description": "振荡器输入 OSC1 或外部时钟输入 CLKIN。" },
+    "17": { "description": "端口 A 第 0 位，可配置为数字输入或输出。" },
+    "18": { "description": "端口 A 第 1 位，可配置为数字输入或输出。" }
+  }
+}

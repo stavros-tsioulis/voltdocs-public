@@ -1,0 +1,58 @@
+{
+  "pins": {
+    "1": {
+      "description": "模块电源输入（+3.3V 至 +5V DC）。"
+    },
+    "2": {
+      "description": "地（0V）。"
+    },
+    "3": {
+      "description": "I2C 串行时钟。"
+    },
+    "4": {
+      "description": "I2C 串行数据。"
+    },
+    "5": {
+      "description": "低电平有效中断输出。"
+    },
+    "6": {
+      "description": "I2C 地址选择（GND = 0x5A，3.3V = 0x5B，SDA = 0x5C，SCL = 0x5D）。"
+    },
+    "7": {
+      "description": "电容触摸电极 0。"
+    },
+    "8": {
+      "description": "电容触摸电极 1。"
+    },
+    "9": {
+      "description": "电容触摸电极 2。"
+    },
+    "10": {
+      "description": "电容触摸电极 3。"
+    },
+    "11": {
+      "description": "电容触摸电极 4 / GPIO 输出 0。"
+    },
+    "12": {
+      "description": "电容触摸电极 5 / GPIO 输出 1。"
+    },
+    "13": {
+      "description": "电容触摸电极 6 / GPIO 输出 2。"
+    },
+    "14": {
+      "description": "电容触摸电极 7 / GPIO 输出 3。"
+    },
+    "15": {
+      "description": "电容触摸电极 8 / GPIO 输出 4。"
+    },
+    "16": {
+      "description": "电容触摸电极 9 / GPIO 输出 5。"
+    },
+    "17": {
+      "description": "电容触摸电极 10 / GPIO 输出 6。"
+    },
+    "18": {
+      "description": "电容触摸电极 11 / GPIO 输出 7。"
+    }
+  }
+}

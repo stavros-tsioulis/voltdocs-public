@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SP0503BAHT — 三线 ESD 阵列
+summary: >-
+  Littelfuse SP05 系列 SOT-143 阵列，具有三条受保护信号线和一条公共地引脚；
+  最大耐压 5.5 V，典型电容 30 pF。

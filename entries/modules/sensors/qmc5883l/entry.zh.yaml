@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: QMC5883L — 3 轴磁传感器 IC
+summary: >-
+  QST Corporation 多芯片 3 轴磁传感器 IC，通过 I2C 提供 16 位高分辨率磁场测量，
+  作为 HMC5883L 的现代替代品设计。

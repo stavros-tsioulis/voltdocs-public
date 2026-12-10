@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: RP2040 — 双核 ARM Cortex-M0+ 微控制器 IC
+summary: >-
+  Raspberry Pi 双核 32 位 ARM Cortex-M0+ 微控制器 IC，运行频率 133MHz，
+  具备 264KB SRAM、8 个可编程 I/O（PIO）状态机、USB 1.1 与 QSPI 接口。

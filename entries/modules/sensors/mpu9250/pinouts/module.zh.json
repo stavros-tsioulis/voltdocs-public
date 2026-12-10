@@ -1,0 +1,40 @@
+{
+  "pins": {
+    "VCC": {
+      "description": "电源电压（+3.3 V 至 +5.0 V DC）。",
+      "notes": [
+        {
+          "severity": "warning",
+          "text": "仅模块 VCC 可接受 5 V；信号仍为 3.3 V。"
+        }
+      ]
+    },
+    "GND": {
+      "description": "地参考。"
+    },
+    "SCL": {
+      "description": "I2C 串行时钟 / SPI 串行时钟。"
+    },
+    "SDA": {
+      "description": "I2C 串行数据 / SPI 数据输入。"
+    },
+    "EDA": {
+      "description": "辅助 I2C 数据线（用于外部气压计）。"
+    },
+    "ECL": {
+      "description": "辅助 I2C 时钟线。"
+    },
+    "AD0": {
+      "description": "I²C 地址配置或 SPI 输出。"
+    },
+    "INT": {
+      "description": "中断输出。"
+    },
+    "NCS": {
+      "description": "低电平有效 SPI 片选。"
+    },
+    "FSYNC": {
+      "description": "未使用时接地。"
+    }
+  }
+}

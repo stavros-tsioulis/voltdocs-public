@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ATmega8 — 8 位 AVR 微控制器，8KB Flash（DIP-28）
+summary: >-
+  Microchip（Atmel）经典 8 位 AVR RISC 微控制器，8KB Flash、1KB SRAM、512B EEPROM、
+  6 通道 10 位 ADC 和硬件 UART，28 引脚 DIP 封装，曾驱动早期 Arduino 和 USBasp 编程器。

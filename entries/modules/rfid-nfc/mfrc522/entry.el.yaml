@@ -1,0 +1,20 @@
+# Greek translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml. There is no index.el.md yet, so the page
+# body falls back to English (the site says so above it).
+title: MFRC522 — Ολοκληρωμένο ανάγνωσης ανέπαφων καρτών 13,56 MHz
+summary: >-
+  Ολοκληρωμένο ανάγνωσης/εγγραφής ISO/IEC 14443 A/MIFARE της NXP στα 13,56 MHz,
+  με διεπαφές SPI, I2C και UART· κυκλοφορεί ευρέως ως η φθηνή πλακέτα «RC522».
+pinouts:
+  - id: module
+    title: Ακροδέκτης πλακέτας RC522
+assets:
+  - id: photo
+    title: Πλακέτα MFRC522
+guides:
+  - id: esp32-spi
+    title: Ανάγνωση UID κάρτας με ESP32
+    summary: >-
+      Συνδέστε την πλακέτα RC522 σε ESP32 μέσω SPI και διαβάστε το UID μιας
+      κάρτας MIFARE Classic από το ESP-IDF, χειρίζοντας απευθείας τους καταχωρητές
+      αντί για το Arduino.

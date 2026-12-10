@@ -1,0 +1,24 @@
+{
+  "pins": {
+    "1": { "description": "备份域电源输入。" },
+    "2": { "description": "PC13 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "3": { "description": "PC14 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "4": { "description": "PC15 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "5": { "description": "PA0 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "6": { "description": "PA1 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "7": { "description": "PA2 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "8": { "description": "PA3 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "9": { "description": "PA4 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "10": { "description": "PA5 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "11": { "description": "PA6 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "12": { "description": "PA7 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "13": { "description": "PB0 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "14": { "description": "PB1 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "15": { "description": "PB10 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "16": { "description": "PB11 通用 MCU I/O；复用功能请查阅 STM32F103 数据手册。" },
+    "17": { "description": "低电平有效的 MCU 复位输入。" },
+    "18": { "description": "稳压后的 3.3 V 板级电源轨。" },
+    "19": { "description": "接地参考。" },
+    "20": { "description": "接地参考。" }
+  }
+}

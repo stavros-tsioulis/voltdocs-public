@@ -1,0 +1,22 @@
+{
+  "pins": {
+    "1": {
+      "description": "底板电源输入（+3.6 V 至 +6.0 V）。"
+    },
+    "2": {
+      "description": "地参考。"
+    },
+    "3": {
+      "description": "3.3 V UART 发送。"
+    },
+    "4": {
+      "description": "3.3 V UART 接收。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "由 5 V UART 发送器驱动时，请使用电平转换。"
+        }
+      ]
+    }
+  }
+}

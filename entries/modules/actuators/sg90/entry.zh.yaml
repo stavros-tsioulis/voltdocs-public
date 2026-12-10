@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: SG90 — 9g 微型模拟舵机
+summary: >-
+  TowerPro 轻量 9 克模拟微型舵机，通过 50 Hz PWM 位置信号提供约 180° 旋转控制。

@@ -1,0 +1,4 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MOC3041 — 光电隔离过零双向晶闸管驱动器
+summary: 光电隔离过零双向晶闸管驱动器，输出峰值阻断 400 V，LED 触发电流最大 15 mA。

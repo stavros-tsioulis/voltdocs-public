@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM3915 — 点/条显示驱动器（对数 3dB/级）
+summary: >-
+  Texas Instruments 单片 IC，可检测模拟音频电压电平并以对数方式驱动 10 颗 LED 的点状或条状显示，每级 3dB（总计 30dB 动态范围），非常适合音频 VU 表和功率指示。

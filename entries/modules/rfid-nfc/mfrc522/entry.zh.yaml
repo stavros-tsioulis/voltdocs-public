@@ -1,0 +1,18 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml. The body is in index.zh.md.
+title: MFRC522 — 13.56 MHz 非接触式读卡器 IC
+summary: >-
+  NXP 13.56 MHz ISO/IEC 14443 A/MIFARE 读写器 IC，支持 SPI、I2C 和 UART
+  主机接口；以低成本的“RC522”转接模块广泛销售。
+pinouts:
+  - id: module
+    title: RC522 模块排针
+assets:
+  - id: photo
+    title: MFRC522 转接模块
+guides:
+  - id: esp32-spi
+    title: 使用 ESP32 读取卡片 UID
+    summary: >-
+      通过 SPI 将 RC522 转接板连接到 ESP32，并在 ESP-IDF 中读取 MIFARE Classic
+      卡的 UID，直接操作寄存器而不是使用 Arduino。

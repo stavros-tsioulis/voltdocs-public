@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC126 — 带三态输出的四路总线缓冲门（高电平有效使能）
+summary: >-
+  Texas Instruments / Nexperia 的 74HC126 是四路同相总线缓冲门，采用 14 引脚 DIP/SOIC 封装，
+  具有独立的高电平有效输出使能和三态输出，用于总线复用与外设控制。

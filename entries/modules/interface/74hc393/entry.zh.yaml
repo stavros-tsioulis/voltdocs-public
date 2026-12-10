@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC393 — 双 4 位二进制 ripple 计数器
+summary: >-
+  高速 CMOS IC，包含两个独立 4 位二进制 ripple 计数器，
+  具有低电平有效时钟输入和高电平有效异步清零引脚。

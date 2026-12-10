@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: AP63203WU-7 — 固定 3.3V 2A 32V 同步降压转换器
+summary: >-
+  Diodes Incorporated 的 AP63203WU-7 是一款固定 3.3V、2A 同步降压转换器，在 TSOT26 封装中以 1.1MHz 工作，具备内部反馈电阻、频率扩展频谱 EMI 抑制和 22µA 静态电流。

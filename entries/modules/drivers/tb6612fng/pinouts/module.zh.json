@@ -1,0 +1,52 @@
+{
+  "pins": {
+    "L1": {
+      "description": "地参考。"
+    },
+    "L2": {
+      "description": "逻辑电源（2.7 V 至 5.5 V DC）。"
+    },
+    "L3": {
+      "description": "电机 A 输出 1。"
+    },
+    "L4": {
+      "description": "电机 A 输出 2。"
+    },
+    "L5": {
+      "description": "电机 B 输出 2。"
+    },
+    "L6": {
+      "description": "电机 B 输出 1。"
+    },
+    "L7": {
+      "description": "电机电源（2.5 V 至 13.5 V DC）。"
+    },
+    "L8": {
+      "description": "地参考。"
+    },
+    "R1": {
+      "description": "电机 A PWM 速度控制。"
+    },
+    "R2": {
+      "description": "电机 A 输入 2。"
+    },
+    "R3": {
+      "description": "电机 A 输入 1。"
+    },
+    "R4": {
+      "description": "高电平有效待机释放；拉低进入掉电。"
+    },
+    "R5": {
+      "description": "电机 B 输入 1。"
+    },
+    "R6": {
+      "description": "电机 B 输入 2。"
+    },
+    "R7": {
+      "description": "电机 B PWM 速度控制。"
+    },
+    "R8": {
+      "description": "地参考。"
+    }
+  }
+}

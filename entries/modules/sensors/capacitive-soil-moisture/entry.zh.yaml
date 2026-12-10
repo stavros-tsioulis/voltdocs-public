@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 电容式土壤湿度传感器 v1.2 / v2.0
+summary: >-
+  耐腐蚀的模拟土壤湿度传感器，使用板载 555 定时器电路测量土壤介电常数，
+  不带外露金属触点。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Adafruit 3346 — Raspberry Pi I²S 立体声扬声器 Bonnet
+summary: Raspberry Pi 40 针音频 bonnet，具有两个 I²S D 类放大器通道，每通道支持最高 3 W 的 4–8 Ω 扬声器。使用 GPIO18、GPIO19 和 GPIO21 传输数字音频。
+pinouts:
+  - id: ic
+    title: 使用的 Pi 排针信号与扬声器输出

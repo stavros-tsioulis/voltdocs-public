@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4541 — 可编程定时器 / 振荡器 IC
+summary: >-
+  Texas Instruments / ON Semiconductor CD4541 可编程 CMOS 定时器 IC，内置 RC
+  振荡器和 16 级二进制计数器，支持 256、1024、8192 和 65536 分频比，可实现从毫秒到数天的精确定时长延时。

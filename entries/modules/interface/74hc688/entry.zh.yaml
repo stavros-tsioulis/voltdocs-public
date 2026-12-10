@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC688 — 8 位大小 / 恒等比较器
+summary: >-
+  高速 CMOS 8 位大小恒等比较器 IC，比较两个 8 位二进制字（P 和 Q），
+  相同时输出低电平有效 P=Q。

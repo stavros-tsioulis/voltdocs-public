@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MAX31855 — 冷端补偿热电偶转数字转换器
+summary: >-
+  Maxim Integrated 14 位冷端补偿热电偶转数字转换器，可测量 -270°C 至 +1372°C 的温度，
+  分辨率 0.25°C，提供只读 SPI 输出。

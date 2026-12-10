@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IR2104 — 高边与低边半桥栅极驱动芯片
+summary: >-
+  Infineon / International Rectifier 高压（600V）高速半桥功率 MOSFET 与 IGBT 栅极驱动芯片，具有单逻辑输入、低电平有效关断（~SD~）、匹配的传输延迟以及 520ns 内部死区时间。

@@ -1,0 +1,55 @@
+{
+  "pins": {
+    "1": {
+      "description": "地参考。"
+    },
+    "2": {
+      "description": "电源电压（+3.3 V 至 +5.0 V）。"
+    },
+    "3": {
+      "description": "SPI 时钟线。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "模块电源可承受 5 V 并不保证信号引脚耐 5 V；请核对该板的具体电平转换。"
+        }
+      ]
+    },
+    "4": {
+      "description": "SPI 数据线（主机输出从机输入）。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "模块电源可承受 5 V 并不保证信号引脚耐 5 V；请核对该板的具体电平转换。"
+        }
+      ]
+    },
+    "5": {
+      "description": "低电平有效复位。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "模块电源可承受 5 V 并不保证信号引脚耐 5 V；请核对该板的具体电平转换。"
+        }
+      ]
+    },
+    "6": {
+      "description": "数据/命令选择。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "模块电源可承受 5 V 并不保证信号引脚耐 5 V；请核对该板的具体电平转换。"
+        }
+      ]
+    },
+    "7": {
+      "description": "低电平有效片选。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "模块电源可承受 5 V 并不保证信号引脚耐 5 V；请核对该板的具体电平转换。"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "pins": {
+    "3V3": {
+      "description": "稳压输出，不是模块输入。"
+    },
+    "GND": {
+      "description": "地参考。"
+    },
+    "OUT": {
+      "description": "3.3 V 移动输出。"
+    },
+    "VIN": {
+      "description": "电源输入（+4.0 V 至 +28.0 V DC）。"
+    },
+    "CDS": {
+      "description": "光抑制输入；可悬空。"
+    }
+  }
+}

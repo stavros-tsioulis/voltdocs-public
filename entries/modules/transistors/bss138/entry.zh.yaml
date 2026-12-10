@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BSS138 — N 沟道逻辑电平增强型 MOSFET（SOT-23）
+summary: >-
+  ON Semiconductor / Fairchild 低阈值 N 沟道逻辑电平 MOSFET，SOT-23 封装，
+  广泛用于双向 3.3V 至 5V I2C 逻辑电平转换扩展板。

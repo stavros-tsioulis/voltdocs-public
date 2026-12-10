@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: VCNL4010 — 完全集成的接近与环境光传感器
+summary: >-
+  Vishay Intertechnology 完全集成的接近与环境光传感器（ALS），采用紧凑 QFN 封装，
+  集成 890 nm 红外发射 LED、接近光电二极管、人眼匹配环境光光电二极管和 16 位 ADC，经 I2C（0x13）输出。

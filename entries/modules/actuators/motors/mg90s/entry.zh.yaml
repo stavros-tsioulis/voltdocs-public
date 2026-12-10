@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MG90S — TowerPro 数字金属齿轮舵机
+summary: TowerPro 数字金属齿轮微型位置舵机；4.8 V 下堵转扭矩 1.8 kg·cm，速度 0.10 s/60°。
+pinouts:
+  - id: ic
+    title: 舵机线缆连接

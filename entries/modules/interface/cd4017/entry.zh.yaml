@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4017B — 5 级约翰逊十进制计数器（10 路译码输出）
+summary: >-
+  CMOS 5 级约翰逊十进制计数器 IC，具有 10 路高电平有效译码输出、CARRY OUT 信号以及时钟禁止/复位功能，广泛用于 LED 流水灯、分频和顺序控制。

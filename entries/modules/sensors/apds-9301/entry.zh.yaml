@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: APDS-9301 — 微型 I2C 数字环境光传感器
+summary: >-
+  Broadcom/Avago 低电压数字环境光传感器，具有双光电二极管（通道 0：可见光+红外，
+  通道 1：仅红外），通过 I2C 将光强转换为经校准的照度值。

@@ -1,0 +1,9 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Molex KK 254（2695 外壳）
+summary: 2.54 mm 单排 KK 压接系统；2695 系列是线缆外壳，不是完整配合对。
+assets:
+  - id: reference-1
+    title: Molex 2695 系列图表
+  - id: reference-2
+    title: Molex KK 连接器概览

@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": { "description": "正电源电压（+3.0 V 至 +18.0 V DC）" },
+    "2": { "description": "反相缓冲器 1 输出（$1Y = \\overline{1A}$）" },
+    "3": { "description": "反相缓冲器 1 输入（无论 $V_{DD}$ 多少均可接受高达 18V）" },
+    "4": { "description": "反相缓冲器 2 输出（$2Y = \\overline{2A}$）" },
+    "5": { "description": "反相缓冲器 2 输入" },
+    "6": { "description": "反相缓冲器 3 输出（$3Y = \\overline{3A}$）" },
+    "7": { "description": "反相缓冲器 3 输入" },
+    "8": { "description": "地 / 负电源参考（0 V）" },
+    "9": { "description": "反相缓冲器 4 输入" },
+    "10": { "description": "反相缓冲器 4 输出（$4Y = \\overline{4A}$）" },
+    "11": { "description": "反相缓冲器 5 输入" },
+    "12": { "description": "反相缓冲器 5 输出（$5Y = \\overline{5A}$）" },
+    "13": { "description": "内部无连接" },
+    "14": { "description": "反相缓冲器 6 输入" },
+    "15": { "description": "反相缓冲器 6 输出（$6Y = \\overline{6A}$）" },
+    "16": { "description": "内部无连接" }
+  }
+}

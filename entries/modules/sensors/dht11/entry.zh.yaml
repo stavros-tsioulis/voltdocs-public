@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DHT11 — 基础数字温度与湿度传感器
+summary: >-
+  Aosong Electronics 低成本基础数字温度与湿度传感器，采用自定义单总线 1-Wire 串行协议，
+  输出 8 位整数相对湿度与温度读数。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: IRFB4110 — 100V 180A 超大电流超低 Rds(on)（3.7mΩ）N 沟道功率 MOSFET（TO-220）
+summary: >-
+  Infineon（International Rectifier）的超大功率 100V 180A N 沟道 HEXFET 功率 MOSFET，
+  导通电阻仅 3.7mΩ，采用 TO-220 封装，因电池点焊机、72V 电动自行车 ESC 和感应加热器而闻名。

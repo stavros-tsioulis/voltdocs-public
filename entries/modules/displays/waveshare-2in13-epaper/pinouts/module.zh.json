@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "模块电源输入（+3.3V 至 +5V DC）" },
+    "2": { "description": "接地参考（0V）" },
+    "3": { "description": "SPI 串行数据输入（MOSI）" },
+    "4": { "description": "SPI 串行时钟输入（SCK）" },
+    "5": { "description": "低电平有效 SPI 片选输入" },
+    "6": { "description": "数据/命令控制选择引脚（低 = 命令，高 = 数据）" },
+    "7": { "description": "低电平有效复位输入" },
+    "8": { "description": "高电平有效忙状态输出信号（高 = 屏幕正在刷新）" }
+  }
+}

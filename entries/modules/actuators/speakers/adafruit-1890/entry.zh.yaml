@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Adafruit 1890 — 迷你金属 8 Ω 扬声器
+summary: 小型 28 mm 动圈扬声器，带引线，8 Ω 标称阻抗，0.25 W 连续额定输入，0.5 W 短期最大输入。
+pinouts:
+  - id: ic
+    title: 扬声器引线功能

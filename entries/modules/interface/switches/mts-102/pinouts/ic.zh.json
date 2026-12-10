@@ -1,0 +1,7 @@
+{
+  "pins": {
+    "A": { "description": "第一个固定外部触点；在拨杆的一个位置与中心公共端相连。" },
+    "COM": { "description": "中心活动触点；选择 THROW A 或 THROW B。" },
+    "B": { "description": "第二个固定外部触点；在拨杆的相反位置与中心公共端相连。" }
+  }
+}

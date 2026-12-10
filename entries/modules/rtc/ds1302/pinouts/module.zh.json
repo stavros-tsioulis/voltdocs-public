@@ -1,0 +1,9 @@
+{
+  "pins": {
+    "1": { "description": "主电源电压输入（+2.0V 至 +5.5V DC）" },
+    "2": { "description": "接地参考（0V）" },
+    "3": { "description": "三线串行时钟输入" },
+    "4": { "description": "双向三线串行数据线" },
+    "5": { "description": "高电平有效的片选 / 复位输入引脚" }
+  }
+}

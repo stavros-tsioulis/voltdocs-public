@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: RDA5807M — 单芯片 CMOS 立体声 FM 收音调谐器
+summary: >-
+  RDA Microelectronics 单芯片 CMOS 立体声 FM 广播收音接收 IC（50 MHz 至 108 MHz），
+  集成数字合成器、RDS/RBDS 解码器、低音增强和 I2C 控制。

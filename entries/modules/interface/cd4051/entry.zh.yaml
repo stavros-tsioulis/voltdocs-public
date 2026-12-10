@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4051B — 单路 8 通道模拟多路复用器 / 解复用器
+summary: >-
+  Texas Instruments 单路 8 通道模拟多路复用器/解复用器 IC，由 3 条二进制地址线（A、B、C）和 INHIBIT 使能输入控制，具有低导通电阻，支持峰峰值高达 20V 的信号。

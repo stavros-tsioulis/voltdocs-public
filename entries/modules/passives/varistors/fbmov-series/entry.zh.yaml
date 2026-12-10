@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: FBMOV 系列
+summary: Littelfuse 工业端子 MOV 系列，在 M 后缀零件上集成热断开、串联浪涌保险丝和监视引线。
+assets:
+  - id: datasheet
+    title: Littelfuse FBMOV 系列数据手册

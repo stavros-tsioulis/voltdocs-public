@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ZMOD4410 — TVOC 与室内空气质量传感器模块
+summary: >-
+  Renesas 软件可配置 TVOC 与室内空气质量（IAQ）气体传感器，具有 MEMS 金属氧化物（MOX）元件、
+  嵌入式 ASIC 调理和经校准的 I2C 输出。

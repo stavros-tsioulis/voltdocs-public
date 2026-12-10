@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BD135 — 45V 1.5A 中功率 NPN 双极结型晶体管（TO-126）
+summary: >-
+  STMicroelectronics / onsemi 45V 1.5A 中功率互补 NPN BJT，TO-126 封装，
+  用于音频放大器预驱动级、继电器控制和线性电压稳压。

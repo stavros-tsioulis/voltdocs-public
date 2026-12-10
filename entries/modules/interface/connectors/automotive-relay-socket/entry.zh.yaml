@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 汽车迷你继电器插座/线束（5 针）
+summary: 用于兼容迷你转换继电器的五腔线束插座；传统端子功能为 85、86、30、87 和 87a。
+assets:
+  - id: reference-1
+    title: HELLA 继电器和闪光器目录

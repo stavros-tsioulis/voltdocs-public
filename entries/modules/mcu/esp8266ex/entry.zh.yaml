@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ESP8266EX — 高集成度 Wi-Fi 片上系统（SoC）
+summary: >-
+  Espressif 的 32 位 Tensilica L106 Wi-Fi SoC，运行频率为 80MHz 至 160MHz，
+  集成了 802.11b/g/n 射频收发器、功率放大器、LNA 以及 TCP/IP 协议栈。

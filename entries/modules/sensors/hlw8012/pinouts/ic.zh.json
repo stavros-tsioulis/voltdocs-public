@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "1": { "description": "逻辑电源（+4.5V 至 +5.5V DC）" },
+    "2": { "description": "电流检测正输入（来自 1mΩ 分流器）" },
+    "3": { "description": "电流检测负输入" },
+    "4": { "description": "电压检测输入（来自电阻分压器）" },
+    "5": { "description": "有功功率脉冲频率输出" },
+    "6": { "description": "电压 / 电流脉冲频率输出" },
+    "7": { "description": "模式选择（高 = CF1 输出对应电压，低 = CF1 输出对应电流）" },
+    "8": { "description": "接地参考（0V）" }
+  }
+}

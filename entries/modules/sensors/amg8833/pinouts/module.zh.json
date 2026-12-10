@@ -1,0 +1,10 @@
+{
+  "pins": {
+    "1": { "description": "电源输入（+3.3 V 至 +5.0 V DC）。" },
+    "2": { "description": "接地参考（0 V）。" },
+    "3": { "description": "I2C 串行时钟线。" },
+    "4": { "description": "I2C 串行数据线。" },
+    "5": { "description": "低电平有效中断输出（温度超过阈值时触发）。" },
+    "6": { "description": "I2C 地址选择引脚（低电平 = 0x68，高电平 = 0x69）。" }
+  }
+}

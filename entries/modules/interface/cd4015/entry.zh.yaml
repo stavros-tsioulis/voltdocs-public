@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4015B — 双 4 级静态移位寄存器（串入/并出）
+summary: >-
+  CMOS 双路独立 4 级串入并出静态移位寄存器 IC，具有各自独立的 CLOCK、DATA 和异步高电平有效 RESET 控制，可在 3V 至 18V 下工作，适用于高压工业逻辑、LED 序列控制和位解串。

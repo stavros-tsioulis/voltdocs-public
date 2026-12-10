@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Fotek SSR-25DA — 直流控制交流固态继电器
+summary: 面板安装、过零触发的单相交流固态继电器，3/4 端子为有极性直流输入，1/2 端子为交流负载通路。Fotek 规定 SSR-25DA 在充分散热条件下为 25 A。
+pinouts:
+  - id: ic
+    title: 编号输入与交流负载端子

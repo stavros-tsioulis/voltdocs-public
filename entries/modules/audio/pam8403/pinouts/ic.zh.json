@@ -1,0 +1,20 @@
+{
+  "pins": {
+    "1": { "description": "左声道扬声器正极桥式输出。" },
+    "2": { "description": "功率级地。" },
+    "3": { "description": "左声道扬声器负极桥式输出；切勿接地。" },
+    "4": { "description": "功率级电源。" },
+    "5": { "description": "静音控制，低电平有效。" },
+    "6": { "description": "模拟电源。" },
+    "7": { "description": "左声道音频输入。" },
+    "8": { "description": "内部基准；请旁路到模拟地。" },
+    "9": { "description": "内部无连接。" },
+    "10": { "description": "右声道音频输入。" },
+    "11": { "description": "模拟地。" },
+    "12": { "description": "关断控制，低电平有效。" },
+    "13": { "description": "功率级电源。" },
+    "14": { "description": "右声道扬声器负极桥式输出；切勿接地。" },
+    "15": { "description": "功率级地。" },
+    "16": { "description": "右声道扬声器正极桥式输出。" }
+  }
+}

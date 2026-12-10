@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BZX84C12 — 12 V 齐纳二极管
+summary: >-
+  12 V 标称 SOT-23 齐纳二极管；Vishay 规定 5 mA 测试电流下 11.4–12.6 V。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 100kΩ 1/4W 5%
+summary: 通用 100 kΩ ±5% 通孔电阻，标称功率 0.25 W；无极性零件，用于高阻抗偏置、低电流上拉网络和定时电路。
+assets:
+  - id: resistor-color-code
+    title: Vishay 四色环电阻色环图

@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: BMP180 — 数字气压传感器
+summary: >-
+  Bosch Sensortec 数字气压传感器 IC，通过 I2C 接口用于高度跟踪、天气预报和室内导航。

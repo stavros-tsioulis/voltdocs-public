@@ -1,0 +1,31 @@
+{
+  "pins": {
+    "1": {
+      "description": "电源输入（+3.3V 至 +5.0V DC）。"
+    },
+    "2": {
+      "description": "地参考（0V）。"
+    },
+    "3": {
+      "description": "低电平有效 SPI 片选输入。"
+    },
+    "4": {
+      "description": "命令 / 数据选择输入（低 = 命令，高 = 数据）。"
+    },
+    "5": {
+      "description": "低电平有效硬件复位输入。"
+    },
+    "6": {
+      "description": "SPI 串行数据输入。"
+    },
+    "7": {
+      "description": "SPI 串行时钟输入（最高 30 MHz）。"
+    },
+    "8": {
+      "description": "SPI 串行数据读取输出。"
+    },
+    "9": {
+      "description": "背光阳极电源控制引脚（PWM 可调光）。"
+    }
+  }
+}

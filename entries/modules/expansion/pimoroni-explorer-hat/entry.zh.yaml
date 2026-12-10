@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Pimoroni Explorer HAT Pro — 适用于 Raspberry Pi 的多功能 I/O 与电机 HAT
+summary: >-
+  Pimoroni 多功能 Raspberry Pi 扩展板，集成双 H 桥电机驱动器（DRV8833）、
+  4 通道 5V 模拟输入（ADS1015）、4 个电容触摸焊盘（CAP1204）、4 路 5V 缓冲输出以及状态 LED。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: HTU21D — 数字相对湿度与温度传感器
+summary: >-
+  TE Connectivity（Measurement Specialties）数字相对湿度与温度传感器，具有 ±2% RH 湿度精度、
+  12 位 RH / 14 位温度分辨率、内部加热器和 I2C 输出（0x40）。

@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: TPS5430 — 3A 500kHz 36V 降压（Buck）转换器
+summary: >-
+  Texas Instruments 3A 500kHz 降压开关稳压器（Swift 系列），集成 110mΩ MOSFET，
+  输入范围宽达 5.5V 至 36V。

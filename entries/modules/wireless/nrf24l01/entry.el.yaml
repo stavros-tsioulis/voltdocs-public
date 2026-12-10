@@ -1,0 +1,13 @@
+# Greek translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: nRF24L01+ — Πομποδέκτης RF 2,4 GHz σε ένα ολοκληρωμένο
+summary: >-
+  Πομποδέκτης RF εξαιρετικά χαμηλής κατανάλωσης της Nordic Semiconductor για τη ζώνη ISM
+  των 2,4 GHz (nRF24L01+). Η τρέχουσα αναθεώρηση (v2.0 / nRF24L01+) προσθέτει λειτουργία
+  250 kbps, ευαισθησία -94 dBm, ανιχνευτή λαμβανόμενης ισχύος (RPD) και δυναμικά φορτία.
+pinouts:
+  - id: module
+    title: Τυπικός ακροδέκτης μονάδας 8 pin
+assets:
+  - id: photo
+    title: Πλακέτα nRF24L01

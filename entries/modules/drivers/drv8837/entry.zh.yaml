@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DRV8837 — 低压 1.8A H 桥电机驱动器
+summary: >-
+  德州仪器超紧凑低压（1.8V 至 11V）单路 H 桥电机驱动器 IC，采用 2x2mm WSON 封装，
+  可提供最高 1.8A 峰值（1.0A RMS）电流，具有简单的 IN1/IN2 PWM 接口和
+  120nA 休眠电流，适合电池供电机器人。

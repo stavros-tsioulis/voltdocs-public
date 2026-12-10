@@ -1,0 +1,9 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: JST RCY 和 EL 连接器系列
+summary: 两个不同 JST 线对线系列对比：2.5 mm 两路 RCY 和 4.5 mm EL。它们不能配合。
+assets:
+  - id: reference-1
+    title: JST RCY 系列数据手册
+  - id: reference-2
+    title: JST EL 系列数据手册

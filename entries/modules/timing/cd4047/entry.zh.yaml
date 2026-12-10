@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4047B — CMOS 低功耗单稳态 / 无稳态多谐振荡器
+summary: >-
+  Texas Instruments / onsemi CMOS 低功耗单稳态与无稳态多谐振荡器 IC，采用
+  14-pin DIP 封装，仅需一个电阻和一个电容即可产生精确 50% 占空比的互补方波（Q 与 Q-bar）。

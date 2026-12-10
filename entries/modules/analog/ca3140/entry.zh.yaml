@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CA3140 — 4.5MHz BiMOS 运算放大器（MOSFET 输入、双极型输出）
+summary: >-
+  Renesas（Intersil/RCA）4.5MHz BiMOS 运算放大器，具有栅极保护的 PMOS 输入（10pA 偏置电流、
+  1.5TΩ 阻抗）、内部单位增益补偿的双极型输出，以及 4V–36V 的宽电源范围，采用 8 引脚 DIP 封装。

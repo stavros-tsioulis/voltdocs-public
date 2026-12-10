@@ -1,0 +1,10 @@
+{
+  "pins": {
+    "1": { "description": "功率开关节点；连接电感与输出整流管。" },
+    "2": { "description": "接地参考。" },
+    "3": { "description": "输出反馈输入，标称 0.6 V。" },
+    "4": { "description": "使能控制；高电平使能转换器。" },
+    "5": { "description": "输入电源，2.5 V 至 24 V。" },
+    "6": { "description": "内部无连接。" }
+  }
+}

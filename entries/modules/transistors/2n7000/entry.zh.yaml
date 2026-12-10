@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 2N7000 — 小信号 N 沟道增强型 MOSFET
+summary: >-
+  ON Semiconductor / Microchip 无处不在的 TO-92 小信号 N 沟道 FET，额定 60V VDS、
+  200mA 漏极电流和 5Ω RDS(on)，用于低功率开关和逻辑电平转换。

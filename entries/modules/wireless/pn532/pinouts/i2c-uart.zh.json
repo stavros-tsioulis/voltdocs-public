@@ -1,0 +1,16 @@
+{
+  "pins": {
+    "GND": {
+      "description": "地参考。"
+    },
+    "VCC": {
+      "description": "电源输入（3.3 V 至 5.0 V DC）。"
+    },
+    "SDA/TXD": {
+      "description": "I²C 数据或 HSU 发送数据。"
+    },
+    "SCL/RXD": {
+      "description": "I²C 时钟或 HSU 接收数据。"
+    }
+  }
+}

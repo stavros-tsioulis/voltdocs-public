@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 1N4007 — 通用整流二极管（1000V，1A）
+summary: >-
+  标准 DO-41 轴向引线硅整流二极管，额定 1000V 峰值重复反向电压（VRRM）
+  和 1.0A 正向电流（IF(AV)），用于续流感性保护和交流整流。

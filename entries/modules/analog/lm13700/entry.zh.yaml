@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: LM13700 — 双路运算跨导放大器（OTA）
+summary: >-
+  Texas Instruments 双路运算跨导放大器（OTA），带线性化输入二极管和输出缓冲器，
+  用于合成器 VCA、VCF 和压控放大器。

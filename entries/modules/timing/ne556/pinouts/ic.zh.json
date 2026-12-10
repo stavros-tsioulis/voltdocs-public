@@ -1,0 +1,18 @@
+{
+  "pins": {
+    "1": { "description": "定时器 1 放电" },
+    "2": { "description": "定时器 1 阈值输入" },
+    "3": { "description": "定时器 1 控制电压" },
+    "4": { "description": "定时器 1 低电平有效复位" },
+    "5": { "description": "定时器 1 输出" },
+    "6": { "description": "定时器 1 触发输入" },
+    "7": { "description": "公共地（0V）" },
+    "8": { "description": "定时器 2 触发输入" },
+    "9": { "description": "定时器 2 输出" },
+    "10": { "description": "定时器 2 低电平有效复位" },
+    "11": { "description": "定时器 2 控制电压" },
+    "12": { "description": "定时器 2 阈值输入" },
+    "13": { "description": "定时器 2 放电" },
+    "14": { "description": "正电源电压（+4.5V 至 +16.0V）" }
+  }
+}

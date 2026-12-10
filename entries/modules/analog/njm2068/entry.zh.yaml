@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NJM2068 — 低噪声高转换速率双音频运算放大器
+summary: >-
+  New Japan Radio（Nisshinbo）低噪声（0.44µVrms）、高转换速率（6V/µs）
+  双音频运算放大器，针对前置放大器和音频有源滤波器优化。

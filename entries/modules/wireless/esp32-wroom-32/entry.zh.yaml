@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: ESP32-WROOM-32 — Wi-Fi + 蓝牙 / BLE MCU 模块
+summary: >-
+  Espressif Systems 功能强大的通用 Wi-Fi + 蓝牙 + 蓝牙 LE MCU 模块，基于双核 32 位
+  Xtensa LX6 ESP32-D0WDQ6 芯片，适用于高性能物联网应用。

@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: KPEG242-5V — 5 V 有源压电蜂鸣器
+summary: Kingstate 通孔压电指示器，内置振荡器；当前产品列表规定 5 V DC、3.8–4.8 kHz 音调，10 cm 处至少 83 dB。
+pinouts:
+  - id: ic
+    title: 有极性标记的直流端子

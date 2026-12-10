@@ -1,0 +1,70 @@
+{
+  "pins": {
+    "1": {
+      "description": "低电平有效模块复位输入；正常工作时保持高电平。"
+    },
+    "2": {
+      "description": "裸模块焊盘上的 10 位 ADC 输入，0–1 V。"
+    },
+    "3": {
+      "description": "高电平有效芯片使能；正常工作时保持高电平。"
+    },
+    "4": {
+      "description": "GPIO16；可通过驱动复位使芯片从深度睡眠唤醒。"
+    },
+    "5": {
+      "description": "GPIO14 或 HSPI 时钟。"
+    },
+    "6": {
+      "description": "GPIO12 或 HSPI MISO。"
+    },
+    "7": {
+      "description": "GPIO13 或 HSPI MOSI / UART0 CTS。"
+    },
+    "8": {
+      "description": "3.0–3.6 V 电源；稳压器必须支持约 300 mA 发射峰值。"
+    },
+    "9": {
+      "description": "外部 SPI Flash 片选连接；保留给板载 Flash。"
+    },
+    "10": {
+      "description": "外部 SPI Flash 数据连接；保留给板载 Flash。"
+    },
+    "11": {
+      "description": "与板载 Flash 共用的 GPIO9；避免通用使用。"
+    },
+    "12": {
+      "description": "与板载 Flash 共用的 GPIO10；避免通用使用。"
+    },
+    "13": {
+      "description": "外部 SPI Flash 数据连接；保留给板载 Flash。"
+    },
+    "14": {
+      "description": "外部 SPI Flash 时钟连接；保留给板载 Flash。"
+    },
+    "15": {
+      "description": "模块电源和 RF 地；连接到 PCB 地平面。"
+    },
+    "16": {
+      "description": "GPIO15 / HSPI CS；复位时启动拉电必须为低。"
+    },
+    "17": {
+      "description": "GPIO2 / UART1 TXD；复位时启动拉电必须为高。"
+    },
+    "18": {
+      "description": "GPIO0；复位时为高则从 Flash 启动，为低则进入 UART 下载模式。"
+    },
+    "19": {
+      "description": "GPIO4；通用数字 I/O，软件中常分配为 I²C SDA。"
+    },
+    "20": {
+      "description": "GPIO5；通用数字 I/O，软件中常分配为 I²C SCL。"
+    },
+    "21": {
+      "description": "UART0 接收输入 / GPIO3；串行烧录时连接到主机 TX。"
+    },
+    "22": {
+      "description": "UART0 发送输出 / GPIO1；串行烧录时连接到主机 RX。"
+    }
+  }
+}

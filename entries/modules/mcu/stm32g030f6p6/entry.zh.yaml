@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: STM32G030F6P6 — 主流 ARM Cortex-M0+ 32 位 MCU（64MHz，32KB Flash）
+summary: >-
+  STMicroelectronics 现代 32 位 ARM Cortex-M0+ 微控制器，64MHz，32KB Flash、8KB SRAM、
+  2.5Msps 12 位 ADC、电机控制定时器和硬件 I2C/SPI/USART，采用紧凑 TSSOP-20 封装。

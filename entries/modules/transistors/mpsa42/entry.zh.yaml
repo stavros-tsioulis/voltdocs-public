@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: MPSA42 — 300V 500mA 超高压 NPN 双极晶体管（数码管驱动，TO-92）
+summary: >-
+  onsemi / Fairchild 的 300V 500mA 超高压 NPN 双极结型晶体管，采用 TO-92 封装，
+  是 170V 辉光数码管时钟和霓虹灯的首选分立驱动晶体管。

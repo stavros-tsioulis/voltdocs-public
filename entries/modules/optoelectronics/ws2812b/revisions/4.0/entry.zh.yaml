@@ -1,0 +1,8 @@
+# Chinese translation of revision 4.0. Translated independently of the
+# current revision: a revision without its own translation stays in English.
+title: WS2812B — 智能控制集成 LED 光源（v4.0）
+summary: >-
+  WS2812B 修订版 4.0。引入 280 µs 复位脉冲建议，并改进 3.3V 逻辑阈值容差。
+assets:
+  - id: photo
+    title: WS2812B 转接模块

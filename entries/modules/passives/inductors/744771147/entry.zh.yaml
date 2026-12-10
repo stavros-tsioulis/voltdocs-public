@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Würth Elektronik 744771147 — 47 µH 屏蔽电感
+summary: Würth WE-PD 1260 屏蔽表面贴装功率电感：47 µH ±20%，2.4 A 热额定电流，10% 电感下降时典型饱和电流 2.6 A，典型 DCR 64 mΩ。
+pinouts:
+  - id: ic
+    title: 绕组端子

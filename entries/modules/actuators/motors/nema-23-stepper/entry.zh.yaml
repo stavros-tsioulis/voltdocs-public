@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: NEMA 23 步进电机 — 23HS 双极系列
+summary: 57 × 57 mm 步进电机机座系列；StepperOnline 23HS30-3004S 是四线 1.8° 示例，额定每相 3 A，保持转矩 1.89 N·m。
+pinouts:
+  - id: ic
+    title: 逻辑双极相位连接

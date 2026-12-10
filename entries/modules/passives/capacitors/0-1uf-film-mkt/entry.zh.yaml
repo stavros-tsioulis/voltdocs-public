@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 100 nF 聚酯（MKT）
+summary: 通用 100 nF 聚酯（MKT）电容，用于信号耦合和 RC 滤波；所选零件的电压、容差和工作限值必须核对。
+assets:
+  - id: application-guidance
+    title: TDK 薄膜电容技术信息

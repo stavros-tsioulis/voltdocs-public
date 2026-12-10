@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 硬币振动电机 — 有刷 ERM 型
+summary: 用于触觉提醒的扁平两端偏心旋转质量电机系列；Precision Microdrives 310-118.001 是有文档记录的 10 mm、3 V 示例。
+pinouts:
+  - id: ic
+    title: 基本电机端子

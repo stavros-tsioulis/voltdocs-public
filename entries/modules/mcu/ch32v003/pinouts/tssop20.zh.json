@@ -1,0 +1,64 @@
+{
+  "pins": {
+    "1": {
+      "description": "具有 ADC7、USART 时钟或定时器功能的 GPIO。"
+    },
+    "2": {
+      "description": "具有 USART TX 或 ADC5 功能的 GPIO。"
+    },
+    "3": {
+      "description": "具有 USART RX 或 ADC6 功能的 GPIO。"
+    },
+    "4": {
+      "description": "具有低电平有效复位或定时器功能的 GPIO。"
+    },
+    "5": {
+      "description": "具有 ADC1 或振荡器输入功能的 GPIO。"
+    },
+    "6": {
+      "description": "具有 ADC0 或振荡器输出功能的 GPIO。"
+    },
+    "7": {
+      "description": "接地参考和电源回流。"
+    },
+    "8": {
+      "description": "具有定时器互补输出功能的 GPIO。"
+    },
+    "9": {
+      "description": "正 2.7–5.5 V 电源。"
+    },
+    "10": {
+      "description": "具有定时器输出功能的 GPIO。"
+    },
+    "11": {
+      "description": "具有 I2C SDA 或 SPI NSS 功能的 GPIO。"
+    },
+    "12": {
+      "description": "具有 I2C SCL 或 USART RTS 功能的 GPIO。"
+    },
+    "13": {
+      "description": "具有定时器输出功能的 GPIO。"
+    },
+    "14": {
+      "description": "具有 ADC2 或时钟输出功能的 GPIO。"
+    },
+    "15": {
+      "description": "具有 SPI SCK 功能的 GPIO。"
+    },
+    "16": {
+      "description": "具有 SPI MOSI 功能的 GPIO。"
+    },
+    "17": {
+      "description": "具有 SPI MISO 功能的 GPIO。"
+    },
+    "18": {
+      "description": "具有单线 SWIO 编程和调试功能的 GPIO。"
+    },
+    "19": {
+      "description": "具有 ADC3 或定时器输出功能的 GPIO。"
+    },
+    "20": {
+      "description": "具有 ADC4 或定时器输出功能的 GPIO。"
+    }
+  }
+}

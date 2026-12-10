@@ -1,0 +1,14 @@
+{
+  "pins": {
+    "1": { "description": "核心电源（+3.3V DC）" },
+    "2": { "description": "正电流检测输入（来自分流电阻）" },
+    "3": { "description": "负电流检测输入" },
+    "4": { "description": "正电压检测输入（来自电阻分压）" },
+    "5": { "description": "负电压检测输入" },
+    "6": { "description": "不连接 / 出厂测试引脚" },
+    "7": { "description": "脉冲频率输出 / 过流报警" },
+    "8": { "description": "UART 发送数据输出（4,800 bps）" },
+    "9": { "description": "UART 接收数据输入（4,800 bps）" },
+    "10": { "description": "接地参考（0V）" }
+  }
+}

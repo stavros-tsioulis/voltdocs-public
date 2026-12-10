@@ -1,0 +1,13 @@
+{
+  "pins": {
+    "1": {
+      "description": "发射极"
+    },
+    "2": {
+      "description": "基极"
+    },
+    "3": {
+      "description": "集电极"
+    }
+  }
+}

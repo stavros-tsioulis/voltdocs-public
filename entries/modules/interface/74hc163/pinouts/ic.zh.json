@@ -1,0 +1,52 @@
+{
+  "pins": {
+    "1": {
+      "description": "同步主清零输入（低电平有效）。"
+    },
+    "2": {
+      "description": "主时钟输入（低到高正边沿触发）。"
+    },
+    "3": {
+      "description": "并行数据输入 A（LSB，$2^0 = 1$）。"
+    },
+    "4": {
+      "description": "并行数据输入 B（$2^1 = 2$）。"
+    },
+    "5": {
+      "description": "并行数据输入 C（$2^2 = 4$）。"
+    },
+    "6": {
+      "description": "并行数据输入 D（MSB，$2^3 = 8$）。"
+    },
+    "7": {
+      "description": "并行计数使能输入（高电平有效）。"
+    },
+    "8": {
+      "description": "接地参考（0 V）。"
+    },
+    "9": {
+      "description": "同步并行加载输入（低电平有效）。"
+    },
+    "10": {
+      "description": "涓流计数使能输入（高电平有效——驱动 `RCO`）。"
+    },
+    "11": {
+      "description": "4 位二进制计数器输出 QD（MSB）。"
+    },
+    "12": {
+      "description": "4 位二进制计数器输出 QC。"
+    },
+    "13": {
+      "description": "4 位二进制计数器输出 QB。"
+    },
+    "14": {
+      "description": "4 位二进制计数器输出 QA（LSB）。"
+    },
+    "15": {
+      "description": "Ripple Carry 输出（计数器达到 $1111_2$ 且 `ENT` 为高时为高）。"
+    },
+    "16": {
+      "description": "正电源（+2.0V 至 +6.0V DC）。"
+    }
+  }
+}

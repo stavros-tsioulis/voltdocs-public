@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: 74HC14 — 六路施密特触发反相器
+summary: >-
+  高速 CMOS IC，包含六个带施密特触发输入的独立反相逻辑门，
+  用于噪声容限、信号调理和脉冲整形。

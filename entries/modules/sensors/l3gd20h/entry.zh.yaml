@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: L3GD20H — 三轴数字角速率传感器（陀螺仪）
+summary: >-
+  STMicroelectronics 三轴数字角速率传感器（陀螺仪），可测量高达 ±2000 dps 的角速度，
+  具有 I2C/SPI 接口、集成温度传感器和多种低通滤波选择。

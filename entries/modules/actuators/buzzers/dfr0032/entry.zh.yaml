@@ -1,0 +1,7 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: DFR0032 — Gravity 数字蜂鸣器模块
+summary: DFRobot Gravity 蜂鸣器模块，带三针 PH2.0 连接器：信号、5 V 电源和地；晶体管根据逻辑脉冲开关板载发声器。
+pinouts:
+  - id: ic
+    title: J1 PH2.0 连接器，原理图编号

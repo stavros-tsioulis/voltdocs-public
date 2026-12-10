@@ -1,0 +1,5 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CH340G — USB 转 UART 串口转换 IC
+summary: >-
+  WCH（南京沁恒微电子）低成本 USB 2.0 全速转 UART 桥接控制器 IC，采用 SOP-16 封装，需要外接 12 MHz 晶体，广泛用于廉价 Arduino 兼容板和 USB 串口适配器。

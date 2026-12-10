@@ -1,0 +1,64 @@
+{
+  "pins": {
+    "1": {
+      "description": "地参考。"
+    },
+    "2": {
+      "description": "电源电压（+3.3 V 至 +5.0 V DC）。"
+    },
+    "3": {
+      "description": "低电平选择 SPI；高电平选择 I2C。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-291 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    },
+    "4": {
+      "description": "可编程中断 1 输出。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-291 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    },
+    "5": {
+      "description": "可编程中断 2 输出。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-291 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    },
+    "6": {
+      "description": "SPI 数据输出或 I2C 地址选择。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-291 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    },
+    "7": {
+      "description": "I2C 数据或 SPI 数据输入。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-291 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    },
+    "8": {
+      "description": "I2C 串行时钟 / SPI 串行时钟。",
+      "notes": [
+        {
+          "severity": "danger",
+          "text": "GY-291 的电源稳压器并不会使该信号耐 5 V。"
+        }
+      ]
+    }
+  }
+}

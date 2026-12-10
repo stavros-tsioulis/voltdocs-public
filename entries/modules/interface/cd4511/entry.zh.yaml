@@ -1,0 +1,6 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: CD4511 — BCD 转 7 段锁存/译码/驱动器
+summary: >-
+  德州仪器 18V BCD 转 7 段锁存/译码/驱动器 IC，具有高电平有效输出，
+  可直接驱动共阴极 7 段 LED 显示器。
