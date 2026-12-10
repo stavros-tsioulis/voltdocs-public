@@ -4,3 +4,9 @@ title: NEO-6M — 独立式高性能 GPS 接收模块
 summary: >-
   u-blox 独立式 GPS 接收模块，集成 50 通道定位引擎、2.5m 精度、EEPROM 备份，并通过
   UART 输出 NMEA 0183 数据。
+assets:
+  - id: photo
+    title: 带陶瓷贴片天线的 NEO-6M GPS 模块
+pinouts:
+  - id: module
+    title: 标准 NEO-6M 分线板

@@ -4,4 +4,4 @@ title: Worldsemi WS2815B-V1 — 12 V 双输入 RGB LED
 summary: 六焊盘 12 V 可寻址 RGB 像素，具有两个数据输入和一个数据输出。WS2815B-V1 变体使用 24 位 GRB 数据，电源额定范围为 9.5–13.5 V。
 pinouts:
   - id: ic
-    title: WS2815B-V1 六焊盘引脚
+    title: WS2815B-V1 六焊盘引脚图

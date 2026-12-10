@@ -5,4 +5,4 @@ summary: >-
   WS2812B 修订版 2.0。改进了散热并更新了 ESD 保护额定值。
 assets:
   - id: photo
-    title: WS2812B 转接模块
+    title: WS2812B 分线板模块

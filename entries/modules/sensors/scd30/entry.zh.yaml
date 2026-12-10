@@ -4,3 +4,6 @@ title: SCD30 — 光声/NDIR CO2、温度与湿度传感器
 summary: >-
   Sensirion 双通道 NDIR（非色散红外）光学气体传感器，可提供经过校准的真实 CO2
   浓度（400 至 10,000 ppm），并集成温度与湿度传感器。
+pinouts:
+  - id: module
+    title: 七引脚 SCD30 模块

@@ -4,3 +4,6 @@ title: MH-Z19B — NDIR 红外二氧化碳（CO2）传感器模块
 summary: >-
   Winsen Electronics NDIR 红外二氧化碳传感器模块，通过 UART 串口和 PWM 输出提供
   经校准的 CO2 浓度测量（400 至 5,000 ppm）。
+pinouts:
+  - id: module
+    title: MH-Z19B 七位连接器

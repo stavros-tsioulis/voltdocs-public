@@ -4,4 +4,4 @@ title: TLP3542 — 2.5 A 光继电器
 summary: Toshiba 常开光继电器，五引线 DIP-6 外形，推荐负载电源 48 V，通态电流最高 2.5 A（受热限制）。
 pinouts:
   - id: ic
-    title: DIP-6 俯视连接
+    title: DIP-6 顶视图连接

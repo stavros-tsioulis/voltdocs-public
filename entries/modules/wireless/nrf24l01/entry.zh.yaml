@@ -5,9 +5,9 @@ summary: >-
   Nordic Semiconductor 2.4 GHz ISM 频段超低功耗 RF 收发器 IC（nRF24L01+）。
   当前修订版（v2.0 / nRF24L01+）增加了 250 kbps 模式、-94 dBm 灵敏度、RPD
   和动态负载长度。
+assets:
+  - id: photo
+    title: nRF24L01 分线板模块
 pinouts:
   - id: module
     title: 标准 8 引脚模块排针
-assets:
-  - id: photo
-    title: nRF24L01 转接模块

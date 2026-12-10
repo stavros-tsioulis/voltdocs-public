@@ -4,3 +4,6 @@ title: HC-06 — 蓝牙 2.0 串口模块（仅从机）
 summary: >-
   基于 CSR BC417 芯片组的通用仅从机蓝牙 2.0 + EDR 串口透传模块，
   用于与智能手机和 PC 的无线 UART 串行通信。
+pinouts:
+  - id: module
+    title: 四引脚 HC-06 底板

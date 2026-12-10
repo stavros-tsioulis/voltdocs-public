@@ -4,3 +4,6 @@ title: HX711 — 用于称重秤的 24 位模数转换器
 summary: >-
   Avia Semiconductor 精密 24 位模数转换器（ADC），专为称重秤和工业控制应用设计，
   可直接与桥式传感器接口。
+pinouts:
+  - id: module
+    title: 标准 HX711 分线板

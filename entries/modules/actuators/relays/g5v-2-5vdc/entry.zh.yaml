@@ -4,4 +4,4 @@ title: G5V-2 5 VDC — DPDT 信号继电器
 summary: Omron 标准 G5V-2 5 VDC 信号继电器，两个转换触点、100 mA 线圈电流，阻性开关额定 30 VDC 下 2 A 或 125 VAC 下 0.5 A。
 pinouts:
   - id: ic
-    title: 仰视端子排列
+    title: 底视图端子排列

@@ -4,3 +4,9 @@ title: BMP280 — 数字气压与温度传感器
 summary: >-
   Bosch Sensortec 高精度绝对气压与温度传感器，具有 I2C 和 SPI 接口，
   面向移动设备与气象检测设计。
+assets:
+  - id: photo
+    title: BMP280 分线板模块
+pinouts:
+  - id: module
+    title: 标准 6 引脚分线板

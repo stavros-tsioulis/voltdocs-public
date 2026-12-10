@@ -4,4 +4,4 @@ title: G2R-1 DC5 — SPDT PCB 功率继电器
 summary: Omron G2R-1 DC5 标准 SPDT 通孔继电器，5 V、106 mA 线圈，250 VAC 或 30 VDC 下 10 A 阻性触点。
 pinouts:
   - id: ic
-    title: 仰视端子排列
+    title: 底视图端子排列

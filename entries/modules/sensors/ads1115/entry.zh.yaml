@@ -4,3 +4,6 @@ title: ADS1115 — 超小型 16 位带 PGA 精密 I2C ADC
 summary: >-
   Texas Instruments 精密 16 位模数转换器（ADC），板载可编程增益放大器（PGA）、
   低漂移电压基准、内部振荡器和 I2C 接口。
+pinouts:
+  - id: module
+    title: 标准 ADS1115 分线板

@@ -4,3 +4,6 @@ title: MAX9814 — 带自动增益控制（AGC）的驻极体麦克风放大器
 summary: >-
   Maxim Integrated / Analog Devices 低成本高性能驻极体麦克风放大器，
   具有自动增益控制（AGC）和低噪声麦克风偏置，用于声音响应和语音项目。
+pinouts:
+  - id: module
+    title: 五引脚麦克风分线板

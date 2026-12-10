@@ -4,3 +4,6 @@ title: SGP30 — 多像素室内空气质量气体传感器
 summary: >-
   Sensirion 多像素金属氧化物（MOX）气体传感器，通过内部校准算法和动态基线补偿
   测量总挥发性有机化合物（TVOC）与等效 CO2（eCO2），并具有 I2C 输出。
+pinouts:
+  - id: module
+    title: 标准 4 引脚 I2C 排针

@@ -4,4 +4,4 @@ title: COM-07950 — SparkFun 12 mm 磁性迷你扬声器
 summary: SparkFun COM-07950 是 12 mm 外驱式磁性发声器；其链接的供应商数据手册标识为 CEM-1203(42)，额定 2,048 Hz 时 3.5 V0-p。
 pinouts:
   - id: ic
-    title: 有极性标记的发声器端子
+    title: 标有极性的发声器端子

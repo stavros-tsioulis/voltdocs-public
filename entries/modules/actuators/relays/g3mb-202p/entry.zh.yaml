@@ -4,4 +4,4 @@ title: G3MB-202P — 过零交流固态继电器
 summary: 已停产的 Omron 四端子过零 SSR，用于 75–264 VAC 负载、0.1–2 A 负载电流和 4–6 VDC 控制输入。
 pinouts:
   - id: ic
-    title: 仰视端子
+    title: 底视图端子

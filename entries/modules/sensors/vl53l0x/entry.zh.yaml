@@ -4,3 +4,6 @@ title: VL53L0X — 飞行时间（ToF）激光测距传感器
 summary: >-
   STMicroelectronics FlightSense 飞行时间（ToF）激光测距模块，使用 940nm VCSEL
   发射器与 SPAD 阵列，可在不受目标颜色或表面反射率影响的情况下测量最远 2 米的绝对距离。
+pinouts:
+  - id: module
+    title: 标准 6 引脚分线排针

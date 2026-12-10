@@ -4,4 +4,4 @@ title: Vishay TSAL6200 — 940 nm 红外 LED
 summary: Vishay 5 mm 通孔红外发射器，峰值波长 940 nm，半强度角 ±17°。其 100 mA 正向电流限制需要驱动器和限流，用于高功率红外应用。
 pinouts:
   - id: ic
-    title: 阳极和阴极
+    title: 阳极与阴极

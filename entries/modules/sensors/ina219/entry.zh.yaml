@@ -4,3 +4,6 @@ title: INA219 — 零漂移双向电流 / 功率监测器（I2C 接口）
 summary: >-
   Texas Instruments 高边电流与功率监测 IC，具有 I2C 接口，测量精密检测电阻上的分流压降、
   最高 26 V 的总线电压，并在片内计算电流与功率。
+pinouts:
+  - id: module
+    title: 经典 INA219 分线板

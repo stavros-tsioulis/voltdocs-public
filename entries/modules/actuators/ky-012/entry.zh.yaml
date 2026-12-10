@@ -4,4 +4,4 @@ title: KY-012 — 有源压电蜂鸣器模块
 summary: Joy-IT SensorKit KY-012 有源压电模块：在 S 与地引脚之间施加 3.3–5 V 会产生约 2.5 kHz 的固定音调。
 pinouts:
   - id: ic
-    title: Joy-IT KY-012 三针排针
+    title: Joy-IT KY-012 三引脚排针

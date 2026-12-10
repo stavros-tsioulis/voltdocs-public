@@ -4,3 +4,8 @@ title: PN532 — 近场通信（NFC）/ RFID 控制器模块
 summary: >-
   NXP 高度集成的 13.56 MHz 近场通信（NFC）与 RFID 收发器 IC，支持读写器、点对点
   和 MIFARE 卡片模拟模式，可通过 I2C、SPI 或 HSU（高速 UART）连接。
+pinouts:
+  - id: i2c-uart
+    title: I²C / HSU 排针
+  - id: spi-control
+    title: SPI / 控制排针

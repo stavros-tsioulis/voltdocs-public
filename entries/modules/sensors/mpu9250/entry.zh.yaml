@@ -4,3 +4,6 @@ title: MPU9250 — 9 轴 MotionTracking MEMS IMU（陀螺仪、加速度计、�
 summary: >-
   InvenSense / TDK 9 轴 MotionTracking 器件，在单个 QFN 封装内集成 3 轴陀螺仪、
   3 轴加速度计和 AK8963 3 轴数字罗盘 / 磁力计，具有 I2C 和 SPI 接口。
+pinouts:
+  - id: module
+    title: GY-9250 十引脚分线板

@@ -4,3 +4,11 @@ title: ESP32-WROOM-32 — Wi-Fi + 蓝牙 / BLE MCU 模块
 summary: >-
   Espressif Systems 功能强大的通用 Wi-Fi + 蓝牙 + 蓝牙 LE MCU 模块，基于双核 32 位
   Xtensa LX6 ESP32-D0WDQ6 芯片，适用于高性能物联网应用。
+assets:
+  - id: devkit-reference
+    title: ESP32-DevKitC 开发板参考
+pinouts:
+  - id: module
+    title: ESP32-WROOM-32 38 焊盘模块
+  - id: devkit
+    title: 30 引脚 ESP32 DevKit

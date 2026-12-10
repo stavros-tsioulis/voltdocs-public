@@ -4,3 +4,6 @@ title: ADXL345 — 3 轴超低功耗数字 MEMS 加速度计
 summary: >-
   Analog Devices 小型薄型超低功耗 3 轴 MEMS 加速度计，具有最高 ±16 g 的高分辨率（13 位）测量，
   通过 I2C 或 SPI 输出格式化数字数据。
+pinouts:
+  - id: module
+    title: 标准 GY-291 分线板

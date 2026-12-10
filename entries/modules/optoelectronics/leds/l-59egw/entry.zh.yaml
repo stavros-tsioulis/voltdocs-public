@@ -4,4 +4,4 @@ title: Kingbright L-59EGW — 5 mm 红/绿 LED
 summary: 三引线共阴极红/绿指示 LED，带白色漫射 5 mm 透镜。每种颜色需要各自的限流电阻。
 pinouts:
   - id: ic
-    title: 三引线共阴极引脚
+    title: 三引线共阴极引脚图

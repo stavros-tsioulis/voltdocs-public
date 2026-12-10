@@ -4,4 +4,4 @@ title: Kingbright L-53GD — 5 mm 绿色漫射 LED
 summary: Kingbright 5 mm 通孔绿色指示 LED，带绿色漫射透镜。典型主波长 568 nm；请使用限流电阻并注意阳极/阴极极性。
 pinouts:
   - id: ic
-    title: 阳极和阴极
+    title: 阳极与阴极

@@ -4,3 +4,6 @@ title: DS1307 — 带 56 字节非易失 RAM 的串行实时时钟（RTC）
 summary: >-
   Maxim Integrated / Analog Devices 低功耗、全 BCD 码实时时钟 IC，带 56 字节非易失
   SRAM，可通过 I2C 维护秒、分、时、星期、日期、月份和年份。
+pinouts:
+  - id: module
+    title: DIP-8 封装 / 模块排针

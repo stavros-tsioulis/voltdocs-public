@@ -4,3 +4,6 @@ title: TSL2561 — 数字照度光传感器
 summary: >-
   ams / TAOS 双二极管（可见光与红外）数字光数字转换器 IC，
   可在宽动态范围（0.1 至 40,000+ lux）内计算照度值。
+pinouts:
+  - id: module
+    title: 七焊盘稳压分线板

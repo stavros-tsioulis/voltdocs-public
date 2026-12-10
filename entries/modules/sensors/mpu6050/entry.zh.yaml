@@ -4,3 +4,6 @@ title: MPU-6050 — 6 轴 MotionTracking 器件（陀螺仪 + 加速度计）
 summary: >-
   InvenSense 6 轴 MotionTracking IC，集成 3 轴 MEMS 陀螺仪、3 轴 MEMS 加速度计
   和板载数字运动处理器（DMP），通过 I2C 通信。
+pinouts:
+  - id: module
+    title: 标准 GY-521 分线板

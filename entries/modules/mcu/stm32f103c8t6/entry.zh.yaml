@@ -5,3 +5,10 @@ summary: >-
   STMicroelectronics 主流 32 位 ARM Cortex-M3 MCU，运行频率 72MHz，
   具备 64KB Flash、20KB SRAM、USB 2.0、12 位 ADC 与多个定时器，
   是标志性 Blue Pill 开发板的核心。
+pinouts:
+  - id: edge1
+    title: 边缘排针 1
+  - id: edge2
+    title: 边缘排针 2
+  - id: swd
+    title: SWD 排针

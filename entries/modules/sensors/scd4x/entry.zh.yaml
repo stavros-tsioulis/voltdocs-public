@@ -4,3 +4,6 @@ title: SCD40 / SCD41 — 微型光声 NDIR CO2 传感器
 summary: >-
   Sensirion 超紧凑（101 mm³）光声 NDIR CO2 传感器模块，可提供高精度二氧化碳读数
   （SCD41 最高 40,000 ppm），并输出温度与湿度。
+pinouts:
+  - id: package
+    title: SCD40/SCD41 LGA 封装

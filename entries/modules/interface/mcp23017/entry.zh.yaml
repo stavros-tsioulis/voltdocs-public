@@ -3,3 +3,6 @@
 title: MCP23017 — 带串行接口的 16 位 I2C I/O 扩展器
 summary: >-
   Microchip 面向 I2C 总线的 16 位并行 I/O 扩展器，具有两个 8 位端口（PORTA 和 PORTB）、可配置上拉、极性反转和双路中断输出。
+pinouts:
+  - id: package
+    title: 28 引脚 DIP / SOIC 封装

@@ -3,3 +3,6 @@
 title: LM35 — 精密摄氏温度传感器
 summary: >-
   Texas Instruments 精密集成电路温度传感器，其输出电压与摄氏温度成线性比例（10 mV/°C）。
+pinouts:
+  - id: package
+    title: TO-92 封装

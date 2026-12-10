@@ -5,3 +5,6 @@ summary: >-
   ILITEK a-Si TFT LCD 驱动 IC，支持 240x320 QVGA 分辨率和 262K 色，
   是 2.2 英寸、2.4 英寸和 2.8 英寸彩色显示模块的标配，配 SPI 接口和
   电阻式触摸控制器（XPT2046）。
+pinouts:
+  - id: module
+    title: 标准 14 引脚带触摸 TFT 排针

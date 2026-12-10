@@ -4,3 +4,8 @@ title: VS1838B — 38 kHz 红外接收传感器模块
 summary: >-
   通用 38 kHz 微型红外接收模块，集成 PIN 光电二极管和前置放大器，
   输出低电平有效的解调数字脉冲，用于红外遥控（NEC、Sony、RC-5 协议）。
+pinouts:
+  - id: package
+    title: 裸装 VS1838B 接收器
+  - id: module
+    title: KY-022 风格分线板

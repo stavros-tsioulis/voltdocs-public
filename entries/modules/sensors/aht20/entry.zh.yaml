@@ -4,3 +4,6 @@ title: AHT20 — 温湿度传感器
 summary: >-
   ASAIR 的 MEMS 半导体数字温湿度传感器，具有已校准的 I2C 输出、高精度（±0.3°C、±2% RH）、
   低功耗以及标准的 0x38 I2C 地址。
+pinouts:
+  - id: module
+    title: 标准 4 引脚 I2C 排针

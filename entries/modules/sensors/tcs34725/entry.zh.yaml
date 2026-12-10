@@ -4,3 +4,6 @@ title: TCS34725 — 带红外滤光片的颜色光数字转换器
 summary: >-
   ams OSRAM / TAOS 颜色光数字转换器 IC，具有红、绿、蓝和透明（RGBC）光检测功能，
   并集成红外阻挡滤光片，用于精确颜色测量和色温计算。
+pinouts:
+  - id: module
+    title: 标准 7 引脚分线排针

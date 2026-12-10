@@ -4,3 +4,6 @@ title: BME280 — 湿度、气压与温度三合一传感器
 summary: >-
   Bosch Sensortec 数字三合一环境传感器，在超紧凑 LGA 封装内集成高线性度、
   高精度的气压、湿度与温度测量。
+pinouts:
+  - id: module
+    title: 标准 6 引脚分线板

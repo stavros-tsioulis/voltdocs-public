@@ -4,3 +4,8 @@ title: SSD1306 — 128x64 点阵 OLED/PLED 控制器/驱动器
 summary: >-
   Solomon Systech 单芯片 CMOS OLED/PLED 驱动控制器，用于 128x64 点阵图形显示系统，
   支持 I2C 和 SPI 接口。
+pinouts:
+  - id: i2c-module
+    title: 4 引脚 I2C 显示模块
+  - id: spi-module
+    title: 7 引脚 SPI 显示模块

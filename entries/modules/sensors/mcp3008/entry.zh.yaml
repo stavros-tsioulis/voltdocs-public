@@ -4,3 +4,6 @@ title: MCP3008 — 10 位 8 通道 SPI ADC
 summary: >-
   Microchip 10 位模数转换器（ADC）IC，具有 8 个单端输入通道、200 ksps 采样率和 4 线 SPI 接口，
   普遍用于在 Raspberry Pi 上读取模拟传感器。
+pinouts:
+  - id: module
+    title: DIP-16 封装 / 模块引脚图

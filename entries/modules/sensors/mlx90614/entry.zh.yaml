@@ -4,3 +4,8 @@ title: MLX90614 — 非接触式红外温度传感器
 summary: >-
   Melexis 非接触红外温度计 IC，集成热电堆探测器、低噪声放大器、17 位 ADC 和 DSP，
   可通过 SMBus / I2C 精确测量环境温度与物体温度。
+pinouts:
+  - id: module
+    title: GY-906 分线板
+  - id: package
+    title: TO-39 传感器封装

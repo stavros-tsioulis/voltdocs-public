@@ -4,3 +4,6 @@ title: AMG8833 — 8x8 Grid-EYE 红外热阵列传感器
 summary: >-
   Panasonic 的 64 像素（8x8）MEMS 热电堆红外阵列传感器，通过 I2C 以最高 10 Hz 的速率测量
   表面温度分布，用于热成像、人体存在检测和温度测绘。
+pinouts:
+  - id: module
+    title: 标准 6 引脚分线排针

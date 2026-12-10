@@ -4,3 +4,6 @@ title: INMP441 — 全向 I2S 数字 MEMS 麦克风
 summary: >-
   InvenSense / TDK 高性能低功耗数字输出全向 MEMS 麦克风，集成 I2S 接口，
   用于高质量录音和语音控制。
+pinouts:
+  - id: module
+    title: 常见 2×3 麦克风分线板

@@ -4,3 +4,9 @@ title: DS18B20 — 可编程分辨率 1-Wire 数字温度计
 summary: >-
   Maxim Integrated / Analog Devices 的 1-Wire 数字温度传感器 IC，通过单条数据线
   提供 9 位至 12 位摄氏温度测量（-10°C 至 +85°C 范围内精度 ±0.5°C）。
+assets:
+  - id: photo
+    title: TO-92 封装 DS18B20 传感器与防水探头
+pinouts:
+  - id: package
+    title: TO-92 封装 / 探头引线

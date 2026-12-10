@@ -4,3 +4,6 @@ title: MQ-7 — 一氧化碳（CO）气体传感器模块
 summary: >-
   Winsen Electronics 半导体一氧化碳（CO）传感器模块，利用高低温循环（5V / 1.4V）
   检测 20 至 2000 ppm 的有毒 CO 气体浓度。
+pinouts:
+  - id: module
+    title: 四引脚 MQ-7 比较器分线板

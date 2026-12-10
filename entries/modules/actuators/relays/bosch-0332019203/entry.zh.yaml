@@ -4,4 +4,4 @@ title: Bosch 0 332 019 203 — 24 V 常开迷你继电器
 summary: Bosch 五端汽车迷你继电器，具有 24 V DC 线圈和 20 A 常开触点。其两个 87 端子是重复的常开输出，不是 87a 常闭触点。
 pinouts:
   - id: ic
-    title: Bosch 端子标识
+    title: Bosch 端子标号

@@ -4,4 +4,4 @@ title: Worldsemi WS2813B-V5/W — 5 V 双信号 RGB LED
 summary: 六焊盘 5 V 可寻址 RGB 像素，具有主数据输入输出和备用数据输入输出。WS2813B-V5/W 变体使用 24 位 GRB 数据，速率最高 800 kb/s。
 pinouts:
   - id: ic
-    title: WS2813B-V5/W 六焊盘引脚
+    title: WS2813B-V5/W 六焊盘引脚图

@@ -4,3 +4,8 @@ title: SH1106 — 128x64 点阵 OLED / PLED 显示驱动器
 summary: >-
   Sino Wealth 单片 CMOS OLED/PLED 驱动器，用于 132x64 点阵显示，
   普遍用于通过 I2C 或 4 线 SPI 驱动的 1.3 英寸 128x64 OLED 模块。
+pinouts:
+  - id: i2c-module
+    title: 四引脚 I²C 显示屏
+  - id: spi-module
+    title: 七引脚 SPI 显示屏

@@ -4,9 +4,9 @@ title: WS2812B — 智能控制集成 LED 光源（v5.0）
 summary: >-
   Worldsemi 5050 SMD RGB LED，集成控制 IC。当前修订版（v5.0）增加了反接电源保护、
   12 mA 通道恒流和 280 µs 复位脉冲。
+assets:
+  - id: photo
+    title: WS2812B 分线板模块
 pinouts:
   - id: package
     title: WS2812B 5050 封装
-assets:
-  - id: photo
-    title: WS2812B 转接模块

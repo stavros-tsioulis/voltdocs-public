@@ -4,3 +4,6 @@ title: LD2410 — 24GHz 毫米波人体存在雷达传感器
 summary: >-
   Hi-Link 24GHz FMCW 毫米波雷达模块，可通过 UART 或二进制 OUT 引脚检测 5 米范围内的移动、
   静止、微动以及呼吸人体存在。
+pinouts:
+  - id: module
+    title: 标准 5 引脚排针

@@ -4,3 +4,8 @@ title: TCRT5000 — 反射式光学传感器模块
 summary: >-
   Vishay 反射式光学传感器，在带引线封装中集成 950 nm 红外发光二极管和 NPN 光电晶体管，
   广泛用于循迹机器人和物体位置检测。
+pinouts:
+  - id: package
+    title: 裸装反射式传感器
+  - id: module
+    title: 四引脚比较器分线板

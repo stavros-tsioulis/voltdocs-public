@@ -4,3 +4,6 @@ title: RFM95W — LoRa 868/915 MHz 远距离无线收发模块
 summary: >-
   HopeRF 基于 Semtech SX1276 LoRa 芯片的超远距离收发模块，工作在 868 MHz / 915 MHz ISM 频段，
   输出功率 +20 dBm，抗干扰能力强。
+pinouts:
+  - id: module
+    title: RFM95W 半孔模块

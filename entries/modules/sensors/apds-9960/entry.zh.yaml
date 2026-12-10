@@ -4,3 +4,6 @@ title: APDS-9960 — 数字 RGB、环境光、接近与手势传感器
 summary: >-
   Broadcom / Avago Technologies 集成多功能传感器，通过 I2C 结合 3D 手势识别（方向滑动）、
   接近检测、环境光检测和 RGB 颜色检测。
+pinouts:
+  - id: module
+    title: SparkFun 风格六引脚分线板

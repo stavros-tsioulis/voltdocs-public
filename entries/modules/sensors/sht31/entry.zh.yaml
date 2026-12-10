@@ -4,3 +4,6 @@ title: SHT31 — 高精度数字湿度与温度传感器
 summary: >-
   Sensirion 高精度数字湿度与温度传感器，精度达 ±2% RH 和 ±0.2°C，支持双 I2C 地址
   （0x44/0x45）、硬件警报引脚，并集成用于去除凝露的加热元件。
+pinouts:
+  - id: module
+    title: 标准 6 引脚分线排针

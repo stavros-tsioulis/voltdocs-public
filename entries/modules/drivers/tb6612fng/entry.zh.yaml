@@ -4,3 +4,6 @@ title: TB6612FNG — 双路直流电机驱动模块
 summary: >-
   Toshiba 低发热 MOSFET 双路直流电机驱动 IC，可以每通道最高 15 V、1.2 A 连续
   （3.2 A 峰值）驱动两个直流电机或一个双极步进电机。
+pinouts:
+  - id: module
+    title: Pololu 风格载板

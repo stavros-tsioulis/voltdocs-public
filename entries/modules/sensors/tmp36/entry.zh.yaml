@@ -4,3 +4,6 @@ title: TMP36 — 低电压精密摄氏温度传感器
 summary: >-
   Analog Devices 低电压精密摄氏温度传感器，提供 10 mV/°C 的线性输出电压和 500 mV 偏置，
   可在 2.7 V 至 5.5 V 电源下测量零下温度。
+pinouts:
+  - id: package
+    title: TO-92 封装

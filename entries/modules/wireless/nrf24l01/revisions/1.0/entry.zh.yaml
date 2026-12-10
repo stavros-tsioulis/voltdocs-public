@@ -6,4 +6,4 @@ summary: >-
   动态负载长度和选择性确认；其载波检测寄存器与 nRF24L01+ 的接收功率检测器不同。
 assets:
   - id: photo
-    title: nRF24L01 转接模块
+    title: nRF24L01 分线板模块

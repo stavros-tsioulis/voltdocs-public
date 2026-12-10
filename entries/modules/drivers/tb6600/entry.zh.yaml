@@ -3,3 +3,6 @@
 title: TB6600 — 4.0A 步进电机驱动模块
 summary: >-
   基于 Toshiba 的大功率封闭式步进电机驱动模块，提供 9V 至 42V 直流电源、最高 4.0A 峰值电流、光耦隔离控制输入，以及用于 NEMA 17/23/24 步进电机的 DIP 开关设置。
+pinouts:
+  - id: module
+    title: 封闭式驱动器接线端子

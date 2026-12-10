@@ -4,3 +4,6 @@ title: DHT22（AM2302）— 高精度数字温湿度传感器
 summary: >-
   Aosong Electronics 更高精度数字温湿度传感器，采用自定义单总线 1-Wire 协议，
   在宽温度（-40°C 至 +80°C）和湿度（0-100%）范围内提供 16 位分辨率。
+pinouts:
+  - id: package
+    title: 4 引脚传感器封装

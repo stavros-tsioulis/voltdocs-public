@@ -4,4 +4,4 @@ title: PB-12N23P-05Q — 5 V 自振荡蜂鸣器
 summary: Mallory Sonalert 通孔直流蜂鸣器，内置振荡器，额定 5 V，产生连续 2.3 kHz 音调。
 pinouts:
   - id: ic
-    title: 直流电源端子；在零件上确认物理极性
+    title: 直流电源端子；请确认元件实物的极性

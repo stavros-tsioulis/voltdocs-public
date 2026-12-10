@@ -4,3 +4,6 @@ title: BME680 — 四合一环境传感器（气体、气压、湿度、温度�
 summary: >-
   Bosch Sensortec 四合一数字环境传感器，集成用于 VOC 检测的 MOX 金属氧化物气体传感器，
   以及高精度湿度、气压和温度传感器。
+pinouts:
+  - id: module
+    title: 六引脚 BME680 分线板

@@ -4,3 +4,6 @@ title: ST7789 — 单芯片彩色 TFT-LCD 控制器
 summary: >-
   Sitronix 面向 262K 色图形 TFT-LCD 显示屏的单芯片控制器/驱动器，
   可通过最高 62.5 MHz 的高速 4 线 SPI 驱动 240x240、240x280 和 240x320 高分辨率 IPS 面板。
+pinouts:
+  - id: module
+    title: 标准 8 引脚 TFT 模块排针
