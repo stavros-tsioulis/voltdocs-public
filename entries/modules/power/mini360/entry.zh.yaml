@@ -1,0 +1,9 @@
+# Chinese translation. Only text lives here; ids, fields, tags and asset
+# locations come from entry.yaml.
+title: Mini360 — 可调 DC-DC 降压转换器模块
+summary: >-
+  紧凑型可调降压板，带四个电源焊盘和一个微调电位器。常见版本使用 MP2307DN
+  同步降压稳压器。
+assets:
+  - id: mp2307-controller-datasheet
+    title: MPS MP2307 控制器数据手册
